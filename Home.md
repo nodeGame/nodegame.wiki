@@ -1,13 +1,13 @@
-## Readme first
+### Readme first
 
 [User Guide](https://github.com/nodeGame/nodegame/wiki/User-Guide)
 [Frequently asked questions](https://github.com/nodeGame/nodegame/wiki/FAQ)
 
-## Special Topics
+### Special Topics
 
 [Game structure](https://github.com/nodeGame/nodegame/wiki/game-structure)
 [Game messages](https://github.com/nodeGame/nodegame/wiki/game-messages)
 
-## API
+### API
 
 [Brief API](https://github.com/nodeGame/nodegame/wiki/api)
