@@ -7,6 +7,8 @@
 
 - [Game structure](https://github.com/nodeGame/nodegame/wiki/game-structure)
 - [Game messages](https://github.com/nodeGame/nodegame/wiki/game-messages)
+- [Configure nodeGame server](https://github.com/nodeGame/nodegame/wiki/configure-nodegame-server)
+
 
 ### API
 
