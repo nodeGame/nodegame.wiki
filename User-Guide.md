@@ -135,30 +135,10 @@ Now that the server is running, and that a new game folder was created, we need 
    </body>
 ```
 
-The above example shows a piece of HTML code containing four Javascript scripts. In this script 
+The above example shows a piece of HTML code containing four Javascript scripts. They are all necessary for the correct loading of the game.
 
 
-Clients do not necessarily need to connect with the browser, or to be human. An automaton bot-player could be launched in the following way.
-
-```js
-    var UltiBot = require('ultimatum-bot'); // path/to/ultimatum-bot
-    var node = require('nodegame-client'); 
-
-    var conf = {
-      player: {
-        name: 'Player_Bot',
-      },
-      url: 'http://localhost:8080/ultimatum/'
-    };
-    node.play(conf, new UltiBot());
-```
-
-As you could see, both files are rather similar, and the main difference concerns how to import the nodeGame library. Notice that the actual game to play must be instantiated and passed as a parameter to the `play` method.
-
-
-### server logic
-
-The automaton bot client already showed how to connect 
+Clients do not necessarily need to connect with the browser, or to be human. In fact, the server logic is just a bot-player connected to right end point of the server (notice the '/admin' in the url option). 
 
 ```js
     var UltiBot = require('ultimatum-bot'); // path/to/ultimatum-bot
@@ -168,12 +148,16 @@ The automaton bot client already showed how to connect
       player: {
         name: 'Player_Bot',
       },
-      url: 'http://localhost:8080/ultimatum/'
+      url: 'http://localhost:8080/ultimatum/admin'
     };
     node.play(conf, new UltiBot());
 ```
 
+As you could see, both files are rather similar, and the main difference concerns how to import the nodeGame library.
 
+### Analzying results
+
+TODO
 
 ## Further reading
 
