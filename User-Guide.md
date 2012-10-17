@@ -157,12 +157,12 @@ As you could see, both files are rather similar, and the main difference concern
 
 ### Analzying results
 
-TODO
+TODO...
 
 ## Further reading
 
-This little guide is far from being complete. It may also be not updated. 
-You can find additional information in the other files present in doc directory of this repository. 
+This little guide is far from being complete. 
+You can find additional information in the [wiki](https://github.com/nodeGame/nodegame/wiki) of this repository. 
 
 ## Other packages
 
