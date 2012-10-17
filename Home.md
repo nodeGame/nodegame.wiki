@@ -10,4 +10,4 @@
 
 ### API
 
-[Brief API](https://github.com/nodeGame/nodegame/wiki/api)
+[Brief API summary](https://github.com/nodeGame/nodegame/wiki/api)
