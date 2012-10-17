@@ -2,7 +2,7 @@
 
 nodeGame server can be configured in different way. 
 
-### Configuration object
+## Configuration object
 
 The easiest way is to pass a configuration object to the constructor in the launcher file. The following properties are important:
 
@@ -40,7 +40,7 @@ The easiest way is to pass a configuration object to the constructor in the laun
     var sn = new ServerNode(options);
 ```
 
-### Configuration files
+## Configuration files in the conf folder
 
 Every nodeGame configuration folder will be scanned for the following files:
 
@@ -52,9 +52,9 @@ Every nodeGame configuration folder will be scanned for the following files:
 They must export a configure function. That will be called at initialization time with the appropriate input parameters, as described in the section above.
 
 
-### Conf directory inside the game folder
+### Conf directory inside every game folder
 
-By default, a directory named `conf` inside the folder `./server/` in a game folder, will be treated as a nodeGame server configuration directory.
+By default, a game can override some of the current settings for nodeGame server. Just create a directory named `conf` inside the folder `./server/` in a game folder, and it will be treated as a nodeGame server configuration directory.
 
 ## ServerNode configuration options
 
