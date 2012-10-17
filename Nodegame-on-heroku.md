@@ -1,6 +1,6 @@
 ## Experimental
 
-   # Clone the repository
+    # Clone the repository
     $ git clone git://github.com/nodeGame/nodeGame.git
     $ cd nodeGame
 
