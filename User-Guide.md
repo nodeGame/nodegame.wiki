@@ -25,7 +25,7 @@ If you are familiar enough with Javascript you can proceed to the next section, 
 
 ## Installation and Quick start
 
-See [README](https://github.com/nodeGame/nodegame/blob/master/README.md) at the top of this root directory. 
+See [README](https://github.com/nodeGame/nodegame/blob/master/README.md) at the top of the nodeGame repository root directory. 
 
 ## Understanding nodeGame
 
@@ -62,7 +62,7 @@ In the above example:
 - a _channel_ is added to the server; a channel binds a route to a specific game. It contains two end-points: for users and administrators.
 
 The `ServerNode` object accepts a configuration object as input parameter. Moreover, it is possible to write separate configuration files for different features of the server.
-Detailed documentation available: [nodeGame server configuration guide](https://github.com/nodeGame/nodeGame/blob/master/doc/configure-nodegame-server.md).
+Detailed documentation available: [nodeGame server configuration guide](https://github.com/nodeGame/nodegame/wiki/configure-nodegame-server).
 
 ### Creating a game
 
@@ -79,7 +79,7 @@ The structure of the game directory varies depending on the game design. However
 
 This file contains contains all the game metadata, such as name, general description, dependencies and requirements. If this file is missing, nodeGame server will be unable to load the game. 
 
-An example [package.json](https://github.com/nodeGame/nodegame/blob/master/doc/game-structure.md) file is available in the Ultimatum game folder. 
+An example [package.json](https://github.com/nodeGame/nodegame/blob/master/games/ultimatum/package.json) file is available in the Ultimatum game folder. 
 
 #### Client logic
 
@@ -100,61 +100,10 @@ Files that should not be accessible, such as the server logic, can be placed in 
 #### The game object
 
 Both server and and client logic files are instances of game objects. A game object defines a sequence of game _states_. Each state defines a set of local variables, the screens that will be shown, and the rules that will apply to user actions.
+
 States can be repeated for a certain number of rounds, and divided in sub-states, called _steps_. It is possible to associate properties to each game state, however they may depend on the additional modules installed with nodeGame. Common extensions are the `timer`, or `done`.
 
-
-| State       | State name   | Steps                | Repetitions | Properties  |
-| ----------- | ------------ | -------------------- | ----------- | ----------- |
-| **State A** | Instructions | Step 1               | x1 round    | timer       |
-| **State B** | Game         | Step 1, Step2        | x10 rounds  | -           |
-| **State C** | Debrief      | Step 1               | x1 round    | -           |
-
-The above table is translated into the game object inside the game _loop_.
-
-```javascript
-
-  var game = {
-    1: {
-        name: 'Step1',
-        state: function() {
-          // some code here
-        },
-    },
-    2: {
-        name: 'Step2',
-        state: function() {
-          // some code here
-        },
-    }
-  };
-  
-  this.loop = {
-
-      1: {
-        state: function() {
-          // the code for the instruction goes here
-        },
-        name: 'Instructions',
-        timer: 120000,
-      },
-      
-      2: {
-        state: game,
-        name: 'Game',
-        rounds: 10,
-      },
-      
-      3: {
-        state: function() {
-          // the code goes here
-        },
-        name: 'Debrief'
-      },
-      
-  }
-```
-
-Detailed documentation available: [nodeGame game structure](https://github.com/nodeGame/nodegame/blob/master/doc/game-structure.md). 
+Detailed documentation available about the game object and its [structure](https://github.com/nodeGame/nodegame/wiki/game-structure).
 
 For complete, extensively commented examples see:
 
