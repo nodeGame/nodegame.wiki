@@ -58,7 +58,7 @@ By default, a directory named `conf` inside the folder `./server/` in a game fol
 
 ## ServerNode configuration options
 
-Please refer to the noodegame-server configuration [file](https://github.com/nodeGame/nodegame-server/blob/master/conf/servernode.js) as an example.
+Please refer to the noodegame-server configuration file for an [example](https://github.com/nodeGame/nodegame-server/blob/master/conf/servernode.js).
 
 ## node forever
 
