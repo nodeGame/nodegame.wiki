@@ -8,8 +8,11 @@
 - [Game structure](https://github.com/nodeGame/nodegame/wiki/game-structure)
 - [Game messages](https://github.com/nodeGame/nodegame/wiki/game-messages)
 - [Configure nodeGame server](https://github.com/nodeGame/nodegame/wiki/configure-nodegame-server)
-- [nodeGame on Heroku](https://github.com/nodeGame/nodegame/wiki/nodegame-on-heroku)
 
 ### API
 
 - [Brief API summary](https://github.com/nodeGame/nodegame/wiki/api)
+
+### Advanced
+
+- [nodeGame on Heroku](https://github.com/nodeGame/nodegame/wiki/nodegame-on-heroku)
