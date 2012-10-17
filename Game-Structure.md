@@ -38,8 +38,6 @@ A game is a Javascript function that needs to implement special properties. Such
 - **timer**: A time interval in milliseconds, a function returning a time interval in milliseconds or a configuration object. 
 
 #### An example
-
-```
  
 | State       | State name   | Steps                | Repetitions | Properties  |
 | ----------- | ------------ | -------------------- | ----------- | ----------- |
