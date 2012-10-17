@@ -4,13 +4,13 @@ nodeGame server can be configured in different way.
 
 ### Configuration object
 
-The easiest way is to pass a configuration object to the constructor in the launcher file. Here
+The easiest way is to pass a configuration object to the constructor in the launcher file. The following properties are important:
 
 - **confDir**: the path to a directory containing the server configuration files. They will be loaded after the default configuration directory has been loaded.
 - **servernode**: a function taking as input parameter the current instance of the ServerNode class
-- **loggers**: a function taking as input parameter the winston logger object
-- **http**: a function taking as input parameter the Express app.
-- **sio**: a function taking as input parameter the socket.io server.
+- **loggers**: a function taking as input parameter the [winston logger object](https://github.com/flatiron/winston/blob/master/README.md).
+- **http**: a function taking as input parameter the [Express app](http://expressjs.com/guide.html).
+- **sio**: a function taking as input parameter the [socket.io server](See https://github.com/LearnBoost/Socket.IO/wiki/Configuring-Socket.IO).
 
 
 ### An example
@@ -42,22 +42,25 @@ The easiest way is to pass a configuration object to the constructor in the laun
 
 ### Configuration files
 
+Every nodeGame configuration folder will be scanned for the following files:
 
+- loggers.js 
+- servernode.js
+- http.js 
+- sio.js 
 
-- **logger.js**:
-- **servernode.js**:
-- **http.js**:
-- **sio.js: 
+They must export a configure function. That will be called at initialization time with the appropriate input parameters, as described in the section above.
+
 
 ### Conf directory inside the game folder
 
+By default, a directory named `conf` inside the folder `./server/` in a game folder, will be treated as a nodeGame server configuration directory.
 
-### Launcher file
+## ServerNode configuration options
 
+Please refer to the noodegame-server configuration [file](https://github.com/nodeGame/nodegame-server/blob/master/conf/servernode.js) as an example.
 
-    
-
-### node forever
+## node forever
 
 If you want to make sure that your server stays always up you can read this great tutorial:
 
