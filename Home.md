@@ -23,4 +23,4 @@
 ## Web experiments literature and other references
 
 - [Crowdscope](http://crowdscope.org/)
-- [Collection of references about Amazon Mechanical Turk](AMT)
+- [Collection of references about Amazon Mechanical Turk](https://github.com/nodeGame/nodegame/wiki/AMT)
