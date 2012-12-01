@@ -25,6 +25,10 @@ The easiest way is to pass a configuration object to the constructor in the laun
           servernode.gamesDirs.push('./games');
           return true;
         },
+        loggers: function (loggers) {
+        // Special configuration here
+        return true;
+        },
         http: function (http) {
           // Special configuration here
           return true;
