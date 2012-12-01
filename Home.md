@@ -18,4 +18,15 @@
 - [nodeGame on Heroku](https://github.com/nodeGame/nodegame/wiki/nodegame-on-heroku)
 
 
-### References on online web experiments
+### Web experiments literature and other references
+
+### Amazon Mechanical Turk (AMT)
+
+- [AMT web site](https://www.mturk.com/)
+
+- [Turkoptikon](http://turkopticon.differenceengines.com/)
+
+- [Experimental Turk](http://experimentalturk.wordpress.com/)
+
+- [Official Mechanical Turk blog] (http://mechanicalturk.typepad.com/)
+
