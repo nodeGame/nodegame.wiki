@@ -20,7 +20,7 @@ nodeGame is designed to be as user-friendly as possible, but not more. This mean
 
 - [A beginner tutorial](http://www.w3schools.com/js/)
 - [A complete tutorial with exercises](http://javascript.info/)
-- [An advanced (not free) book](http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742)
+- [An advanced (non-free) book](http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742)
 
 If you are familiar enough with Javascript you can proceed to the next section, and learn how to setup the nodeGame server, how clients can connect to it, and how to write games for nodeGame.
 
