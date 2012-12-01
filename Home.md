@@ -33,3 +33,6 @@
 - [Experimental Turk] (http://experimentalturk.wordpress.com/)
 A blog on social science experiments on Amazon Mechanical Turk 
 
+- [TurkerNation](http://turkernation.com/)
+A forum where turkers exchange information about hits, and requesters. The slogan of the web site is: "Make more money online with Amazon mTurk rules".
+
