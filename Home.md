@@ -24,15 +24,17 @@
 
 - [AMT web site](https://www.mturk.com/)
 
-- [Turkoptikon](http://turkopticon.differenceengines.com/)
-
-- [Experimental Turk](http://experimentalturk.wordpress.com/)
-
 - [Official Mechanical Turk blog] (http://mechanicalturk.typepad.com/)
+
+##### Social experiments using AMT
 
 - [Experimental Turk] (http://experimentalturk.wordpress.com/)
 A blog on social science experiments on Amazon Mechanical Turk 
 
-- [TurkerNation](http://turkernation.com/)
-A forum where turkers exchange information about hits, and requesters. The slogan of the web site is: "Make more money online with Amazon mTurk rules".
+##### Forums and tools
 
+Turkers exchange information about best hits, and requesters. 
+
+- [Turkoptikon](http://turkopticon.differenceengines.com/)
+- [TurkerNation](http://turkernation.com/)
+- [Mturk forum](http://www.mturkforum.com/)
