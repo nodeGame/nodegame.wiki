@@ -20,6 +20,8 @@
 
 ### Web experiments literature and other references
 
+- [Crowdscope](http://crowdscope.org/)
+
 #### Amazon Mechanical Turk (AMT)
 
 - [AMT web site](https://www.mturk.com/)
