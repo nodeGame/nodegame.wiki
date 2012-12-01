@@ -19,6 +19,7 @@ nodeGame is a free, open source, event-driven Javascript framework for on line, 
 nodeGame is designed to be as user-friendly as possible, but not more. This means that with little programming skills is already possible to create complex multiplayer games. On the other hand, minimal programming skills are indeed required. This obviously entails also some knowledge of Javascript, the programming language of the browser. For beginner guides about Javascript you can look into:
 
 - [A beginner tutorial](http://www.w3schools.com/js/)
+- [A complete tutorial with exercises](http://javascript.info/)
 - [An advanced (not free) book](http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742)
 
 If you are familiar enough with Javascript you can proceed to the next section, and learn how to setup the nodeGame server, how clients can connect to it, and how to write games for nodeGame.
