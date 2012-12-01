@@ -9,7 +9,7 @@ A blog on social science experiments on Amazon Mechanical Turk
 
 - [Experimental Turk](http://experimentalturk.wordpress.com/)
 
-### Mturk Demographics
+### Mturk Statistics
 
 - [Mturk Tracker](http://mturk-tracker.com/general/)
 
