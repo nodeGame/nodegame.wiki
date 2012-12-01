@@ -30,3 +30,6 @@
 
 - [Official Mechanical Turk blog] (http://mechanicalturk.typepad.com/)
 
+- [Experimental Turk] (http://experimentalturk.wordpress.com/)
+A blog on social science experiments on Amazon Mechanical Turk 
+
