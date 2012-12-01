@@ -38,3 +38,4 @@ Turkers exchange information about best hits, and requesters.
 - [Turkoptikon](http://turkopticon.differenceengines.com/)
 - [TurkerNation](http://turkernation.com/)
 - [Mturk forum](http://www.mturkforum.com/)
+- [Hits worth turking for](http://www.reddit.com/r/HITsWorthTurkingFor/)
