@@ -5,6 +5,8 @@
 
 ### Social experiments using AMT
 
+A blog on social science experiments on Amazon Mechanical Turk 
+
 - [Experimental Turk] (http://experimentalturk.wordpress.com/)
 
 ### Forums and tools
