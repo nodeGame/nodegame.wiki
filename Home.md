@@ -20,7 +20,7 @@
 
 ### Web experiments literature and other references
 
-### Amazon Mechanical Turk (AMT)
+#### Amazon Mechanical Turk (AMT)
 
 - [AMT web site](https://www.mturk.com/)
 
