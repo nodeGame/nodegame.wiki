@@ -11,7 +11,10 @@ A game is a Javascript function that needs to implement special properties. Such
 ### Properties
 
  - **observer**: If TRUE, silently observes the game. Defaults FALSE. A nodeGame observer will not send any automatic notification to the server, but it will just observe the game played by other clients.
-  
+
+
+ - **solo_mode**: If TRUE, the client will not sync with the other players. Defaults FALSE. As soon as a 'DONE' event is emitted, the game will advance to the next state.
+
   
  - **auto_step** If TRUE, automatically advances to the next state when a `DONE` event is fired. After a successful DONE event is fired, the client will automatically goes to the next function in the game-loop without waiting for a STATE message from the server. Depending on the configuration settings, it can still perform additional checkings (e.g. wheter the mininum number of players is connected) before stepping to the next state.
   
