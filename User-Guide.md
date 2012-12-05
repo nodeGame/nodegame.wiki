@@ -1,6 +1,7 @@
 # nodeGame User Guide
 
-- status: incomplete
+- status: fairly complete
+- version: 0.5
 
 ## Disclaimer
 
