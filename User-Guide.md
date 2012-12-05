@@ -158,9 +158,48 @@ As you could see, both files are rather similar, and the main difference concern
 
 ### Analzying results
 
-TODO...
+When nodeGame is executed on the server as a Node.js process it can access the file system. This makes possible to save the results of a game as a JSON or csv file. The following commands are useful:
+
+```javascript
+// saves the memory as a beautified JSON object
+node.game.memory.save('myresults.nddb'); 
+
+// saves the game database as csv file 
+node.memory.dump('myresults.nddb');
+
+// saves all the keys in database in separated csv files (by state, by player, by key)
+node.memory.dumpAllIndexes('myresults.nddb');
+```
+
+Saved results can be loaded later in a new game database with the following commands
+
+```javascript
+// Node.js enviroment
+// load nodegame-client
+var nodegame-client = require('nodegame-client');
+var GameDB = nodegame.client.GameDB;
+
+var db = new GameDB();
+db.load('myresults.nddb');
+
+// Find top 10 items with key 'foo' greater than 100
+db.select('foo', '>', 100).limit(10);
+
+// Select only entries created during game state '3.1.1'
+// Join entried from the same player
+// Inject a new property called 'joined', containing only key named 'key'
+// Fetch the results
+db.select('state', '=', '3.1.1')
+  .join('player', 'player', 'joined', 'key')
+  .fetch();
+```
+More on the database API available on the (NDDB.js)[http://nodegame.github.com/NDDB/docs/nddb.js.html] website.
+
+
 
 ## Further reading
+
+
 
 This little guide is far from being complete. 
 You can find additional information in the [wiki](https://github.com/nodeGame/nodegame/wiki) of this repository. 
