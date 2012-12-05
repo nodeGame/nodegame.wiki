@@ -169,7 +169,8 @@ node.game.memory.save('myresults.nddb');
 node.memory.dump('myresults.nddb');
 
 // saves all the keys in database in separated csv files (by state, by player, by key)
-node.memory.dumpAllIndexes('myresults.nddb');
+// inside directory ./out/
+node.memory.dumpAllIndexes('./out/');
 ```
 
 Saved results can be loaded later in a new game database with the following commands
