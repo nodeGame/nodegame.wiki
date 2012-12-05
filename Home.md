@@ -14,6 +14,7 @@
 ### API
 
 - [Brief API summary](https://github.com/nodeGame/nodegame/wiki/api)
+- [Full nodegame-client API](http://nodegame.github.com/nodegame-client/docs/index.js.html)
 
 ### Advanced
 
