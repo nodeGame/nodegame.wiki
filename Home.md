@@ -16,6 +16,10 @@
 - [Brief API summary](https://github.com/nodeGame/nodegame/wiki/api)
 - [Full nodegame-client API](http://nodegame.github.com/nodegame-client/docs/index.js.html)
 
+### For Developers
+
+- [Development Guide](https://github.com/nodeGame/nodegame/wiki/Developer-Guide)
+
 ### Advanced
 
 - [nodeGame on Heroku](https://github.com/nodeGame/nodegame/wiki/nodegame-on-heroku)
