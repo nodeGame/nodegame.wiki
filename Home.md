@@ -19,7 +19,7 @@
 ### For Developers
 
 - [Development Guide](https://github.com/nodeGame/nodegame/wiki/Developer-Guide)
-- [nodeGame 1.0 Specifications](https://github.com/nodeGame/nodegame/wiki/Specifications)
+- [nodeGame 1.0 Vision](https://github.com/nodeGame/nodegame/wiki/Vision)
 
 ### Advanced
 
