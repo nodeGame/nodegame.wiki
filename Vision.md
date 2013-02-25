@@ -1,5 +1,3 @@
-## Vision
-
 The nodeGame 1.0 framework is designed to deal with problems related to running large social experiments over the Internet. We are developing our code with the understanding that things can and do go wrong when using Internet infrastructure. When failure occurs in any module, it should happen gracefully, without major consequences for the system. A well-designed experimental framework should permit the experimenter to “rewind” an experiment to the last moment before failure. A well-designed system should also enable the experimenter to make changes on-the-fly, to adapt the session to unexpected circumstances. 
 
 ## Delegation
