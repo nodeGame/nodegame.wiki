@@ -1,6 +1,8 @@
-The NodeGame 2.0 framework is designed to deal with problems related to running large social experiments over the Internet. We are developing our code with the understanding that things can and do go wrong when using Internet infrastructure. When failure occurs in any module, it should happen gracefully, without major consequences for the system. A well-designed experimental framework should permit the experimenter to “rewind” an experiment to the last moment before failure. A well-designed system should also enable the experimenter to make changes on-the-fly, to adapt the session to unexpected circumstances. 
+## Vision
 
-# Delegation
+The nodeGame 1.0 framework is designed to deal with problems related to running large social experiments over the Internet. We are developing our code with the understanding that things can and do go wrong when using Internet infrastructure. When failure occurs in any module, it should happen gracefully, without major consequences for the system. A well-designed experimental framework should permit the experimenter to “rewind” an experiment to the last moment before failure. A well-designed system should also enable the experimenter to make changes on-the-fly, to adapt the session to unexpected circumstances. 
+
+## Delegation
 
 Our framework uses a chain-of-command system where the experimenter has full control at the crucial moments of the experimental run. Outside of such crucial moments, subordinate systems are allowed to take over, although their execution can be terminated at any point in case the experimenter observes failure or undefined behavior.
 
@@ -8,7 +10,7 @@ In any decision the final word rests with the experimental server, or “choreog
 
 In some rare cases, or for testing purposes, the experimenter may indeed desire to control the session very closely, authorizing and inspecting each step of the experiment. Most of the time this should not be required however. Modules using simple games (e.g. a repeated ultimatum game) should be able to run without much external input from the experimenter. Alternatively, for more complex games the waiting room should take care of most of the tasks. Having a continuum of experimental automation available to the researcher is crucial given the varying needs of experimenter. It is fine to control a trial experimental run with two subjects closely, but waiting for the experimenter to have the last world could become very costly when running an experiment with a massive number of players (e.g. thousands or more).
 
-# System Components
+## System Components
 
 **Experimental Server ("Choreographer"):**
 * In charge of high-level aspects of the session, which the experimentalist can manipulate
@@ -55,7 +57,7 @@ In some rare cases, or for testing purposes, the experimenter may indeed desire 
 * Alternatively, simulated agent, created by waiting room.
 * Can be shut down by waiting room.
 
-# Example run:
+## Example run:
 
 0. Players connect to waiting room, waiting room writes their addresses in register, experimental server listens on register and decides when game is ready to begin. Experimentalist is allowed to start the run when pre-conditions are met.
 1. Experimental Server issues command to start game, recorded in register
