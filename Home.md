@@ -19,6 +19,7 @@
 ### For Developers
 
 - [Development Guide](https://github.com/nodeGame/nodegame/wiki/Developer-Guide)
+- [NodeGame 2.0 Specification](https://github.com/nodeGame/nodegame/wiki/New-Spec_
 
 ### Advanced
 
