@@ -1,4 +1,9 @@
-## nodeGame user manual
+## nodeGame v. 0.9 user manual
+
+- [User Guide](https://github.com/nodeGame/nodegame/wiki/User-Guide-v09)
+- [Frequently asked questions](https://github.com/nodeGame/nodegame/wiki/FAQ)
+
+## nodeGame v. 0.4 user manual
 
 ### Readme first
 
