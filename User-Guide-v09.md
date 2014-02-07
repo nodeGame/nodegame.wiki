@@ -37,7 +37,7 @@ See [README](https://github.com/nodeGame/nodegame/blob/master/README.md) at the 
 
 This guide will walk you through all the steps necessary to run a nodeGame game:
 
-  1. [setup the server](#setting-up-the-server)
+  1. [create a launcher file](#setting-up-the-server)
   2. [create a game](https://github.com/nodeGame/nodegame/wiki/User-Guide#creating-a-game)
   3. [connect to the server](#connecting-to-the-server)
   4. [analyze the results](#analyzing-the-results)
