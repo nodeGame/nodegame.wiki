@@ -116,8 +116,8 @@ Detailed documentation available about the game object and its [structure](https
 
 For complete, extensively commented examples see the following files in the "Ultimatum Game" repo:
 
-  - the [client game](https://github.com/nodeGame/ultimatum/server/includes/game.client.js).
-  - the [game logic](https://github.com/nodeGame/ultimatum/server/includes/game.logic.js).
+  - the [client game](https://github.com/nodeGame/ultimatum/tree/master/server/includes/game.client.js).
+  - the [game logic](https://github.com/nodeGame/ultimatum/master/tree/server/includes/game.logic.js).
 
 ### Connecting to the server
 
