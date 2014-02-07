@@ -129,55 +129,41 @@ Now that the server is running, and that a new game folder was created, we need 
     <body>
     <script src="/socket.io/socket.io.js"></script> 
     <script src="/javascript/nodegame-full.js" charset="utf-8"></script>
-    <script src="Ultimatum.js" charset="utf-8"></script>
     <script>
-      window.onload = function(){
-        var conf = {
-          player: {
-            name: 'Player_1',
-          }
-          url: '/ultimatum'
-        };
-        node.play(conf, new Ultimatum());
-      }
+        window.onload = function() {
+        
+            // Example of a configuration object.
+            var myOptions = {	  
+                verbosity: 10,
+                debug: false,
+	        env: {
+	            auto: false,
+	            treatment: "A"
+	        },	  
+	        socket: {
+	            type: 'SocketIo',
+	            reconnect: false
+	       }
+            };
+
+            // Configuring nodegame.
+            node.setup('nodegame', myOptions);
+
+            // Connecting to the remote server.
+            node.connect('/mygame');
+       }
    </script>
    </body>
 ```
 
-The above example shows a piece of HTML code containing four Javascript scripts. They are all necessary for the correct loading of the game.
+The above example shows a piece of HTML code containing four Javascript scripts. However, it is not necessary to call the _connect_ method if a single game is loaded locally.
 
-
-Clients do not necessarily need to connect with the browser, or to be human. In fact, the server logic is just a bot-player connected to right end point of the server (notice the '/admin' in the url option). 
-
-```js
-    var UltiBot = require('ultimatum-bot'); // path/to/ultimatum-bot
-    var node = require('nodegame-client'); 
-
-    var conf = {
-      player: {
-        name: 'Player_Bot',
-      },
-      url: 'http://localhost:8080/ultimatum/admin'
-    };
-    node.play(conf, new UltiBot());
-```
-
-As you could see, both files are rather similar, and the main difference concerns how to import the nodeGame library.
-
-### Analzying results
+### The internal database
 
 When nodeGame is executed on the server as a Node.js process it can access the file system. This makes possible to save the results of a game as a JSON or csv file. The following commands are useful:
 
 ```javascript
-// saves the memory as a beautified JSON object
-node.game.memory.save('myresults.nddb'); 
-
-// saves the game database as csv file 
-node.memory.dump('myresults.nddb');
-
-// saves all the keys in database in separated csv files (by state, by player, by key)
-// inside directory ./out/
-node.memory.dumpAllIndexes('./out/');
+// CODE TO BE UPDTED
 ```
 
 Saved results can be loaded later in a new game database with the following commands
@@ -208,19 +194,14 @@ More on the database API available on the (NDDB.js)[http://nodegame.github.com/N
 
 ## Further reading
 
-
-
-This little guide is far from being complete. 
 You can find additional information in the [wiki](https://github.com/nodeGame/nodegame/wiki) of this repository. 
 
 ## Other packages
 
 Two additional packages - already shipped with the default installation of nodegame - extend the capabilities of _nodegame-client_:
 
-  * [nodegame-window](https://github.com/nodeGame/nodegame-window) 
-  * [nodegame-widgets](https://github.com/nodeGame/nodegame-widgets)
-
-
+  * [nodegame-window](https://github.com/nodeGame/nodegame-window) controls the browser screen of clients connecting remotely.
+  * [nodegame-widgets](https://github.com/nodeGame/nodegame-widgets) is a collection of plug-ins that can be inserted at run time in a nodeGame game.
 
 ## License
 
