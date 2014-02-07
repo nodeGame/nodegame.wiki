@@ -40,8 +40,6 @@ This guide will walk you through all the steps necessary to run a nodeGame game:
   1. [Create a launcher file](#setting-up-the-server)
   2. [Create a game](https://github.com/nodeGame/nodegame/wiki/User-Guide#creating-a-game)
   3. [Connect to the server](#connecting-to-the-server)
-  4. [Analyze the results](#analyzing-the-results)
-
 
 ### Setting up the server
 
@@ -157,39 +155,6 @@ Now that the server is running, and that a new game folder was created, we need 
 ```
 
 The above example shows a piece of HTML code containing four Javascript scripts. However, it is not necessary to call the _connect_ method if a single game is loaded locally.
-
-### The internal database
-
-When nodeGame is executed on the server as a Node.js process it can access the file system. This makes possible to save the results of a game as a JSON or csv file. The following commands are useful:
-
-```javascript
-// CODE TO BE UPDTED
-```
-
-Saved results can be loaded later in a new game database with the following commands
-
-```javascript
-// Node.js enviroment
-// load nodegame-client
-var nodegame-client = require('nodegame-client');
-var GameDB = nodegame.client.GameDB;
-
-var db = new GameDB();
-db.load('myresults.nddb');
-
-// Find top 10 items with key 'foo' greater than 100
-db.select('foo', '>', 100).limit(10);
-
-// Select only entries created during game state '3.1.1'
-// Join entried from the same player
-// Inject a new property called 'joined', containing only key named 'key'
-// Fetch the results
-db.select('state', '=', '3.1.1')
-  .join('player', 'player', 'joined', 'key')
-  .fetch();
-```
-More on the database API available on the (NDDB.js)[http://nodegame.github.com/NDDB/docs/nddb.js.html] website.
-
 
 
 ## Further reading
