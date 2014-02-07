@@ -62,7 +62,7 @@ In order to run the server you will need to write a small launcher file.
 
     // Newly connecting clients will be handled by the waitingroom
     var gameRoom = myChannel.createWaitingRoom({
-        logicPath: 'path/to/gameroom/logic.js,
+        logicPath: 'path/to/gameroom/logic.js',
         name: 'gameRoom'
     });
 ```
@@ -96,31 +96,28 @@ An example [package.json](https://github.com/nodeGame/nodegame/blob/master/games
 #### Client logic
 
 This is the Javascript file that takes care of loading the different game screens, and registering the actions of the players during the game, and sending back information to the server.
-This file will be included in an HTML page, and loaded automatically.
+
 
 #### Server logic
 
-This is the Javascript file responsible for all the backend processing. Here you can implement player matching, data processing, and save the results of the game to an output file.  
-As an alternative, you can embed the server logic in one of the client files, and in this case you do not need to write a separate file. However, this is discouraged for security reason.   
-Notice also that this file is not strictly necessary for single player games. 
+This is the Javascript file responsible for all the backend processing. Here you can implement player matching, data processing, and save the results of the game to an output file.   
+Notice that this file is not strictly necessary, specially for single player games.
 
 #### Additional files
 
 A game usually includes additional files such as: an index page, other HTML files defining the game screens, or external libraries, such as jQuery. 
-Files that should not be accessible, such as the server logic, can be placed in a directory named `server` inside the game directory. The content of this directory is private and will not be served by the HTTP server.
+Files that should not be accessible, such as the server logic, should be placed in a directory named `server` inside the game directory. The content of this directory is private and will not be served by the HTTP server.
 
 #### The game object
 
-Both server and and client logic files are instances of game objects. A game object defines a sequence of game _states_. Each state defines a set of local variables, the screens that will be shown, and the rules that will apply to user actions.
-
-States can be repeated for a certain number of rounds, and divided in sub-states, called _steps_. It is possible to associate properties to each game state, however they may depend on the additional modules installed with nodeGame. Common extensions are the `timer`, or `done`.
+Both server and and client logic files are instances of game objects. **TODO: UPDATE HERE**
 
 Detailed documentation available about the game object and its [structure](https://github.com/nodeGame/nodegame/wiki/game-structure).
 
-For complete, extensively commented examples see:
+For complete, extensively commented examples see the following files in the "Ultimatum Game" repo:
 
-  - the [Ultimatum client](https://github.com/nodeGame/nodegame/blob/master/games/ultimatum/Ultimatum.js) file in the `games` folder.
-  - the [Ultimatum logic](https://github.com/nodeGame/nodegame/blob/master/games/ultimatum/server/logic.js) file in the `games/server` folder.
+  - the [client game](https://github.com/nodeGame/ultimatum/server/includes/game.client.js).
+  - the [game logic](https://github.com/nodeGame/ultimatum/server/includes/game.logic.js).
 
 ### Connecting to the server
 
