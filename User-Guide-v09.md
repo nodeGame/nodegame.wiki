@@ -37,10 +37,10 @@ See [README](https://github.com/nodeGame/nodegame/blob/master/README.md) at the 
 
 This guide will walk you through all the steps necessary to run a nodeGame game:
 
-  1. [create a launcher file](#setting-up-the-server)
-  2. [create a game](https://github.com/nodeGame/nodegame/wiki/User-Guide#creating-a-game)
-  3. [connect to the server](#connecting-to-the-server)
-  4. [analyze the results](#analyzing-the-results)
+  1. [Create a launcher file](#setting-up-the-server)
+  2. [Create a game](https://github.com/nodeGame/nodegame/wiki/User-Guide#creating-a-game)
+  3. [Connect to the server](#connecting-to-the-server)
+  4. [Analyze the results](#analyzing-the-results)
 
 
 ### Setting up the server
@@ -53,11 +53,17 @@ In order to run the server you will need to write a small launcher file.
     // Options can be specified as input parameter
     var sn = new ServerNode();
     
-    sn.addChannel({
+    var myChannel = sn.addChannel({
         name: 'Ultimatum',
         admin: 'ultimatum/admin',
         player: 'ultimatum',
         game: 'ultimatum',          
+    });
+
+    // Newly connecting clients will be handled by the waitingroom
+    var gameRoom = myChannel.createWaitingRoom({
+        logicPath: 'path/to/gameroom/logic.js,
+        name: 'gameRoom'
     });
 ```
 
