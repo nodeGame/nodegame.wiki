@@ -97,6 +97,16 @@ The `ServerNode` constructor accepts a configuration object as input parameter, 
 
 ### Creating a game
 
+A game is usually associated with one channel, but it is also possible to have multiple games running on the same channel. In this guide we will assume that there will be only one game in one channel in the server.
+
+A game should define the following
+
+- **Waiting room**: will dispatch connecting clients to a new game room.
+- **Client code**: will run on the browser of the the connected clients.
+- **The logic code**: will respond to clients messages, match clients in subgroups and save the data to file system or database.
+
+**TO DO...CONTINUE HERE**
+
 Create a new directory inside one of the `games` folders, as defined in the configuration of your nodeGame server. See [nodeGame server configuration guide](https://github.com/nodeGame/nodegame/wiki/configure-nodegame-server) if you are unsure how to setup a `games` folder. This folder will contain all the necessary files to run your game.
 
 The structure of the game directory varies depending on the game design. However, it will usually contain: 
