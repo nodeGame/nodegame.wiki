@@ -33,6 +33,24 @@ If you are familiar enough with Javascript you can proceed to the next section, 
 
 See [README](https://github.com/nodeGame/nodegame/blob/master/README.md) at the top of the nodeGame repository root directory. 
 
+## The big picture
+
+nodeGame is a modular framework composed by the following packages
+
+  * [nodegame-server](https://github.com/nodeGame/nodegame-server) hosts different channels and game rooms. Serves static files, and passes game messages.
+  * [nodegame-client](https://github.com/nodeGame/nodegame-client) handles the game flow and the connection with the nodegame-server.
+  * [nodegame-window](https://github.com/nodeGame/nodegame-window) controls the browser window.
+  * [nodegame-widgets](https://github.com/nodeGame/nodegame-widgets) is a collection of plug-ins that can be inserted at run time in a nodeGame game.
+
+Other relevant packages for nodeGame are
+
+ * [JSUS](https://github.com/nodeGame/JSUS) collection of functional programming libraries that are used by nodeGame and can be useful to game developers too.
+ * [NDDB](https://github.com/nodeGame/NDDB) default lightweight n-dimensional database for clients and game rooms.
+
+## Compatibility
+
+nodeGame client run smoothly on all major recent browsers with web sockets support. Older browsers are still supported, but due to AJAX communication performance will be compromised.
+
 ## Understanding nodeGame
 
 This guide will walk you through all the steps necessary to run a nodeGame game:
@@ -162,13 +180,6 @@ The above example shows a piece of HTML code containing four Javascript scripts.
 ## Further reading
 
 You can find additional information in the [wiki](https://github.com/nodeGame/nodegame/wiki) of this repository. 
-
-## Other packages
-
-Two additional packages - already shipped with the default installation of nodegame - extend the capabilities of _nodegame-client_:
-
-  * [nodegame-window](https://github.com/nodeGame/nodegame-window) controls the browser screen of clients connecting remotely.
-  * [nodegame-widgets](https://github.com/nodeGame/nodegame-widgets) is a collection of plug-ins that can be inserted at run time in a nodeGame game.
 
 ## License
 
