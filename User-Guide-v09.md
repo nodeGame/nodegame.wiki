@@ -37,13 +37,15 @@ See [README](https://github.com/nodeGame/nodegame/blob/master/README.md) at the 
 
 This guide will walk you through all the steps necessary to run a nodeGame game:
 
-  1. [Create a launcher file](#setting-up-the-server)
+  1. [Setting up the server](#setting-up-the-server)
   2. [Create a game](https://github.com/nodeGame/nodegame/wiki/User-Guide#creating-a-game)
   3. [Connect to the server](#connecting-to-the-server)
 
 ### Setting up the server
 
-In order to run the server you will need to write a small launcher file.
+In order to run the server one or more _channels_ and _game rooms_ must be defined. A channel consists in a unique endpoint (address) for connecting clients, and a separate endpoint for administration. Game rooms are uniquely associated with a channel, and can handle different tasks. For example, one game room called _Waiting Room_ will handle all incoming connections, and decide when and how to start a new game room with  all or a subset of connecting clients. Multiple channels, and multiple game rooms are allowed to run at the same time, but only one waiting room is allowed per channel. Clients can be moved around game rooms via API. To see how see [Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-channel-api).
+
+Channel and game rooms can be specified in a small launcher file, as shown below.
 
 ```js
     var ServerNode = require('nodegame-server').ServerNode;
