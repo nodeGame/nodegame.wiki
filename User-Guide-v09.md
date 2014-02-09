@@ -91,7 +91,7 @@ The structure of the game directory varies depending on the game design. However
 
 This file contains contains all the game metadata, such as name, general description, dependencies and requirements. If this file is missing, nodeGame server will be unable to load the game. 
 
-An example [package.json](https://github.com/nodeGame/nodegame/blob/master/games/ultimatum/package.json) file is available in the Ultimatum game folder. 
+An example [package.json](https://github.com/nodeGame/ultimatum/blob/master/package.json) file is available in the Ultimatum game folder. 
 
 #### Client logic
 
