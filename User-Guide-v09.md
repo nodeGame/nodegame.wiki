@@ -53,13 +53,13 @@ Other relevant packages for nodeGame are:
 
 nodeGame client run smoothly on all major recent browsers with web sockets support. Older browsers are still supported, but due to AJAX communication performance will be compromised.
 
-## Understanding nodeGame
+## Run your first nodeGame experiment
 
-This guide will walk you through all the steps necessary to run a nodeGame game:
+This guide will walk you through all the steps necessary to run a your first nodeGame game:
 
   1. [Setting up the server](#setting-up-the-server)
-  2. [Create a game](https://github.com/nodeGame/nodegame/wiki/User-Guide#creating-a-game)
-  3. [Connect to the server](#connecting-to-the-server)
+  2. [Creating a game](https://github.com/nodeGame/nodegame/wiki/User-Guide#creating-a-game)
+  3. [Connecting to the server](#connecting-to-the-server)
 
 ### Setting up the server
 
