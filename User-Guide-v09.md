@@ -46,6 +46,8 @@ Other relevant packages for nodeGame are
 
  * [JSUS](https://github.com/nodeGame/JSUS) collection of functional programming libraries that are used by nodeGame and can be useful to game developers too.
  * [NDDB](https://github.com/nodeGame/NDDB) default lightweight n-dimensional database for clients and game rooms.
+ * [shelf.js](https://github.com/nodeGame/shelf.js) Persistence library to save client data as a cookie or in the browser local storage
+ * [descil-mturk](https://github.com/nodeGame/descil-mturk) Connector to the Amazon Mechanical Turk recruitment and payment service offered by ETH Zurich Decision Science Laboratory ([DeSciL](http://www.descil.ethz.ch/)). The module require a secret key issued by DeSciL in order to work.
 
 ## Compatibility
 
