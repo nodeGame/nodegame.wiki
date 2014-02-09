@@ -93,12 +93,11 @@ In the above example:
 - a `ServerNode` object with a given name is created listening on port 8080 (by default) 
 - a _channel_ is added to the server; a channel binds a route to a specific game. It contains two end-points: for users and administrators.
 
-The `ServerNode` object accepts a configuration object as input parameter. Moreover, it is possible to write separate configuration files for different features of the server.
-Detailed documentation available: [nodeGame server configuration guide](https://github.com/nodeGame/nodegame/wiki/configure-nodegame-server).
+The `ServerNode` constructor accepts a configuration object as input parameter, where it is possible to specify options such as verbosity level, and the paths to the games and log folders. As an alternative, sever configuration can be specified in separated initialization files, as described in the [nodeGame server configuration guide](https://github.com/nodeGame/nodegame/wiki/configure-nodegame-server).
 
 ### Creating a game
 
-Create a new directory in one of the `games` folder, as defined in the configuration of your nodeGame server. This folder will contain all the necessary files to run your game.
+Create a new directory inside one of the `games` folders, as defined in the configuration of your nodeGame server. See [nodeGame server configuration guide](https://github.com/nodeGame/nodegame/wiki/configure-nodegame-server) if you are unsure how to setup a `games` folder. This folder will contain all the necessary files to run your game.
 
 The structure of the game directory varies depending on the game design. However, it will usually contain: 
 
