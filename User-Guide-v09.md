@@ -100,8 +100,8 @@ The `ServerNode` constructor accepts a configuration object as input parameter, 
 A game should define the following:
 
   1. **Waiting room**: will dispatch connecting clients to a new game room.
-  2. **Client code**: will run on the browser of the the connected clients.
-  3. **The logic code**: will respond to clients messages, match clients in subgroups and save the data to file system or database.
+  2. **Player code**: will run on the browser of the connected clients.
+  3. **Logic code**: will respond to clients messages, match clients in subgroups and save the data to file system or database.
   4. **Additional files**: HTML files, CSS, additional Javascript libraries and so on.
 
 Items 1, 2, 3 from the list above share the same API, so called [nodegame-client API](https://github.com/nodeGame/nodegame/wiki/nodegame-client-api). We will review the basic concepts here.
@@ -155,18 +155,82 @@ For a detailed documentation about how to create a game refer to the [nodegame-c
 
 A waiting room is unique for a channel, and can also be shared among different games. For the purpose of this tutorial we will assume that there is only one game associated with the waiting room.
 
-A waiting room consists in event-handler that fires
+The waiting room is defined inside an export function. It takes 3 input parameters: a nodegame-client object, a server channel object, and the game room object.
 
 ```js
-
 // My first waiting room.
 module.exports = function(node, channel, room) {
-
-// 
-
+    // Game room code goes here. 
 };
 ```
 
+The first task of a waiting room is to intercept whenever a player connects or disconnects.
+
+```js
+// My first waiting room.
+module.exports = function(node, channel, room) {
+    // A new player connects.
+    node.on.pconnect(function(player) {
+        // Send him the player files.
+        // If enough players are connected start the game.
+    });
+
+    // A player disconnects.
+    node.on.pdisconnect(function(player) {
+        // Register the disconnection. Maybe notify other players.
+    });
+
+    // A previously disconnected player re-connects.
+    node.on.preconnect(function(player) {
+        // Register the re-connection. Maybe notify other players.
+    });
+};
+```
+
+The waiting room itself is a game and must be defined via the nodegame-client API.
+
+```js
+// My first waiting room.
+module.exports = function(node, channel, room) {
+
+    // Load the nodegame-client object.
+    var ngc = require('nodegame-client');
+
+    // Creates a Stager object. 
+    var stager = new node.Stager();
+
+    // Creating a unique game stage that will handle all incoming connections. 
+    stager.addStage({
+        id: 'waiting',
+        cb: function() {
+            // Returning true in a stage callback means execution ok.
+            return true;
+        }
+    });
+
+    stager.init()
+        .loop('waiting');
+
+    // Returns all the information about this waiting room.
+    return {
+        nodename: 'wroom',
+        game_metadata: {
+            name: 'wroom',
+        version: '0.2.0'
+        },
+        game_settings: {
+            publishLevel: 0
+        },
+        plot: stager.getState(),
+        // If debug is true, the ErrorManager will throw errors also for the sub-rooms.
+        debug: true,
+        verbosity: 0,
+        publishLevel: 2
+    };
+};
+```
+
+#### Player and Logic code
 
 Create a new directory inside one of the `games` folders, as defined in the configuration of your nodeGame server. See [nodeGame server configuration guide](https://github.com/nodeGame/nodegame/wiki/configure-nodegame-server) if you are unsure how to setup a `games` folder. This folder will contain all the necessary files to run your game.
 
