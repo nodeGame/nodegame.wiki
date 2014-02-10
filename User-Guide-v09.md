@@ -249,6 +249,8 @@ For a complete example of waiting room see the Ultimatum game [game.room.js](htt
 
 #### Player and Logic code
 
+**THE REST OF THIS GUIDE STILL NEEDS UPDATE**
+
 Create a new directory inside one of the `games` folders, as defined in the configuration of your nodeGame server. See [nodeGame server configuration guide](https://github.com/nodeGame/nodegame/wiki/configure-nodegame-server) if you are unsure how to setup a `games` folder. This folder will contain all the necessary files to run your game.
 
 The structure of the game directory varies depending on the game design. However, it will usually contain: 
