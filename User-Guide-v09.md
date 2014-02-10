@@ -230,6 +230,23 @@ module.exports = function(node, channel, room) {
 };
 ```
 
+Optionally, the game room can define the authorization and client id generation handlers.
+
+```js
+// My first waiting room.
+module.exports = function(node, channel, room) {
+    // Verify client credentials.
+    channel.player.authorization(function(header, cookies, reconnectingRoom) {
+        return true; // Client authorized.
+    });
+    // Manual assignment of client id.
+    channel.player.clientIdGenerator(function(headers, cookies, validCookie, ids, info) {                
+        return 'PLAYER_ID';
+    });
+```
+
+For a complete example of waiting room see the Ultimatum game [game.room.js](https://github.com/nodeGame/ultimatum/blob/master/server/game.room.js) file.
+
 #### Player and Logic code
 
 Create a new directory inside one of the `games` folders, as defined in the configuration of your nodeGame server. See [nodeGame server configuration guide](https://github.com/nodeGame/nodegame/wiki/configure-nodegame-server) if you are unsure how to setup a `games` folder. This folder will contain all the necessary files to run your game.
