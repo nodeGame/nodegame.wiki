@@ -112,9 +112,44 @@ The first concept to understand is that even if the code is running on the serve
 
 Clients connected to the administration endpoint are called _logics_, and those connected to the player endpoint will be called _players_. The communication between players and logics (or just between players) happen via message passing. The nodegame-client API allows to create, and send such messages, and to catch them once they have arrived to the recipient. Once a game message arrives it can automatically triggers other events, for example loading a new screen, pausing or resuming a game. For development of a game you will have to write your own custom _event listeners_ that will react to user input and exchange information with the rest of the clients in the game room. 
 
-Event listeners can be grouped in a unit of game called `Game Stage`. A sequence of game stages defines the `Game Plot`. Clients can be forced synchronize on the same game stage or let free to advance through all the stages of the game. Moreover, synchronization rules can apply only to certain stages, or to a subset of clients in the game. Game stages are defined with a subset of the nodegame-client API, called the `Stager` API. 
+Event listeners can be grouped in a unit of game called `Game Stage`. A sequence of game stages defines the `Game Plot`. Clients can be forced to synchronize on the same game stage or let free to advance through all the stages of the game. Moreover, synchronization rules can apply only to certain stages, or to a subset of clients in the game. Game stages are defined with a subset of the nodegame-client API, called the `Stager` API. A minimalistic game definition follows.
 
+```js
+// Objects stager and stepRules previously created.
 
+// The client will wait before going to the next stage.
+stager.setDefaultStepRule(stepRules.WAIT);
+
+// Add an instruction stage.
+stager.addStage({
+    id: 'instructions',
+    cb: function() {
+        // Show instructions.
+        return true;
+    }
+});
+
+// Add a game stage.
+stager.addStage({
+    id: 'ultimatum',
+    cb: function() {
+        // Catch the event 'offer_received' and reply to accept it.
+        node.on('offer_received', function(offer, from) {
+            var to = from;
+            node.say('reply_to_offer', to, 'ACCEPT');
+        });
+        return true;
+    }
+});
+
+// Define the game plot.
+stager.init()
+    .next('instructions')
+    .repeat('ultimatum', 3)
+    .gameover();
+```
+
+For a detailed documentation about how to create a game refer to the [nodegame-client API](https://github.com/nodeGame/nodegame/wiki/nodegame-client-api).
 
 #### Waiting Room
 
