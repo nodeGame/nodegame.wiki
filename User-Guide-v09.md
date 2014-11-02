@@ -7,7 +7,7 @@
 
 The following documentation refers to nodeGame v. 0.9, that is **not** yet officially released. You can however already try it using the install scripts provided in the `bin/` folder of the [nodegame repository](https://github.com/nodeGame/nodegame/tree/master/bin).
 
-nodeGame v. 0.9 is a major rewrite of both the engine and the API. Therefore is backward incompatible with previous version v. 0.4 and 0.5.
+nodeGame v. 0.9 is a major rewrite of both the API, therefore is backward incompatible with previous versions.
 
 nodeGame is under active development and new features are constantly added. It may happen that the software still behave slightly differently than what herein documented. We apologize for this, and kindly ask you to report any gap between this documentation and the actual software behavior.
 
