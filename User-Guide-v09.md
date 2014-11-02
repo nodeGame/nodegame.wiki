@@ -32,14 +32,14 @@ If you are familiar enough with Javascript you can proceed to the next section, 
 ## Installation and Quick start
 
 - Download the latest version of [node.js](http://nodejs.org) for your platform
-- Download the latest version of git for your platform
-- Download and run the install script for Mac/Linux or Windows
-- Open a terminal and browse to the nodegame/ folder
-- Start the server with the command: node start/ultimatum-server
-- Open two or more browser tabs pointing to localhost:8080/ultimatum
-- Open a browser tab pointing to localhost:8080/ultimatum/monitor.htm
+- Download the latest version of [git](http://www.git-scm.com) for your platform
+- Download and run the install scripts for [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.sh) or [Windows](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.cmd)
+- Open a terminal and browse to the `nodegame/` folder
+- Start the server with the command: `node start/ultimatum-server`
+- Open two or more browser tabs pointing to `localhost:8080/ultimatum`
+- Open a browser tab pointing to `localhost:8080/ultimatum/monitor.htm`
 
-See [README](https://github.com/nodeGame/nodegame/blob/master/README.md) at the top of the nodeGame repository root directory. 
+See the [README](https://github.com/nodeGame/nodegame/blob/master/README.md) file at the top of the nodeGame repository root directory for further instructions.
 
 ## The big picture
 
