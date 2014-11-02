@@ -108,7 +108,9 @@ Items 1, 2, 3 from the list above share the same API, so called [nodegame-client
 
 #### Introduction to the nodegame-client API
 
-The first concept to understand is that even if the code is running on the server, it makes use of the client API. Why? Because every game room is a _client_ connecting to the nodeGame server. They in fact connect to the administration endpoint of a server channel, and therefore run with higher privileges than clients connected to the player endpoint. Moreover, game rooms have access to the [Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-channel-api) to create new game rooms.
+Why is code running on the server using the client API ? 
+
+Because every game room is a _client_ connecting to the nodeGame server. They in fact connect to the administration endpoint of a server channel, and therefore run with higher privileges than clients connected to the player endpoint. Moreover, game rooms have access to the [Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-channel-api) to create new game rooms.
 
 Clients connected to the administration endpoint are called _logics_, and those connected to the player endpoint will be called _players_. The communication between players and logics (or just between players) happen via message passing. The nodegame-client API allows to create, and send such messages, and to catch them once they have arrived to the recipient. Once a game message arrives it can automatically triggers other events, for example loading a new screen, pausing or resuming a game. For development of a game you will have to write your own custom _event listeners_ that will react to user input and exchange information with the rest of the clients in the game room. 
 
