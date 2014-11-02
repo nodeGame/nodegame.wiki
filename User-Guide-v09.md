@@ -5,7 +5,7 @@
 
 ## Disclaimer
 
-The following documentation refers to nodeGame v. 0.9, that is **not** yet officially released. You can however already try it using the install scripts provided in the [bin/ folder](https://github.com/nodeGame/nodegame/tree/master/bin) of the nodegame repository.
+The following documentation refers to nodeGame v. 0.9, that is **not** yet officially released. You can however already try it using the install scripts provided in the _bin/_ folder of the [nodegame repository](https://github.com/nodeGame/nodegame/tree/master/bin).
 
 nodeGame v. 0.9 is a major rewrite of both the engine and the API. Therefore is backward incompatible with previous version v. 0.4 and 0.5.
 
