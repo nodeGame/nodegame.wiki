@@ -7,7 +7,7 @@
 The Stager object is used to define the stages a game goes through.
 A game is split into *stages*, that are further seperated into single *steps*
 possibly executed several times.
-The sequence of stages the game goes through either can be defined explicitly
+The sequence of stages the game goes through can be defined explicitly
 or implicitly depending on whether the nodegame runs in *simple* or *flexible*
 mode.
 
