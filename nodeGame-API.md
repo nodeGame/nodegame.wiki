@@ -14,3 +14,5 @@ Reference to all API pages
 - [Events and Messaging](events-api)
 - [Stager](stager-api)
 - [Memory](memory-api)
+- [Window](window-api)
+- [Widgets](widgets-api)
