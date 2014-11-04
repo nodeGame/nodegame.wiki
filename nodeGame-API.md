@@ -15,4 +15,4 @@ Reference to all API pages
 - [Memory](memory-api)
 - [Window](window-api)
 - [Widgets](widgets-api)
-- [Template](template-api)
+- [Template and Internationalization](template-api)
