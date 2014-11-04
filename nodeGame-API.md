@@ -10,9 +10,9 @@ Reference to all API pages
 ## API
 
 - [Channel](channel-api)
-- [Template](template-api)
 - [Events and Messaging](events-api)
 - [Stager](stager-api)
 - [Memory](memory-api)
 - [Window](window-api)
 - [Widgets](widgets-api)
+- [Template](template-api)
