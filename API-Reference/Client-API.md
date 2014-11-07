@@ -1,0 +1,77 @@
+# nodeGame: game structure
+
+- status: incomplete - porting from v0.5.x
+- version: 0.9.x
+
+## Brief API summary
+
+By loading the _nodegame-client_ library you get access to the `node` object.
+
+### Connect to a server
+
+| **Method**                     | **Meaning** |
+| ------------------------------ | ----------------------------------------------------------------------------|
+| node.connect(conf)       | Connects to the url specified in configuration object and start the game object|
+
+
+### Emitting and catching events locally
+
+| **Method**                       | **Meaning** |
+| -------------------------------- | ----------------------------------------------------------------------------|
+| node.emit('KEY')                 | Emits the event 'KEY' locally                                               |
+| node.on('KEY', callback)         | Register and event handler callback that will be exectuted each time the event 'KEY' is triggered |
+| node.once('KEY', callback)       | Register and event handler callback that will be exectuted only the first time the event 'KEY' is triggered |
+| node.off('KEY', callback)        | Remove all event handlers for event 'KEY', or jus the specified callback    |
+
+### Emitting and catching events over the network
+
+| **Method**                         | **Meaning** |
+| -----------------------------------| ----------------------------------------------------------------------------|
+| node.say('KEY', receiver, payload) | Emits an event 'KEY' is the receiver `node` object. Optionally, adds a paylod to the event |
+| node.set('KEY', value)             | Saves a key value pair to the server memory object                          |
+| node.get('KEY', callback, receiver, params, timeout) | Emits the event 'KEY' in the receiver `node` object, register a local callback that will be executed with the return value from the receiver            |
+
+
+
+Important! The `emit` method by itself does **NOT** send data to other players or the server. However, emitting particular types of events locally triggers other hooks which in turn send the data out. 
+
+
+### Objects 
+
+| **Objects**                    | **Meaning** |
+| ------------------------------ | ----------------------------------------------------------------------------|
+| node.game                      | The game currently loaded                                                   |
+| node.game.memory               | The local database (see below for more details)                             |
+| node.game.pl                   | The player list object of clients connected|
+| node.msg                       | The msg generator object. Can create custom game messages |
+| node.events                    | The event emitter object. Registers a executes function listeners |
+| node.socket                    | The connection socket with the server |
+| node.player                    | The player data for the client |
+
+### nodegame-window and nodegame-widgets
+
+In the browser the node-window object is also available under `window.W`.
+
+| **Objects**                    | **Meaning** |
+| ------------------------------ | ----------------------------------------------------------------------------|
+| node.window                    | An helper object to interact with the browser window    |
+| node.window.widgets            | A collection of reusable functions to             |
+
+### Memory api
+
+_node.game.memory_
+
+| **Memory api**                 | **Meaning** |
+| ------------------------------ | ----------------------------------------------------------------------------|
+| .sort('payoff')          | Sort all entries by a property called _'payoff'_                            |
+| .select('state', '>', '2.1')| Select only entries inserted after game state _'2.1'_ |
+| .select('state', '=', this.previous()).join('player', 'player', 'CF', 'value') | Advanced operation |
+
+
+The memory object is a special instance of the _NDDB_ database. 
+For more information about the _node.game.memory_ API see the [NDDB home page](http://nodegame.github.com/NDDB/).
+
+### JSUS
+
+`node.JSUS` contains a collection of helper functions for diverse purpose, from randomization and sorting, to creation of a latin square. 
+See the [JSUS home page](http://nodegame.github.com/JSUS/) for the full API.  

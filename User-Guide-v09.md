@@ -1,7 +1,7 @@
 # nodeGame User Guide
 
 - status: porting from v. 0.5 incomplete
-- version: 0.9
+- version: 0.9.x
 
 ## Disclaimer
 
