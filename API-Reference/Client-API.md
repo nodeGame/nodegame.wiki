@@ -114,7 +114,7 @@ The `node.setup` method allows a fine-grained configuration.
     
     // Only available in the browser.
     
-    node.setup(window', {
+    node.setup('window', {
     
         // Displays a confirmation message 
         // if the user tries to leave the page.
@@ -132,6 +132,23 @@ The `node.setup` method allows a fine-grained configuration.
     });
 
 ```
+
+Alternatively, the configuration for each element can be grouped
+together in a single object and call the setup method with the
+'nodegame' label.
+
+```javascript
+
+    node.setup('nodegame', {
+        debug:  true,
+        window: { ... },
+        env:    { ... }
+    });
+   
+```
+
+All settings specified with `node.setup` are stored in the `node.conf`
+object.
 
 ## Creating and Exchanging Messages
 
