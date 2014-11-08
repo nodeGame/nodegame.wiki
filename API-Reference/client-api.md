@@ -23,7 +23,7 @@ The same library can be used in the browser and in Node.JS with
 minimal differences. In the browser the `node` object is immediately
 available, while in Node.js it must be created explicitly.
 
-Import nodegame-client in an HTML page.
+Import `nodegame-client` in an HTML page.
 
 ```html
 
@@ -31,7 +31,7 @@ Import nodegame-client in an HTML page.
     <script src="/javascript/nodegame-full.js" charset="utf-8"></script>
 ```
 
-Import node in Node.JS.
+Import `nodegame-client` in Node.JS.
 
 ```javascript
 
