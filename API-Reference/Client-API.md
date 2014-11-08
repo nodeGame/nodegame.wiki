@@ -9,6 +9,7 @@ The `nodegame-client` library exports the `node` object. It contains
 methods to:
 
  - Connect to a nodeGame server through different sockets
+ - Setup the node instance
  - Create, and exchange messages with other clients
  - Setup, start, pause, resume, and stop the execution of a game
  - Log info, warn, and error messages
