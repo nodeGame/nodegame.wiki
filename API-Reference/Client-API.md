@@ -1,6 +1,6 @@
 # Game Client API
 
-- status: incomplete - porting from version 0.5.x
+- status: incomplete
 - version: 0.9.x
 
 ## Introduction
