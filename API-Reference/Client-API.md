@@ -17,27 +17,10 @@ on the privileges of the sender.
 
 The `node` object also contains 
 
-### Connect to a server
-
-| **Method**                         | **Meaning** |
-| ---------------------------------- | --------------------------------------------------------------------------------------------------|
-| `node.connect(<channel>, <conf>)`  | Connects to the specified channel endpoint. It accepts extra configuration options for the socket |
-
-
-### Emitting and catching events locally
-
-| **Method**                       | **Meaning** |
-| -------------------------------- | ----------------------------------------------------------------------------|
-| `node.emit('KEY', <params>)`     | Emits the event 'KEY' locally. Accepts any number of additional paramters. All registered event handlers on 'KEY' will be executed |
-| `node.on('KEY', callback)`       | Registers an event handler callback that will be exectuted each time the event 'KEY' is triggered |
-| `node.once('KEY', callback)`     | Registers an event handler callback that will be exectuted only the first time the event 'KEY' is triggered |
-| `node.off('KEY', <callback>)`    | Removes all event handlers for event 'KEY', or just the specified callback    |
-
-### Exchanging Game Messages on the network
+## Exchanging Game Messages ocross the network
 
 Every data exchange between `node` instances is made via [game messages](GameMessage). To create a new game message, you can use method  `node.msg.create`.
-It fills automatically all defaults, and only a few parameters need to be specified.  
-Once created, a message can be sent using the `node.socket.send` method, that takes the game message as input parameter. For example:
+It fills automatically all defaults, and only a few parameters need to be specified.
 
 ```javascript
 
@@ -45,7 +28,7 @@ Once created, a message can be sent using the `node.socket.send` method, that ta
    var myMsg = node.msg.create({
        to: 'receiver',
        text: 'myData',
-       data: [0, 1, 2, 3 ]
+       data: [ 0, 1, 2, 3 ]
    });
    
    // Show all default fields.
@@ -69,23 +52,76 @@ Once created, a message can be sent using the `node.socket.send` method, that ta
    
 ```
 
+Once created, a message can be sent using the `node.socket.send` method, that takes the game message as input parameter.
+
 ```javascript
 
    // Sending the _DATA_ message previously created to 'receiver'.
    node.socket.send(myMsg);
    
 ```
-When a remote `node` instance receive an incoming game message, the event 'in.[say|get|set].[target]' is fired with the incoming message as input parameter.
+
+When a remote `node` instance receive an incoming game message, the event "_in.[say|get|set].[target]_" is fired with the incoming message as input parameter.
 
 ```javascript
 
    // 'receiver' node instance handle the incoming _DATA_ message
    node.on.('in.say.DATA', function(msg) {
        if (msg.text === 'myData') {
-           console.log(msg.data); // [0, 1, 2, 3 ]
+           // Do something with the data.
+           console.log(msg.data); // [ 0, 1, 2, 3 ]
        }
    });
 ```
+
+Alternatively, it is possible to use the default shortcuts to send messages and handle them upon arrival. The code above can be simplied as follows:
+
+```javascript
+
+   // Sending the _DATA_ message previously created to 'receiver'.
+   node.say('myData', 'receiver', [ 0, 1, 2, 3 ]);
+   
+   // 'receiver' node instance handle the incoming _DATA_ message
+   node.on.data(, function(msg) {
+       // Do something with the data.
+       console.log(msg.data); // [ 0, 1, 2, 3 ]
+   });
+```
+
+It is also possible to execute remote procedure calls on remote `node` instances. For example:
+
+```javascript
+
+   // On remote instance register an handler for "get.myData" events.
+   node.on('get.myData', function(msg) {
+        return [ 0, 1, 2, 3 ];
+   });
+
+   // Sending a  _get.DATA_ message to 'receiver'.
+   node.get('myData', 'receiver', function(response) {
+        // Do something with response.
+        console.log(response); // [ 0, 1, 2, 3 ]
+   });
+   
+```
+
+## API Summary
+
+### Connect to a server
+
+| **Method**                         | **Meaning** |
+| ---------------------------------- | --------------------------------------------------------------------------------------------------|
+| `node.connect(<channel>, <conf>)`  | Connects to the specified channel endpoint. It accepts extra configuration options for the socket |
+
+
+### Emitting and catching events locally
+
+| **Method**                       | **Meaning** |
+| -------------------------------- | ----------------------------------------------------------------------------|
+| `node.emit('KEY', <params>)`     | Emits the event 'KEY' locally. Accepts any number of additional paramters. All registered event handlers on 'KEY' will be executed |
+| `node.on('KEY', callback)`       | Registers an event handler callback that will be exectuted each time the event 'KEY' is triggered |
+| `node.once('KEY', callback)`     | Registers an event handler callback that will be exectuted only the first time the event 'KEY' is triggered |
+| `node.off('KEY', <callback>)`    | Removes all event handlers for event 'KEY', or just the specified callback    |
 
 
 ### Emitting and catching events over the network
