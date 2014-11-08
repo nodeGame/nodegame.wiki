@@ -148,8 +148,6 @@ Important! The `emit` method by itself does **NOT** send data to other players o
 | **Objects**                    | **Meaning** |
 | ------------------------------ | ----------------------------------------------------------------------------|
 | node.game                      | The game currently loaded                                                   |
-| node.game.memory               | The local database (see below for more details)                             |
-| node.game.pl                   | The player list object of clients connected|
 | node.msg                       | The msg generator object. Can create custom game messages |
 | node.events                    | The event emitter object. Registers a executes function listeners |
 | node.socket                    | The connection socket with the server |
@@ -157,23 +155,16 @@ Important! The `emit` method by itself does **NOT** send data to other players o
 
 ### nodegame-window and nodegame-widgets
 
-In the browser the node-window object is also available under `window.W`.
+In the browser the following objects are also available
 
 | **Objects**                    | **Meaning** |
-| ------------------------------ | ----------------------------------------------------------------------------|
-| node.window                    | An helper object to interact with the browser window    |
-| node.window.widgets            | A collection of reusable functions to             |
+| ------------------------------ | ----------------------------------------------------------------------------------------------------|
+| node.window ; W                | An helper object to interact with the browser window, create an header, and the game frame          |
+| node.widgets                   | A collection of reusable code snippets to specific tasks (e.g. display a timer, count rounds, etc.) |
 
 ### Memory api
 
 _node.game.memory_
-
-| **Memory api**                 | **Meaning** |
-| ------------------------------ | ----------------------------------------------------------------------------|
-| .sort('payoff')          | Sort all entries by a property called _'payoff'_                            |
-| .select('state', '>', '2.1')| Select only entries inserted after game state _'2.1'_ |
-| .select('state', '=', this.previous()).join('player', 'player', 'CF', 'value') | Advanced operation |
-
 
 The memory object is a special instance of the _NDDB_ database. 
 For more information about the _node.game.memory_ API see the [NDDB home page](http://nodegame.github.com/NDDB/).
