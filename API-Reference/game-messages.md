@@ -59,7 +59,7 @@ It is is composed of the following fields:
 
 ### The TO field
 
-The TO field is a string with the client id or client id alias of the receiver.
+The **TO** field is a string with the client id or client id alias of the receiver.
 It can also accept the following special values:
 
  - `ALL`: delivers to all clients in all channels,
@@ -77,7 +77,7 @@ the permissions to send a message to a particular recipient or set of recipients
    
 ### The TARGET field
 
-The TARGET field specify the semantic meaning of the message. It can contain the following values:
+The **TARGET** field specify the semantic meaning of the message. It can contain the following values:
 
  - `HI`: welcome message by the server upon successful connection,
  - `DATA`: generic data message,
