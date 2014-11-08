@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The _nodegame-client_ library creates and exports a `node` object. It
+The `nodegame-client` library creates and exports a `node` object. It
 contains methods to:
 
  - Connect to a nodeGame server through different sockets
