@@ -1,7 +1,7 @@
 ## nodeGame v. 0.9 user manual
 
 - [User Guide](https://github.com/nodeGame/nodegame/wiki/User-Guide-v09) (incomplete)
-- [Client API](https://github.com/nodeGame/nodegame/wiki/Client-API) (incomplete)
+- [Client API](https://github.com/nodeGame/nodegame/wiki/client-api) (incomplete)
 - [Frequently asked questions](https://github.com/nodeGame/nodegame/wiki/FAQ)
 
 ## nodeGame v. 0.4 user manual
