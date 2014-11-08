@@ -96,7 +96,7 @@ as input parameter.
    });
 ```
 
-Alternatively, it is possible to use the shortcuts to send messages and receive game messages.
+Alternatively, it is possible to use the shortcuts to send and receive game messages.
 
 ```javascript
 
