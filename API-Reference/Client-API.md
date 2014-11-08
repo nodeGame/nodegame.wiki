@@ -42,7 +42,7 @@ object.
 
 ## Creating and Exchanging Messages
 
-Clients can exchange [game messages](GameMessage) with each other or
+Clients can exchange [game messages](game-messages) with each other or
 with the server. All game messages are routed through the nodeGame
 server that checks the permissions of the sender before delivering the
 message.
