@@ -1,16 +1,16 @@
 # Game Client API
 
-- status: incomplete - porting from v0.5.x
+- status: incomplete - porting from version 0.5.x
 - version: 0.9.x
 
 ## Introduction
 
-The `nodegame-client` library creates and exports a `node` object. It
-contains methods to:
+The `nodegame-client` library exports the `node` object. It contains
+methods to:
 
  - Connect to a nodeGame server through different sockets
- - Create and exchange messages with other clients
- - Setup, Start, Pause, Resume, Stop the execution of a game
+ - Create, and exchange messages with other clients
+ - Setup, start, pause, resume, and stop the execution of a game
  - Measuring time between events
  - Manipulate objects in the memory database
 
@@ -24,7 +24,6 @@ available, while in Node.js it must be created explicitly.
 
    var ngc  = require('nodegame-client');
    var node = ngc.getClient();
-
 ```   
 
 In Node.js `node` has special support for handling file system
