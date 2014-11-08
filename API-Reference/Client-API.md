@@ -110,7 +110,8 @@ Alternatively, it is possible to use the shortcuts to send and receive game mess
    });
 ```
 
-It is also possible to execute remote procedure calls on remote `node` instances. For example:
+It is also possible to execute remote procedure calls on remote `node`
+instances.
 
 ```javascript
 
