@@ -10,9 +10,9 @@ The `node` object exposes methods
 
 ### Connect to a server
 
-| **Method**                     | **Meaning** |
-| ------------------------------ | ----------------------------------------------------------------------------|
-| `node.connect(<uri>, <conf>)`  | Connects to the uri specified in configuration object                       |
+| **Method**                         | **Meaning** |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------ -|
+| `node.connect(<channel>, <conf>)`  | Connects to the specified channel endpoint. It accepts extra configuration options for the socket |
 
 
 ### Emitting and catching events locally
