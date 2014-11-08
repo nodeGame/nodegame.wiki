@@ -67,9 +67,9 @@ It can also accept the following special values:
    the sender,
  - `ROOM`: delivers to all clients connected to the same room as the
    sender
- - `CHANNEL\_channel\_name`: delivers to all clients in the channel
+ - `CHANNEL_channel_name`: delivers to all clients in the channel
    with name `channel_name`
- - `ROOM\_room\_id`: delivers to all clients in the room with id
+ - `ROOM_room_id`: delivers to all clients in the room with id
    `room_id`
    
 The TO field can be modified by the server if the sender does not have
