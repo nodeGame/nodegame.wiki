@@ -74,7 +74,7 @@ When a remote `node` instance receive an incoming game message, the event "_in.[
    });
 ```
 
-Alternatively, it is possible to use the default shortcuts to send messages and handle them upon arrival. The code above can be simplied as follows:
+Alternatively, it is possible to use the shortcuts to send messages and receive game messages.
 
 ```javascript
 
