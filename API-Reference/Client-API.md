@@ -1,26 +1,47 @@
-# nodeGame: game structure
+# Game Client API
 
 - status: incomplete - porting from v0.5.x
 - version: 0.9.x
 
-## Brief API summary
+## Introduction
 
-By loading the _nodegame-client_ library you get access to the `node`
-object. With the exception of the methods to access and write to the
-file system, exactly the same methods are available in the browser and
-in the server.
+The _nodegame-client_ library creates and exports a `node` object. It
+contains methods to:
 
-The `node` object exposes methods to exchange messages with other
-remote `node` instances over the network. All the messages are routed
-through the nodeGame server, and might be delivered or not depending
-on the privileges of the sender.
+ - Connect to a nodeGame server through different sockets
+ - Create and exchange messages with other clients
+ - Setup, Start, Pause, Resume, Stop the execution of a game
+ - Measuring time between events
+ - Manipulate objects in the memory database
 
-The `node` object also contains other objects and methods, as explained below.
+## In the browser and in Node.JS
+
+The same library can be used in the browser and in Node.JS with
+minimal differences. In the browser the `node` object is immediately
+available, while in Node.js it must be created explicitly.
+
+```javascript
+
+   var ngc  = require('nodegame-client');
+   var node = ngc.getClient();
+
+```   
+
+In Node.js `node` has special support for handling file system
+operations, while in the browser it has extra methods for managing the
+interaction with brower window.
 
 ## Creating and Exchanging Messages
 
-Every data exchange between `node` instances is made via [game messages](GameMessage). To create a new game message, you can use method  `node.msg.create`.
-It fills automatically all defaults, and only a few parameters need to be specified.
+The `node` object exposes methods to exchange
+[game messages](GameMessage) with other remote `node` instances over
+the network. All the messages are routed through the nodeGame server,
+and might be delivered or not depending on the privileges of the
+sender.
+
+To create a new game message, you can use method `node.msg.create`.
+It fills automatically all defaults, and only a few parameters need to
+be specified.
 
 ```javascript
 
