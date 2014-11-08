@@ -120,7 +120,8 @@ instances.
         return [ 0, 1, 2, 3 ];
    });
 
-   // Sending a  _get.DATA_ message to 'receiver'.
+   // Sending a  _get.DATA_ message to 'receiver',
+   // and handling the response message.
    node.get('myData', 'receiver', function(response) {
         // Do something with response.
         console.log(response); // [ 0, 1, 2, 3 ]
@@ -160,7 +161,7 @@ Important! The `emit` method by itself does **NOT** send data to other players o
 | **Method**                                   | **Meaning** |
 |----------------------------------------------| ----------------------------------------------------------------------------|
 | `node.alias('myalias', <event>, <modifier>)` | Creates a shortcut for registering event handlers for specific events. The alias will be available under `node.on.myalias`     |
-| `node.on.data('KEY', callback)`              | Registers an event handler callback that will be exectuted when an incoming _DATA_ message is received.  |
+| `node.on.data('KEY', callback)`              | Registers an event handler callback that will be executed when an incoming _DATA_ message with the specified 'KEY' label is received.  |
 
 
 ### Setup
