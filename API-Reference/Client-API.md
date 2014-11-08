@@ -113,7 +113,6 @@ It is also possible to execute remote procedure calls on remote `node` instances
 | ---------------------------------- | --------------------------------------------------------------------------------------------------|
 | `node.connect(<channel>, <conf>)`  | Connects to the specified channel endpoint. It accepts extra configuration options for the socket |
 
-
 ### Emitting and catching events locally
 
 | **Method**                       | **Meaning** |
@@ -123,6 +122,7 @@ It is also possible to execute remote procedure calls on remote `node` instances
 | `node.once('KEY', callback)`     | Registers an event handler callback that will be exectuted only the first time the event 'KEY' is triggered |
 | `node.off('KEY', <callback>)`    | Removes all event handlers for event 'KEY', or just the specified callback    |
 
+Important! The `emit` method by itself does **NOT** send data to other players or the server. However, emitting particular types of events locally triggers other hooks which in turn send the data out. 
 
 ### Emitting and catching events over the network
 
@@ -132,15 +132,19 @@ It is also possible to execute remote procedure calls on remote `node` instances
 | `node.set('KEY', value, <to>)`                         | Saves a key-value pair into the memory of the `node` object of the logic of the game room. Optionally, the pair can saved into another `node` object |
 | `node.get('KEY', callback, receiver, params, timeout)` | Emits the event 'KEY' on a remote `node` object (receiver); register a local event handler that will be executed when return value from the remote invocation is received |
 
-
 ### Aliases
 
+| **Method**                                   | **Meaning** |
+|---------- -----------------------------------| ----------------------------------------------------------------------------|
 | `node.alias('myalias', <event>, <modifier>)` | Creates a shortcut for registering event handlers for specific events. The alias will be available under `node.on.myalias`     |
-| `node.on.data('KEY', callback)`       | Registers an event handler callback that will be exectuted when an incoming _DATA_ message is received.  |
-| `node.on.data('KEY', callback)`       | Registers an event handler callback that will be exectuted when an incoming _DATA_ message is received.  |
+| `node.on.data('KEY', callback)`              | Registers an event handler callback that will be exectuted when an incoming _DATA_ message is received.  |
 
+### Setup
 
-Important! The `emit` method by itself does **NOT** send data to other players or the server. However, emitting particular types of events locally triggers other hooks which in turn send the data out. 
+| **Method**                              | **Meaning** |
+|---------- ------------------------------| ----------------------------------------------------------------------------|
+| `node.registerSetup('feature', func)`   | Register a setup function available under `node.setup.feature`. All setup functions can be invoked remotely sending a _SETUP_ message |
+| `node.setup('feature', conf)`           | Calls a setup function locally with the required configuration. All return values are stored under `node.conf`  |
 
 
 ### Objects 
@@ -152,6 +156,8 @@ Important! The `emit` method by itself does **NOT** send data to other players o
 | node.events                    | The event emitter object. Registers a executes function listeners |
 | node.socket                    | The connection socket with the server |
 | node.player                    | The player data for the client |
+| node.conf                      | The configuration values used by setup functions |
+| node.timer                     | The timer object to create new timers, and handle timing events |
 
 ### nodegame-window and nodegame-widgets
 
