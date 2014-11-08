@@ -8,8 +8,9 @@
 The `nodegame-client` library exports the `node` object. It contains
 methods to:
 
- - Connect to a nodeGame server through different sockets
  - Setup the node instance
+ - Connect to a nodeGame server through different sockets
+ - Define a game sequence
  - Create, and exchange messages with other clients
  - Setup, start, pause, resume, and stop the execution of a game
  - Log info, warn, and error messages
@@ -39,6 +40,84 @@ The `node.setup` method allows a fine-grained
 
 All settings specified with `node.setup` are stored in the `node.conf`
 object.
+
+## Connecting to a server
+
+A `node` instance must connect to [channel](channels) of a nodeGame
+server in order to communicate with other `node` instances. This is
+slightly different depending on the type of socket used. Two types of
+sockets are available:
+
+  - **SocketIO**: connects to the server via http, using the library
+      [Socket.IO](http://socket.io). It used for example for the
+      connection from a browser.
+  - **SocketDirect**: connect to the server via a shared object in the
+      server. It is used for example by a logic, or a bot to connect
+      to a game room.
+  
+To connect via SocketIO the following steps are needed.
+
+```javascript
+
+    // Connecting using SocketIO.
+    
+    node.setup('host', 'myhost.com');
+   
+    // Connecting from the browser.
+    node.setup('socket', {
+        type: 'SocketIo',
+        reconnect: false
+    });
+
+    node.connect('/mychannel');
+    
+```
+
+To connect via SocketDirect the following steps are needed.
+
+```javascript
+
+    // Connecting using SocketDirect.
+    
+    node.socket.setSocketType('SocketDirect', {
+        socket: channelSocketObject
+    });
+    
+    // Optional parameter.
+    var queryOptions = {    
+        clientType: 'player',        
+        startingRoom: 'myRoom'
+    };
+    
+    node.connect();
+    
+```
+
+The method `node.connect` accepts an optional second parameter that
+contains options for the socket object. Among other settings, it is
+possible to specify the [client type](client-types) and the starting
+room for the connection. Such parameters should be disabled in the
+[configuration](server-configuration) of a nodeGame server used in
+production.
+
+```javascript
+
+    // SocketIO options.
+    var ioOptions = { 
+        query: 'clientType=player&startingRoom=myRoom'
+    };
+ 
+    node.connect('/mychannel', directOptions);
+ 
+    // SocketDirect options.
+    var directOptions = {    
+        clientType: 'player',        
+        startingRoom: 'myRoom'
+    };
+
+    node.connect(null, directOptions);
+```
+
 
 ## Creating and Exchanging Messages
 
