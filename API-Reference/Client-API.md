@@ -19,10 +19,10 @@ The `node` object exposes methods
 
 | **Method**                       | **Meaning** |
 | -------------------------------- | ----------------------------------------------------------------------------|
-| node.emit('KEY')                 | Emits the event 'KEY' locally                                               |
-| node.on('KEY', callback)         | Register and event handler callback that will be exectuted each time the event 'KEY' is triggered |
-| node.once('KEY', callback)       | Register and event handler callback that will be exectuted only the first time the event 'KEY' is triggered |
-| node.off('KEY', callback)        | Remove all event handlers for event 'KEY', or jus the specified callback    |
+| `node.emit('KEY', <params>)`     | Emits the event 'KEY' locally. Accepts any number of additional paramters. All registered event handlers on 'KEY' will be executed |
+| `node.on('KEY', callback)`       | Registers an event handler callback that will be exectuted each time the event 'KEY' is triggered |
+| `node.once('KEY', callback)`     | Registers an event handler callback that will be exectuted only the first time the event 'KEY' is triggered |
+| `node.off('KEY', <callback>)`    | Removes all event handlers for event 'KEY', or just the specified callback    |
 
 ### Emitting and catching events over the network
 
