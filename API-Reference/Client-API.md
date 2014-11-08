@@ -53,28 +53,28 @@ few parameters need to be specified.
 
 ```javascript
 
-   // Creating a _DATA_ message.
-   var myMsg = node.msg.create({
-       to: 'receiver',
-       text: 'myData',
-       data: [ 0, 1, 2, 3 ]
-   });
+    // Creating a _DATA_ message.
+    var myMsg = node.msg.create({
+        to: 'receiver',
+        text: 'myData',
+        data: [ 0, 1, 2, 3 ]
+    });
    
-   // Show all default fields.
-   console.log(myMsg);
-   
-   GameMsg {
+    // Show all default fields.
+    console.log(myMsg);
+    
+    GameMsg {
         id: 735605,
-        session: "2614842012990266", 
+        session: "2614842012990266",
+        from: "435250987065956",
         action: "say",
         target: "DATA",
         to: "receiver",
-        stage: GameStage {},
-        action: "say",
-        created: "8-11-2014 13:28:47 898",
+        text: "myData",
         data: Array[4],
+        stage: GameStage {},        
+        created: "8-11-2014 13:28:47 898",
         forward: 0,
-        from: "435250987065956",
         priority: 0,
         reliable: 1
    }
