@@ -135,14 +135,15 @@ Important! The `emit` method by itself does **NOT** send data to other players o
 ### Aliases
 
 | **Method**                                   | **Meaning** |
-|---------- -----------------------------------| ----------------------------------------------------------------------------|
+|----------------------------------------------| ----------------------------------------------------------------------------|
 | `node.alias('myalias', <event>, <modifier>)` | Creates a shortcut for registering event handlers for specific events. The alias will be available under `node.on.myalias`     |
 | `node.on.data('KEY', callback)`              | Registers an event handler callback that will be exectuted when an incoming _DATA_ message is received.  |
+
 
 ### Setup
 
 | **Method**                              | **Meaning** |
-|---------- ------------------------------| ----------------------------------------------------------------------------|
+|-----------------------------------------| ----------------------------------------------------------------------------|
 | `node.registerSetup('feature', func)`   | Register a setup function available under `node.setup.feature`. All setup functions can be invoked remotely sending a _SETUP_ message |
 | `node.setup('feature', conf)`           | Calls a setup function locally with the required configuration. All return values are stored under `node.conf`  |
 
