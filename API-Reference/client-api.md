@@ -23,6 +23,16 @@ The same library can be used in the browser and in Node.JS with
 minimal differences. In the browser the `node` object is immediately
 available, while in Node.js it must be created explicitly.
 
+Import nodegame-client in an HTML page.
+
+```html
+
+    <script src="/socket.io/socket.io.js"></script> 
+    <script src="/javascript/nodegame-full.js" charset="utf-8"></script>
+```
+
+Import node in Node.JS.
+
 ```javascript
 
    var ngc  = require('nodegame-client');
@@ -31,7 +41,7 @@ available, while in Node.js it must be created explicitly.
 
 In Node.js `node` has special support for handling file system
 operations, while in the browser it has extra methods for managing the
-interaction with brower window.
+interaction with browser window.
 
 ## Setting up a node instance
 
