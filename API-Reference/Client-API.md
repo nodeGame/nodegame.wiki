@@ -28,9 +28,9 @@ The `node` object exposes methods
 
 | **Method**                         | **Meaning** |
 | -----------------------------------| ----------------------------------------------------------------------------|
-| node.say('KEY', receiver, payload) | Emits an event 'KEY' is the receiver `node` object. Optionally, adds a paylod to the event |
-| node.set('KEY', value)             | Saves a key value pair to the server memory object                          |
-| node.get('KEY', callback, receiver, params, timeout) | Emits the event 'KEY' in the receiver `node` object, register a local callback that will be executed with the return value from the receiver            |
+| `node.say('KEY', receiver, payload)`                   | Emits an event 'KEY' on a remote `node` object (receiver). Can send an optional paylod along with the event |
+| `node.set('KEY', value, <to>)`                         | Saves a key-value pair into the memory of the `node` object of the logic of the game room. Optionally, the pair can saved into another `node` object |
+| `node.get('KEY', callback, receiver, params, timeout)` | Emits the event 'KEY' on a remote `node` object (receiver); register a local callback that will be executed with the return value from the receiver |
 
 
 
