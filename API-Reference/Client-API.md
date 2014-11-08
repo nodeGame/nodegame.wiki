@@ -42,10 +42,10 @@ object.
 
 ## Creating and Exchanging Messages
 
-Clients can exchange [game messages](game-messages) with each other or
-with the server. All game messages are routed through the nodeGame
-server that checks the permissions of the sender before delivering the
-message.
+Clients communicate with other clients with
+[game messages](game-messages). All game messages are routed through
+the nodeGame server that checks the permissions of the sender before
+delivering the message.
 
 To create a new game message, you can use the method
 `node.msg.create`.  It fills automatically all defaults, and only a
