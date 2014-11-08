@@ -6,12 +6,13 @@
 ## Brief API summary
 
 By loading the _nodegame-client_ library you get access to the `node` object.
+The `node` object exposes methods 
 
 ### Connect to a server
 
 | **Method**                     | **Meaning** |
 | ------------------------------ | ----------------------------------------------------------------------------|
-| node.connect(conf)       | Connects to the url specified in configuration object and start the game object|
+| `node.connect(<uri>, <conf>)`  | Connects to the uri specified in configuration object                       |
 
 
 ### Emitting and catching events locally
