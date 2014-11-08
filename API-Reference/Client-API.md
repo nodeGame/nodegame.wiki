@@ -38,9 +38,9 @@ the network. All the messages are routed through the nodeGame server,
 and might be delivered or not depending on the privileges of the
 sender.
 
-To create a new game message, you can use method `node.msg.create`.
-It fills automatically all defaults, and only a few parameters need to
-be specified.
+To create a new game message, you can use the method
+`node.msg.create`.  It fills automatically all defaults, and only a
+few parameters need to be specified.
 
 ```javascript
 
@@ -81,7 +81,9 @@ Once created, a message can be sent using the `node.socket.send` method, that ta
    
 ```
 
-When a remote `node` instance receive an incoming game message, the event "_in.[say|get|set].[target]_" is fired with the incoming message as input parameter.
+When a remote `node` instance receives an incoming game message, the
+event _in.[say|get|set].[target]_ is fired with the incoming message
+as input parameter.
 
 ```javascript
 
