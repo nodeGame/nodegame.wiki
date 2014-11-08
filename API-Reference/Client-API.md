@@ -15,7 +15,7 @@ remote `node` instances over the network. All the messages are routed
 through the nodeGame server, and might be delivered or not depending
 on the privileges of the sender.
 
-The `node` object also contains 
+The `node` object also contains other objects and methods, as explained below.
 
 ## Creating and Exchanging Messages
 
