@@ -62,15 +62,15 @@ It is is composed of the following fields:
 The TO field is a string with the client id or client id alias of the receiver.
 It can also accept the following special values:
 
- - "ALL": delivers to all clients in all channels,
- - "CHANNEL": delivers to all clients connected to the same channel as
+ - `ALL`: delivers to all clients in all channels,
+ - `CHANNEL`: delivers to all clients connected to the same channel as
    the sender,
- - "ROOM": delivers to all clients connected to the same room as the
+ - `ROOM`: delivers to all clients connected to the same room as the
    sender
- - "CHANNEL\_channel\_name": delivers to all clients in the channel
-   with name "channel_name"
- - "ROOM\_room\_id": delivers to all clients in the room with id
-   "room_id"
+ - `CHANNEL\_channel\_name`: delivers to all clients in the channel
+   with name `channel_name`
+ - `ROOM\_room\_id`: delivers to all clients in the room with id
+   `room_id`
    
 The TO field can be modified by the server if the sender does not have
 the permissions to send a message to a particular recipient or set of recipients.
@@ -79,29 +79,29 @@ the permissions to send a message to a particular recipient or set of recipients
 
 The TARGET field specify the semantic meaning of the message. It can contain the following values:
 
- - "HI": welcome message by the server upon successful connection,
- - "DATA": generic data message,
- - "REDIRECT": message will redirect the client to a new url
- - "ALERT": an alert message will be displayed in the client window
- - "PLAYER_UPDATE": message containing an update from a player
+ - `HI`: welcome message by the server upon successful connection,
+ - `DATA`: generic data message,
+ - `REDIRECT`: message will redirect the client to a new url
+ - `ALERT`: an alert message will be displayed in the client window
+ - `PLAYER_UPDATE`: message containing an update from a player
    (e.g. change of state or stage levels)
- - "LANG": message will set the default language of the client
- - "SETUP": message will setup one or more features of the client
- - "GAMECOMMAND": message will execute a game command: "start",
+ - `LANG`: message will set the default language of the client
+ - `SETUP`: message will setup one or more features of the client
+ - `GAMECOMMAND`: message will execute a game command: "start",
    "stop", etc.
- - "SERVERCOMMAND": a client is invoking a server command 
- - "PCONNECT": a new player connected in the same room
- - "PDISCONNECT": a player disconnected from the same room
- - "PRECONNECT": a previously disconnected player reconnected
- - "MCONNECT": an administrator client (monitor) connected in the same
+ - `SERVERCOMMAND`: a client is invoking a server command 
+ - `PCONNECT`: a new player connected in the same room
+ - `PDISCONNECT`: a player disconnected from the same room
+ - `PRECONNECT`: a previously disconnected player reconnected
+ - `MCONNECT`: an administrator client (monitor) connected in the same
    room,
- - "MDISCONNECT": an administrator client (monitor) disconnected from
+ - `MDISCONNECT`: an administrator client (monitor) disconnected from
    the same room,
- - "PRECONNECT": a previously disconnected administrator (monitor)
+ - `PRECONNECT`: a previously disconnected administrator (monitor)
    reconnected
- - "PLIST": message containing an updated player list
- - "MLIST": message containing an updated admin (monitor) list
+ - `PLIST`: message containing an updated player list
+ - `MLIST`: message containing an updated admin (monitor) list
  
 The server will ignore the message if the client does not have the
 permission for a specific target. By default, players can send only
-"DATA", and "PLAYER_UPDATE" messages.
+`DATA`, and `PLAYER_UPDATE` messages.
