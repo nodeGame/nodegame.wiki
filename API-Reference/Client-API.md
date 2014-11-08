@@ -51,21 +51,21 @@ Once created, a message can be sent using the `node.socket.send` method, that ta
    // Show all default fields.
    console.log(myMsg);
    
-   // GameMsg {
-   //     id: 735605,
-   //     session: "2614842012990266", 
-   //     action: "say",
-   //     target: "DATA",
-   //     to: "receiver",
-   //     stage: GameStage {},
-   //     action: "say",
-   //     created: "8-11-2014 13:28:47 898",
-   //     data: Array[4],
-   //     forward: 0,
-   //     from: "435250987065956",
-   //     priority: 0,
-   //     reliable: 1
-   // }
+   GameMsg {
+        id: 735605,
+        session: "2614842012990266", 
+        action: "say",
+        target: "DATA",
+        to: "receiver",
+        stage: GameStage {},
+        action: "say",
+        created: "8-11-2014 13:28:47 898",
+        data: Array[4],
+        forward: 0,
+        from: "435250987065956",
+        priority: 0,
+        reliable: 1
+   }
    
 ```
 
