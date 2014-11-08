@@ -63,7 +63,7 @@ To connect via SocketIO the following steps are needed.
     
     node.setup('host', 'myhost.com');
    
-    // Connecting from the browser.
+    // Type plus other options.
     node.setup('socket', {
         type: 'SocketIo',
         reconnect: false
@@ -82,12 +82,6 @@ To connect via SocketDirect the following steps are needed.
     node.socket.setSocketType('SocketDirect', {
         socket: channelSocketObject
     });
-    
-    // Optional parameter.
-    var queryOptions = {    
-        clientType: 'player',        
-        startingRoom: 'myRoom'
-    };
     
     node.connect();
     
