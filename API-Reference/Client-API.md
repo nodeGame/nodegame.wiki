@@ -17,7 +17,7 @@ on the privileges of the sender.
 
 The `node` object also contains 
 
-## Exchanging Game Messages ocross the network
+## Creating and Exchanging Messages
 
 Every data exchange between `node` instances is made via [game messages](GameMessage). To create a new game message, you can use method  `node.msg.create`.
 It fills automatically all defaults, and only a few parameters need to be specified.
