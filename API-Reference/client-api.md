@@ -228,7 +228,7 @@ The amount of text logged to console is controlled by the parameter
 `node.remoteSetup('verbosity', level)`. The verbosity parameter is a
 number usually between -1 and 100. 
 
-The level can be encoded as a string and are compatible
+The level can be encoded as a string compatible with
 [winston.js](https://github.com/flatiron/winston) levels.
 
 
