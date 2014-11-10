@@ -251,7 +251,7 @@ The level can be encoded as a string compatible with
 ```
 
 The method `node.log(text, level)` prints to console only log messages
-with a level higher or equal the `node.verbosity`. Other shortcut
+with a level higher or equal to the `node.verbosity`. Other shortcut
 methods are available to log messages with a pre-defined log level.
 
 
