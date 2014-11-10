@@ -122,7 +122,6 @@ production.
     node.connect(null, directOptions);
 ```
 
-
 ## Creating and Exchanging Messages
 
 Clients communicate with other clients with
@@ -219,6 +218,57 @@ instances.
         console.log(response); // [ 0, 1, 2, 3 ]
    });
    
+```
+
+## Controlling the Console Output
+
+The amount of text logged to console is controlled by the parameter
+`node.verbosity`. The parameter can be set directly, via
+`node.setup.verbosity(level)`, or remotely via
+`node.remoteSetup('verbosity', level)`. The verbosity parameter is a
+number usually between -1 and 100. 
+
+The level can be encoded as a string and are compatible
+[winston.js](https://github.com/flatiron/winston) levels.
+
+
+```javascript
+
+    ALWAYS: -Number.MAX_VALUE,
+    
+    error: -1,
+    
+    warn: 0,
+    
+    info: 1,
+    
+    silly: 10,
+    
+    debug: 100,
+    
+    NEVER: Number.MAX_VALUE
+
+```
+
+The method `node.log(text, level)` prints to console only log messages
+with a level higher or equal the `node.verbosity`. Other shortcut
+methods are available to log messages with a pre-defined log level.
+
+
+```javascript
+
+    node.log(text, level, prefix);
+
+    node.info(text, prefix);
+   
+    node.warn(text, prefix);
+   
+    node.error(text, prefix);
+    
+    // The prefix is added automatically. 
+    // to the log messsage. By default the prefix includes 
+    // the node.nodename variable and the error level.
+
 ```
 
 ## API Summary
