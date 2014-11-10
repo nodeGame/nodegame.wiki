@@ -301,7 +301,7 @@ game is running.
 `node.remoteCommand(command, to, options)` executes a game command on a remote
 client. Avalilable game commands are:
     
-  - <start>,
+  - > start,
   - 'pause',
   - 'resume',
   - 'stop',
