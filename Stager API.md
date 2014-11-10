@@ -78,7 +78,7 @@ terminated.
 A Stager can be completely defined by its state consisting of the all the
 properties that have been mentioned above:
 
-* `steps`
+* [`steps`](#step)
 * `stages`
 * `sequence`
 * `generalNextFunction`
@@ -95,7 +95,10 @@ a given Stager object.
 ## Usage
 The Stager object exposes the following APIs:
 
-*  `Stager` This is the constructor
+*  `Stager(stateObj)`: This is the constructor where `stateObj` represents an
+   optional Stager state instance. If provided this is used to create a copy
+   of an already existing Stager. If absend, the Stager will be set to default
+   values by calling the `clear()` function.
 
 ## Details
 
