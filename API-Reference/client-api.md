@@ -122,6 +122,19 @@ production.
     node.connect(null, directOptions);
 ```
 
+## Starting a New Game
+
+nodeGame games must be defined using the [Stager API](Stager
+API). Once defined, they can be executed with the following commands.
+
+```javascript
+
+    node.setup.plot(MY_GAME);
+
+    node.game.start();
+
+```
+
 ## Creating and Exchanging Messages
 
 Clients communicate with other clients with
