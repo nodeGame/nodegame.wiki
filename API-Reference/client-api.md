@@ -284,6 +284,28 @@ methods are available to log messages with a pre-defined log level.
 
 ```
 
+## Admin Commands
+
+Some commands are available only to `node` clients with higher
+privileges. They allow to setup, and execute commands on remote `node`
+instances.
+
+```javascript
+
+    // Setups one the features of nodegame-client remotely.
+    node.remoteSetup();
+    
+    // Executes a game command on a client.
+    node.remoteCommand(command, to, options);
+    
+    // Displays an alert message in the screen of the receiver.
+    node.remoteAlert(command, to);
+   
+    // Redirects a player to the specified url.
+    node.redirect(url, who);
+
+```
+
 ## API Summary
 
 ### Connect to a server
