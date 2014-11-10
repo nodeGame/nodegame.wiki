@@ -290,21 +290,39 @@ Some commands are available only to `node` clients with higher
 privileges. They allow to setup, and execute commands on remote `node`
 instances.
 
-```javascript
+### remoteSetup
 
-    // Setups one the features of nodegame-client remotely.
-    node.remoteSetup();
+`node.remoteSetup(feature, to)` can setup remotely any of the features that
+`node.setup()` locally. Keep in mind that  some features might be locked when a
+game is running.
     
-    // Executes a game command on a client.
-    node.remoteCommand(command, to, options);
-    
-    // Displays an alert message in the screen of the receiver.
-    node.remoteAlert(command, to);
-   
-    // Redirects a player to the specified url.
-    node.redirect(url, who);
+### remoteCommand
 
-```
+`node.remoteCommand(command, to, options)` executes a game command on a remote
+client. Avalilable game commands are:
+    
+  - 'start',
+  - 'pause',
+  - 'resume',
+  - 'stop',
+  - 'restart',
+  - 'step',
+  - 'goto_step',
+  - 'clear_buffer',
+  - 'erase_buffer'
+
+### remoteAlert
+
+`node.remoteAlert(command, to)` displays an alert message in the
+screen of the remote client. If the client is a bot, the message will
+be printed to console.
+
+
+### redirect
+
+`node.redirect(url, who)` redirects a remote client to the specified
+url. If the client is a bot the message will be ignored.
+
 
 ## API Summary
 
