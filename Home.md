@@ -30,7 +30,7 @@
 
 ### Advanced
 
-- [nodeGame on Heroku](nodeGame-on-heroku)
+- [nodeGame on Heroku](nodeGame-on-Heroku)
 
 
 ## Web Experiments Literature and Other References
