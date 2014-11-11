@@ -3,10 +3,10 @@
 - status: incomplete
 - version: 0.9.x
 
-## The setup method
+## The Setup Method
 
-The `node.setup` method allows a fine-grained configuration of a
-`node` instance.
+The `node.setup` method allows a fine-grained configuration of a `node`
+instance.
 
 ```javascript
 // Address of the host to connect to.
@@ -104,9 +104,8 @@ node.setup('window', {
 });
 ```
 
-Alternatively, the configuration for each element can be grouped
-together in a single object and call the setup method with the
-'nodegame' label.
+Alternatively, the configuration for each element can be grouped together in a
+single object and call the setup method with the 'nodegame' label.
 
 ```javascript
 node.setup('nodegame', {
@@ -116,5 +115,4 @@ node.setup('nodegame', {
 });
 ```
 
-All settings specified with `node.setup` are stored in the `node.conf`
-object.
+All settings specified with `node.setup` are stored in the `node.conf` object.
