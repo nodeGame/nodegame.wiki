@@ -47,7 +47,7 @@ created: "8-11-2014 13:28:47 898",
 forward: 0,
 
 // The priority of the message. High priority
-// messages are fired also when te game is paused.
+// messages are fired also when the game is paused.
 priority: 0,
 
 // A flag indicating whether an acknowledgment of
@@ -79,7 +79,7 @@ It can contain the following values:
 
 - `HI`: Welcome message by the server upon successful connection.
 - `DATA`: Generic data message.
-- `REDIRECT`: Message will redirect the client to a new url.
+- `REDIRECT`: Message will redirect the client to a new URL.
 - `ALERT`: An alert message will be displayed in the client window.
 - `PLAYER_UPDATE`: Message containing an update from a player (e.g. change of
   state or stage levels).

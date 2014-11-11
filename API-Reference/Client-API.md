@@ -8,14 +8,14 @@
 The `nodegame-client` library exports the `node` object.
 It contains methods to:
 
-- Setup the node instance
-- Connect to a nodeGame server through different sockets
-- Define a game sequence
-- Create, and exchange messages with other clients
-- Setup, start, pause, resume, and stop the execution of a game
-- Log info, warn, and error messages
-- Measuring time between events
-- Manipulate objects in the memory database
+- Setup the node instance.
+- Connect to a nodeGame server through different sockets.
+- Define a game sequence.
+- Create, and exchange messages with other clients.
+- Setup, start, pause, resume, and stop the execution of a game.
+- Log info, warn, and error messages.
+- Measure time between events.
+- Manipulate objects in the memory database.
 
 ## In the Browser and in Node.js
 
@@ -56,7 +56,7 @@ order to communicate with other `node` instances.
 This is slightly different depending on the type of socket used.
 Two types of sockets are available:
 
-- **SocketIO**: Connects to the server via http, using the library
+- **SocketIO**: Connects to the server via HTTP, using the library
   [Socket.IO](http://socket.io).
   It used for example for the connection from a browser.
 - **SocketDirect**: Connects to the server via a shared object in the server.
@@ -249,7 +249,7 @@ node.warn(text, prefix);
 node.error(text, prefix);
 
 // The prefix is added automatically.
-// to the log messsage. By default the prefix includes
+// to the log message. By default the prefix includes
 // the node.nodename variable and the error level.
 ```
 
@@ -268,7 +268,7 @@ Keep in mind that  some features might be locked when a game is running.
 
 `node.remoteCommand(command, to, options)` executes a game command on a remote
 client.
-Avalilable game commands are:
+Available game commands are:
 
 - 'start'
 - 'pause'
@@ -288,7 +288,7 @@ If the client is a bot, the message will be printed to console.
 
 ### redirect
 
-`node.redirect(url, who)` redirects a remote client to the specified url.
+`node.redirect(url, who)` redirects a remote client to the specified URL.
 If the client is a bot the message will be ignored.
 
 ## API Summary
@@ -303,13 +303,13 @@ If the client is a bot the message will be ignored.
 
 - `node.emit('KEY', params)`<br/>
   Emits the event 'KEY' locally.
-  Accepts any number of additional paramters.
+  Accepts any number of additional parameters.
   All registered event handlers on 'KEY' will be executed.
 - `node.on('KEY', callback)`<br/>
-  Registers an event handler callback that will be exectuted each time the
+  Registers an event handler callback that will be executed each time the
   event 'KEY' is triggered.
 - `node.once('KEY', callback)`<br/>
-  Registers an event handler callback that will be exectuted only the first
+  Registers an event handler callback that will be executed only the first
   time the event 'KEY' is triggered.
 - `node.off('KEY', callback)`<br/>
   Removes all event handlers for event 'KEY', or just the specified callback.
@@ -324,7 +324,7 @@ hooks which in turn send the data out.
 
 - `node.say('KEY', receiver, payload)`<br/>
   Emits an event 'KEY' on a remote node object (receiver).
-  Can send an optional paylod along with the event.
+  Can send an optional payload along with the event.
 - `node.set('KEY', value, to)`<br/>
   Saves a key-value pair into the memory of the node object of the logic of the
   game room.
@@ -393,5 +393,5 @@ For more information about the _node.game.memory_ API see the
 ### JSUS
 
 `node.JSUS` contains a collection of helper functions for diverse purpose, from
-randomization and sorting, to creation of a latin square.
+randomization and sorting, to creation of a Latin square.
 See the [JSUS home page](http://nodegame.github.com/JSUS/) for the full API.
