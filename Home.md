@@ -2,6 +2,7 @@
 
 - [User Guide](User-Guide-v09) (incomplete)
 - [Client API](Client-API) (incomplete)
+- [Server API](Server-API) (incomplete)
 - [Frequently asked questions](FAQ)
 
 ## nodeGame v. 0.4 User Manual
