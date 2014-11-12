@@ -18,7 +18,8 @@ Some of the commands accepted by the AdminServer include:
   'autoplay'.
 
 For more information, refer to the implementation of [AdminServer](
-https://github.com/nodeGame/nodegame-server/blob/master/lib/servers/).
+https://github.com/nodeGame/nodegame-server/blob/master/lib/servers/AdminServer.js
+).
 
 Examples:
 
@@ -61,4 +62,31 @@ node.on.data('INFO_CHANNELS', function(msg) {
 
 ## Bots
 
-TODO
+There are two types of bot clients that can be set up to play a game, either as
+a replacement for human players or for testing purposes.
+
+The first kind, instantiated using `ServerChannel.connectBot`, resides directly
+on the server, giving it a SocketDirect connection and thus admin privileges.
+
+The second kind, created by `ServerChannel.connectPhantom`, uses PhantomJS to
+emulate a browser connection.
+This way, the environment of the bot is very similar to that of a human player
+which makes it useful for testing.
+
+Example for the first kind:
+
+```javascript
+channel.connectBot({
+    room:       room,
+    clientType: 'bot',
+    loadGame:   true
+});
+```
+
+This will initialize a client with type 'bot' on the server, place it in the
+given room and set up the game associated with that type given in
+`game.settings.js`.
+
+See the documentation of [ServerChannel](
+https://nodegame.github.io/nodegame-server/docs/lib/ServerChannel.js.html) for a
+full description of the two methods.
