@@ -84,8 +84,9 @@ channel.connectBot({
 ```
 
 This will initialize a client with type 'bot' on the server, place it in the
-given room and set up the game associated with that type given in
-`game.settings.js`.
+given room and set up the game associated with that type.
+The code that will be loaded for the game is looked up in the gamePaths object
+in `game.settings.js`, in this case `gamePaths['bot']`.
 
 See the documentation of [ServerChannel](
 https://nodegame.github.io/nodegame-server/docs/lib/ServerChannel.js.html) for a
