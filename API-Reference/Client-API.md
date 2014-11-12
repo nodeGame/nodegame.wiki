@@ -295,23 +295,23 @@ If the client is a bot the message will be ignored.
 
 ### Connecting to a server
 
-- `node.connect(channel, conf)`<br/>
+- `node.connect(channel, conf)`<br>
   Connects to the specified channel endpoint.
   It accepts extra configuration options for the socket.
 
 ### Emitting and catching events locally
 
-- `node.emit('KEY', params)`<br/>
+- `node.emit('KEY', params)`<br>
   Emits the event 'KEY' locally.
   Accepts any number of additional parameters.
   All registered event handlers on 'KEY' will be executed.
-- `node.on('KEY', callback)`<br/>
+- `node.on('KEY', callback)`<br>
   Registers an event handler callback that will be executed each time the
   event 'KEY' is triggered.
-- `node.once('KEY', callback)`<br/>
+- `node.once('KEY', callback)`<br>
   Registers an event handler callback that will be executed only the first
   time the event 'KEY' is triggered.
-- `node.off('KEY', callback)`<br/>
+- `node.off('KEY', callback)`<br>
   Removes all event handlers for event 'KEY', or just the specified callback.
 
 Important!
@@ -322,63 +322,63 @@ hooks which in turn send the data out.
 
 ### Emitting and catching events over the network
 
-- `node.say('KEY', receiver, payload)`<br/>
+- `node.say('KEY', receiver, payload)`<br>
   Emits an event 'KEY' on a remote node object (receiver).
   Can send an optional payload along with the event.
-- `node.set('KEY', value, to)`<br/>
+- `node.set('KEY', value, to)`<br>
   Saves a key-value pair into the memory of the node object of the logic of the
   game room.
   Optionally, the pair can be stored in another node object.
-- `node.get('KEY', callback, receiver, params, timeout)`<br/>
+- `node.get('KEY', callback, receiver, params, timeout)`<br>
   Emits the event 'KEY' on a remote node object (receiver); register a local
   event handler that will be executed when return value from the remote
   invocation is received.
 
 ### Aliases
 
-- `node.alias('myalias', event, modifier)`<br/>
+- `node.alias('myalias', event, modifier)`<br>
   Creates a shortcut for registering event handlers for specific events.
   The alias will be available under node.on.myalias.
-- `node.on.data('KEY', callback)`<br/>
+- `node.on.data('KEY', callback)`<br>
   Registers an event handler callback that will be executed when an incoming
   _DATA_ message with the specified 'KEY' label is received.
 
 ### Setup
 
-- `node.registerSetup('feature', func)`<br/>
+- `node.registerSetup('feature', func)`<br>
   Register a setup function available under node.setup.feature.
   All setup functions can be invoked remotely sending a _SETUP_ message.
-- `node.setup('feature', conf)`<br/>
+- `node.setup('feature', conf)`<br>
   Calls a setup function locally with the required configuration.
   All return values are stored under node.conf.
 
 ### Objects
 
-- `node.game`<br/>
+- `node.game`<br>
   The game currently loaded.
-- `node.msg`<br/>
+- `node.msg`<br>
   The msg generator object.
   Can create custom game messages.
-- `node.events`<br/>
+- `node.events`<br>
   The event emitter object.
   Registers a executes function listeners.
-- `node.socket`<br/>
+- `node.socket`<br>
   The connection socket with the server.
-- `node.player`<br/>
+- `node.player`<br>
   The player data for the client.
-- `node.conf`<br/>
+- `node.conf`<br>
   The configuration values used by setup functions.
-- `node.timer`<br/>
+- `node.timer`<br>
   The timer object to create new timers and handle timing events.
 
 ### nodegame-window and nodegame-widgets
 
 In the browser the following objects are also available:
 
-- `node.window` or `W`<br/>
+- `node.window` or `W`<br>
   An helper object to interact with the browser window, create an header, and
   the game frame.
-- `node.widgets`<br/>
+- `node.widgets`<br>
   A collection of reusable code snippets to specific tasks (e.g. display a
   timer, count rounds, etc.).
 

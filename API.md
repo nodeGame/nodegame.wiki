@@ -8,23 +8,23 @@ By loading the _nodegame-client_ library you get access to the `node` object.
 
 ### Connecting to a server
 
-- `node.connect(conf, game)`<br/>
+- `node.connect(conf, game)`<br>
   Connect to the url given in conf and start the game.
-- `node.play(conf, game)`<br/>
+- `node.play(conf, game)`<br>
   _Deprecated_ The same as node.connect.
 
 
 ### Emitting and catching events
 
-- `node.emit('KEY')`<br/>
+- `node.emit('KEY')`<br>
   Generic hook for emitting an event locally.
-- `node.set('KEY', value)`<br/>
+- `node.set('KEY', value)`<br>
   Saves a key value pair to the server memory object.
-- `node.say(value, 'KEY', player)`<br/>
+- `node.say(value, 'KEY', player)`<br>
   A generic piece of information is sent out to the players or to the server.
-- `node.get('KEY', callback)`<br/>
+- `node.get('KEY', callback)`<br>
   Request something to the server, and then executes the callback.
-- `node.on('KEY', callback)`<br/>
+- `node.on('KEY', callback)`<br>
   Execute function whenever an event 'KEY' is triggered.
 
 
@@ -35,39 +35,39 @@ other hooks which in turn send the data out.
 
 ### Objects
 
-- `node.game`<br/>
+- `node.game`<br>
   The game currently loaded.
-- `node.game.memory`<br/>
+- `node.game.memory`<br>
   The local database (see below for more details).
-- `node.game.pl`<br/>
+- `node.game.pl`<br>
   The player list object of clients connected.
-- `node.msg`<br/>
+- `node.msg`<br>
   The msg generator object. Can create custom game messages.
-- `node.events`<br/>
+- `node.events`<br>
   The event emitter. Registers and executes function listeners.
-- `node.socket`<br/>
+- `node.socket`<br>
   The connection socket with the server.
-- `node.player`<br/>
+- `node.player`<br>
   The player data for the client.
 
 ### nodegame-window and nodegame-widgets
 
 In the browser the nodegame-window object is also available as `window.W`.
 
-- `node.window`<br/>
+- `node.window`<br>
   A helper object to interact with the browser window.
-- `node.window.widgets`<br/>
+- `node.window.widgets`<br>
   A collection of widgets.
 
 ### Memory API
 
 `node.game.memory`
 
-- `.sort('payoff')`<br/>
+- `.sort('payoff')`<br>
   Sort all entries by a property called _'payoff'_.
-- `.select('state', '>', '2.1')`<br/>
+- `.select('state', '>', '2.1')`<br>
   Select only entries inserted after game state _'2.1'_.
-- `.select('state', '=', this.previous()).join('player', 'player', 'CF', 'value')`<br/>
+- `.select('state', '=', this.previous()).join('player', 'player', 'CF', 'value')`<br>
   Advanced operation.
 
 
