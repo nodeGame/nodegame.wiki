@@ -13,7 +13,7 @@ scripts to update the files necessary for running nodeGame:
 
 1. Do your changes in the module or your choice.
 2. In that module: `node bin/make.js build -a`
-3. Go to the server module (`nodegame/node_modules/nodegame-server`) and do:
+3. Go to the server module (`nodegame/node_modules/nodegame-server`) and type:
    `node bin/make.js build-client -a -o nodegame-full`
 
 ## Writing Code
