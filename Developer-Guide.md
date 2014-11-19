@@ -33,8 +33,134 @@ After these steps, the program should be good to go.
 
 ## Writing Code
 
-TODO
+The source code of nodeGame follows the following conventions.
+
+### Whitespace
+
+- Indenting uses four spaces, tabs are never used.
+- Lines do not have any trailing whitespace.
+- Source files have one newline at the end.
+- In control flow statements, the opening parenthesis follows a space (see
+  examples in [Braces](#braces)).
+- There is no space between a function name and the opening parenthesis of its
+  parameters.
+
+### Braces
+
+- Opening braces are on the same line as their corresponding control flow
+  statements.
+- Closing braces are on their own line.
+- When a control flow statement is broken into multiple lines, it is followed by
+  an empty line.
+- Braces may only be left out if the single statement it would contain is on the
+  same line as the leading control flow statement (see bottom of example).
+
+Examples:
+```javascript
+function control(a, b) {  // No space after 'control'.
+    if (a >= b) {
+        console.log('Greater or equal');
+    }
+    else if (a < b) {  // Note brace arrangement around 'else'.
+        console.log('Less');
+    }
+    else {
+        console.log('NaN');
+    }
+
+    while (veryLongCondition1 &&
+           veryLongCondition2) {  // Empty line following.
+
+        doThing(function(e) {   // No space after 'function'.
+            console.log(e);
+        });
+    }
+}
+
+if (x < 0) x = 0;  // OK
+
+if (x === 5) {
+  x = 8;  // OK
+}
+
+if (x > 9)
+    x = 9;  // NOT OK!
+```
+
+### Logic
+
+- Strict in-/equality `!==`/`===` is used instead of `!=`/`==` wherever
+  possible.
+- All "for-in" loops check `hasOwnProperty` on each iteration.
+- Variable shadowing should be avoided.
+
+Examples:
+```javascript
+function printProps(obj) {
+    var i;
+
+    for (i in obj) {
+        if (obj.hasOwnProperty(i)) {  // Important.
+            console.log(i, obj[i] === null ? 'N/A' : obj[i]);
+        }
+    }
+
+    function() {
+        var obj;  // Shadowing NOT OK!
+    }();
+}
+```
+
+### Naming
+
+- Variable names use `camelCase`.
+- Constant names use `UNDERSCORED_UPPER_CASE`.
+- Class names use `PascalCase`.
+- Names should be descriptive.
+
+### Miscellaneous
+
+- Lines are at most 80 characters long.
+- Strings use single quotes by default, double quotes if more convenient.
+- All variables are declared at the top of their scope and are assigned to
+  separately.
+- Messages in new exceptions start with the class name suffixed with a dot (if
+  inside a class), followed by the function name and a colon.
+  The description starts with a lower-case letter and ends with a period.
+- Comments are generally on lines of their own, before the code they concern,
+  starting with a capital letter and ending with a punctuation symbol, usually a
+  period.
+
+Examples:
+```javascript
+function sumArray(array) {
+    var i, sum;  // All declarations on top, no assignments.
+
+    // Check input.
+    if (!array || 'number' !== typeof array.length) {
+        throw new TypeError('sumArray: array.length must be number.');
+    }
+
+    // Sum up elements.
+    sum = 0;
+    for (i = 0; i < array.length; ++i) {
+        sum += array[i];
+    }
+
+    console.log("Sum of 'array': " + sum + '.');
+    return sum;
+}
+
+MyClass.prototype.fail = function() {
+    throw new Error('MyClass.fail: always throws.');
+}
+```
 
 ## Writing Documentation
 
-TODO
+nodeGame uses [docker](http://jbt.github.com/docker) to generate its
+documentation.
+In addition to the above practices used in the code, the following rules apply
+for doc comments.
+
+### Sections
