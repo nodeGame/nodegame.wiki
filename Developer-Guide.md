@@ -158,9 +158,77 @@ MyClass.prototype.fail = function() {
 
 ## Writing Documentation
 
-nodeGame uses [docker](http://jbt.github.com/docker) to generate its
-documentation.
+nodeGame uses [docker](http://jbt.github.io/docker/src/docker.js.html) to
+generate its documentation.
 In addition to the above practices used in the code, the following rules apply
 for doc comments.
 
 ### Sections
+
+Docker pages use a hierarchy of sections, with different levels denoted by `#`,
+`##`, `###` etc.
+A nodeGame source file has the following structure:
+```
+# ClassName [filename without extension]
+## ClassName constructor
+### ClassName.field
+### ...
+## ClassName methods
+### ClassName.method
+### ...
+```
+For example:
+```
+# Circle
+## Circle constructor
+### Circle.posX
+### Circle.posY
+### Circle.radius
+## Circle methods
+### Circle.setPosition
+### Circle.getArea
+### Circle.draw
+```
+In special cases, more sections can be added.
+
+### Documentation comments
+
+After the section definition, the rest of the doc comment describes the
+documented field or method.
+- The first line is a short summary, beginning with a capital letter and
+  ending without a period, surrounded by empty lines.
+  For methods, this should start with a verb in third person.
+- Next, an optional longer description follows.
+  The sentences in the descriptions end in a punctuation symbol.
+
+Field example:
+```javascript
+/**
+ * ### Circle.radius
+ *
+ * Radius of the circle
+ *
+ * The radius is half the diameter.
+ */
+this.radius = radius;
+```
+
+For methods:
+- Parameter descriptions start with a capital letter, the last sentence has no
+  period.
+- Descriptions of optional parameters begin with "Optional.".
+
+Method example:
+```
+/**
+ * ### Circle.setPosition
+ *
+ * Sets the circle's position
+ *
+ * @param {number} x The new x position
+ * @param {number} y The new y position
+ * @param {boolean} rel Optional. Whether to add to the old position.
+ *   Default: FALSE
+ */
+Circle.prototype.setPosition = function(x, y, rel) { ... }
+```
