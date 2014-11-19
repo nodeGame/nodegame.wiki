@@ -2,11 +2,6 @@
 
 ## Installation
 
-The [README](https://github.com/nodeGame/nodegame/blob/master/README.md)
-describes a simple way to get the program running, but for development it might
-be more useful to work with the more recent Git-version and let npm only
-install the dependencies:
-
 1. Download the latest version of [node.js](http://nodejs.org) for your platform
 2. Download the latest version of [git](http://www.git-scm.com) for your platform
 3. Get the latest development source code from github for [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.sh) or for [Windows](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.cmd)
