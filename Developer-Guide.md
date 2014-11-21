@@ -153,7 +153,7 @@ generate its documentation.
 In addition to the above practices used in the code, the following rules apply
 for doc comments.
 
-For additional examples, see the [documentation of
+For an example of these rules used in practice, see the [documentation of
 nodegame-server](http://nodegame.github.io/nodegame-server/docs/index.js.html).
 
 ### Sections
