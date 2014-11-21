@@ -222,8 +222,8 @@ Method example:
  *
  * @param {number} x The new x position
  * @param {number} y The new y position
- * @param {boolean} rel Optional. Whether to add to the old position instead of
- *   using absolute coordinates. Default: FALSE
+ * @param {boolean} rel Optional. Whether to add to the old position
+ *   instead of using absolute coordinates. Default: FALSE
  */
 Circle.prototype.setPosition = function(x, y, rel) { ... }
 ```
@@ -253,7 +253,8 @@ Example:
  *   - target (string): Where to draw
  *   - color (string): Optional. Color with which to draw
  *
- * @return {object} An object containing the results with the following fields:
+ * @return {object} An object containing the results with the
+ *   following fields:
  *
  *   - success (boolean): Whether the drawing was successful
  */
