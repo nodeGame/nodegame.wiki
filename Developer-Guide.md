@@ -21,6 +21,13 @@ scripts to update the files necessary for running nodeGame:
 3. Go to the server module (`nodegame/node_modules/nodegame-server`) and type:
    `node bin/make.js build-client -a -o nodegame-full`
 
+## Browse Sources
+
+- [Client ](http://nodegame.github.io/nodegame-client/docs/index.js.html)
+- [Widgets](http://nodegame.github.io/nodegame-widgets/docs/index.js.html)
+- [Window](http://nodegame.github.io/nodegame-window/docs/index.js.html)
+- [Server](http://nodegame.github.io/nodegame-server/docs/index.js.html)
+
 ## Writing Code
 
 The source code of nodeGame follows the following conventions.

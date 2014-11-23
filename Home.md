@@ -5,8 +5,12 @@
 - [Widgets API](Widgets-API) (incomplete)
 - [Window API](Window-API) (incomplete)
 - [Server API](Server-API) (incomplete)
-- [Developer Guide](Developer-Guide)
 - [Frequently asked questions](FAQ)
+
+### Developer Resources
+
+- [Developer Guide](Developer-Guide)
+- [Source Code](Sources)
 
 ## Web Experiments Literature and Other References
 
