@@ -2,9 +2,14 @@
 
 ## Installation
 
-1. Download the latest version of [node.js](http://nodejs.org) for your platform
-2. Download the latest version of [git](http://www.git-scm.com) for your platform
-3. Get the latest development source code from github for [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.sh) or for [Windows](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.cmd)
+1. Download the latest version of [node.js](http://nodejs.org) for your
+   platform.
+2. Download the latest version of [git](http://www.git-scm.com) for your
+   platform.
+3. Get the latest development source code from GitHub for [Mac/Linux]
+   (https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.sh)
+   or for [Windows]
+   (https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.cmd).
 
 ## Compiling the Code
 
@@ -148,6 +153,9 @@ generate its documentation.
 In addition to the above practices used in the code, the following rules apply
 for doc comments.
 
+For an example of these rules used in practice, see the [documentation of
+nodegame-server](http://nodegame.github.io/nodegame-server/docs/index.js.html).
+
 ### Sections
 
 Docker pages use a hierarchy of sections, with different levels denoted by `#`,
@@ -202,9 +210,11 @@ For methods:
 - Parameter descriptions start with a capital letter, the last sentence has no
   period.
 - Descriptions of optional parameters begin with "Optional.".
+- `@param`, `@return` sections that span multiple lines have the extra
+  lines indented by two spaces.
 
 Method example:
-```
+```javascript
 /**
  * ### Circle.setPosition
  *
@@ -212,8 +222,41 @@ Method example:
  *
  * @param {number} x The new x position
  * @param {number} y The new y position
- * @param {boolean} rel Optional. Whether to add to the old position.
- *   Default: FALSE
+ * @param {boolean} rel Optional. Whether to add to the old position
+ *   instead of using absolute coordinates. Default: FALSE
  */
 Circle.prototype.setPosition = function(x, y, rel) { ... }
+```
+
+- Horizontal lines (`---`) are never used.
+
+### Bulleted lists
+
+- All bulleted lists in documentation comments are surrounded by empty lines.
+- Lists in `@param` and `@return` are indented by two spaces.
+
+Example:
+
+```javascript
+/**
+ * ### Circle.draw
+ *
+ * Draws the circle
+ *
+ * Can draw to either:
+ *
+ * - The console
+ * - An HTML canvas
+ *
+ * @param {object} options Drawing options with the following fields:
+ *
+ *   - target (string): Where to draw
+ *   - color (string): Optional. Color with which to draw
+ *
+ * @return {object} An object containing the results with the
+ *   following fields:
+ *
+ *   - success (boolean): Whether the drawing was successful
+ */
+Circle.prototype.draw = function(options) { ... }
 ```
