@@ -2,6 +2,8 @@
 
 - [User Guide](User-Guide-v09) (incomplete)
 - [Client API](Client-API) (incomplete)
+- [Widgets API](Widgets-API) (incomplete)
+- [Window API](Window-API) (incomplete)
 - [Server API](Server-API) (incomplete)
 - [Developer Guide](Developer-Guide)
 - [Frequently asked questions](FAQ)

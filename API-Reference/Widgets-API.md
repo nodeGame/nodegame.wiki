@@ -1,4 +1,4 @@
-# Game Client API
+# Widgets API
 
 - status: incomplete
 - version: 0.6.x
