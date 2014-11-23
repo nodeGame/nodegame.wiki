@@ -6,11 +6,7 @@
 - [Window API](Window-API) (incomplete)
 - [Server API](Server-API) (incomplete)
 - [Frequently asked questions](FAQ)
-
-### Developer Resources
-
 - [Developer Guide](Developer-Guide)
-- [Source Code](Sources)
 
 ## Web Experiments Literature and Other References
 
