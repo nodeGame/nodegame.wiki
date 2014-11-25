@@ -212,6 +212,7 @@ For methods:
 - Descriptions of optional parameters begin with "Optional.".
 - `@param`, `@return` sections that span multiple lines have the extra
   lines indented by two spaces.
+- There is a blank line before `@return` sections.
 
 Method example:
 ```javascript
@@ -224,6 +225,8 @@ Method example:
  * @param {number} y The new y position
  * @param {boolean} rel Optional. Whether to add to the old position
  *   instead of using absolute coordinates. Default: FALSE
+ *
+ * @return {boolean} TRUE on success, FALSE on failure
  */
 Circle.prototype.setPosition = function(x, y, rel) { ... }
 ```
