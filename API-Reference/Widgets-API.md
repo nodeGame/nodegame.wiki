@@ -82,16 +82,14 @@ widget for an example of a minimal yet useful example:
 
 You can create a custom nodegame-widgets build using the make.js file in the bin
 directory:
+
 ```shell
 # Full build.
 node bin/make.js build -a
 
 # Select which widgets to include.
 node bin/make.js build -w msgbar,visualstate -o mywidgets.js
-```
 
-See the output of
-```shell
+# See output for advanced usage:
 node bin/make.js -h
 ```
-for advanced usage.
