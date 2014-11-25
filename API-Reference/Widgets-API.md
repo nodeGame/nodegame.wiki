@@ -5,153 +5,93 @@
 
 ## Introduction
 
-Collections of useful and reusable javascript code snippets for nodegame-client.
+Widgets are interface elements, contained in a panel.
+They can be re-used in various parts of the UI.
 
-## Usage: node.widgets.append
+nodeGame comes with a set of pre-built widgets, including a timer, a round
+monitor, a chat widget and many more.
+
+## Using Widgets
 
 Loading a widget from a nodeGame game is very easy:
 
 ```js
+var root = W.getElementById('myRoot');
+var timer = node.widgets.append('VisualTimer', root);
 
-	var options = {};
-	var root = W.getElementById('myRoot');
+// or
 
-	var wall = node.widgets.append('Wall', root, options);
-
-	// or
-
-	var wall = node.widgets.get('Wall', options);
-
-	// some operations
-
-	wall.append(root);
-
-	// or
-
-	var myCustomWidget = new myCustomWidgets(options);
-	node.widgets.append(myCustomWidget, root);
-
+var options = {};
+var customWidget = new MyCustomWidget(options);
+node.widgets.append(customWidget, root);
 ```
 
-### First parameter: Widget object or string
+See the documentation of [Widgets.append](
+http://nodegame.github.io/nodegame-widgets/docs/lib/Widgets.js.html#widgets.append
+) for a detailed description.
 
-This can be either a string representation of one the widgets objects
-already inside the node.widgets.widgets collections or a new
-object. In the latter case, the widget is added to the collection (if
-valid).
+## Creating Widgets
 
-### Second parameter: Root element
+New widgets should follow the structure of
+[Widget](http://nodegame.github.io/nodegame-widgets/docs/lib/Widget.js.html).
+When a new widget is registered, missing methods are copied over from this base
+class.
 
-This parameter is later passed to the ```append``` method of the
-widget. If no root element was specified, a root is automatically
-determined through ```node.window.getScreen```. This parameter is
-obviously absent in ```node.widgets.getWidget```.
+On calling `Widgets.append`, a panel is created for the widget object, which can
+contain a heading, a body and a footer.
+These are stored in the widget object `w` as `w.panelDiv`, `w.headingDiv`,
+`w.bodyDiv` and `w.footerDiv` respectively.
+The body is created automatically and so is the heading/footer as long as the
+widget class has a `title`/`footer` field.
 
-### Third parameter: Options
+The widget's `append` method should pack all necessary HTML elements into its
+`bodyDiv`.
 
-This parameter is optional and its properties vary from widget to
-widget. Some are widget-independent.
-
-The same fieldset object in the example above can also be passed as
-one of the properties of the ```options``` object in the
-```node.widgets.append``` method. In this case, the latter has highest
-priority, and can override the fieldset settings of the constructor.
-
-```js
-	var wall = node.widgets.append('Wall', root_element, {fieldset: false});
-```
-
-#### On event property
-
-A standard javascript event listener ('onclick', 'onfocus', 'onblur',
-'onchange', 'onsubmit', 'onload', 'onunload', and 'onmouseover') can
-be passed as parameter and it is added to the root element of the
-widget.
-
-```js
-		var options = {
-			onclick: function () {
-				// do something
-			}
-		};
-	}
-```
-
-## How to write a new nodeGame widget
-
-In order to preserve encapsulation, a widget should always be wrapped
-in a self-executing function.
+See the [StateBar](
+https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/StateBar.js)
+widget for an example of a minimal yet useful example:
 
 ```javascript
-(function (exports) {
+(function(node) {  // self-executing function for encapsulation
+    ...
+    // Register the widget to be findable by Widgets.append.
+    node.widgets.register('StateBar', StateBar);
 
-// Register a widget to the global collection.
-node.widgets.register('myWidget', myWidget);
+    // Widget description.
+    StateBar.version = '0.4.0';
+    StateBar.description =
+        'Provides a simple interface to change the stage of a game.';
 
-function myWidget(options) {
-    // Init.
-}
-// More code here
-})();
+    // This title will be placed in the heading by default.
+    StateBar.title = 'Change GameStage';
+    // The widget's panel will receive this class.
+    StateBar.className = 'statebar';
+
+    function StateBar(options) { ... }
+
+    StateBar.prototype.append = function() {
+        ...
+        // Add elements to the bodyDiv.
+        this.bodyDiv.appendChild(document.createTextNode('Stage:'));
+        ...
+    };
+})(node);
 ```
 
-Widgets must define a number of constants describing their expected
-behavior, version, dependencies and so on.
+## Building the Module
 
+You can create a custom nodegame-widgets build using the make.js file in the bin
+directory:
+```shell
+# Full build.
+node bin/make.js build -a
 
-```javascript
-myWidget.title = 'Foo';
-myWidget.className = 'foo_fieldset';
-
-myWidget.version = '0.3';
-myWidget.description = 'This widget does cool stuff';
-
-myWidget.dependencies = {
-    JSUS: {}
-};
-
-function myWidget (options) {
-    // init
-}
-
-// More code here
+# Select which widgets to include.
+node bin/make.js build -w msgbar,visualstate -o mywidgets.js
 ```
 
-
-## Build
-
-You can create a custom nodegame-window build using the make.js file in the bin directory.
-
-```javascript
-// Select which widgets to include.
-node make.js build -a // Full build.
-// Select which widgets to include.
-node make.js build -w msgbar,visualstate -o mywidgets.js
+See the output of
+```shell
+node bin/make.js -h
 ```
-
-## Make help
-
-  Usage: make.js [options] [command]
-
-  Commands:
-
-    clean
-    Removes all files from build folder
-
-    build [options] [options]
-    Creates a custom build of nodegame-widgets.js
-
-  Options:
-
-    -h, --help     output usage information
-    -V, --version  output the version number
-
-  Usage: build [options] [options]
-
-  Options:
-
-    -h, --help           output usage information
-    -l, --lib <items>    choose libraries to include
-    -A, --analyse        analyse build
-    -a, --all            full build of JSUS
-    -o, --output <file>
+for advanced usage.
