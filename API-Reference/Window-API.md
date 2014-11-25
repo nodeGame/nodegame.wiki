@@ -33,7 +33,7 @@ You can create a custom nodegame-window build using the make.js file in the bin
 directory:
 
 ```shell
-node bin/make.js build -a  // full build, ~20KB minified
-node bin/make.js build -B  // bare build, ~ 8KB minified
-node bin/make.js -h  // read output for advanced usage
+node bin/make.js build -a  # full build, ~20KB minified
+node bin/make.js build -B  # bare build, ~ 8KB minified
+node bin/make.js -h  # read output for advanced usage
 ```
