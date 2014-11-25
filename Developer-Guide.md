@@ -23,7 +23,7 @@ scripts to update the files necessary for running nodeGame:
 
 ## Browse Sources
 
-- [Client ](http://nodegame.github.io/nodegame-client/docs/index.js.html)
+- [Client](http://nodegame.github.io/nodegame-client/docs/index.js.html)
 - [Widgets](http://nodegame.github.io/nodegame-widgets/docs/index.js.html)
 - [Window](http://nodegame.github.io/nodegame-window/docs/index.js.html)
 - [Server](http://nodegame.github.io/nodegame-server/docs/index.js.html)
