@@ -5,8 +5,8 @@
 
 ## Introduction
 
-nodegame-window provides a API to interface nodeGame with the browser
-window.
+`nodegame-window` provides a API to interface nodeGame with the
+browser window.
 
 It exposes method to creates a page header and a main iframe document,
 where html pages, CSS and javascript libraries, can be easily loaded
