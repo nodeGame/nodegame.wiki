@@ -1,6 +1,6 @@
 # Widgets API
 
-- status: incomplete
+- status: fairly complete
 - version: 0.6.x
 
 ## Introduction

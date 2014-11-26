@@ -1,10 +1,10 @@
 ## nodeGame v. 0.9 User Manual
 
-- [User Guide](User-Guide-v09) (incomplete)
-- [Client API](Client-API) (incomplete)
-- [Widgets API](Widgets-API) (incomplete)
-- [Window API](Window-API) (incomplete)
-- [Server API](Server-API) (incomplete)
+- [User Guide](User-Guide-v09)
+- [Client API](Client-API)
+- [Widgets API](Widgets-API)
+- [Window API](Window-API)
+- [Server API](Server-API)
 - [Frequently asked questions](FAQ)
 - [Developer Guide](Developer-Guide)
 

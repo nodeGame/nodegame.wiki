@@ -1,7 +1,7 @@
 # Window API
 
-- status: incomplete
-- version: 0.6.x
+- status: fairly complete
+- version: 0.9.x
 
 ## Introduction
 
