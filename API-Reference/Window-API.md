@@ -100,7 +100,7 @@ header.appendChild(document.createTextNode('You are using a computer.'));
 
 ### Caching
 
-**NOTE**: Caching might not be working in the current version.
+**NOTE**: Caching is still an experimental feature.
 
 In the case that some pages are re-loaded frequently in the course of one game,
 `GameWindow` provides utilities to cache their contents once on the client side
@@ -132,7 +132,7 @@ W.loadFrame('page3.html', undefined, {
     storeMode: 'onLoad'
 });
 
-// Force the download of a cached page from the server:
+// Force the download of a cached page from the server.
 W.loadFrame('page1.html', undefined, {
     loadMode: 'reload'
 });
