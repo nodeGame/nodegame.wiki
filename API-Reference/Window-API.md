@@ -86,9 +86,17 @@ setTimeout(function() {
 
 ### Header manipulation
 
-TODO:
-- generateHeader, getHeader
-- setHeaderPosition
+The header is an area separate from the main iFrame, useful for showing
+information that persists over several frame loads.
+
+After generating the header, elements can be added to it and its position
+relative to the central frame can be changed:
+
+```javascript
+var header = W.getHeader() || W.generateHeader();
+W.setHeaderPosition('bottom');
+header.appendChild(document.createTextNode('You are using a computer.'));
+```
 
 ### Caching
 
