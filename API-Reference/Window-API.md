@@ -5,23 +5,22 @@
 
 ## Introduction
 
-GameWindow provides a handy API to interface nodeGame with the browser window.
+nodegame-window provides a API to interface nodeGame with the browser
+window.
 
-Creates a custom root element inside the HTML page, and insert an iframe element
-inside it.
+It exposes method to creates a page header and a main iframe document,
+where html pages, CSS and javascript libraries, can be easily loaded
+and unloaded. 
 
-Dynamic content can be loaded inside the iframe without losing the javascript
-state inside the page.
+All loaded resources can be cached to guarantee a smooth and fast
+transition between thee different steps of a game.
 
-Loads and unloads special javascript/HTML snippets, called widgets, in the page.
+It also exposes methods that can limit user's interaction with the
+page, such as: disabling HTML input, blocking the right click of the
+mouse, or even completely locking the browser's screen (useful when,
+for example, when the game is paused).
 
-Defines a number of predefined profiles associated with special configuration of
-widgets.
-
-Depends on nodeGame-client and JSUS. GameWindow.Table and GameWindow.List depend
-also on NDDB.
-Widgets can have custom dependencies, which are checked internally by the
-GameWindow engine.
+It automatically takes care of most cross-browsers incompatibilities.
 
 ## Usage
 
