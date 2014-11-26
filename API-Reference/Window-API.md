@@ -25,7 +25,66 @@ GameWindow engine.
 
 ## Usage
 
-TODO.
+Refer to the documentation of [GameWindow](
+http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html) and its
+modules for a full description.
+The methods of `GameWindow` can be accessed over the global `W` object.
+
+Additionally, the client code of the Ultimatum game has some well-documented
+usage of the `GameWindow` [here](
+https://github.com/nodeGame/ultimatum/blob/master/server/game.player.js) and
+[here](
+https://github.com/nodeGame/ultimatum/blob/master/server/includes/player.callbacks.js
+).
+
+### Frame loading
+
+The main contents of a page are normally contained within an iFrame.
+This frame has to be created first if it doesn't exist yet:
+
+```javascript
+if (!W.getFrame()) W.generateFrame();
+```
+
+After this, pages can be loaded from URLs using the `loadFrame` method.
+A callback can be given as an optional parameter which will be called once the
+page is fully loaded.
+
+```javascript
+W.loadFrame('/mygame/intro.html', function() {
+    W.getElementById('label').innerHTML = 'Loaded!';
+});
+```
+
+There is the possibility to specify JavaScript files to be inserted whenever
+frames are loaded.
+Scripts can be loaded for all pages or just specific pages.
+This is achieved with `initLibs`, which has to be called before using
+`loadFrame`:
+
+```javascript
+// Adds 'util.js' to all pages, 'intro-fun.js' just to 'intro.html'.
+W.initLibs(['/mygame/util.js'],
+    {'/mygame/intro.html': '/mygame/intro-fun.js'});
+```
+
+### Screen locking
+
+TODO:
+- lockScreen
+- unlockScreen
+
+### Header manipulation
+
+TODO:
+- generateHeader, getHeader
+- setHeaderPosition
+
+### Caching
+
+TODO:
+- loadFrame
+- preCache
 
 ## Building the Module
 
