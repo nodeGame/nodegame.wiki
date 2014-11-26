@@ -70,9 +70,19 @@ W.initLibs(['/mygame/util.js'],
 
 ### Screen locking
 
-TODO:
-- lockScreen
-- unlockScreen
+The entire page can be grayed out and all inputs disabled using `lockScreen`.
+An optional parameter specifies a message to be shown over the screen.
+`unlockScreen` undoes the lock and the state of the lock can be queried with
+`isScreenLocked`.
+
+Example:
+
+```javascript
+W.lockScreen('You must wait.');
+setTimeout(function() {
+    if (W.isScreenLocked()) W.unlockScreen();
+}, 3000);
+```
 
 ### Header manipulation
 
