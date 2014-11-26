@@ -87,7 +87,7 @@ setTimeout(function() {
 ### Header manipulation
 
 The header is an area separate from the main iFrame, useful for showing
-information that persists over several frame loads.
+information that should persist over several frame loads.
 
 After generating the header, elements can be added to it and its position
 relative to the central frame can be changed:
@@ -100,9 +100,43 @@ header.appendChild(document.createTextNode('You are using a computer.'));
 
 ### Caching
 
-TODO:
-- loadFrame
-- preCache
+**NOTE**: Caching might not be working in the current version.
+
+In the case that some pages are re-loaded frequently in the course of one game,
+`GameWindow` provides utilities to cache their contents once on the client side
+and load them from memory instead of requesting them from the server each time.
+
+Controlling the caching is mainly done via the optional `options` argument of
+[loadFrame](
+http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html#gamewindow.loadframe
+).
+Here it can be chosen whether a page should be loaded from the cache if it is
+found there and how to cache the page after it has been loaded.
+By default, the cache is read but not updated.
+
+If it is known in advance which pages will be used frequently, one can pre-load
+them before the game is started using [preCache](
+http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html#gamewindow.precache
+).
+
+Examples:
+
+```javascript
+// Pre-load some pages.
+W.preCache(['page1.html', 'page2.html'], function() {
+    startMyGame();
+});
+
+// Add a new page to the cache.
+W.loadFrame('page3.html', undefined, {
+    storeMode: 'onLoad'
+});
+
+// Force the download of a cached page from the server:
+W.loadFrame('page1.html', undefined, {
+    loadMode: 'reload'
+});
+```
 
 ## Building the Module
 
