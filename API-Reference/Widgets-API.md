@@ -80,8 +80,7 @@ widget for an example of a minimal yet useful example:
 
 ## Building the Module
 
-You can create a custom nodegame-widgets build using the make.js file in the bin
-directory:
+You can create a custom build using the make.js script in the bin directory:
 
 ```shell
 # Full build.

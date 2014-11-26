@@ -29,11 +29,15 @@ TODO.
 
 ## Building the Module
 
-You can create a custom nodegame-window build using the make.js file in the bin
-directory:
+You can create a custom build using the make.js script in the bin directory:
 
 ```shell
-node bin/make.js build -a  # full build, ~20KB minified
-node bin/make.js build -B  # bare build, ~ 8KB minified
-node bin/make.js -h  # read output for advanced usage
+# Full build, about 20 KB minified.
+node bin/make.js build -a
+
+# Bare build, about 8 KB minified.
+node bin/make.js build -B
+
+# See output for advanced usage:
+node bin/make.js -h
 ```
