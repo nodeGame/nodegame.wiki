@@ -5,19 +5,8 @@
 
 ## Disclaimer
 
-The following documentation refers to nodeGame v. 0.9, that is **not**
-yet officially released. You can however already try it using the
-install scripts provided in the `bin/` folder of the
-[nodegame repository](https://github.com/nodeGame/nodegame/tree/master/bin).
-
 nodeGame v. 0.9 is a major rewrite of the API, therefore is backward
-incompatible with previous versions.
-
-nodeGame is under active development and new features are constantly
-added. It may happen that the software still behave slightly
-differently than what herein documented. We apologize for this, and
-kindly ask you to report any gap between this documentation and the
-actual software behavior.
+incompatible with all previous versions.
 
 ## Who should read this
 
@@ -65,52 +54,39 @@ connect to it, and how to write games for nodeGame.
 - Open a browser tab pointing to
   `localhost:8080/ultimatum/monitor.htm`
 
-See the
-[README](https://github.com/nodeGame/nodegame/blob/master/README.md)
-file at the top of the nodeGame repository root directory for further
-instructions.
-
 ## The big picture
 
 nodeGame is a modular framework composed by the following packages:
 
   * [nodegame-server](https://github.com/nodeGame/nodegame-server)
-    hosts different channels and game rooms. Serves static files, and
-    passes game messages.
+    hosts channels and game rooms. Serves static files, and routes
+    game messages.
   * [nodegame-client](https://github.com/nodeGame/nodegame-client)
-    handles the game flow and the connection with the nodegame-server.
+    handles the game-flow and the connection with the nodegame-server.
   * [nodegame-window](https://github.com/nodeGame/nodegame-window)
     controls the browser window.
   * [nodegame-widgets](https://github.com/nodeGame/nodegame-widgets)
-    is a collection of plug-ins that can be inserted at run time in a
-    nodeGame game.
+    collection of plugins to load at run-time in a game.
 
 Other relevant packages for nodeGame are:
 
- * [JSUS](https://github.com/nodeGame/JSUS) collection of functional
-   programming libraries that are used by nodeGame and can be useful
-   to game developers too.
+ * [JSUS](https://github.com/nodeGame/JSUS) functional programming
+   library used by nodeGame.
  * [NDDB](https://github.com/nodeGame/NDDB) default lightweight
-   n-dimensional database for clients and game rooms.
+   database.
  * [shelf.js](https://github.com/nodeGame/shelf.js) Persistence
-   library to save client data as a cookie or in the browser local
-   storage
+   library to store client data in the browser
  * [descil-mturk](https://github.com/nodeGame/descil-mturk) Connector
    to the Amazon Mechanical Turk recruitment and payment service
    offered by ETH Zurich Decision Science Laboratory
-   ([DeSciL](http://www.descil.ethz.ch/)). The module require a secret
-   key issued by DeSciL in order to work.
+   ([DeSciL](http://www.descil.ethz.ch/)). Require a secret key issued
+   by DeSciL.
 
 ## Compatibility
 
-nodeGame client run smoothly on all major recent browsers with web
-sockets support. Older browsers are still supported, but due to AJAX
-communication performance will be compromised.
+nodeGame client run smoothly on all major browsers.
 
 ## Run your first nodeGame experiment
-
-This guide will walk you through all the steps necessary to run a your
-first nodeGame game:
 
   1. [Setting up the server](#setting-up-the-server)
   2. [Creating a game](https://github.com/nodeGame/nodegame/wiki/User-Guide#creating-a-game)
@@ -118,19 +94,26 @@ first nodeGame game:
 
 ### Setting up the server
 
-In order to run the server one or more `channels` and `game rooms`
-must be defined. A channel consists in a unique endpoint (address) for
-connecting clients, and a separate endpoint for administration. Game
-rooms are uniquely associated with a channel, and can handle different
-tasks. For example, the `waiting room` will handle all incoming
-connections, and decide when and how to start a new game room, and
-which clients will take part in the new game. Multiple channels, and
-multiple game rooms are allowed to run at the same time, but only one
-waiting room is allowed per channel. Clients can be moved around game
-rooms via API. To know more about the topic check the
+Game rooms are uniquely associated with a channel. 
+and `game rooms` must
+
+First, a `channel` and a `waiting room` need to be defined.
+
+A channel consists in a unique endpoint (address) for connecting
+clients, and a separate endpoint for administration.
+
+The `waiting room` handles all incoming connections. It decides when
+and how to start a new game-room, and which clients will take part in
+the new game. 
+
+Multiple channels, and multiple game rooms are allowed to run at the
+same time, but only one waiting room is allowed per channel. 
+
+Clients can be moved around game rooms with
 [Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-channel-api).
 
-Channel and game rooms can be specified in a small launcher file, as shown below.
+Channel and game rooms can be specified in a small launcher file, as
+shown below.
 
 ```js
     var ServerNode = require('nodegame-server').ServerNode;
