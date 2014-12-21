@@ -3,11 +3,6 @@
 - status: porting from v. 0.5 incomplete
 - version: 0.9.x
 
-## Disclaimer
-
-nodeGame v. 0.9 is a major rewrite of the API, therefore is backward
-incompatible with all previous versions.
-
 ## Who should read this
 
 This user guide covers the basic functionalities of the framework, and
@@ -16,10 +11,12 @@ offers a broad picture of nodeGame to the beginner.
 ## Introduction
 
 nodeGame is a free, open source, event-driven Javascript framework for
-on line, multiplayer games in the browser. It is general enough to run
-any type of game, however it is specially designed to run _social
-experiments_, for studying both individual choices and collective
-behavior.
+on line, multiplayer games in the browser. 
+
+It can run any type of game, however it is specially designed to run
+_social experiments_, for studying both individual choices and
+collective behavior.
+
 
 ### Targeted audience
 
@@ -86,53 +83,60 @@ Other relevant packages for nodeGame are:
 
 nodeGame client run smoothly on all major browsers.
 
+nodeGame v. 0.9 is a major rewrite of the API, therefore is backward
+incompatible with all previous versions.
+
 ## Run your first nodeGame experiment
 
-  1. [Setting up the server](#setting-up-the-server)
+  1. [Set up and start the server](#setting-up-the-server)
   2. [Creating a game](https://github.com/nodeGame/nodegame/wiki/User-Guide#creating-a-game)
   3. [Connecting to the server](#connecting-to-the-server)
 
-### Setting up the server
+### Set up and start the server
 
-Game rooms are uniquely associated with a channel. 
-and `game rooms` must
+To start the server you need to create a launcher file, or use the
+predefined one in the nodegame
+[directory](http://github.com/nodeGame/nodeGame/launcher.js).
 
-First, a `channel` and a `waiting room` need to be defined.
+In the launcher file at least one `channel` with a `waiting-room` need
+to be defined.
 
 A channel consists in a unique endpoint (address) for connecting
 clients, and a separate endpoint for administration.
 
-The `waiting room` handles all incoming connections. It decides when
+The `waiting-room` handles all incoming connections. It decides when
 and how to start a new game-room, and which clients will take part in
-the new game. 
+the new game.
 
-Multiple channels, and multiple game rooms are allowed to run at the
-same time, but only one waiting room is allowed per channel. 
+Multiple channels, and multiple game-rooms are allowed to run at the
+same time, but only one waiting room is allowed per channel.
 
-Clients can be moved around game rooms with
-[Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-channel-api).
+The
+[Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-channel-api)
+allows to assign, and remove clients to and from across game-rooms.
 
-Channel and game rooms can be specified in a small launcher file, as
-shown below.
 
-```js
-    var ServerNode = require('nodegame-server').ServerNode;
-    
-    // Options can be specified as input parameter
-    var sn = new ServerNode();
-    
-    var myChannel = sn.addChannel({
-        name: 'Ultimatum',
-        admin: 'ultimatum/admin',
-        player: 'ultimatum',
-        game: 'ultimatum',          
-    });
+Channels and waiting-rooms can be specified directly in the launcher
+file, as shown below.
 
-    // Newly connecting clients will be handled by the waitingroom
-    var gameRoom = myChannel.createWaitingRoom({
-        logicPath: 'path/to/gameroom/logic.js',
-        name: 'gameRoom'
-    });
+```javascript
+var ServerNode = require('nodegame-server').ServerNode;
+
+// Options can be specified as input parameter
+var sn = new ServerNode();
+
+var myChannel = sn.addChannel({
+    name: 'Ultimatum',
+    admin: 'ultimatum/admin',
+    player: 'ultimatum',
+    game: 'ultimatum',
+});
+
+// Newly connecting clients will be handled by the waiting-room.
+var gameRoom = myChannel.createWaitingRoom({
+    logicPath: 'path/to/gameroom/logic.js',
+    name: 'gameRoom'
+});
 ```
 
 In the above example:
@@ -155,7 +159,7 @@ files, as described in the
 
 A game should define the following:
 
-  1. **Waiting room**: will dispatch connecting clients to a new game
+  1. **Waiting-room**: will dispatch connecting clients to a new game
   room.
   2. **Player code**: will run on the browser of the connected
   clients.
@@ -170,7 +174,7 @@ will review the basic concepts here.
 
 #### Introduction to the nodegame-client API
 
-Why is code running on the server using the client API ? 
+Why is code running on the server using the client API ?
 
 Because every game room is a _client_ connecting to the nodeGame
 server. They in fact connect to the administration endpoint of a
@@ -251,7 +255,7 @@ and the game room object.
 ```js
 // My first waiting room.
 module.exports = function(node, channel, room) {
-    // Game room code goes here. 
+    // Game room code goes here.
 };
 ```
 
@@ -288,10 +292,10 @@ module.exports = function(node, channel, room) {
     // Load the nodegame-client object.
     var ngc = require('nodegame-client');
 
-    // Creates a Stager object. 
+    // Creates a Stager object.
     var stager = new node.Stager();
 
-    // Creating a unique game stage that will handle all incoming connections. 
+    // Creating a unique game stage that will handle all incoming connections.
     stager.addStage({
         id: 'waiting',
         cb: function() {
@@ -333,7 +337,7 @@ module.exports = function(node, channel, room) {
         return true; // Client authorized.
     });
     // Manual assignment of client id.
-    channel.player.clientIdGenerator(function(headers, cookies, validCookie, ids, info) {                
+    channel.player.clientIdGenerator(function(headers, cookies, validCookie, ids, info) {
         return 'PLAYER_ID';
     });
 ```
@@ -417,19 +421,19 @@ called `index.html`.
     <!doctype html>
     <title>nodeClient Example</title>
     <body>
-    <script src="/socket.io/socket.io.js"></script> 
+    <script src="/socket.io/socket.io.js"></script>
     <script src="/javascript/nodegame-full.js" charset="utf-8"></script>
     <script>
         window.onload = function() {
-        
+
             // Example of a configuration object.
-            var myOptions = {	  
+            var myOptions = {
                 verbosity: 10,
                 debug: false,
 	        env: {
 	            auto: false,
 	            treatment: "A"
-	        },	  
+	        },
 	        socket: {
 	            type: 'SocketIo',
 	            reconnect: false
