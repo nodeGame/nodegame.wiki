@@ -55,15 +55,15 @@ connect to it, and how to write games for nodeGame.
 
 nodeGame is a modular framework composed by the following packages:
 
-  * [nodegame-server](https://github.com/nodeGame/nodegame-server)
-    hosts channels and game rooms. Serves static files, and routes
-    game messages.
   * [nodegame-client](https://github.com/nodeGame/nodegame-client)
-    handles the game-flow and the connection with the nodegame-server.
+    handles the game-flow and the connection with the server.
   * [nodegame-window](https://github.com/nodeGame/nodegame-window)
     controls the browser window.
   * [nodegame-widgets](https://github.com/nodeGame/nodegame-widgets)
     collection of plugins to load at run-time in a game.
+  * [nodegame-server](https://github.com/nodeGame/nodegame-server)
+    hosts channels and game-rooms; serves static files; routes game
+    messages.
 
 Other relevant packages for nodeGame are:
 
@@ -204,7 +204,7 @@ can apply only to certain stages, or to a subset of clients in the
 game. Game stages are defined with a subset of the nodegame-client
 API, called the `Stager` API. A minimalistic game definition follows.
 
-```js
+```javascript
 // Objects stager and stepRules previously created.
 
 // The client will wait before going to the next stage.
