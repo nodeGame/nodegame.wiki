@@ -1,6 +1,6 @@
 - status: incomplete
 
-nodeGame server can be configured in different way. 
+nodeGame server can be configured in a number of different ways. 
 
 ## Configuration object
 
