@@ -114,8 +114,8 @@ described in the
 After the `ServerNode` instance has been created, it is possible to
 add `channels` and `waiting-rooms`.
 
-A `channel` consists in a unique endpoint for connecting clients, and
-a separate endpoint for administration.
+A `channel` consists in a unique endpoint for players, and a separate
+endpoint for administration, and a set of options.
 
 The `waiting-room` handles all incoming connections. It decides when
 and how to start a new game-room, and which clients will take part in
@@ -241,8 +241,8 @@ gamePaths: {
 
 When a new client connects to the server a client-type is
 automatically assigned to it. For example, clients connecting to che
-player endpoint of the channel are of type `player`, and clients
-connecting to the admin endpoint are of type `logic`. It is possible
+player-endpoint of the channel are of type `player`, and clients
+connecting to the admin-endpoint are of type `logic`. It is possible
 to specify any number of of client-types, for example to emulate the
 behavior of players with bots. See the
 [Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-channel-api),
@@ -310,10 +310,11 @@ In nodeGame, every node is a _client_ connected to the nodeGame
 server. The waiting-room is a client, and the game-room is a
 client. Obviously, browser connected remotely are also clients.
 
-Typically, clients running on the server connect to the administration
-endpoint of a channel, while browsers connect to the player
-endpoint. Clients connected to the administration endpoint are called _logics_,
-and those connected to the player endpoint are called _players_.
+Typically, clients running on the server connect to the
+administration-endpoint of a channel, while browsers connect to the
+player-endpoint. Clients connected to the administration-endpoint are
+called _logics_, and those connected to the player-endpoint are called
+_players_.
 
 Logics (waiting-rooms and game-rooms) run with higher privileges, and
 have access to the
@@ -327,7 +328,7 @@ game-stage.
 ###### Defining Game-Stages
 
 Game stages are defined with a subset of the nodegame-client API,
-called the `Stager` API. A minimalistic game definition follows.
+called the _Stager API_. A minimalistic game definition follows.
 
 ```javascript
 // Objects stager and stepRules previously created.
@@ -360,7 +361,7 @@ stager.init()
     .gameover();
 ```
 
-A sequence of game stages defines the `Game Plot`. Clients can be
+A sequence of game stages defines the _Game Plot_. Clients can be
 forced to synchronize on the same game stage or let free to advance
 through all the stages of the game. Moreover, synchronization rules
 can apply only to certain stages, or to a subset of clients in the
@@ -401,7 +402,8 @@ node.socket.send(myMsg);
 node.say('myData', 'receiver', [ 0, 1, 2, 3 ]);
 ```
 
-On the recepient-side, you can catch incoming messages unsing the 
+On the recepient-side, you can catch incoming messages using
+`node.on`:
 
 ```javascript
 // 'receiver' node instance handle the incoming _DATA_ message
