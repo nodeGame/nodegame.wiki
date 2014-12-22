@@ -120,7 +120,7 @@ endpoint for administration, and a set of options.
 The `waiting-room` handles all incoming connections. It decides when
 and how to start a new game-room, and which clients will take part in
 the new game. The
-[Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-channel-api)
+[Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-api)
 assignes and removes clients to and from game-rooms.
 
 Multiple channels, and multiple game-rooms are allowed to run at the
@@ -245,13 +245,13 @@ player-endpoint of the channel are of type `player`, and clients
 connecting to the admin-endpoint are of type `logic`. It is possible
 to specify any number of of client-types, for example to emulate the
 behavior of players with bots. See the
-[Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-channel-api),
+[Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-api),
 for more information about how to connect bots to a waiting-room.
 
 The settings file can optionally specify a `treatments` object,
 defining new treaments. A treatment constitutes an independent set of
 options that can assigned to a game-room upon creation. See the
-[Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-channel-api),
+[Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-api),
 for more information about how to create new game-rooms with given
 treatments.
 
@@ -318,7 +318,7 @@ _players_.
 
 Logics (waiting-rooms and game-rooms) run with higher privileges, and
 have access to the
-[Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-channel-api)
+[Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-api)
 to create new game-rooms.
 
 For both logics and players, writing a game consists in: (i) defining
