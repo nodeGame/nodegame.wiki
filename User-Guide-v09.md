@@ -161,42 +161,72 @@ var gameRoom = myChannel.createWaitingRoom({
 ### Create your game
 
 In order to create a new game you need to create a new directory
-inside one of the `games` folders, as defined in the configuration of
-your nodeGame server (see
-[nodeGame server configuration guide](https://github.com/nodeGame/nodegame/wiki/configure-nodegame-server)
-if you are unsure how to setup a `games` folder).
+inside one of the `games` folders, as defined in the
+[configuration](https://github.com/nodeGame/nodegame/wiki/configure-nodegame-server)
+of your nodeGame server.
 
-This folder will contain all the necessary files to run your game,
+The game folder will contain all the necessary files to run your game,
 including code that will be executed in the server, and code that will
 be executed in the client.
 
 - **SERVER**:
 
-  - **Package file**: contains metadata such as the name of the game,
+  - **Configuration files**:
+  
+    - **Package**: contains metadata such as the name of the game,
       or requirements.
-  - **Settings file**: specifies the main settings, treatments, paths
+    - **Settings**: specifies the main settings, treatments, paths
       to files, etc.
-  - **Waiting-room node**: dispatches clients to new game-rooms.
-  - **Game-room node**: (optional) controls a newly created
-  game-rooms. For example, matches players into groups, and saves the
-  data to database.
-  - **Channels file**: (optional) defines channels and waiting-rooms.
-  - **Authorizaton file**: (optional) defines authorization rules.
-  - **Bots nodes** (optional): simulate the activity of players on the
+    - **Channels**: (optional) defines channels and waiting-rooms.
+    - **Authorizaton**: (optional) defines authorization rules.
+
+  - **Nodes files**:
+  
+    - **Waiting-room node**: dispatches clients to new game-rooms.
+    - **Game-room node**: (optional) controls a newly created
+      game-rooms. For example, matches players into groups, and saves the
+      data to database.
+    - **Bots nodes** (optional): simulate the activity of players on the
       server.
   
-- **Browser**:
+- **BROWSER**:
 
-  - **Player node**: runs on the browser of connected clients.
-  - **Additional files**: HTML files, CSS, additional Javascript
-  libraries, etc., that will served to the connected clients.
+  - **Nodes files**:
+  
+    - **Player node**: runs on the browser of connected clients.
+    - **Additional files**: HTML files, CSS, additional Javascript
+      libraries, etc., that will served to the connected clients.
+
+#### Configuration files
+
+
+
+##### Package
+
+This file contains contains all the game metadata, such as name,
+general description, dependencies and requirements. If this file is
+missing, nodeGame server will be unable to load the game.
+
+##### Settings
+
+TODO
+
+##### Channels (optional)
+
+TODO
+
+##### Authorization (optional)
+
+TODO
+
+#### Nodes files
 
 Regardless to where they are executed (browser or server), all nodes
 -- waiting-rooms, game-rooms, and players -- share the same API, so
 called
 [nodegame-client API](https://github.com/nodeGame/nodegame/wiki/nodegame-client-api).
 
-#### Introduction to the nodegame-client API
+##### Introduction to the nodegame-client API
 
 In nodeGame, every node is a _client_ connected to the nodeGame
 server. The waiting-room is a client, and the game-room is a
@@ -216,7 +246,7 @@ For both logics and players, writing a game consists in: (i) defining
 a sequences of game-stages, (ii) exchanging game-messages, within each
 game-stage.
 
-##### Defining Game-Stages
+###### Defining Game-Stages
 
 Game stages are defined with a subset of the nodegame-client API,
 called the `Stager` API. A minimalistic game definition follows.
@@ -261,7 +291,7 @@ game.
 For detailed documentation refer to the
 [nodegame-client API](https://github.com/nodeGame/nodegame/wiki/nodegame-client-api).
 
-##### Exchanging Game-Messages
+###### Exchanging Game-Messages
 
 The nodegame-client Message API allows to create and send
 game-messages. Messages can be exchanged between players, or between a
@@ -306,7 +336,7 @@ node.on.data('myData', function(msg) {
 For detailed documentation refer to the
 [nodegame-client API](https://github.com/nodeGame/nodegame/wiki/nodegame-client-api).
 
-#### Waiting-Room
+##### Waiting-Room
 
 The purpose of a waiting-room is to listen for incoming connections,
 create groups of players, and start new games.
@@ -386,7 +416,7 @@ module.exports = function(node, channel, room) {
 For a complete example of a waiting-room logic for nodeGame refer to the
 [Waiting-room logic of the Ultimatum game](https://github.com/nodeGame/ultimatum/blob/master/server/game.room.js).
 
-#### Game-room
+##### Game-room
 
 The purpose of a game room is to handle the game-flow of a sub-group
 of players currently connected to the nodeGame server. 
@@ -406,7 +436,7 @@ For a complete example a game-room logic for nodeGame refer to the
 [Game-room logic of the Ultimatum game](https://github.com/nodeGame/ultimatum/blob/master/server/game.logic.js).
 
 
-#### Browser-clients (players)
+##### Browser-clients (players)
 
 Players connect with their browser to one channel of the nodeGame
 server. If authorized, their connection is intercepted by the
@@ -424,23 +454,12 @@ For a complete example of a browser-client for nodeGame refer to the
 [Browser-client of the Ultimatum game](https://github.com/nodeGame/ultimatum/blob/master/server/game.client.js).
 
 
-#### Additional files for the browser
+##### Additional files for the browser
 
 A game usually includes additional files such as: an index page, other
 HTML files defining the game screens, or external libraries, such as
 jQuery. All such files should be placed inside the `public/` directory
 of the game.
-
-
-#### Package.json
-
-This file contains contains all the game metadata, such as name,
-general description, dependencies and requirements. If this file is
-missing, nodeGame server will be unable to load the game.
-
-An example
-[package.json](https://github.com/nodeGame/ultimatum/blob/master/package.json)
-file is available in the Ultimatum game folder.
 
 
 ### Connecting to the server
