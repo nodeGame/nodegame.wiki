@@ -8,7 +8,7 @@
 - [Frequently asked questions](FAQ)
 - [Developer Guide](Developer-Guide)
 
-## Web Experiments Literature and Other References
+## Literature on Web-Experiments
 
 - [Collection of references about Amazon Mechanical Turk]
   (https://github.com/nodeGame/nodegame/wiki/AMT)
