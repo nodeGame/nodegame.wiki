@@ -76,8 +76,8 @@ Other relevant packages for nodeGame are:
  * [descil-mturk](https://github.com/nodeGame/descil-mturk) Connector
    to the Amazon Mechanical Turk recruitment and payment service
    offered by ETH Zurich Decision Science Laboratory
-   ([DeSciL](http://www.descil.ethz.ch/)). Require a secret key issued
-   by DeSciL.
+   ([DeSciL](http://www.descil.ethz.ch/)). Requires a secret key
+   issued by DeSciL.
 
 ## Compatibility
 
@@ -98,8 +98,10 @@ To start the server you need to create a launcher file, or use the
 predefined one in the nodegame
 [directory](http://github.com/nodeGame/nodeGame/launcher.js).
 
-In the launcher file, an instance of `ServerNode` needs to be created,
-and at least one `channel` with a `waiting-room` need to be defined.
+In the launcher file, an instance of `ServerNode` needs to be
+created. Additionally, one or more `channels` with a `waiting-room`
+can be defined already in the launcher file. If not, they can be
+defined directly by the game.
 
 The `ServerNode` instance starts the HTTP server, creates the loggers,
 and listens for connections. Configuration options can be passed
@@ -122,9 +124,8 @@ assignes and removes clients to and from game-rooms.
 Multiple channels, and multiple game-rooms are allowed to run at the
 same time, but only one waiting room is allowed per channel.
 
-After the launcher file is completed, you can start your nodeGame server:
-
-    node path/to/launcher
+After the launcher file is completed, you can start your nodeGame
+server typing in the terminal: `node path/to/launcher.js`.
 
 #### Example of Launcher file
 
@@ -157,20 +158,33 @@ var gameRoom = myChannel.createWaitingRoom({
 });
 ```
 
-### Creating a game
+### Create your game
 
-A game should define the following:
+In order to create a new game you need to write code that will be
+executed in the server, and code that will be executed in the client.
 
-  1. **Waiting-room**: will dispatch connecting clients to a new game
-  room.
-  2. **Player code**: will run on the browser of the connected
-  clients.
-  3. **Logic code**: will respond to clients messages, match clients
-  in subgroups and save the data to file system or database.
-  4. **Additional files**: HTML files, CSS, additional Javascript
-  libraries and so on.
+On the server:
 
-Items 1, 2, 3 from the list above share the same API, so called
+  - **Settings file**: specifies the main settings, treatments, paths
+      to files, etc.
+  - **Waiting-room node**: dispatches clients to new game-rooms.
+  - **Game-room node**: (optional) controls a newly created
+  game-rooms. For example, matches players into groups, and saves the
+  data to database.
+  - **Channels file**: (optional) defines channels and waiting-rooms.
+  - **Authorizaton file**: (optional) defines authorization rules.
+  - **Bots code** (optional): will simulate the activity of players on
+      the server.
+  
+On the client:
+
+  - **Player node**: will run on the browser of the connected clients.
+  - **Additional files**: HTML files, CSS, additional Javascript
+  libraries, etc., that will served to the connected clients.
+
+Regardless to where they are executed (client or server), all nodes --
+waiting-rooms, game-rooms, and players -- share the same API, so
+called
 [nodegame-client API](https://github.com/nodeGame/nodegame/wiki/nodegame-client-api). We
 will review the basic concepts here.
 
