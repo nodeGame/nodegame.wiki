@@ -302,7 +302,7 @@ For detailed documentation refer to the
 The purpose of a waiting-room is to listen for incoming connections,
 create groups of players, and start new games.
 
-The logic of a waiting-room needs to implemented inside an export
+The logic of a waiting-room needs to be implemented inside an export
 function. It takes 3 input parameters: a nodegame-client object, a
 server channel object, and the waiting-room object.
 
@@ -378,9 +378,46 @@ For a complete example of waiting room see the Ultimatum game
 [game.room.js](https://github.com/nodeGame/ultimatum/blob/master/server/game.room.js)
 file.
 
-#### Player and Logic code
+#### Game-room
 
-**THE REST OF THIS GUIDE STILL NEEDS UPDATE**
+The purpose of a game room is to handle the game-flow of a sub-group
+of players currently connected to the nodeGame server. 
+
+Typical tasks performed by a game-room logic are: player matching,
+data processing, and saving the results of the game file system or
+database.
+
+The logic of a game-room is implemented exactly in the same way of the
+logic of a waiting-room.
+
+Notice that it is not necessary to create game-rooms, if the game is
+played by a unique group, and it can it be handled completed by the
+waiting-room.
+
+#### Browser-clients (players)
+
+Players connect with their browser to one channel of the nodeGame
+server. If authorized, their connection is intercepted by the
+waiting-room, and they start a new game immediately or wait for more
+players to connect.
+
+Typical tasks performed by a browser-client are: loading different
+game frames, responding to the actions of the users during the game,
+and sending back information to the server.
+
+The control-logic of a browser-client is implemented in a very similar
+way way of the logic of a waiting-room, but with some differences as well.
+
+
+#### Additional files for the browser
+
+A game usually includes additional files such as: an index page, other
+HTML files defining the game screens, or external libraries, such as
+jQuery. All such files should be placed inside the `public/` directory
+of the game.
+
+
+### OLD
 
 Create a new directory inside one of the `games` folders, as defined
 in the configuration of your nodeGame server. See
@@ -406,28 +443,6 @@ An example
 [package.json](https://github.com/nodeGame/ultimatum/blob/master/package.json)
 file is available in the Ultimatum game folder.
 
-#### Client logic
-
-This is the Javascript file that takes care of loading the different
-game screens, and registering the actions of the players during the
-game, and sending back information to the server.
-
-
-#### Server logic
-
-This is the Javascript file responsible for all the backend
-processing. Here you can implement player matching, data processing,
-and save the results of the game to an output file.  Notice that this
-file is not strictly necessary, specially for single player games.
-
-#### Additional files
-
-A game usually includes additional files such as: an index page, other
-HTML files defining the game screens, or external libraries, such as
-jQuery.  Files that should not be accessible, such as the server
-logic, should be placed in a directory named `server` inside the game
-directory. The content of this directory is private and will not be
-served by the HTTP server.
 
 #### The game object
 
