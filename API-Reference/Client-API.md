@@ -193,7 +193,7 @@ messages.
 node.say('myData', 'receiver', [ 0, 1, 2, 3 ]);
 
 // 'receiver' node instance handle the incoming _DATA_ message
-node.on.data(, function(msg) {
+node.on.data('myData', function(msg) {
    // Do something with the data.
    console.log(msg.data); // [ 0, 1, 2, 3 ]
 });

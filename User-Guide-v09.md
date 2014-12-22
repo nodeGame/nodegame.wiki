@@ -176,7 +176,7 @@ executed in the server, and code that will be executed in the client.
   - **Bots nodes** (optional): simulate the activity of players on the
       server.
   
-**Browser**:
+- **Browser**:
 
   - **Player node**: runs on the browser of connected clients.
   - **Additional files**: HTML files, CSS, additional Javascript
@@ -256,7 +256,7 @@ game.
 For detailed documentation refer to the
 [nodegame-client API](https://github.com/nodeGame/nodegame/wiki/nodegame-client-api).
 
-##### Exchanges Game-Messages
+##### Exchanging Game-Messages
 
 The nodegame-client Message API allows to create and send
 game-messages. Messages can be exchanged between players, or between a
@@ -274,18 +274,28 @@ To create a new game message, you can use the method
 parameters need to be specified.
 
 ```javascript
-// Creating a _DATA_ message.
+// Create a new message.
 var myMsg = node.msg.create({
     to: 'receiver',
     text: 'myData',
     data: [ 0, 1, 2, 3 ]
 });
 
-// Sending the _DATA_ message previously created to 'receiver'.
+// Sending the message previously created to 'receiver'.
 node.socket.send(myMsg);
 
 // Or, simply:
 node.say('myData', 'receiver', [ 0, 1, 2, 3 ]);
+```
+
+On the recepient-side, you can catch incoming messages unsing the 
+
+```javascript
+// 'receiver' node instance handle the incoming _DATA_ message
+node.on.data('myData', function(msg) {
+   // Do something with the data.
+   console.log(msg.data); // [ 0, 1, 2, 3 ]
+});
 ```
 
 For detailed documentation refer to the
