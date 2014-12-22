@@ -98,16 +98,13 @@ To start the server you need to create a launcher file, or use the
 predefined one in the nodegame
 [directory](http://github.com/nodeGame/nodeGame/launcher.js).
 
-
 In the launcher file, an instance of `ServerNode` needs to be created,
 and at least one `channel` with a `waiting-room` need to be defined.
 
-
-The `ServerNode` constructor accepts a configuration object as input
-parameter, where it is possible to specify options such as verbosity
-level, and the paths to the games and log folders. As an alternative,
-sever configuration can be specified in separated initialization
-files, as described in the
+The `ServerNode` instance starts the HTTP server, creates the loggers,
+and listens for connections. Configuration options can be passed
+directly to the constructor, or specified in configuration files, as
+described in the
 [nodeGame server configuration guide](https://github.com/nodeGame/nodegame/wiki/configure-nodegame-server).
 
 After the `ServerNode` instance has been created, it is possible to
