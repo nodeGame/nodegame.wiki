@@ -160,11 +160,20 @@ var gameRoom = myChannel.createWaitingRoom({
 
 ### Create your game
 
-In order to create a new game you need to write code that will be
-executed in the server, and code that will be executed in the client.
+In order to create a new game you need to create a new directory
+inside one of the `games` folders, as defined in the configuration of
+your nodeGame server (see
+[nodeGame server configuration guide](https://github.com/nodeGame/nodegame/wiki/configure-nodegame-server)
+if you are unsure how to setup a `games` folder).
+
+This folder will contain all the necessary files to run your game,
+including code that will be executed in the server, and code that will
+be executed in the client.
 
 - **SERVER**:
 
+  - **Package file**: contains metadata such as the name of the game,
+      or requirements.
   - **Settings file**: specifies the main settings, treatments, paths
       to files, etc.
   - **Waiting-room node**: dispatches clients to new game-rooms.
@@ -374,9 +383,8 @@ module.exports = function(node, channel, room) {
 };
 ```
 
-For a complete example of waiting room see the Ultimatum game
-[game.room.js](https://github.com/nodeGame/ultimatum/blob/master/server/game.room.js)
-file.
+For a complete example of a waiting-room logic for nodeGame refer to the
+[Waiting-room logic of the Ultimatum game](https://github.com/nodeGame/ultimatum/blob/master/server/game.room.js).
 
 #### Game-room
 
@@ -394,6 +402,10 @@ Notice that it is not necessary to create game-rooms, if the game is
 played by a unique group, and it can it be handled completed by the
 waiting-room.
 
+For a complete example a game-room logic for nodeGame refer to the
+[Game-room logic of the Ultimatum game](https://github.com/nodeGame/ultimatum/blob/master/server/game.logic.js).
+
+
 #### Browser-clients (players)
 
 Players connect with their browser to one channel of the nodeGame
@@ -408,6 +420,9 @@ and sending back information to the server.
 The control-logic of a browser-client is implemented in a very similar
 way way of the logic of a waiting-room, but with some differences as well.
 
+For a complete example of a browser-client for nodeGame refer to the
+[Browser-client of the Ultimatum game](https://github.com/nodeGame/ultimatum/blob/master/server/game.client.js).
+
 
 #### Additional files for the browser
 
@@ -417,23 +432,7 @@ jQuery. All such files should be placed inside the `public/` directory
 of the game.
 
 
-### OLD
-
-Create a new directory inside one of the `games` folders, as defined
-in the configuration of your nodeGame server. See
-[nodeGame server configuration guide](https://github.com/nodeGame/nodegame/wiki/configure-nodegame-server)
-if you are unsure how to setup a `games` folder. This folder will
-contain all the necessary files to run your game.
-
-The structure of the game directory varies depending on the game
-design. However, it will usually contain:
-
-  - [the package.json file](#package.json)
-  - [the client logic](#client-logic)
-  - [the server logic](#server-logic)
-  - [additional files](#additional-files) (e.g. images and HTML files)
-
-### Package.json
+#### Package.json
 
 This file contains contains all the game metadata, such as name,
 general description, dependencies and requirements. If this file is
@@ -444,25 +443,13 @@ An example
 file is available in the Ultimatum game folder.
 
 
-#### The game object
-
-Both server and and client logic files are instances of game
-objects. **TODO: UPDATE HERE**
-
-Detailed documentation available about the game object and its
-[structure](https://github.com/nodeGame/nodegame/wiki/game-structure).
-
-For complete, extensively commented examples see the following files
-in the "Ultimatum Game" repo:
-
-  - [Game Client](https://github.com/nodeGame/ultimatum/blob/master/server/includes/game.client.js)
-  - [Game Logic](https://github.com/nodeGame/ultimatum/blob/master/server/includes/game.logic.js)
-
 ### Connecting to the server
 
-Now that the server is running, and that a new game folder was
-created, we need to point our browsers to the our game page, usually
-called `index.html`.
+Now that the server you have created a new game, and started the
+server, you need to point the browser to the game home-page, usually
+the `index.htm` page inside the `public/` folder.
+
+#### Index.htm example
 
 ```html
     <!doctype html>
@@ -472,19 +459,18 @@ called `index.html`.
     <script src="/javascript/nodegame-full.js" charset="utf-8"></script>
     <script>
         window.onload = function() {
-
             // Example of a configuration object.
             var myOptions = {
                 verbosity: 10,
                 debug: false,
-	        env: {
-	            auto: false,
-	            treatment: "A"
-	        },
-	        socket: {
-	            type: 'SocketIo',
-	            reconnect: false
-	       }
+	            env: {
+	                auto: false,
+	                treatment: "A"
+	            },
+	            socket: {
+	                type: 'SocketIo',
+	                reconnect: false
+	            }
             };
 
             // Configuring nodegame.
@@ -496,11 +482,6 @@ called `index.html`.
    </script>
    </body>
 ```
-
-The above example shows a piece of HTML code containing four
-Javascript scripts. However, it is not necessary to call the _connect_
-method if a single game is loaded locally.
-
 
 ## License
 
