@@ -1,6 +1,6 @@
 # Configuring a Node Instance
 
-- status: incomplete
+- status: complete
 - version: 0.9.x
 
 ## The Setup Method
