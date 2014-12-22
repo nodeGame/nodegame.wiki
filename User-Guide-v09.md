@@ -199,13 +199,25 @@ be executed in the client.
 
 #### Configuration files
 
-
+All configuration files are loaded by the `ServerNode` at
+initialization time.
 
 ##### Package
 
-This file contains contains all the game metadata, such as name,
-general description, dependencies and requirements. If this file is
-missing, nodeGame server will be unable to load the game.
+It is named `package.json` and it must be found at the top of the game
+root directory.
+
+The file uses the same format of the node
+[package manager](http://npmjs.org), plus includes
+
+
+This file contains all the game metadata, such as name, general
+description, and requirements.
+
+
+
+If this file is missing, nodeGame server will be
+unable to load the game.
 
 ##### Settings
 
@@ -213,11 +225,24 @@ TODO
 
 ##### Channels (optional)
 
-TODO
+It is named `channels.js` and it must be found at the top of the game
+root directory.
+
+For a complete example refer to the
+[Channels file of the Ultimatum game](https://github.com/nodeGame/ultimatum/blob/master/channels.js).
 
 ##### Authorization (optional)
 
-TODO
+It is named `auth.js` and it must be found inside the `auth/`
+directory of the game.
+
+It defines the authorization rules of the channels owned by the game.
+
+For extra documentation see the
+[Authorization wiki-page](Authorization), and for a complete example
+refer to the
+[Authorization file of the Ultimatum game](https://github.com/nodeGame/ultimatum/blob/master/auth/auth.js).
+
 
 #### Nodes files
 
