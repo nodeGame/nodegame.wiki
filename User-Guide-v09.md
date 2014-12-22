@@ -48,8 +48,7 @@ browser. For beginner guides about Javascript you can look into:
 ## The big picture
 
 The install script described in the previous paragraph, will download
-and install all nodeGame modules. nodeGame is a modular framework
-composed by the following packages:
+and install all nodeGame modules, namely:
 
   * [nodegame-client](https://github.com/nodeGame/nodegame-client)
     handles the game-flow and the connection with the server.
@@ -69,6 +68,11 @@ Other relevant packages for nodeGame are:
    database.
  * [shelf.js](https://github.com/nodeGame/shelf.js) Persistence
    library to store client data in the browser
+ * [nodegame-db](https://github.com/nodeGame/nodegame-db) Abstract
+   wrapper for database connections.
+ * [nodegame-mongodb](https://github.com/nodeGame/nodegame-mongodb)
+   Implements a connection to a [Mongo](http://www.mongodb.org)
+   database.
  * [descil-mturk](https://github.com/nodeGame/descil-mturk) Connector
    to the Amazon Mechanical Turk recruitment and payment service
    offered by ETH Zurich Decision Science Laboratory
