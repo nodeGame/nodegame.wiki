@@ -12,7 +12,4 @@
 
 - [Collection of references about Amazon Mechanical Turk]
   (https://github.com/nodeGame/nodegame/wiki/AMT)
-
-## nodeGame v. 0.4 User Manual
-
-- [User Guide v.04](NodeGame-v04)
+  
