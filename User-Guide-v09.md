@@ -50,30 +50,30 @@ browser. For beginner guides about Javascript you can look into:
 The install script described in the previous paragraph, will download
 and install all nodeGame modules, namely:
 
-  * [nodegame-client](https://github.com/nodeGame/nodegame-client)
+  * [nodegame-client](https://github.com/nodeGame/nodegame-client):
     handles the game-flow and the connection with the server.
-  * [nodegame-window](https://github.com/nodeGame/nodegame-window)
+  * [nodegame-window](https://github.com/nodeGame/nodegame-window):
     controls the browser window.
-  * [nodegame-widgets](https://github.com/nodeGame/nodegame-widgets)
+  * [nodegame-widgets](https://github.com/nodeGame/nodegame-widgets):
     collection of plugins to load at run-time in a game.
-  * [nodegame-server](https://github.com/nodeGame/nodegame-server)
+  * [nodegame-server](https://github.com/nodeGame/nodegame-server):
     hosts channels and game-rooms; serves static files; routes game
     messages.
 
 Other relevant packages for nodeGame are:
 
- * [JSUS](https://github.com/nodeGame/JSUS) functional programming
+ * [JSUS](https://github.com/nodeGame/JSUS): functional programming
    library used by nodeGame.
- * [NDDB](https://github.com/nodeGame/NDDB) default lightweight
+ * [NDDB](https://github.com/nodeGame/NDDB): default lightweight
    database.
- * [shelf.js](https://github.com/nodeGame/shelf.js) Persistence
+ * [shelf.js](https://github.com/nodeGame/shelf.js): Persistence
    library to store client data in the browser
- * [nodegame-db](https://github.com/nodeGame/nodegame-db) Abstract
+ * [nodegame-db](https://github.com/nodeGame/nodegame-db): Abstract
    wrapper for database connections.
- * [nodegame-mongodb](https://github.com/nodeGame/nodegame-mongodb)
+ * [nodegame-mongodb](https://github.com/nodeGame/nodegame-mongodb):
    Implements a connection to a [Mongo](http://www.mongodb.org)
    database.
- * [descil-mturk](https://github.com/nodeGame/descil-mturk) Connector
+ * [descil-mturk](https://github.com/nodeGame/descil-mturk): Connector
    to the Amazon Mechanical Turk recruitment and payment service
    offered by ETH Zurich Decision Science Laboratory
    ([DeSciL](http://www.descil.ethz.ch/)). Requires a secret key
