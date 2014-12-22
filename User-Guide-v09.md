@@ -163,7 +163,7 @@ var gameRoom = myChannel.createWaitingRoom({
 In order to create a new game you need to write code that will be
 executed in the server, and code that will be executed in the client.
 
-On the **server**:
+- **SERVER**:
 
   - **Settings file**: specifies the main settings, treatments, paths
       to files, etc.
@@ -176,7 +176,7 @@ On the **server**:
   - **Bots nodes** (optional): simulate the activity of players on the
       server.
   
-On the **browser**:
+**Browser**:
 
   - **Player node**: runs on the browser of connected clients.
   - **Additional files**: HTML files, CSS, additional Javascript
@@ -189,35 +189,28 @@ called
 
 #### Introduction to the nodegame-client API
 
-Why is code running on the server using the client API ?
+In nodeGame, every node is a _client_ connected to the nodeGame
+server. The waiting-room is a client, and the game-room is a
+client. Obviously, browser connected remotely are also clients.
 
-Because every game room is a _client_ connecting to the nodeGame
-server. They in fact connect to the administration endpoint of a
-server channel, and therefore run with higher privileges than clients
-connected to the player endpoint. Moreover, game rooms have access to
-the
+Typically, clients running on the server connect to the administration
+endpoint of a channel, while browsers connect to the player
+endpoint. Clients connected to the administration endpoint are called _logics_,
+and those connected to the player endpoint are called _players_.
+
+Logics (waiting-rooms and game-rooms) run with higher privileges, and
+have access to the
 [Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-channel-api)
-to create new game rooms.
+to create new game-rooms.
 
-Clients connected to the administration endpoint are called _logics_,
-and those connected to the player endpoint will be called
-_players_. The communication between players and logics (or just
-between players) happen via message passing. The nodegame-client API
-allows to create, and send such messages, and to catch them once they
-have arrived to the recipient. Once a game message arrives it can
-automatically triggers other events, for example loading a new screen,
-pausing or resuming a game. For development of a game you will have to
-write your own custom _event listeners_ that will react to user input
-and exchange information with the rest of the clients in the game
-room.
+For both logics and players, writing a game consists in: (i) defining
+a sequences of game-stages, (ii) exchanging game-messages, within each
+game-stage.
 
-Event listeners can be grouped in a unit of game called `Game
-Stage`. A sequence of game stages defines the `Game Plot`. Clients can
-be forced to synchronize on the same game stage or let free to advance
-through all the stages of the game. Moreover, synchronization rules
-can apply only to certain stages, or to a subset of clients in the
-game. Game stages are defined with a subset of the nodegame-client
-API, called the `Stager` API. A minimalistic game definition follows.
+##### Defining Game-Stages
+
+Game stages are defined with a subset of the nodegame-client API,
+called the `Stager` API. A minimalistic game definition follows.
 
 ```javascript
 // Objects stager and stepRules previously created.
@@ -254,7 +247,48 @@ stager.init()
     .gameover();
 ```
 
-For a detailed documentation about how to create a game refer to the
+A sequence of game stages defines the `Game Plot`. Clients can be
+forced to synchronize on the same game stage or let free to advance
+through all the stages of the game. Moreover, synchronization rules
+can apply only to certain stages, or to a subset of clients in the
+game.
+
+For detailed documentation refer to the
+[nodegame-client API](https://github.com/nodeGame/nodegame/wiki/nodegame-client-api).
+
+##### Exchanges Game-Messages
+
+The nodegame-client Message API allows to create and send
+game-messages. Messages can be exchanged between players, or between a
+player and a logic.
+
+Some game-messages have a pre-defined meaning, and once delivered to
+its recipient, they can automatically trigger an event. For example, a
+game-message can pause or resume a game.
+
+Of course, it is possible to write custom game-messages and custom
+event-listeners.
+
+To create a new game message, you can use the method
+`node.msg.create`. It fills automatically all defaults, and only a few
+parameters need to be specified.
+
+```javascript
+// Creating a _DATA_ message.
+var myMsg = node.msg.create({
+    to: 'receiver',
+    text: 'myData',
+    data: [ 0, 1, 2, 3 ]
+});
+
+// Sending the _DATA_ message previously created to 'receiver'.
+node.socket.send(myMsg);
+
+// Or, simply:
+node.say('myData', 'receiver', [ 0, 1, 2, 3 ]);
+```
+
+For detailed documentation refer to the
 [nodegame-client API](https://github.com/nodeGame/nodegame/wiki/nodegame-client-api).
 
 #### Waiting Room
@@ -320,23 +354,16 @@ module.exports = function(node, channel, room) {
     });
 
     stager.init()
-        .loop('waiting');
+          .loop('waiting');
 
     // Returns all the information about this waiting room.
     return {
         nodename: 'wroom',
         game_metadata: {
             name: 'wroom',
-        version: '0.2.0'
+            version: '0.2.0'
         },
-        game_settings: {
-            publishLevel: 0
-        },
-        plot: stager.getState(),
-        // If debug is true, the ErrorManager will throw errors also for the sub-rooms.
-        debug: true,
-        verbosity: 0,
-        publishLevel: 2
+        plot: stager.getState()
     };
 };
 ```
