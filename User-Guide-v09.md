@@ -210,8 +210,13 @@ It is named `package.json` and it must be found at the top of the game
 root directory.
 
 The file uses the same format of the node
-[package manager](http://npmjs.org), including all the game metadata,
-such as name, general description, and requirements.
+[package manager](http://npmjs.org), and it includes all the game
+metadata, such as name, general description, and requirements.
+
+
+For a complete example refer to the
+[package file of the Ultimatum game](https://github.com/nodeGame/ultimatum/blob/master/package.json).
+
 
 ##### Settings
 
