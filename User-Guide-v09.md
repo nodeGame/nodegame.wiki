@@ -231,11 +231,7 @@ stager.addStage({
 stager.addStage({
     id: 'ultimatum',
     cb: function() {
-        // Catch the event 'offer_received' and reply to accept it.
-        node.on('offer_received', function(offer, from) {
-            var to = from;
-            node.say('reply_to_offer', to, 'ACCEPT');
-        });
+        // Code to exchange messages here.
         return true;
     }
 });
@@ -301,20 +297,19 @@ node.on.data('myData', function(msg) {
 For detailed documentation refer to the
 [nodegame-client API](https://github.com/nodeGame/nodegame/wiki/nodegame-client-api).
 
-#### Waiting Room
+#### Waiting-Room
 
-A waiting room is unique for a channel, and can also be shared among
-different games. For the purpose of this tutorial we will assume that
-there is only one game associated with the waiting room.
+The purpose of a waiting-room is to listen for incoming connections,
+create groups of players, and start new games.
 
-The waiting room is defined inside an export function. It takes 3
-input parameters: a nodegame-client object, a server channel object,
-and the game room object.
+The logic of a waiting-room needs to implemented inside an export
+function. It takes 3 input parameters: a nodegame-client object, a
+server channel object, and the waiting-room object.
 
 ```js
 // My first waiting room.
 module.exports = function(node, channel, room) {
-    // Game room code goes here.
+    // Waiting room code goes here.
 };
 ```
 
@@ -342,7 +337,8 @@ module.exports = function(node, channel, room) {
 };
 ```
 
-The waiting room itself is a game and must be defined via the nodegame-client API.
+The waiting-room itself is a game and must be defined via the
+nodegame-client API.
 
 ```js
 // My first waiting room.
@@ -358,7 +354,7 @@ module.exports = function(node, channel, room) {
     stager.addStage({
         id: 'waiting',
         cb: function() {
-            // Returning true in a stage callback means execution ok.
+            // Code to spawn new game-rooms.
             return true;
         }
     });
@@ -371,27 +367,11 @@ module.exports = function(node, channel, room) {
         nodename: 'wroom',
         game_metadata: {
             name: 'wroom',
-            version: '0.2.0'
+            version: '1.0.0'
         },
         plot: stager.getState()
     };
 };
-```
-
-Optionally, the game room can define the authorization and client id
-generation handlers.
-
-```js
-// My first waiting room.
-module.exports = function(node, channel, room) {
-    // Verify client credentials.
-    channel.player.authorization(function(header, cookies, reconnectingRoom) {
-        return true; // Client authorized.
-    });
-    // Manual assignment of client id.
-    channel.player.clientIdGenerator(function(headers, cookies, validCookie, ids, info) {
-        return 'PLAYER_ID';
-    });
 ```
 
 For a complete example of waiting room see the Ultimatum game
