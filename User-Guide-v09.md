@@ -1,6 +1,6 @@
 # nodeGame User Guide
 
-- status: porting from v. 0.5 incomplete
+- status: complete
 - version: 0.9.x
 
 ## Who should read this
@@ -11,29 +11,23 @@ offers a broad picture of nodeGame to the beginner.
 ## Introduction
 
 nodeGame is a free, open source, event-driven Javascript framework for
-on line, multiplayer games in the browser. 
+online, multiplayer games in the browser.
 
 It can run any type of game, however it is specially designed to run
-_social experiments_, for studying both individual choices and
-collective behavior.
-
+[social experiments](http://en.wikipedia.org/wiki/Experimental_analysis_of_behavior),
+for studying both individual choices and collective behavior.
 
 ### Targeted audience
 
-nodeGame is designed to be as user-friendly as possible, but not
-more. This means that with little programming skills is already
-possible to create complex multiplayer games. On the other hand,
-minimal programming skills are indeed required. This obviously entails
-also some knowledge of Javascript, the programming language of the
+nodeGame requires average programming skills to create and run
+multiplayer games.
+
+nodeGame is written in Javascript, the programming language of the
 browser. For beginner guides about Javascript you can look into:
 
 - [A beginner tutorial](http://www.w3schools.com/js/)
 - [A complete tutorial with exercises](http://javascript.info/)
 - [An advanced (non-free) book](http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742)
-
-If you are familiar enough with Javascript you can proceed to the next
-section, and learn how to setup the nodeGame server, how clients can
-connect to it, and how to write games for nodeGame.
 
 ## Installation and Quick start
 
@@ -53,7 +47,9 @@ connect to it, and how to write games for nodeGame.
 
 ## The big picture
 
-nodeGame is a modular framework composed by the following packages:
+The install script described in the previous paragraph, will download
+and install all nodeGame modules. nodeGame is a modular framework
+composed by the following packages:
 
   * [nodegame-client](https://github.com/nodeGame/nodegame-client)
     handles the game-flow and the connection with the server.
@@ -87,6 +83,8 @@ nodeGame v. 0.9 is a major rewrite of the API, therefore is backward
 incompatible with all previous versions.
 
 ## Run your first nodeGame game
+
+After you have installed nodeGame using the install script, you can:
 
   1. [Set up and start the server](#setting-up-the-server)
   2. [Create your game](https://github.com/nodeGame/nodegame/wiki/User-Guide#creating-a-game)
