@@ -45,7 +45,7 @@ browser. For beginner guides about Javascript you can look into:
 - Open a browser tab pointing to
   `localhost:8080/ultimatum/monitor.htm`
 
-## The big picture
+## Overview
 
 The install script described in the previous paragraph, will download
 and install all nodeGame modules, namely:
@@ -98,7 +98,7 @@ After you have installed nodeGame using the install script, you can:
 
 To start the server you need to create a launcher file, or use the
 predefined one in the nodegame
-[directory](http://github.com/nodeGame/nodeGame/launcher.js).
+[directory](http://github.com/nodeGame/nodeGame/blob/master/launcher.js).
 
 In the launcher file, an instance of `ServerNode` needs to be
 created. One or more `channels` with a `waiting-room` can be defined
