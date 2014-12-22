@@ -208,20 +208,66 @@ It is named `package.json` and it must be found at the top of the game
 root directory.
 
 The file uses the same format of the node
-[package manager](http://npmjs.org), plus includes
-
-
-This file contains all the game metadata, such as name, general
-description, and requirements.
-
-
-
-If this file is missing, nodeGame server will be
-unable to load the game.
+[package manager](http://npmjs.org), including all the game metadata,
+such as name, general description, and requirements.
 
 ##### Settings
 
-TODO
+It is named `game.settings.js` and it must be found inside the
+`server/` directory of the game.
+
+It contains all the settings of the game, and it will passed as an
+input parameter to every game-room and browser-client export
+function. Most of the options are game-dependent, however some are
+pre-defined by nodeGame.
+
+A nodeGame compulsary option is the `gamePaths` object. It contains
+the paths to all the client-types available in the game:
+
+```javascript
+gamePaths: {
+    logic:    "path/to/game.logic.js",
+    player:   "path/to/game.player.js",
+    bot:      "path/to/game.bot.js"
+}
+```
+
+When a new client connects to the server a client-type is
+automatically assigned to it. For example, clients connecting to che
+player endpoint of the channel are of type `player`, and clients
+connecting to the admin endpoint are of type `logic`. It is possible
+to specify any number of of client-types, for example to emulate the
+behavior of players with bots. See the
+[Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-channel-api),
+for more information about how to connect bots to a waiting-room.
+
+The settings file can optionally specify a `treatments` object,
+defining new treaments. A treatment constitutes an independent set of
+options that can assigned to a game-room upon creation. See the
+[Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-channel-api),
+for more information about how to create new game-rooms with given
+treatments.
+
+```javascript
+   // Global options ...
+   
+   GLOBAL_OPTION: "A",
+   
+   WAIT_TIME: 1000,
+   
+   treatments: {
+        myTreat: {
+            name: "myTreat",
+            fullName: My Treatment",
+            description: "Introduces extra options.",
+            WAIT_TIME: 2000, // Overwrite default setting.
+            EXTRA_OPTION: "MY_OPTION" // Define new setting.
+        }
+    }
+```
+
+For a complete example refer to the
+[settings file of the Ultimatum game](https://github.com/nodeGame/ultimatum/blob/master/server/game.settings.js).
 
 ##### Channels (optional)
 
@@ -229,7 +275,7 @@ It is named `channels.js` and it must be found at the top of the game
 root directory.
 
 For a complete example refer to the
-[Channels file of the Ultimatum game](https://github.com/nodeGame/ultimatum/blob/master/channels.js).
+[channels file of the Ultimatum game](https://github.com/nodeGame/ultimatum/blob/master/channels.js).
 
 ##### Authorization (optional)
 
