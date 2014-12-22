@@ -99,9 +99,9 @@ predefined one in the nodegame
 [directory](http://github.com/nodeGame/nodeGame/launcher.js).
 
 In the launcher file, an instance of `ServerNode` needs to be
-created. Additionally, one or more `channels` with a `waiting-room`
-can be defined already in the launcher file. If not, they can be
-defined directly by the game.
+created. One or more `channels` with a `waiting-room` can be defined
+already in the launcher file. If not, they can be defined directly by
+the games.
 
 The `ServerNode` instance starts the HTTP server, creates the loggers,
 and listens for connections. Configuration options can be passed
@@ -163,7 +163,7 @@ var gameRoom = myChannel.createWaitingRoom({
 In order to create a new game you need to write code that will be
 executed in the server, and code that will be executed in the client.
 
-On the server:
+On the **server**:
 
   - **Settings file**: specifies the main settings, treatments, paths
       to files, etc.
@@ -173,20 +173,19 @@ On the server:
   data to database.
   - **Channels file**: (optional) defines channels and waiting-rooms.
   - **Authorizaton file**: (optional) defines authorization rules.
-  - **Bots code** (optional): will simulate the activity of players on
-      the server.
+  - **Bots nodes** (optional): simulate the activity of players on the
+      server.
   
-On the client:
+On the **browser**:
 
-  - **Player node**: will run on the browser of the connected clients.
+  - **Player node**: runs on the browser of connected clients.
   - **Additional files**: HTML files, CSS, additional Javascript
   libraries, etc., that will served to the connected clients.
 
-Regardless to where they are executed (client or server), all nodes --
-waiting-rooms, game-rooms, and players -- share the same API, so
+Regardless to where they are executed (browser or server), all nodes
+-- waiting-rooms, game-rooms, and players -- share the same API, so
 called
-[nodegame-client API](https://github.com/nodeGame/nodegame/wiki/nodegame-client-api). We
-will review the basic concepts here.
+[nodegame-client API](https://github.com/nodeGame/nodegame/wiki/nodegame-client-api).
 
 #### Introduction to the nodegame-client API
 
