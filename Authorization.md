@@ -71,7 +71,7 @@ specified, the callback is applied to the specific endpoint of the
 spefic channel.
 
 
-```javacript
+```javascript
 module.exports = function(auth) {
 
     function authPlayers(channel, info) {
@@ -97,7 +97,7 @@ Optionally, a game-room can define the authorization and client id
 generation handlers. This option is deprecated, and might be removed
 in future versions of nodeGame.
 
-```js
+```javascript
 // My first waiting room.
 module.exports = function(node, channel, room) {
     // Verify client credentials.
