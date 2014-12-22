@@ -86,11 +86,11 @@ nodeGame client run smoothly on all major browsers.
 nodeGame v. 0.9 is a major rewrite of the API, therefore is backward
 incompatible with all previous versions.
 
-## Run your first nodeGame experiment
+## Run your first nodeGame game
 
   1. [Set up and start the server](#setting-up-the-server)
-  2. [Creating a game](https://github.com/nodeGame/nodegame/wiki/User-Guide#creating-a-game)
-  3. [Connecting to the server](#connecting-to-the-server)
+  2. [Create your game](https://github.com/nodeGame/nodegame/wiki/User-Guide#creating-a-game)
+  3. [Connect to the server](#connecting-to-the-server)
 
 ### Set up and start the server
 
@@ -101,52 +101,48 @@ predefined one in the nodegame
 In the launcher file at least one `channel` with a `waiting-room` need
 to be defined.
 
-A channel consists in a unique endpoint (address) for connecting
-clients, and a separate endpoint for administration.
+A `channel` consists in a unique endpoint for connecting clients, and
+a separate endpoint for administration.
 
 The `waiting-room` handles all incoming connections. It decides when
 and how to start a new game-room, and which clients will take part in
-the new game.
+the new game. The
+[Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-channel-api)
+assignes and removes clients to and from game-rooms.
 
 Multiple channels, and multiple game-rooms are allowed to run at the
 same time, but only one waiting room is allowed per channel.
 
-The
-[Server Channel API](https://github.com/nodeGame/nodegame/wiki/server-channel-api)
-allows to assign, and remove clients to and from across game-rooms.
-
-
-Channels and waiting-rooms can be specified directly in the launcher
-file, as shown below.
+#### Example of Launcher file
 
 ```javascript
+// Requires the ServerNode class.
 var ServerNode = require('nodegame-server').ServerNode;
 
-// Options can be specified as input parameter
+// Create an instance of ServerNode. 
+// Additional options can be specified as input parameter.
 var sn = new ServerNode();
 
+// The nodeGame server is created and listening for connections
+// on the default port 8080. For example: http://localhost:8080/
+
+// Create the channel.
 var myChannel = sn.addChannel({
-    name: 'Ultimatum',
-    admin: 'ultimatum/admin',
-    player: 'ultimatum',
-    game: 'ultimatum',
+    name: 'mychannel',
+    player: 'mychannel',
+    admin: 'mychannel/admin'
 });
+
+// A channel is created listening for connection on:
+// - http://localhost:8080/mychannel/
+// - http://localhost:8080/mychannel/admin/
 
 // Newly connecting clients will be handled by the waiting-room.
 var gameRoom = myChannel.createWaitingRoom({
-    logicPath: 'path/to/gameroom/logic.js',
-    name: 'gameRoom'
+    logicPath: 'path/to/wait-room.js',
+    name: 'myGameRoom'
 });
 ```
-
-In the above example:
-
-- the `require` directive import the nodegame-server module;
-- a `ServerNode` object with a given name is created listening on port
-  8080 (by default)
-- a _channel_ is added to the server; a channel binds a route to a
-  specific game. It contains two end-points: for users and
-  administrators.
 
 The `ServerNode` constructor accepts a configuration object as input
 parameter, where it is possible to specify options such as verbosity
