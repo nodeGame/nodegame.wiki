@@ -3,7 +3,7 @@
  - version : '0.2.0'
 
 ## Introduction
-VisualRound is a [widget](Widgets API) to display information about rounds and/or stage in the game in various ways.
+VisualRound is a [widget](widgets-api) to display information about rounds and/or stage in the game in various ways.
 
 ## Construction
 VisualRound provides a constructor which accepts an options object.
