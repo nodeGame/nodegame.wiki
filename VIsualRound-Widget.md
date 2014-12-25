@@ -9,6 +9,7 @@ VisualRound is a widget to display information about rounds and/or stage in the 
 VisualRound provides a constructor which accepts an options object.
 
 ### Options
+The options object can have the following attributes:
 - `stageOffset`:
 Stage displayed is the actual stage minus stageOffset
 - `flexibleMode`:
