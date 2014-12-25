@@ -5,7 +5,10 @@
 ## Introduction
 VisualRound is a widget to display information about rounds and/or stage in the game in various ways.
 
-## Options
+## Construction
+VisualRound provides a constructor which accepts an options object.
+
+### Options
 - `stageOffset`:
 Stage displayed is the actual stage minus stageOffset
 - `flexibleMode`:
@@ -26,7 +29,7 @@ stage
 Array of strings which determines the display style of the widget
 If the array contains more than one display style name both styles will be displayed.
 
-### Display Modes
+## Display Modes
 
 The following strings are valid strings for the `displayModeNames` array:
 - `COUNT_UP_STAGES`: Display only current stage number.
@@ -36,4 +39,17 @@ The following strings are valid strings for the `displayModeNames` array:
 - `COUNT_DOWN_STAGES`: Display number of stages left to play.
 - `COUNT_DOWN_ROUNDS`: Display number of rounds left in this stage.
 
+In `flexibleMode` the total stage and round number is unknown wherefore it is represented by a question mark.
+## Use Case
+```js
+// Create and add the widget to the root.
+var root = W.getElementById('myRoot');
+var visualRounds = node.widgets.append('VisualRound', root, {
+            displayModeNames: ['COUNT_UP_STAGES_TO_TOTAL'],
+            stageOffset: 1
+        });
 
+// Sometime later, start displaying round information as well.
+visualRounds.setDisplayMode(['COUNT_UP_STAGES_TO_TOTAL',
+                                     'COUNT_UP_ROUNDS_TO_TOTAL']);
+```
