@@ -42,7 +42,7 @@ The following strings are valid strings for the `displayModeNames` array:
 
 In `flexibleMode` the total stage and round number is unknown wherefore it is represented by a question mark.
 ## Setting the display mode
-After construction of a VisualRounds object we can change the display mode by using `VisualRound.setDisplayMode` which accepts an array of display mode names such as the `displayModeNames` option of the constructor.
+After construction of a VisualRounds object the display mode can be changed by using `VisualRound.setDisplayMode` which accepts an array of display mode names such as the `displayModeNames` option of the constructor.
 
 ## Usecase
 ```js
