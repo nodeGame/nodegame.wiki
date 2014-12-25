@@ -46,14 +46,19 @@ After construction of a VisualRounds object the display mode can be changed by u
 
 ## Usecase
 ```js
-// Create and add the widget to the root.
+/*
+ * Create and add a widget to the root which displays the 
+ * current and total stage numbers minus one.
+ */
 var root = W.getElementById('myRoot');
 var visualRounds = node.widgets.append('VisualRound', root, {
-            displayModeNames: ['COUNT_UP_STAGES_TO_TOTAL'],
-            stageOffset: 1
-        });
+    displayModeNames: ['COUNT_UP_STAGES_TO_TOTAL'], 
+    stageOffset: 1
+});
 
-// Sometime later, start displaying round information as well.
+// ...
+
+// Start displaying round information as well.
 visualRounds.setDisplayMode(['COUNT_UP_STAGES_TO_TOTAL',
-                                     'COUNT_UP_ROUNDS_TO_TOTAL']);
+                             'COUNT_UP_ROUNDS_TO_TOTAL']);
 ```
