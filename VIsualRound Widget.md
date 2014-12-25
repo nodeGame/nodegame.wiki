@@ -3,7 +3,7 @@
  - version : '0.2.0'
 
 ## Introduction
-VisualRound is a [widget](widgets-api) to display information about rounds and/or stage in the game in various ways.
+VisualRound is a [widget](widgets-api) to display information about the current round and stage as well as total number of rounds and stages in various ways.
 
 ## Construction
 VisualRound provides a constructor which accepts an options object.
@@ -27,8 +27,7 @@ rounds
 When (re)starting in `flexibleMode`, sets the id of the current
 stage
 - `displayModeNames`:
-Array of strings which determines the display style of the widget
-If the array contains more than one display style name both styles will be displayed.
+Array of strings which determines the display style(s) of the widget
 
 ### Display Modes
 
@@ -41,6 +40,7 @@ The following strings are valid strings for the `displayModeNames` array:
 - `COUNT_DOWN_ROUNDS`: Display number of rounds left in this stage.
 
 In `flexibleMode` the total stage and round number is unknown wherefore it is represented by a question mark.
+
 ## Setting the display mode
 After construction of a VisualRounds object the display mode can be changed by using `VisualRound.setDisplayMode` which accepts an array of display mode names such as the `displayModeNames` option of the constructor.
 
