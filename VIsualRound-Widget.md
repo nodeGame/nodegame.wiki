@@ -24,14 +24,16 @@ When (re)starting in `flexibleMode`, sets the id of the current
 stage
 - `displayModeNames`:
 Array of strings which determines the display style of the widget
+If the array contains more than one display style name both styles will be displayed.
 
 ### Display Modes
-Multiple displayModes are allowed to be combined.
 
-The following strings are valid display names:
+The following strings are valid strings for the `displayModeNames` array:
 - `COUNT_UP_STAGES`: Display only current stage number.
 - `COUNT_UP_ROUNDS`: Display only current round number.
 - `COUNT_UP_STAGES_TO_TOTAL`: Display current and total stage number.
 - `COUNT_UP_ROUNDS_TO_TOTAL`: Display current and total round number.
 - `COUNT_DOWN_STAGES`: Display number of stages left to play.
 - `COUNT_DOWN_ROUNDS`: Display number of rounds left in this stage.
+
+
