@@ -30,7 +30,7 @@ stage
 Array of strings which determines the display style of the widget
 If the array contains more than one display style name both styles will be displayed.
 
-## Display Modes
+### Display Modes
 
 The following strings are valid strings for the `displayModeNames` array:
 - `COUNT_UP_STAGES`: Display only current stage number.
@@ -41,7 +41,10 @@ The following strings are valid strings for the `displayModeNames` array:
 - `COUNT_DOWN_ROUNDS`: Display number of rounds left in this stage.
 
 In `flexibleMode` the total stage and round number is unknown wherefore it is represented by a question mark.
-## Use Case
+## Setting the display mode
+After construction of a VisualRounds object we can change the display mode by using `VisualRound.setDisplayMode` which accepts an array of display mode names such as the `displayModeNames` option of the constructor.
+
+## Usecase
 ```js
 // Create and add the widget to the root.
 var root = W.getElementById('myRoot');
