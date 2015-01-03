@@ -5,11 +5,12 @@
 
 ## Overview
 
-The Stager API is used to define the sequence of the stages of a game.
+The Stager API is used to define the steps and stages of a game, and
+create to create the game sequence.
 
-Each *stage* defines the settings that are currently active in the
-game, for example the pages are loaded, the step-rules, the
-event-listeners, additional libraries, etc.
+A *stage* defines the settings that are currently active in the game,
+for example the pages are loaded, the step-rules, the event-listeners,
+additional libraries, etc.
 
 Stages are futher divided in **steps**, which correspond to the basic
 unit of execution of a game.
@@ -23,10 +24,9 @@ var stager = ngc.getStager();
 ```
 
 The constructor accepts an optional configuration object. This is
-useful to extend an already existing Stager. For example, when a
-base-set of stages needs to be varied across players, logics, and
-bots.
-
+useful to extend an already existing stager, for example, when the
+same set of stages needs to be changed depending on the client-type
+(player, logic, or bot).
 
 ### Stages and Steps
 
@@ -40,50 +40,42 @@ defines the order of execution of the steps within the stage.
 Steps needs to be added to the stages before the stages.
 
 ```javascript
-var step1 = { id: 'step1', cb: myCallback1 };
-var step2 = { id: 'step2', cb: myCallback2 };
-var step3 = { id: 'step3', cb: myCallback3 };
+// Adds three steps to the stager (callback functions  already defined).
+stager.addStep( { id: 'step1', cb: callback1 } );
+stager.addStep( { id: 'step2', cb: callback2 } );
+stager.addStep( { id: 'step3', cb: callback3 } );
 
-stager.addStep(step1);
-stager.addStep(step2);
-stager.addStep(step3);
-
-var myStage = {
+// Add one stage to the stager.
+stager.addStage({
     id: 'mystage',
     steps: [ 'step1', 'step2', step3' ]
-};
-
-stager.addStage(myStage);
+});
 ```
 
 ### Define the sequence
 
-Once all stages are defined and added to the stager, the game-sequence
-can be created using the game-workflow commands (`next`, `repeat`,
-`loop`, `doLoop`) in combination with the name of the stage. The order
-in which the stages are added defines the order of their execution in
-the game.
+Once all stages have been added to the stager, the game-sequence can
+be created using the game-workflow commands (`next`, `repeat`, `loop`,
+`doLoop`) in combination with the name of a stage. The order in which
+the stages are added defines the order of their execution in the game.
 
 The chain must always starts with `init`, end it can be optionally
-ended by `gameover`.
-
-In between `init` and `gameover`, the unique identifiers of the stages
-are incapsulated in game-workflow commands, such as: `next`, `repeat`,
-`loop`, `doLoop`. The order in which they are chained defines the game
-sequence.
+ended by `gameover`. In between `init` and `gameover`, the unique
+identifiers of the stages are incapsulated in game-workflow commands,
+such as: `next`, `repeat`, `loop`, `doLoop`. The order in which they
+are chained defines the game sequence. Available workflow commands:
 
 * `init()`: Starts / resets sequence.
-* `gameover()`: Adds a gameover block to sequence.
-* `next(id)`: Adds a normal stage block to sequence.
-* `repeat(id, nRepeats)`: Adds a repeated stage block to sequence.
-* `loop(id, func)`: Adds looped stage block to sequence.
-   The given stage will be repeated as long as the `func` callback returns
-   `TRUE`. If it returns `FALSE` on the first time, the stage is never executed.
-   If no callback function is specified the loop is repeated indefinitely.
-* `doLoop(id, func)`: Adds alternatively looped stage block to sequence
-   The given stage will be repeated once plus as many times as the `func`
-   callback returns `TRUE`.
-
+* `gameover()`: Ends the sequence.
+* `next(id)`: Adds a normal stage.
+* `repeat(id, nRepeats)`: Adds a repeated stage.
+* `loop(id, func)`: Adds looped stage. The given stage will be
+   repeated as long as the `func` callback returns `TRUE`. If it
+   returns `FALSE` on the first time, the stage is never executed. If
+   no callback function is specified the loop is repeated
+   indefinitely.
+* `doLoop(id, func)`: Adds a looped stage block. Exactly as the `loop`
+  command, but the loop is executed at least once.
 
 Stages need to be added to the stager _before_ they can be used in the
 sequence. Otherwise, an empty stage containing only one step will be
@@ -97,54 +89,86 @@ stager.init()
       .gameover()
 ```
 
+### Init and Gameover
+
+It is possible to specify an init and clean-up function executed when
+the stager is entering the `init` or `gameover` state of the sequence.
+
+* `setOnInit(func)`: Set the init function. The function will be
+called as soon as the game is instantiated, i.e. at stage 0.0.0. Event
+listeners defined here stay valid throughout the whole game, unlike
+event listeners defined inside a stage / step, which are valid only
+within the specific stage / step.
+
+* `setOnGameover(func)`: Sets the gameover function. This function is
+called after the last stage of the game-sequence is terminated.
+
+
 ### Properties
 
 Stages and steps can contain additional properties that will be used
-during the game. Such properties are all optional, and serve to
-different purposes. For example the `timer` property sets the duration
-of the timer for a step / stage.
+during the game. Such properties are all optional, and serve for
+different purposes. 
 
-Steps inherit all the properties that are defined at a stage level. In
-addition, it is possible to define default properties that will be
-valid for all the game, unless a stage or a step overwrites them.
+Steps inherit all the properties that are defined at a stage level.
 
-Here is the list of standard nodeGame properties and their meaning:
+Here is the list of standard nodeGame properties and their explanation:
 
-* `timer`: -
-* `done`: -
-* `stepRule`: -
-* `init`: -
-* `minPlayers`: -
-* `maxPlayes`: -
-* `exactPlayers`: -
+* `timer`: number|object <br>
+   If number, specifies the duration of the timer in milliseconds. If object,
+   allows full configuration of the timer. See [Visual Timer](Visual_Timer).
+* `done`: function <br> 
+   The function will be executed when `node.done()` is called, and allows
+   to performs some final checkings to see if all conditions for stepping 
+   are fullfilled. If it returns `TRUE`, the client stageLevel will be
+   set to 100 (DONE), and the event `REALLY_DONE` will be emitted.
+* `stepRule`: function|string <br>
+   Defines the condition for the client to enter into the next step / stage.
+   If the function returns `TRUE`, the next stage in the game-sequence will
+   be executed.
+* `init`: function <br>
+   Defines an initialization function for the stage.
+* `minPlayers`: array [number, function] <br>
+   Defines the minimum number of players that needs to be connected
+   simultaneously in order to continue the game. As soon as the
+   requirement is not met the callback function will be called.
+* `maxPlayes`: array [number, function] <br>
+   Defines the maximum number of players that needs to be connected
+   simultaneously in order to continue the game. As soon as the
+   requirement is not met the callback function will be called.
+* `exactPlayers`: array [number, function] <br>
+   Defines an exact number of players that needs to be connected
+   simultaneously in order to continue the game. As soon as the
+   requirement is not met the callback function will be called.
+* `globals`: properties added here will be available at runtime under
+   `node.game.globals`.
+* `on`: object <br> 
+   Maps events and callback functions for the stage / step.
 
-
+In addition, it is possible to define default properties that will be
+valid for all the game (unless overwritten by a stage or a step).
 
 * `setDefaultStepRule(stepRule)`: Sets the default step-rule function.
-* `getDefaultStepRule()`: Returns the default step-rule function.
 * `setDefaultGlobals(defaultGlobals)`: Sets the default globals.
-* `getDefaultGlobals()`: Returns the default globals.
 * `setDefaultProperty(name, value)`: Sets a default property.
 * `setDefaultProperties(defaultProperties)`: Sets the default properties.
-* `getDefaultProperties()`: Returns the default properties.
-
-
-### Globals
-
-Globals are special properties that are added 
 
 
 ### Aliases
 
-In addition stages can have aliases which is useful when
-the same logic needs to executed several times and the nodegame runs
-in *simple* mode.
+All stages in the sequence must have a **unique** name. If the same
+stage needs to be inserted multiple time in the sequence, it requires
+an alias.
 
+```javascript
+stager.init()
+      .next('mystage') // Adds a stage with three steps.
+      .next('emptystage') // Creates and adds an empty stage.
+      .next('mystage AS myalias') // Re-insert the same stage as an alias.
+      .gameover()
+```
 
-### Step-Rules
-
-
-### Standard vs Flexible Execution Mode
+### Flexible Execution Mode
 
 In the *standard* execution mode, the sequence of all the stages of a
 game must be completely defined before the game starts.
@@ -154,10 +178,6 @@ dynamically at run-time. This way the actual sequence played can
 depend on players's actions. This is called the *flexible* execution
 mode.
 
-Both in *standard* and *flexible* execution mode, all the stages needs
-to be defined before they can be used.
-
-
 * `registerGeneralNext(func)`: Sets general callback for next stage decision.
    Available only when nodegame is executed in *flexible* mode.
    The callback given here is used to determine the next stage.
@@ -165,6 +185,40 @@ to be defined before they can be used.
    stage. The function overrides the general callback for the specific stage,
    and determines the next stage. Available only when nodegame is executed in
    *flexible* mode.
+
+
+#### Next Functions
+
+In case the nodegame is executed in *flexible* mode, the order of the sequence
+container is ignored and the Stager makes use of *next functions* instead.
+It is possible to specify a `generalNextFunction` that is called after every
+step and returns the id of the next step to be executed.
+Furthermore this logic can be overwritten on a per stage basis, using
+`nextFunctions`. They are indexed by stage ids and return the id of the next
+stage to be executed or `'NODEGAME_GAMEOVER'` in case the game is over.
+
+## Stager State
+
+After all the stages have been added, and the sequence created, it is
+possible to fetch the stager state with `stager.getState()`. It will
+return an object containing the following properties:
+
+* [`steps`](#step)
+* [`stages`](#stage)
+* [`sequence`](#sequence)
+* [`generalNextFunction`](#next-functions)
+* [`nextFunctions`](#next-functions)
+* [`defaultStepRule`](#default-options)
+* [`defaultGlobals`](#default-options)
+* [`defaultProperties`](#default-options)
+* [`onInit`](#oninit-ongameonver)
+* [`onGameover`](#oninit-ongameonver)
+
+The state can be passed directly to the constructor of a new `Stager`
+object, to create a copy that can be extended.
+
+## Extending the stager
+
 
 
 ## API
@@ -257,79 +311,3 @@ to be defined before they can be used.
    The returned package consists of a `setState`-compatible object with the
    `steps` and `stages` properties set to include the given stages.
    The `sequence` is optionally set to a single `next` block for the stage.
-
-
-### Sequence
-
-In case the nodegame is executed in *simple* mode, Stager keeps track
-of a sequence array, where each object defines a step in the execution
-and needs to specify the following properties:
-
-* `id`: a valid stage identifier referencing an exisiting stage
-* `type`: the type of the sequence which can assume the following values:
-
-  * `'plain'`: Indicates a regular execution step and is evaluated once
-  * `'repeat'`: Indicates that the current stage shall be executed `num` times
-  * `'loop'`: Indicates that the current stage shall be executed while `cb`
-              returns true
-  * `'doLoop'`: Indicates that the current stage must be executed at least once.
-                After the first execution the current stage continues while `cb`
-                returns true
-  * `'gameover'`: Indicates that the game has ended
-
-Depending on the given type it might be necessary to specifiy the properties
-`num` and `cb` as well.
-
-### Next Functions
-
-In case the nodegame is executed in *flexible* mode, the order of the sequence
-container is ignored and the Stager makes use of *next functions* instead.
-It is possible to specify a `generalNextFunction` that is called after every
-step and returns the id of the next step to be executed.
-Furthermore this logic can be overwritten on a per stage basis, using
-`nextFunctions`. They are indexed by stage ids and return the id of the next
-stage to be executed or `'NODEGAME_GAMEOVER'` in case the game is over.
-
-### Default Options
-
-Every stager has the following default settings:
-
-* `defaultStepRule`: This function decides whether it is possible to proceed to
-the next step/stage. If a step/stage object defines a `steprule` property,
-then that function is used instead.
-* `defaultGlobals`: This map holds the default values of global variables.
-These values are overridable by more specific version in step and stage objects.
-* `defaultProperties`: This map holds the default values of properties. These
-values are overridable by more specific version in step and stage objects.
-
-### onInit, onGameover
-
-Finally the Stager object allows for set-up and tear-down functions that are
-executed at the very beginning respectively end of the game:
-
-* `onInit`: This function is called as soon as the game is instantiated, i.e. at
-stage 0.0.0. Event listeners defined here stay valid throughout the whole game,
-unlike event listeners defined inside a function of the gamePlot, which are
-valid only within the specific function.
-
-* `onGameover`: This function is called after the last stage of the gamePlot is
-terminated.
-
-### State
-
-A Stager can be completely defined by its state consisting of the all the
-properties that have been mentioned above:
-
-* [`steps`](#step)
-* [`stages`](#stage)
-* [`sequence`](#sequence)
-* [`generalNextFunction`](#next-functions)
-* [`nextFunctions`](#next-functions)
-* [`defaultStepRule`](#default-options)
-* [`defaultGlobals`](#default-options)
-* [`defaultProperties`](#default-options)
-* [`onInit`](#oninit-ongameonver)
-* [`onGameover`](#oninit-ongameonver)
-
-Using the state of the Stager it is possible to easily create an exact copy of
-a given Stager object.
