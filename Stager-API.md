@@ -225,7 +225,7 @@ return an object containing the following properties:
 The state can be passed directly to the constructor of a new `Stager`
 object, to create a copy that can be extended.
 
-### Extending the stager
+### Extending the Stager
 
 A new stager object can be initialized with the state of an existing stager.
 
@@ -249,7 +249,7 @@ stager2.extendStage('emptystage', {
 });
 ```
 
-## Setting the Game Plot on Clients.
+## Setting the Game Plot on Clients
 
 The stager's state can be directly used to setup local or remote
 clients. When the game-sequence is passed onto clients is named
