@@ -8,7 +8,7 @@
 Widgets are interface elements, contained in a panel. They can be
 re-used in various parts of the user interface.
 
-# Available Widgets
+## Available Widgets
 
 nodeGame comes with a set of pre-built widgets, including a timer, a round
 monitor, a chat widget and many more.
