@@ -5,8 +5,9 @@
 
 ## Introduction
 
-Widgets are interface elements, contained in a panel. They can be
-re-used in various parts of the user interface.
+Widgets are interface elements, contained in a panel, and available
+when nodegame-client runs in a browser. They can be re-used in
+various parts of the user interface.
 
 ## Available Widgets
 
