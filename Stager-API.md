@@ -6,38 +6,41 @@
 ## Overview
 
 The Stager API is used to define the steps and stages of a game, and
-create to create the game sequence.
+create the game sequence.
 
 A *stage* defines the settings that are currently active in the game,
 for example the pages are loaded, the step-rules, the event-listeners,
 additional libraries, etc.
 
-Stages are futher divided in **steps**, which correspond to the basic
+Stages are futher divided in *steps*, which correspond to the base
 unit of execution of a game.
 
+## Using the Stager API
 
-## Create a Stager Object
+### Create a Stager Object
+
+Load the nodegame-client library and request a new stager instance.
 
 ```javascript
 var ngc = require('nodegame-client');
 var stager = ngc.getStager();
 ```
 
-The constructor accepts an optional configuration object. This is
-useful to extend an already existing stager, for example, when the
-same set of stages needs to be changed depending on the client-type
-(player, logic, or bot).
+The method accepts an optional configuration object. This is useful to
+extend an existing stager, for example, when a game-sequence has to be
+adapted to the client-type (player, logic, or bot).
 
 ### Stages and Steps
 
 A `step` is the base unit of execution of a game. It consists of a
 unique identifier, and a callback function.
 
-Steps are included in stages. A `stage` consists of a unique
+Steps are grouped together in stages. A `stage` consists of a unique
 identifier and an array of steps. The order of the steps in the array
 defines the order of execution of the steps within the stage.
 
-Steps needs to be added to the stages before the stages.
+Steps needs to be added to the stager before they can be included in a
+stage.
 
 ```javascript
 // Adds three steps to the stager (callback functions  already defined).
@@ -48,22 +51,23 @@ stager.addStep( { id: 'step3', cb: callback3 } );
 // Add one stage to the stager.
 stager.addStage({
     id: 'mystage',
-    steps: [ 'step1', 'step2', step3' ]
+    steps: [ 'step1', 'step2', 'step3' ]
 });
 ```
 
-### Define the sequence
+### Defining the Game-Sequence
 
 Once all stages have been added to the stager, the game-sequence can
-be created using the game-workflow commands (`next`, `repeat`, `loop`,
-`doLoop`) in combination with the name of a stage. The order in which
-the stages are added defines the order of their execution in the game.
+be created using the game-workflow commands: `init`, `next`, `repeat`,
+`loop`, `doLoop`, `gameover`.
 
-The chain must always starts with `init`, end it can be optionally
-ended by `gameover`. In between `init` and `gameover`, the unique
+The definition of the game-sequence must always starts with `init`,
+end it can be optionally ended by `gameover`. In between, the unique
 identifiers of the stages are incapsulated in game-workflow commands,
-such as: `next`, `repeat`, `loop`, `doLoop`. The order in which they
-are chained defines the game sequence. Available workflow commands:
+such as: `next`, `repeat`, `loop`, `doLoop`. All methods besides
+`gameover` can be chained together, and the order in which they are
+chained defines the game sequence. Explanations of available workflow
+commands:
 
 * `init()`: Starts / resets sequence.
 * `gameover()`: Ends the sequence.
@@ -77,9 +81,10 @@ are chained defines the game sequence. Available workflow commands:
 * `doLoop(id, func)`: Adds a looped stage block. Exactly as the `loop`
   command, but the loop is executed at least once.
 
-Stages need to be added to the stager _before_ they can be used in the
-sequence. Otherwise, an empty stage containing only one step will be
-created with the same name.
+Stages need to be added to the stager _before_ starting using them to
+create the sequence. If the name of a stage is not found by the
+stager, an empty stage containing only one step will be created with
+the same name.
 
 
 ```javascript
@@ -92,9 +97,9 @@ stager.init()
 ### Init and Gameover
 
 It is possible to specify an init and clean-up function executed when
-the stager is entering the `init` or `gameover` state of the sequence.
+the stager is entering the `init` and `gameover` state of the sequence.
 
-* `setOnInit(func)`: Set the init function. The function will be
+* `setOnInit(func)`: Sets the init function. The function will be
 called as soon as the game is instantiated, i.e. at stage 0.0.0. Event
 listeners defined here stay valid throughout the whole game, unlike
 event listeners defined inside a stage / step, which are valid only
@@ -110,38 +115,49 @@ Stages and steps can contain additional properties that will be used
 during the game. Such properties are all optional, and serve for
 different purposes. 
 
-Steps inherit all the properties that are defined at a stage level.
+Steps automatically inherit all the properties that are defined by the
+stage in which they are included.
 
 Here is the list of standard nodeGame properties and their explanation:
 
 * `timer`: number|object <br>
-   If number, specifies the duration of the timer in milliseconds. If object,
-   allows full configuration of the timer. See [Visual Timer](Visual_Timer).
-* `done`: function <br> 
-   The function will be executed when `node.done()` is called, and allows
-   to performs some final checkings to see if all conditions for stepping 
-   are fullfilled. If it returns `TRUE`, the client stageLevel will be
-   set to 100 (DONE), and the event `REALLY_DONE` will be emitted.
+   Configures the Visual Timer object, if any. If the parameter is a
+   number, it specifies the duration of the timer in milliseconds. If
+   object, it allows full configuration of the timer. For details, see
+   [Visual Timer](Visual_Timer).
+   
+* `done`: function <br>
+   Performs a final checking before stepping. The function will be
+   executed when `node.done()` is called, and if it returns `TRUE`,
+   the step-rule will be invoked, otherwise the stepping process is halted.
+   
 * `stepRule`: function|string <br>
    Defines the condition for the client to enter into the next step / stage.
    If the function returns `TRUE`, the next stage in the game-sequence will
    be executed.
+   
 * `init`: function <br>
-   Defines an initialization function for the stage.
+   Defines an initialization function for the stage / step.
+   
 * `minPlayers`: array [number, function] <br>
-   Defines the minimum number of players that needs to be connected
+   Defines the minimum number of players that need to be connected
    simultaneously in order to continue the game. As soon as the
-   requirement is not met the callback function will be called.
+   requirement is not met the callback function is invoked.
+   
 * `maxPlayes`: array [number, function] <br>
-   Defines the maximum number of players that needs to be connected
+   Defines the maximum number of players that need to be connected
    simultaneously in order to continue the game. As soon as the
-   requirement is not met the callback function will be called.
+   requirement is not met the callback function is invoked.
+   
 * `exactPlayers`: array [number, function] <br>
-   Defines an exact number of players that needs to be connected
+   Defines an exact number of players that need to be connected
    simultaneously in order to continue the game. As soon as the
-   requirement is not met the callback function will be called.
-* `globals`: properties added here will be available at runtime under
+   requirement is not met the callback function is invoked.
+   
+* `globals`: object <br>
+   Defines properties that will be available at run-time under
    `node.game.globals`.
+   
 * `on`: object <br> 
    Maps events and callback functions for the stage / step.
 
@@ -156,9 +172,9 @@ valid for all the game (unless overwritten by a stage or a step).
 
 ### Aliases
 
-All stages in the sequence must have a **unique** name. If the same
-stage needs to be inserted multiple time in the sequence, it requires
-an alias.
+All stages in the sequence must have a **unique** identifier. If for
+any reason the same stage needs to be inserted multiple times in the
+sequence, an alias needs to be defined.
 
 ```javascript
 stager.init()
@@ -186,18 +202,10 @@ mode.
    and determines the next stage. Available only when nodegame is executed in
    *flexible* mode.
 
+`Next` functions must return the id of the next stage to be executed
+or `'NODEGAME_GAMEOVER'` in case the game is over.
 
-#### Next Functions
-
-In case the nodegame is executed in *flexible* mode, the order of the sequence
-container is ignored and the Stager makes use of *next functions* instead.
-It is possible to specify a `generalNextFunction` that is called after every
-step and returns the id of the next step to be executed.
-Furthermore this logic can be overwritten on a per stage basis, using
-`nextFunctions`. They are indexed by stage ids and return the id of the next
-stage to be executed or `'NODEGAME_GAMEOVER'` in case the game is over.
-
-## Stager State
+### Stager State
 
 After all the stages have been added, and the sequence created, it is
 possible to fetch the stager state with `stager.getState()`. It will
@@ -217,9 +225,52 @@ return an object containing the following properties:
 The state can be passed directly to the constructor of a new `Stager`
 object, to create a copy that can be extended.
 
-## Extending the stager
+### Extending the stager
 
+A new stager object can be initialized with the state of an existing stager.
 
+All already defined stages and steps can be easily extended with the
+commands: `extendStage`, `extendStep`.
+
+```javascript
+var state = stager.getState();
+
+// Variable state contains the stages, the steps,
+// and the sequence, as previously defined.
+
+var stager2 = ngc.getStager(state);
+
+stager2.extendStage('emptystage', {
+    cb: function() { 
+        console.log('I am not empty any more.');
+        node.done();
+    },
+    timer: 2000
+});
+```
+
+## Setting the Game Plot of Local and Remote Clients.
+
+The stager's state can be directly used to setup local or remote
+clients. When the game-sequence is passed onto clients is named
+_game-plot_.
+
+```javascript
+var state2 = stager2.getState();
+
+// Setups locally the game-plot.
+node.setup('plot', state2);
+
+// Setups remotely the game-plot on client 'client'.
+node.remoteSetup('plot', 'client', state2);
+```
+
+The game-plot will be used at run-time to execute the game as defined
+by the stager.
+
+The setup of the game-plot can be done automatically when a client
+enters a new game room if the plot is exported by one of the
+game-paths defined in the `game.settings.js` file.
 
 ## API
 
