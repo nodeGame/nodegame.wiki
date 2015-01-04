@@ -271,7 +271,7 @@ by the stager.
 The setup of the game-plot can be done automatically when a client
 enters a new game room if the plot is exported by one of the
 game-paths defined in the `game.settings.js` file. For details, refer
-to the [User Guide](User-Guide-v09#Settings).
+to the [User Guide](User-Guide-v09#settings).
 
 
 ## API
