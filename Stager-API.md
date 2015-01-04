@@ -327,8 +327,8 @@ to the [User Guide](User-Guide-v09#settings).
    If a valid object is provided, the fields of the new object are merged
    into the existing object (done via `JSUS.mixin`). Note that this overwrites
    already existing fields if the new object redefines them.
-* `init()`: Resets sequence.
-* `gameover()`: Adds gameover block to sequence.
+* `init()`: Starts / Resets sequence.
+* `gameover()`: Ends the sequence.
 * `next(id)`: Adds stage block to sequence.
    The `id` parameter must have the form `'stageID'` or `'stageID AS alias'`.
    `'stageID'` must be a valid stage and it (or alias if given) must be unique
@@ -346,6 +346,8 @@ to the [User Guide](User-Guide-v09#settings).
    * `'hstages'` for an array of human-readable stage descriptions
    * `'hsteps'` for an array of human-readable step descriptions
    *  `'o'` for the internal JavaScript object
+* `skip(id)`: Removes the given stage from the sequence. The stage
+  remains defined, and can be extended without throwing errors.
 * `getStepsFromStage(id)`: Returns the steps of a stage.
 * `setState(stateObj, updateRule)`: Sets the internal state of the Stager.
    The passed state object can have the following fields:
