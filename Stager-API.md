@@ -124,7 +124,7 @@ Here is the list of standard nodeGame properties and their explanation:
    Configures the Visual Timer object, if any. If the parameter is a
    number, it specifies the duration of the timer in milliseconds. If
    object, it allows full configuration of the timer. For details, see
-   [Visual Timer](Visual_Timer).
+   [Visual Timer](VisualTimer-Widget).
    
 * `done`: function <br>
    Performs a final checking before stepping. The function will be
