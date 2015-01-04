@@ -328,7 +328,9 @@ game-stage.
 ###### Defining Game-Stages
 
 Game stages are defined with a subset of the nodegame-client API,
-called the _Stager API_. A minimalistic game definition follows.
+called the
+[Stager API](https://github.com/nodeGame/nodegame/wiki/Stager-API). A
+minimalistic game definition follows.
 
 ```javascript
 // Objects stager and stepRules previously created.
@@ -368,7 +370,7 @@ can apply only to certain stages, or to a subset of clients in the
 game.
 
 For detailed documentation refer to the
-[nodegame-client API](https://github.com/nodeGame/nodegame/wiki/nodegame-client-api).
+[Stager API](https://github.com/nodeGame/nodegame/wiki/Stager-API).
 
 ###### Exchanging Game-Messages
 
