@@ -264,11 +264,11 @@ treatments.
    
    treatments: {
         myTreat: {
-            name: "myTreat",
-            fullName: My Treatment",
-            description: "Introduces extra options.",
-            WAIT_TIME: 2000, // Overwrite default setting.
-            EXTRA_OPTION: "MY_OPTION" // Define new setting.
+            name: 'myTreat',
+            fullName: 'My Treatment',
+            description: 'Introduces extra options.',
+            WAIT_TIME: 2000, // Overwrites default setting.
+            EXTRA_OPTION: 'MY_OPTION' // Defines new setting.
         }
     }
 ```
