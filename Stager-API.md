@@ -249,11 +249,11 @@ stager2.extendStage('emptystage', {
 });
 ```
 
-## Setting the Game Plot of Local and Remote Clients.
+## Setting the Game Plot on Clients.
 
 The stager's state can be directly used to setup local or remote
 clients. When the game-sequence is passed onto clients is named
-_game-plot_.
+_Game Plot_.
 
 ```javascript
 var state2 = stager2.getState();
@@ -270,7 +270,9 @@ by the stager.
 
 The setup of the game-plot can be done automatically when a client
 enters a new game room if the plot is exported by one of the
-game-paths defined in the `game.settings.js` file.
+game-paths defined in the `game.settings.js` file. For details, refer
+to the [User Guide](User-Guide-v09#Settings).
+
 
 ## API
 
