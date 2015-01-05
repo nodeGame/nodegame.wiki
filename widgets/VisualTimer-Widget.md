@@ -24,7 +24,6 @@ Stops the timer and changes the appearance to a max. wait timer.
 The mainBox will be striked out, the waitBox set active and unhidden. 
 This function call accepts an options object. 
 
-
 #### Options
 The options object can specify the following attributes:
 
@@ -34,6 +33,10 @@ will start with the current time left on the `gameTimer`.
 - `waitBoxOptions`: an option object to be passed to `TimerBox`
 - `mainBoxOptions`: an option object to be passed to `TimerBox`
 All other options are forwarded directly to `VisualTimer.restart`.
+
+### VisualTimer.startTiming
+Starts the timer and changes appearance to a regular countdown. 
+The mainBox will be unstriked and set active, the waitBox will be hidden. The accepted options object is forwarded directly to `VisualTimer.restart`.
 
 ## TimerBox
 `TimerBox` represents a box wherein to display the timer
