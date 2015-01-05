@@ -15,3 +15,14 @@ The options object can have the following attributes:
 - `waitBoxOptions`: an option object to be passed to `TimerBox`
 - `mainBoxOptions`: an option object to be passed to `TimerBox`
 
+## TimerBox
+`TimerBox` represents a box wherein to display the timer
+    The options it can take are:
+
+- `hideTitle`: Flag which indicates whether to hide the title by default.
+- `hideBody`: Flag which indicates whether to hide the body by default.
+- `hideBox`: Flag which indicates whether to hide the title by default.
+- `title`: String which indicates the title of the `TimerBox`.
+- `classNameTitle`: String which indicates class name of the title div.
+- `classNameBody`: String which indicates class name of the body div.
+- `timeLeft`: Time left initially.
