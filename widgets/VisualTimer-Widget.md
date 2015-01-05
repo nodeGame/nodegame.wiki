@@ -38,6 +38,15 @@ All other options are forwarded directly to `VisualTimer.restart`.
 Starts the timer and changes appearance to a regular countdown. 
 The mainBox will be unstriked and set active, the waitBox will be hidden. The accepted options object is forwarded directly to `VisualTimer.restart`.
 
+
+### VisualTimer.switchActiveBoxTo
+Accepts a `TimerBox` as argument, stores `gameTimer.timeLeft` into `activeBox` and then switches `activeBox` the argument.
+
+## Listeners
+The following list shows the events that a VisualTimer listens to and how it reacts.
+
+- `PLAYING`: if the `startOnPlaying` option is true, VisualTimer.startTiming is called.
+- `REALLY_DONE`: if the `stopOnDone` option is true, VisualTimer.startWaiting is called.
 ## TimerBox
 `TimerBox` represents a box wherein to display the timer
 
