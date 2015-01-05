@@ -2,6 +2,16 @@
  - status : complete
  - version : '0.5.0'
 
+## Illustration
+<figure>
+  <img src="http://nodegame.org/wiki/VisualTimer.png" alt="Illustration of the VisualTimer widget when timing.">
+  <img src="http://nodegame.org/wiki/VisualTimerWaiting.png" alt="Illustration of the VisualTimer widget when waiting.">
+
+  <br>
+  <figcaption>Appearance of the VisualTimer widget before and after waiting has started.</figcaption>
+</figure>
+
+
 ## Introduction
 VisualTimer is a [widget](widgets-api) which displays a countdown (less than one hour). The timer can trigger events.
 
