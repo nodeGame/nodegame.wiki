@@ -21,8 +21,9 @@ If `waitBoxOptions` or `mainBoxOptions` are undefined the widget is initialized 
 
 ### VisualTimer.startWaiting
 Stops the timer and changes the appearance to a max. wait timer.
-Accepts an options object. 
 The mainBox will be striked out, the waitBox set active and unhidden. 
+This function call accepts an options object. 
+
 
 #### Options
 The options object can specify the following attributes:
@@ -33,6 +34,7 @@ will start with the current time left on the `gameTimer`.
 - `waitBoxOptions`: an option object to be passed to `TimerBox`
 - `mainBoxOptions`: an option object to be passed to `TimerBox`
 All other options are forwarded directly to `VisualTimer.restart`.
+
 ## TimerBox
 `TimerBox` represents a box wherein to display the timer
 
