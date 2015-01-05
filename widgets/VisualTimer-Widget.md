@@ -17,8 +17,9 @@ The options object can have the following attributes:
 
 ## TimerBox
 `TimerBox` represents a box wherein to display the timer
-    The options it can take are:
 
+### Options
+The options object can have the following attributes:
 - `hideTitle`: Flag which indicates whether to hide the title by default.
 - `hideBody`: Flag which indicates whether to hide the body by default.
 - `hideBox`: Flag which indicates whether to hide the title by default.
