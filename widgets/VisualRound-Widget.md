@@ -2,6 +2,13 @@
  - status : complete
  - version : '0.2.0'
 
+## Illustration
+<figure>
+  <img src="http://nodegame.org/wiki/VisualRound.png" alt="Illustration of the VisualRound widget">
+  <br>
+  <figcaption>Appearance of the VisualRound widget when configured to count up the rounds and stages to their respective totals.</figcaption>
+</figure>
+
 ## Introduction
 VisualRound is a [widget](widgets-api) to display information about the current round and stage as well as total number of rounds and stages in various ways.
 
