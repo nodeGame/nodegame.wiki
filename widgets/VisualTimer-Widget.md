@@ -15,6 +15,24 @@ The options object can have the following attributes:
 - `waitBoxOptions`: an option object to be passed to `TimerBox`
 - `mainBoxOptions`: an option object to be passed to `TimerBox`
 
+If `waitBoxOptions` or `mainBoxOptions` are undefined the widget is initialized with two `TimerBox`s representing maximal waiting time and remaining time to complete task respectively.
+
+## Selected Methods
+
+### VisualTimer.startWaiting
+Stops the timer and changes the appearance to a max. wait timer.
+Accepts an options object. 
+The mainBox will be striked out, the waitBox set active and unhidden. 
+
+#### Options
+The options object can specify the following attributes:
+
+- `milliseconds` Where to start the wait time countdown. If undefined the wait timer
+will start with the current time left on the `gameTimer`.
+- any options that can be passed to a [GameTimer](gametimer-api)
+- `waitBoxOptions`: an option object to be passed to `TimerBox`
+- `mainBoxOptions`: an option object to be passed to `TimerBox`
+All other options are forwarded directly to `VisualTimer.restart`.
 ## TimerBox
 `TimerBox` represents a box wherein to display the timer
 
