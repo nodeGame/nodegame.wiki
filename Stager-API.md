@@ -281,32 +281,48 @@ to the [User Guide](User-Guide-v09#settings).
    used to create a copy of an already existing Stager. Otherwise, the
    Stager will be set to default values by calling the `clear()`
    function.
+   
 * `clear()`: Resets the Stager object to its inital state.
+
 * `registerGeneralNext(func)`: Sets general callback for next stage decision.
    Available only when nodegame is executed in *flexible* mode.
    The callback given here is used to determine the next stage.
+
 * `registerNext(id, func)`: Registers a step-decider callback for a specific
    stage. The function overrides the general callback for the specific stage,
    and determines the next stage. Available only when nodegame is executed in
    *flexible* mode.
+
 * `setDefaultStepRule(stepRule)`: Sets the default step-rule function.
+
 * `getDefaultStepRule()`: Returns the default step-rule function.
+
 * `setDefaultGlobals(defaultGlobals)`: Sets the default globals.
+
 * `getDefaultGlobals()`: Returns the default globals.
+
 * `setDefaultProperty(name, value)`: Sets a default property.
+
 * `setDefaultProperties(defaultProperties)`: Sets the default properties.
+
 * `getDefaultProperties()`: Returns the default properties.
+
 * `setOnInit(func)`: Sets onInit function.
+
 * `getOnInit(func)`: Gets onInit function.
+
 * `setOnGameover(func)`: Sets onGameover function.
+
 * `getOnGameover(func)`: Gets onGameover function.
+
 * `addStep(step)`: Registers a new game step object. This must have at least the
    following fields:
      * `id (string)`: The step's name
      * `cb (function)`: The step's callback function
+
 * `addStage(stage)`: Registers a new game stage object. The object must have an
    `id` field:
-  * `id (string)`: The stage's name
+     * `id (string)`: The stage's name
 
    and either of the fields:
 
@@ -314,6 +330,7 @@ to the [User Guide](User-Guide-v09#settings).
      stage. These must have been added with the `addStep` method before
      this call.
   * `cb (function)`: Then a step with the same name will be created
+
 * `extendStep(stepId, update)`: Extends an existing game step object. The
    extension object must have at least an `id` field that matches an already
    existing step.
@@ -321,34 +338,45 @@ to the [User Guide](User-Guide-v09#settings).
    If a valid object is provided, the fields of the new object are merged
    into the existing object (done via `JSUS.mixin`). Note that this overwrites
    already existing fields if the new object redefines them.
+
 * `extendStage(stageId, update)`: Extends an existing game stage object. The
    updating object cannot have an `id` property, and if `cb` property is set, it
    must be function.
    If a valid object is provided, the fields of the new object are merged
    into the existing object (done via `JSUS.mixin`). Note that this overwrites
    already existing fields if the new object redefines them.
+
 * `init()`: Starts / Resets sequence.
+
 * `gameover()`: Ends the sequence.
+
 * `next(id)`: Adds stage block to sequence.
    The `id` parameter must have the form `'stageID'` or `'stageID AS alias'`.
    `'stageID'` must be a valid stage and it (or alias if given) must be unique
    in the sequence.
+
 * `repeat(id, nRepeats)`: Adds repeated stage block to sequence.
+
 * `loop(id, func)`: Adds looped stage block to sequence.
    The given stage will be repeated as long as the `func` callback returns
    `TRUE`. If it returns `FALSE` on the first time, the stage is never executed.
    If no callback function is specified the loop is repeated indefinitely.
+
 * `doLoop(id, func)`: Adds alternatively looped stage block to sequence
    The given stage will be repeated once plus as many times as the `func`
    callback returns `TRUE`.
+
 * `getSequence(format)`:  Returns the sequence of stages. `format` can take the
    following values:
    * `'hstages'` for an array of human-readable stage descriptions
    * `'hsteps'` for an array of human-readable step descriptions
    *  `'o'` for the internal JavaScript object
+
 * `skip(id)`: Removes the given stage from the sequence. The stage
   remains defined, and can be extended without throwing errors.
+
 * `getStepsFromStage(id)`: Returns the steps of a stage.
+
 * `setState(stateObj, updateRule)`: Sets the internal state of the Stager.
    The passed state object can have the following fields:
    `steps`,  `stages`, `sequence`, `generalNextFunction`, `nextFunctions`,
@@ -359,8 +387,10 @@ to the [User Guide](User-Guide-v09#settings).
    performs error checking.
    If `updateRule` is `'replace'`, the Stager is cleared before applying the
    state.
+
 * `getState()`: Returns a copy of the internal state of the Stager. The fields
    of the returned object are the same as potentially set by `setStage`.
+
 * `extractStage(ids, useSeq)`: Returns a minimal state package containing one
    or more stages.
    The returned package consists of a `setState`-compatible object with the
