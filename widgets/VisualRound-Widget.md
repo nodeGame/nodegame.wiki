@@ -10,12 +10,17 @@
 </figure>
 
 ## Introduction
-VisualRound is a [widget](widgets-api) to display information about the current round and stage as well as total number of rounds and stages in various ways.
+
+VisualRound is a [widget](widgets-api) to display information about
+the current round and stage as well as total number of rounds and
+stages in various ways.
 
 ## Construction
+
 VisualRound provides a constructor which accepts an options object.
 
 ### Options
+
 The options object can have the following attributes:
 - `stageOffset`:
 Stage displayed is the actual stage minus stageOffset
@@ -46,10 +51,15 @@ The following strings are valid strings for the `displayModeNames` array:
 - `COUNT_DOWN_STAGES`: Display number of stages left to play.
 - `COUNT_DOWN_ROUNDS`: Display number of rounds left in this stage.
 
-In `flexibleMode` the total stage and round number is unknown wherefore it is represented by a question mark.
+In `flexibleMode` the total stage and round number is unknown
+wherefore it is represented by a question mark.
 
 ## Setting the display mode
-After construction of a VisualRounds object the display mode can be changed by using `VisualRound.setDisplayMode` which accepts an array of display mode names such as the `displayModeNames` option of the constructor.
+
+After construction of a VisualRounds object the display mode can be
+changed by using `VisualRound.setDisplayMode` which accepts an array
+of display mode names such as the `displayModeNames` option of the
+constructor.
 
 ## Usecase
 ```js
