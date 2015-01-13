@@ -40,6 +40,23 @@ script was used or the [pre-commit]
 (https://raw.githubusercontent.com/nodeGame/nodegame/master/git-hooks/pre-commit)
 Git-hook was copied over from `nodegame/git-hooks/`.
 
+To get the updated documentation onto a module's GitHub page (e.g.
+http://nodegame.github.io/nodegame-server/docs/index.js.html), execute the
+following command in the master branch:
+
+`git checkout gh-pages && git merge master && git push && git checkout master`
+
+For convenience, create an alias in your Git configuration file
+(`~/.gitconfig` on Linux):
+
+```
+...
+[alias]
+    pushpages = !git checkout gh-pages && git merge master && \
+      git push && git checkout master
+...
+```
+
 ## Browse Sources
 
 - [Client](http://nodegame.github.io/nodegame-client/docs/index.js.html)
