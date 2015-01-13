@@ -2,16 +2,25 @@
 
 ## Installation
 
-1. Download the latest version of [node.js](http://nodejs.org) for your
+1. Download the latest version of [Node.js](http://nodejs.org) for your
    platform.
-2. Download the latest version of [git](http://www.git-scm.com) for your
+2. Download the latest version of [Git](http://www.git-scm.com) for your
    platform.
-3. Get the latest development source code from GitHub for [Mac/Linux]
-   (https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.sh)
-   or for [Windows]
-   (https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.cmd).
+3. Get the latest sources from GitHub via the [Mac/Linux]
+(https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.sh)
+   or [Windows]
+(https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.cmd)
+   installer script.
+
+There is a separate developer's [install script]
+(https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.dev.sh)
+available for nodeGame contributors.
+It automatically places Git-hooks in all sub-modules which enables some
+automatic code-style enforcement and automatic doc-building on committing.
 
 ## Compiling the Code
+
+### Building nodeGame
 
 If you make changes in the code, you will have to run the build
 scripts to update the files necessary for running nodeGame:
@@ -25,6 +34,11 @@ scripts to update the files necessary for running nodeGame:
 
 After changing code and especially documentation comments for a module, it is
 recommended to re-build the HTML documentation with `node bin/make.js doc`.
+
+This is done automatically with every `git commit` if the developer's install
+script was used or the [pre-commit]
+(https://raw.githubusercontent.com/nodeGame/nodegame/master/git-hooks/pre-commit)
+Git-hook was copied over from `nodegame/git-hooks/`.
 
 ## Browse Sources
 
