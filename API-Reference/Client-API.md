@@ -219,7 +219,7 @@ node.get('myData', 'receiver', function(response) {
 
 ### NodeGame Events
 
-'in.say.DATA' and 'in.get.DATA' are two examples of _events_ available
+`in.say.DATA` and `in.get.DATA` are two examples of _events_ available
 in nodeGame. The full list of all nodeGame events to which you can
 listen is available [here](Events).
 

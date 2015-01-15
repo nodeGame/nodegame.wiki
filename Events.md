@@ -20,6 +20,58 @@ by the nodeGame engine. The complete list follows.
 
 TODO: Add event descriptions.
 
+Important! Some events can be disabled / enabled by the server and
+client configuration options.
+
+### Incoming Messages
+
+The following events are fired whenever an incoming message is received.
+
+- **in.say.ALERT**
+
+- **in.say.DATA**
+
+- **in.say.HI**
+
+- **in.say.GAMECOMMAND**
+
+- **in.say.LANG**
+
+- **in.say.MCONNECT**
+
+- **in.say.MDISCONNECT**
+
+- **in.say.MLIST**
+
+- **in.say.MRECONNECT**
+
+- **in.say.PCONNECT**
+
+- **in.say.PDISCONNECT**
+
+- **in.say.PLAYER_UPDATE**
+
+- **in.say.PLIST**
+
+- **in.say.PRECONNECT**
+
+- **in.say.REDIRECT**
+
+- **in.say.SERVERCOMMAND**
+
+- **in.say.SETUP**
+
+- **in.say.STAGE**
+
+- **in.say.STAGE_LEVEL**
+
+
+### Internal Events
+
+The following events are emitted when something happens internally (no
+trigger from the server). Examples are: a callback function has been
+executed, a new stage has been loaded, the game has been paused, etc.
+
 - **BEFORE_PLAYING**
 
 - **BEFORE_GAMECOMMAND**
@@ -28,13 +80,13 @@ TODO: Add event descriptions.
 
 - **INIT**
 
-- **LANGUAGE_SET**
-
-- **LOADED**
-
 - **GAME_ALMOST_OVER**
 
 - **GAME_OVER**
+
+- **LANGUAGE_SET**
+
+- **LOADED**
 
 - **NODEGAME_GAMECOMMAND_start**
 
@@ -77,3 +129,10 @@ TODO: Add event descriptions.
 - **SOCKET_DISCONNECT**
 
 - **UPDATED_PLIST**
+
+
+### Outgoing Messages
+
+All outgoing messages will fire an event of the type
+_.[say|get|set].[target]_ in debug mode. (Note: this might become a
+configuration option `emitOutMsg` in the future.)
