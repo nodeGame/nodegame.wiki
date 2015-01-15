@@ -171,9 +171,9 @@ takes the game message as the input parameter.
 node.socket.send(myMsg);
 ```
 
-When a remote `node` instance receives an incoming game message, the event
-_in.[say|get|set].[target]_ is fired with the incoming message as the input
-parameter.
+When a remote `node` instance receives an incoming game message, the
+event _in.[say|get|set].[target]_ is fired with the incoming message
+as input parameter.
 
 ```javascript
 // 'receiver' node instance handle the incoming _DATA_ message
@@ -215,6 +215,13 @@ node.get('myData', 'receiver', function(response) {
     console.log(response); // [ 0, 1, 2, 3 ]
 });
 ```
+
+
+### NodeGame Events
+
+'in.say.DATA' and 'in.get.DATA' are two examples of _events_ available
+in nodeGame. The full list of all nodeGame events to which you can
+listen is available [here](Events).
 
 ## Controlling the Console Output
 
