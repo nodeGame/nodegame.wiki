@@ -80,7 +80,7 @@ executed, a new stage has been loaded, the game has been paused, etc.
     continue to the next one. If a `done` handler is registered in the
     stager, the function will be executed. If the `done` handler
     returns TRUE, the `STAGE_LEVEL` will be set to 100 (DONE), and the
-    `REALLY_DONE` event will be emitted.
+    `REALLY_DONE` event will be emitted. See `REALLY_DONE`.
 
 - **INIT**: the initialization function is about to be executed. See
     `game.start()`.
@@ -118,10 +118,9 @@ executed, a new stage has been loaded, the game has been paused, etc.
 
 - **PAUSED**
 
-- **PLAYER_CREATED**: The player was created in `node.player`. 
-  
-  See `node.createPlayer`
-  See `node.startSession`
+- **PLAYER_CREATED**: The player was created in `node.player`. From
+    now on, messages can be sent to server. See `node.createPlayer`
+    and `node.startSession`.
 
 - **PLAYING**
 
