@@ -72,13 +72,18 @@ The following events are emitted when something happens internally (no
 trigger from the server). Examples are: a callback function has been
 executed, a new stage has been loaded, the game has been paused, etc.
 
-- **BEFORE_PLAYING**
+- **BEFORE_PLAYING**:
 
 - **BEFORE_GAMECOMMAND**
 
-- **DONE**
+- **DONE**: the current step / stage is done, and the game _should_
+    continue to the next one. If a `done` handler is registered in the
+    stager, the function will be executed. If the `done` handler
+    returns TRUE, the `STAGE_LEVEL` will be set to 100 (DONE), and the
+    `REALLY_DONE` event will be emitted.
 
-- **INIT**
+- **INIT**: the initialization function is about to be executed. See
+    `game.start()`.
 
 - **GAME_ALMOST_OVER**
 
@@ -104,17 +109,26 @@ executed, a new stage has been loaded, the game has been paused, etc.
 
 - **NODEGAME_GAMECOMMAND_erase_buffer**
 
-- **NODEGAME_READY**
+- **NODEGAME_READY**: the client has received a `HI` message from the
+    server, and it is ready to create the session. This handler is
+    executed _before_ the session and the player are actually created
+    (unless diversely initialized).
 
 - **PAUSING**
 
 - **PAUSED**
 
-- **PLAYER_CREATED**
+- **PLAYER_CREATED**: The player was created in `node.player`. 
+  
+  See `node.createPlayer`
+  See `node.startSession`
 
 - **PLAYING**
 
-- **REALLY_DONE**
+- **REALLY_DONE**: The stage / step was terminated, and the `done`
+    handler returned TRUE. The game will now determine if it _should_
+    continue immediately with the next step, or wait for other clients
+    to be done as well.
 
 - **RESUMING**
 
