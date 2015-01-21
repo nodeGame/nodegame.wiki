@@ -543,6 +543,12 @@ HTML files defining the game screens, or external libraries, such as
 jQuery. All such files should be placed inside the `public/` directory
 of the game.
 
+##### Templating and Internationalization
+
+HTML pages can be constructed dynamically using the
+[Jade](http://jade-lang.com/) template language. All related template
+files should be placed in the `views/` directory. For further details
+refer to the [Templating and Internationalization Guide].
 
 ### Connecting to the server
 
