@@ -548,7 +548,8 @@ of the game.
 HTML pages can be constructed dynamically using the
 [Jade](http://jade-lang.com/) template language. All related template
 files should be placed in the `views/` directory. For further details
-refer to the [Templating and Internationalization Guide].
+refer to the [Templating and Internationalization Guide](Templating
+and Internationalization).
 
 ### Connecting to the server
 
