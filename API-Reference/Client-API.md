@@ -223,11 +223,11 @@ node.get('myData', 'receiver', function(response) {
 in nodeGame. The full list of all nodeGame events to which you can
 listen is available [here](Events).
 
-## Creating Timers
+## Timers
 
-In nodeGame, it is easy to create timers, fire an event at a given
-interval, or measuring the time passed between two events. Refer to
-the [Timer](Timer-API) for details.
+In nodeGame, it is easy to create timers, fire an event at a specific
+given interval, or measure the time passed between two events. For
+details, refer to the [Timer API page](Timer-API).
 
 
 ## Controlling the Console Output
