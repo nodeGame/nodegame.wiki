@@ -21,8 +21,7 @@ differences, and to fire events at a specific moment in
 time. GameTimers pause automatically whenever the game is paused, and
 resume automatically when the game is resumed.
 
-To create a new timer use the method `createTimer`, which returns a
-new instance of `GameTimer`.
+To create a new GameTimer use the method `createTimer`.
 
 ```javascript
 
@@ -156,5 +155,4 @@ node.timer.randomExec(myCallback, 20000);
 
 ## See Also
 
-* The
-  [Timer class](https://github.com/nodeGame/nodegame-client/blob/master/lib/core/Timer.js)
+* [Timer class](https://github.com/nodeGame/nodegame-client/blob/master/lib/core/Timer.js)
