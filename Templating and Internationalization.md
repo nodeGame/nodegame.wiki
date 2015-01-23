@@ -9,21 +9,18 @@ nodeGame serves all the static files for the browser from the
 `public/` folder of a a game directory. 
 
 However, it is possible to dynamically create HTML pages by adding
- inside the `views/` folder.
+ files inside the `views/` folder.
 
 The `views/` folder is further divided in two sub-folders:
-`templates/`, and `/contexts/`.
+`templates/` and `/contexts/`.
 
 The `templates/` folder contains [Jade](http://jade-lang.com/) files
-to format HTML elements. Templates support dynamic code, and allow to
-reuse and extends components across pages. 
+to create and format HTML pages. Templates support dynamic code, and
+allow to reuse and extends components across pages.
 
-The `/contexts/` contains JavaScript files exporting the local context
-functions for template files. The context includes all the variables
-that will be used to fill-in the content of the templates.
-
-Moreover, it is possible to dynamically alter the local context of
-each template upon request of every new page by specifying a callback handler.
+The `/contexts/` folder contains JavaScript files exporting a local
+context function for a template file. The context must include all the
+variables that will be used to fill-in the content of a template.
 
 ### Template files
 
@@ -32,18 +29,20 @@ For instructions how to format Jade templates refer to the Jade
 
 ### Context Functions
 
-The context files inside `views/contexts/` must be named after one of
-the template files inside `views/templates/`.
+Context files are contained inside the `views/contexts/` folder. They
+must be named after one of the template files inside
+`views/templates/`. For example, if a template is named
+'instructions.jade', the context must be named 'instructions.js'.
 
-Each context file must export a context-function that returns an
-object containing all the variables that the template will need to
-fill-in its content.
+Each context file must export a function that returns the context,
+that is an object containing all the variables that the template will
+need to fill-in its content.
 
 Each context-function receives two input parameters: the current
 game-settings, and the headers of the connections of the requester.
 
-The input parameters can be used inside the context-file is possible
-to perform operations such as randomization, shuffling, customization,
+The input parameters can be used inside the context-function to
+perform operations such as: randomization, shuffling, customization,
 as in the example below.
 
 ```javascript
@@ -69,34 +68,36 @@ module.exports = function(settings, headers) {
         "correctAnswers": "Correct Answers:"
     };
 };
-
+```
 
 ## Templating rules
 
-When a client requests a page at the address
-`http://myserver/mygame/mypage.html` the following operations are
-performed:
+When a client requests the uri:
+
+`http://myserver/mygame/mypage.html` 
+
+the following operations are performed:
 
 1. First, the page is looked up inside the `public/` folder, and if
 found it is served immediately.
 
-2. If not found, the page is looked up inside the `views/templates/`
-folder.
+2. Then, the page is looked up inside the `views/templates/` folder.
 
-3. If found, the related context files will be located in
-`views/contexts/`. If found, the context will be applied to build the
-template.
+3. Together with the template, the related context files will be
+located in `views/contexts/`. If found, the context will be used to
+build the template.
 
 4. The template is rendered and sent to the client.
 
-5. If no template was found, a 404 Page Not Found code is sent to the
-client.
+5. If no static file in `public/` and no template in
+`views/templates/` was found, thena 404 Page Not Found code is sent to
+the client.
 
 
 ## Internationalization
 
-Using templates and contexts permits to achieve internationalization
-of a game easily.
+Using templates and contexts permits to achieve the
+internationalization of a game easily.
 
 To do so, create a new sub-directory for each language you want to
 support inside the `views/contexts/` folder. For example
