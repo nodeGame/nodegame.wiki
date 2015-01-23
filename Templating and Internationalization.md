@@ -1,6 +1,6 @@
 # Templating and Internationalization
 
-- status: incomplete
+- status: complete
 - version: 0.9.x
 
 ## Overview
