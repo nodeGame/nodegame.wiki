@@ -14,7 +14,12 @@ event, measure the time passed between two events, etc.
 
 The object `node.timer` is automatically instantiated whenever a
 nodegame-client object is created. It contains all the methods of the
-Timer API.
+Timer API, and allows to instantiate new GameTimer objects.
+
+A GameTimer is a configurable object to measure time lapses, time
+differences, and to fire events at a specific moment in
+time. GameTimers pause automatically whenever the game is paused, and
+resume automatically when the game is resumed.
 
 To create a new timer use the method `createTimer`, which returns a
 new instance of `GameTimer`.
@@ -49,11 +54,6 @@ var options = {
 
 var mytimer = node.timer.createTimer(options);
 ```
-
-A GameTimer is a configurable object to measure time lapses, time
-differences, and to fire events at a specific moment in
-time. GameTimers pause automatically whenever the game is paused, and
-resume automatically when the game is resumed.
 
 GameTimers can be retrieved using the method `getTimer` and the name
 of the timer, or directly by reference under `node.game.timer.timers`.
