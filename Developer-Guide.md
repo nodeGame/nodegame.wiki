@@ -30,13 +30,17 @@ scripts to update the files necessary for running nodeGame:
 3. Go to the server module (`nodegame/node_modules/nodegame-server`) and type:
    `node bin/make.js build-client -a -o nodegame-full`
 
-### Debugging Tools
+### Debugging
 
 JavaScript / Node.JS have a built-in debugger. Follow the links below
 for further information.
 
 * [Debugging in the browser](http://www.w3schools.com/js/js_debugging.asp).
 * [Debuggin in node.js](http://nodejs.org/api/debugger.html)
+
+Furthermore, nodeGame can be executed in debug-mode if the flag
+`node.debug` is set to TRUE. In debug-mode all errors will be
+thrown. Otherwise, nodeGame will try to catch them.
 
 ### Building documentation
 
