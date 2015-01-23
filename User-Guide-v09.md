@@ -90,8 +90,8 @@ incompatible with all previous versions.
 
 After you have installed nodeGame using the install script, you can:
 
-  1. [Set up and start the server](#setting-up-the-server)
-  2. [Create your game](https://github.com/nodeGame/nodegame/wiki/User-Guide#creating-a-game)
+  1. [Set up and start the server](#set-up-and-start-the-server)
+  2. [Create your game](#create-your-game)
   3. [Connect to the server](#connecting-to-the-server)
 
 ### Set up and start the server
