@@ -26,3 +26,9 @@ between `node.say` and `node.emit` ?
    - http://blog.loadimpact.com/2013/03/19/know-your-node-js/
    - http://tgriff3.com/post/44864365776/fixing-error-emfile-too-many-open-files-in-node-js
    - http://stackoverflow.com/questions/8965606/node-and-error-emfile-too-many-open-files
+   
+   
+3. How can I get the address of the page currently loaded in the
+iframe?
+
+  Open the browser's javascript console and type: ``W.getFrameWindow().location.href``.
