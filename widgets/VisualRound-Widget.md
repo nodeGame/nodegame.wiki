@@ -4,7 +4,7 @@
 
 ## Illustration
 <figure>
-  <img src="http://nodegame.org/wiki/VisualRound.png" alt="Illustration of the VisualRound widget">
+  <img src="http://nodegame.org/images/wiki/VisualRound.png" alt="Illustration of the VisualRound widget">
   <br>
   <figcaption>Appearance of the VisualRound widget when configured to count up the rounds and stages to their respective totals.</figcaption>
 </figure>
