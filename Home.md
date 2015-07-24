@@ -1,4 +1,4 @@
-## nodeGame v. 1.0-beta User Manual (update in progress)
+## nodeGame v. 1.0-beta User Manual
 
 nodeGame v. 1.0-beta is a major update compared to v. 0.9, therefore
 the two versions are incompatible. However, the design principles
