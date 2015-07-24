@@ -6,8 +6,8 @@ still applies across versions.
 
 The best way to get started with v 1.0-beta is to create your own game
 with the <a href="https://github.com/nodeGame/nodegame-generator"
-target="_blank">nodegame-generator</a> package, and modifying it using
-the inline comments.
+target="_blank">nodegame-generator</a> package, and modify it following
+the inline comments in the code.
 
 Documentation will be added soon. Question can already be asked in the
 <a
