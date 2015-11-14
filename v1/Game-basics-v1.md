@@ -13,6 +13,11 @@ Inside your nodegame installation folder type
 This will create a new game folder named _gamename_ containing all the
 necessary files that you can then modify to suit your needs.
 
+Important! If your installation of nodegame does not contain the
+generator folder, you can manually download the <a
+href="https://github.com/nodeGame/nodegame-generator"
+target="_blank">nodegame-generator</a> package.
+
 ## Directory Structure
 
 When you create a new game with the nodegame-generator utility the
