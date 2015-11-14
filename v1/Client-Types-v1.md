@@ -3,7 +3,7 @@
 
 ## Create Client Types
 
-To be completed.
+
 
 ## Next Topics
 
