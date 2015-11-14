@@ -1,13 +1,16 @@
 ## nodeGame v. 1.0 User Manual
 
-The documentation for v1.0 is being updated. The following topics are available:
+The documentation for v1.0 is being updated. The following topics are
+available:
 
+- [Getting Started](Getting-Started-v1)
+- [Game Basics](Game-Basics-v1)
 - [Stager API](Stager-API-v1)
 
 
-nodeGame v. 1.0-beta is a major update compared to v. 0.9, therefore
-the two versions are incompatible. However, the design principles
-still applies across versions.
+Important! nodeGame v. 1.0-beta is a major update compared to v. 0.9,
+therefore the two versions are incompatible. However, the design
+principles still applies across versions.
 
 The best way to get started with v 1.0-beta is to create your own game
 with the <a href="https://github.com/nodeGame/nodegame-generator"
