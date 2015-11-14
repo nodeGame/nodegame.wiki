@@ -124,7 +124,7 @@ stager.step('results');
 For a complete guide about how to define game sequences refer to the
 [Stager API](Stager-API-v1).
 
-#### The client_types folder
+#### The client_types/ folder
 
 The folder contains the implementation of the sequence in different
 client types. Each client type goes through the same sequence, but can
@@ -146,7 +146,7 @@ in the `player.js` file.
 For a complete guide about how to implement client types refer to the
 page on [Client Types](Client-Types-v1).
 
-### public/ folder
+### The public/ folder
 
 The `public/` folder contains all the static files that will be served
 by the game. At least one index file must be specified here.
@@ -155,7 +155,7 @@ If you wish to create HTML pages dynamically, for example customizing
 the language of each page, you should use the `views/` folder. See the
 [Views](Views-v1) page for help.
 
-### waitroom/ folder
+### The waitroom/ folder
 
 The `waitroom/` folder contains the waitroom and the waitroom
 settings. 
@@ -190,5 +190,5 @@ waiting room. The meaning of the main options is described below.
 
 ## Next Topics
 
-* Next: [Learn how to implement client types for your game](Game-basics-v1)
-* Next: [Learn more about the nodeGame game folder](Game-basics-v1)
+* Next: [Learn how to implement client types for your game](Client-Types-v1)
+* Next: [Learn more about the nodeGame game folder](Game-Advanced-v1)
