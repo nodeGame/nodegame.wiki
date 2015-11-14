@@ -6,8 +6,8 @@
 Inside your nodegame installation folder type
 
 ```
-   cd generator
-   node nodegame-generator gamename yourname youremail
+   cd bin
+   node nodegame create-game gamename
 ```
 
 This will create a new game folder named _gamename_ containing all the
