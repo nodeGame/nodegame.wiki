@@ -1,7 +1,7 @@
 - status: complete
 - version: 1.x
 
-## Create a new game with nodegame-generator
+## Create a New Game Folder
 
 Inside your nodegame installation folder type
 
