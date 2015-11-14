@@ -1,7 +1,7 @@
 - status: complete
 - version: 1.x
 
-## Create a New Game Folder
+## Create a New Game Directory
 
 Inside your nodegame installation folder type
 
@@ -10,13 +10,13 @@ Inside your nodegame installation folder type
    node nodegame-generator gamename yourname youremail
 ```
 
-that will create a new game folder containing all the necessary files
-that you can then modify to suit your needs.
+This will create a new game folder named _gamename_ containing all the
+necessary files that you can then modify to suit your needs.
 
 ## Directory Structure
 
 When you create a new game with the nodegame-generator utility the
-game folder will contain the following sub-folders:
+game folder will contain the following sub-folders and files:
 
 * **game/**
 * **public/**
@@ -26,6 +26,7 @@ game folder will contain the following sub-folders:
 * data/
 * requirements/
 * views/
+* package.json
 
 In this basic guide we focus only on the items in bold. 
 
@@ -33,7 +34,8 @@ In this basic guide we focus only on the items in bold.
 
 The files in the `game` folder define the behavior of the game: the
 default settings and available treatments, the sequence of game stages
-and their implementation in different client types.
+and their implementation in different client types. The following
+files are available:
 
 * game.settings.js
 * game.setup.js
@@ -47,10 +49,12 @@ game variables are: the number of coins that two players would divide
 in an ultimatum game, or the exchange rate between experimental coins
 and some real world currency.
 
-It is possible to group together settings under a common label to
-define _treatments_. Treatments inherit all the default game
-variables, which can overwritten, but they can also define own game
-variables. An example of game.settings would be:
+It is possible to group together game variables under a common label
+to define a _treatment_. Treatments are defined inside a special game
+variable: the `treatments` object. Each treatment inherits all the
+default game variables (defined outside the `treatments` object). In
+addition, treatments can also define own game variables, or overwrite
+default ones. For example:
 
 ```javascript
 
@@ -83,10 +87,9 @@ variables. An example of game.settings would be:
 }
 ```
 
-The waiting room selects one treatment and assigns it to a game
-room. The current game settings are sent automatically to every
-connected client, and are also available during the definition of
-client types.
+When a new game starts, a treatment is assigned to it. Then, all the
+game variables are sent automatically to every connected client, and
+made available during the definition of client types.
 
 #### game.setup.js
 
@@ -97,7 +100,8 @@ update messages to exchange with the server.
 
 #### game.stages.js
 
-Here you define the _sequence_ of stages and steps of the game.
+The `game.stages.js` file defines the _sequence_ of stages and steps
+of the game.
 
 An example of game sequence would be: first stage _instructions_,
 second stage a _verification quiz_, third stage _game_ with two nested
@@ -140,9 +144,7 @@ page on [Client Types](Client-Types-v1).
 ### public/ folder
 
 The `public/` folder contains all the static files that will be served
-by the game. 
-
-This is usually at least one index file where node
+by the game. At least one index file must be specified here.
 
 If you wish to create HTML pages dynamically, for example customizing
 the language of each page, you should use the `views/` folder. See the
@@ -151,8 +153,34 @@ the language of each page, you should use the `views/` folder. See the
 ### waitroom/ folder
 
 The `waitroom/` folder contains the waitroom and the waitroom
-settings. In the simplest version the waitroom creates a new game room
-when enough players are connected.
+settings. 
+
+The `waitingroom.settings.js` file controls the behavior of the
+waiting room. The meaning of the main options is described below.
+
+* POOL_SIZE: (integer) Waits for at least POOL_SIZE players before
+  starting a new game.
+  
+* GROUP_SIZE: (integer) When enough players are connected, GROUP_SIZE
+  players will be moved inside the new game room. GROUP_SIZE must be
+  smaller or equal to POOL_SIZE, and multiple game rooms will be
+  created at the same time if POOL_SIZE is a multiple of
+  GROUP_SIZE. If POOL_SIZE is larger than GROUP_SIZE, but not a
+  multiple, the players that will be moved inside the game room will
+  be selected randomly, and the remaining will continue waiting until
+  conditions for creating new game rooms are met again.
+
+* CHOSEN_TREATMENT: (string|undefined) The name of the treatment that
+  will be chosen for the game rooms. If undefined, a random treatment
+  will be chosen. If equal to `treatment_rotate`, treatments will be
+  assigned sequentially to new game rooms.
+  
+* MAX_WAIT_TIME: (integer|undefined) The maximum number of
+  milliseconds a player is allowed to wait in the waiting room. If
+  set, the player will be disconnected if the timer expires.
+  
+* ON_TIMEOUT: (function) If set, the function will be executed on the
+  clients when the MAX_WAIT_TIME timer expires.
 
 
 ## Next Topics
