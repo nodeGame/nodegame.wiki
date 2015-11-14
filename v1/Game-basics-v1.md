@@ -1,5 +1,3 @@
-# Game (basics)
-
 - status: complete
 - version: 1.x
 
@@ -159,5 +157,5 @@ when enough players are connected.
 
 ## Next Topics
 
-Next: [Learn how to implement client types for your game](Game-basics-v1)
-Next: [Learn more about the nodeGame game folder](Game-basics-v1)
+* Next: [Learn how to implement client types for your game](Game-basics-v1)
+* Next: [Learn more about the nodeGame game folder](Game-basics-v1)

@@ -1,5 +1,3 @@
-# nodeGame Getting Started
-
 - status: complete
 - version: 1.x
 
