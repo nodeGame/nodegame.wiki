@@ -1,6 +1,6 @@
 # nodeGame Getting Started
 
-- status: incomplete
+- status: complete
 - version: 1.x
 
 ## Installation and Quick start
@@ -18,25 +18,6 @@
 - Open two or more browser tabs pointing to `localhost:8080/ultimatum`
 - Open one browser tab pointing to `localhost:8080/ultimatum/monitor/`
 
-## Run your first nodeGame game
+## Next Topics
 
-The best way to get started with v 1.0-beta is to create your own game
-with the <a href="https://github.com/nodeGame/nodegame-generator"
-target="_blank">nodegame-generator</a> package, and modify it following
-the inline comments in the code.
-
-## Directory Structure
-
-* auth:
-* channel:
-* data:
-* game:
-* public
-* requirements
-* test
-* views
-* waitroom
-* package.json
-
-
-To continue...
+Next: [Learn about how to create new games in nodeGame](Game-basics-v1)
