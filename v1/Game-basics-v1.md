@@ -27,7 +27,7 @@ game folder will contain the following sub-folders:
 * requirements/
 * views/
 
-You can focus on the ones in bold. 
+In this basic guide we focus only on the items in bold. 
 
 ### game/ folder
 
