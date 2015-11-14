@@ -12,7 +12,8 @@ Important! nodeGame v. 1.0-beta is a major update compared to v. 0.9,
 therefore the two versions are incompatible. However, the design
 principles still applies across versions.
 
-Question can already be asked in the <a
+For all topics not covered in the 1.0 documentation feel free to ask a
+question to the <a
 href="https://groups.google.com/forum/?fromgroups#!forum/nodegame">mailing
 list</a>.
 
