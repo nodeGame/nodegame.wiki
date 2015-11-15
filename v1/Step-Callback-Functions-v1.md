@@ -135,7 +135,8 @@ buffered and emitted when the step is ready to be played.
 The step callback must also listen to the action or condition that
 makes the step _done_. For example, a step is _done_ if the user
 clicks a certain button on screen, or a specific game message is
-received from the server, or a timeout expires, etc. When this happen
+received from the server, or a timeout expires, etc. When this happens
+`node.done()` must be invoked. For example:
 
 ```javascript
 // Assuming we have a reference to a button.
@@ -147,11 +148,13 @@ button.onclick = function() {
 When `node.done()` is called the state of the client is marked as
 `DONE`, and no further actions are possible in this step. A message is
 automatically sent to the game room _logic_ client type, communicating
-the change of state. When all the players will be done, the _logic_
-will send the message to the players to execute the next step.
+the change of state. When all the players are done, the _logic_
+communicates to all the players to execute the next step.
 
 The _done_ message is stored in the internal database of the logic,
-together with any parameter that are passed along. For example,
+together with any parameter that are passed along, and other important
+information such as the player id, the time passed within the step,
+and if a timeup event was registered. For example:
 
 
 ```javascript
@@ -160,7 +163,21 @@ node.done({ offer: 100 });
 
 // Server side (logic.js).
 // The message was saved into the memory and can be accessed.
-node.game.memory.select('offer', '=', 100);
+node.game.memory.select('done').first();
+
+//   {
+//      "time": 10313,
+//        "timeup": false,
+//        "done": true,
+//        "player": "f18a4b6560d145008e6f951154d74d86",
+//         "stage": {
+//            "stage": 1,
+//            "step": 1,
+//            "round": 1
+//        },
+//        "offer: 100,
+//        "timestamp": 1440000935392
+//    }
 ```
 
 ## Next Topics
