@@ -29,9 +29,9 @@ The methods of `GameWindow` can be accessed over the global `W` object.
 
 Additionally, the client code of the Ultimatum game has some well-documented
 usage of the `GameWindow` [here](
-https://github.com/nodeGame/ultimatum/blob/master/server/game.player.js) and
+https://github.com/nodeGame/ultimatum/blob/master/game/client_types/player.js) and
 [here](
-https://github.com/nodeGame/ultimatum/blob/master/server/includes/player.callbacks.js
+https://github.com/nodeGame/ultimatum/blob/master/game/client_types/includes/player.callbacks.js
 ).
 
 ### Frame loading
