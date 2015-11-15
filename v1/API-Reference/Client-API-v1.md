@@ -1,7 +1,5 @@
-# Game Client API
-
 - status: complete
-- version: 0.9.x
+- version: 1.x
 
 ## Introduction
 

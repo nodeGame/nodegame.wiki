@@ -1,7 +1,5 @@
-# Game Server API
-
 - status: incomplete
-- version: 0.9.x
+- version: 1.x
 
 ## Server Messages
 

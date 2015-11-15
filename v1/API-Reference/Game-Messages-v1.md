@@ -1,7 +1,5 @@
-# Game Messages
-
-- status: incomplete
-- version: 0.9.x
+- status: complete
+- version: 1.x
 
 ## Game Message
 

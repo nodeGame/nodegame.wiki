@@ -1,7 +1,5 @@
-# Widgets API
-
-- status: fairly complete
-- version: 0.6.x
+- status: requires updates
+- version: 0.6.x - 1.x
 
 ## Introduction
 
