@@ -3,9 +3,27 @@
 The documentation for v1.0 is being updated. The following topics are
 available:
 
+* Tutorial:
+
 - [Getting Started](Getting-Started-v1)
 - [Game Basics](Game-Basics-v1)
+- [Client Types](Client-Types-v1)
+- [Step Callback Functions](Step-Callback-Functions-v1)
+
+* API Reference
+
 - [Stager API](Stager-API-v1)
+- [Timer API](Timer-API-v1)
+- [Views API](Views-API-v1)
+- [Client API](Client-API)
+- [Widgets API](Widgets-API)
+- [Window API](Window-API)
+- [Server API](Server-API)
+
+* Other resources:
+
+- [Developer Guide](Developer-Guide)
+- [Frequently asked questions](FAQ)
 
 
 Important! nodeGame v. 1.0-beta is a major update compared to v. 0.9,
