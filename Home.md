@@ -5,25 +5,25 @@ available:
 
 * Tutorial:
 
-- [Getting Started](Getting-Started-v1)
-- [Game Basics](Game-Basics-v1)
-- [Client Types](Client-Types-v1)
-- [Step Callback Functions](Step-Callback-Functions-v1)
-- [Views](Views-v1)
+  - [Getting Started](Getting-Started-v1)
+  - [Game Basics](Game-Basics-v1)
+  - [Client Types](Client-Types-v1)
+  - [Step Callback Functions](Step-Callback-Functions-v1)
+  - [Views](Views-v1)
 
 * API Reference:
 
-- [Stager API](Stager-API-v1)
-- [Timer API](Timer-API-v1)
-- [Client API](Client-API-v1)
-- [Widgets API](Widgets-API-v1)
-- [Window API](Window-API-v1)
-- [Server API](Server-API-v1)
+  - [Stager API](Stager-API-v1)
+  - [Timer API](Timer-API-v1)
+  - [Client API](Client-API-v1)
+  - [Widgets API](Widgets-API-v1)
+  - [Window API](Window-API-v1)
+  - [Server API](Server-API-v1)
 
 * Other resources:
 
-- [Developer Guide](Developer-Guide)
-- [Frequently asked questions](FAQ)
+  - [Developer Guide](Developer-Guide)
+  - [Frequently asked questions](FAQ)
 
 
 Important! nodeGame v. 1.0-beta is a major update compared to v. 0.9,
@@ -49,4 +49,4 @@ list</a>.
 
 - [Collection of references about Amazon Mechanical Turk]
   (https://github.com/nodeGame/nodegame/wiki/AMT)
-  
+
