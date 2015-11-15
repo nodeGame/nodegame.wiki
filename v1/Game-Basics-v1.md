@@ -190,5 +190,7 @@ waiting room. The meaning of the main options is described below.
 
 ## Next Topics
 
-* Next: [Learn how to implement client types for your game](Client-Types-v1)
+* Next:
+  [Learn how to implement client types for your game](Client-Types-v1)
+* Next: [Views](Views-v1)
 * Next: [Learn more about the nodeGame game folder (to be updated)](Game-Advanced-v1)

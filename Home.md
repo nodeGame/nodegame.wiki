@@ -9,16 +9,16 @@ available:
 - [Game Basics](Game-Basics-v1)
 - [Client Types](Client-Types-v1)
 - [Step Callback Functions](Step-Callback-Functions-v1)
+- [Views](Views-v1)
 
-* API Reference
+* API Reference:
 
 - [Stager API](Stager-API-v1)
 - [Timer API](Timer-API-v1)
-- [Views API](Views-API-v1)
-- [Client API](Client-API)
-- [Widgets API](Widgets-API)
-- [Window API](Window-API)
-- [Server API](Server-API)
+- [Client API](Client-API-v1)
+- [Widgets API](Widgets-API-v1)
+- [Window API](Window-API-v1)
+- [Server API](Server-API-v1)
 
 * Other resources:
 
