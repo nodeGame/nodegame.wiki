@@ -13,7 +13,7 @@ available:
 
 * API Reference:
 
-  - [Game Messages](Game-Message-v1)
+  - [Game Messages](Game-Messages-v1)
   - [Client Configuration](Client-Configuration-v1)
   - [Stager API](Stager-API-v1)
   - [Timer API](Timer-API-v1)
