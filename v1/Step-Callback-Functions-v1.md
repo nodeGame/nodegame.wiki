@@ -93,7 +93,7 @@ W.loadFrame('instructions.htm', function() {
    // Listens to local events
    
    node.on('TIMEUP', function() {
-       console.log(The timer expired.');
+       console.log('The timer expired.');
    });
 
 
