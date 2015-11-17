@@ -282,7 +282,7 @@ stager.extendStep('default stage', function(o) {
     o._cb = o.cb;
     o.cb: function() {
         // Call existing parent callback function.
-        this._cb();
+        this.getCurrentStepObj()._cb();
         // Do something else.
         console.log('I am even more interesting!');
     },
