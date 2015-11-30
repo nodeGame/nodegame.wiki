@@ -241,7 +241,28 @@ signed. This file is used only if authorization is enabled.
 Contains user name and password to access the monitor interface. This
 file is used only if authorization is enabled.
 
-### To be updated.
+### requirements/ folder
+
+todo
+
+### data/ folder
+
+todo
+
+### views/ folder
+
+Views are dynamically created HTML pages. The files in this folder are
+divided in two sub-folders:
+
+* templates/
+* contexts/
+
+Templates are [jade](http://jade-lang.com/) files which define the
+structure of the page. Contexts contain the variables used to fill in
+the content of the templates.
+
+For a full guide about how to create views see the [Views](Views-v1)
+page.
 
 ## Next Topics
 
