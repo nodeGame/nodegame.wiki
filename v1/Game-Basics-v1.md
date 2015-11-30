@@ -133,7 +133,8 @@ stager.step('results');
 For a complete guide about how to define game sequences refer to the
 [Stager API](Stager-API-v1).
 
-#### The client_types/ folder<a name="client_types"></a>
+<a name="client_types"></a>
+#### The client_types/ folder
 
 The folder contains the implementation of the sequence in different
 client types. Each client type goes through the same sequence, but can
