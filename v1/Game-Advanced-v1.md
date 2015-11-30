@@ -1,6 +1,6 @@
 - status: incomplete
 - version: 1.x
-- follows from: [Game-Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v1#directory_structure)
+- follows from: [Game Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v1#directory_structure)
 
 ## Directory Structure
 
@@ -31,7 +31,7 @@ The following files are available:
 * auth.js
 * auth.codes.js
 
-### auth.settings.js
+#### auth.settings.js
 
 This file exports an object containing the authorization settings. To
 enable authorization for your channel. Just set:
@@ -55,7 +55,7 @@ Any other property exported in this file will be passed as a parameter
 of the function exported in the codes file. A property called `mode`
 controls how the codes are generated in the default code function.
 
-### auth.codes.js
+#### auth.codes.js
 
 If authorization is enabled in auth.settings.js, and the default
 `codes` option is not overridden, then this file must return a
@@ -89,7 +89,7 @@ function to return the array of codes asynchronously. For example:
     });
 ```
 
-### auth.js
+#### auth.js
 
 This file allow to define a number of callbacks to customize the
 authorization mechanisms of your channel. The file must export a
@@ -134,6 +134,10 @@ only the callback is provided, then it is applied to both 'player' and
     configuration. Modification to the client object will be
     immediately effective, however, some properties can never be
     modified, or an error will be thrown: id, sid, admin, clientType.
+
+
+### channel/ folder
+
 
 
 ### To be updated.

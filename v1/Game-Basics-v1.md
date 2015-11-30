@@ -44,7 +44,7 @@ game folder will contain the following sub-folders and files:
 
 In this basic guide we focus only on the items in bold. They are
 enough to get you started. For information about the other folders and
-files refers to the [Game-Advanced](Game-Advanced-v1) page.
+files refers to the [Game Advanced](Game-Advanced-v1) page.
 
 ### game/ folder
 
