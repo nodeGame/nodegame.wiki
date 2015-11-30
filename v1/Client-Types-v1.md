@@ -1,5 +1,6 @@
 - status: complete
 - version: 1.x
+- follow from: [Game-Basics](Game-Basics#client_types)
 
 ## Overview
 
