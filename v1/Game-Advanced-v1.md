@@ -138,7 +138,107 @@ only the callback is provided, then it is applied to both 'player' and
 
 ### channel/ folder
 
+The files in this folder configure the technical aspects of the game
+channel. NodeGame supports multiple games at the same time. Each game is
+contained in a separate folder, and it is assigned an own _channel_. A
+channel has the same name of the game, so if your game is called
+_myexperiment_, the following address will be reserved to join the
+experiment:
 
+    http://localhost:8080/myexperiment/
+
+
+The following files are available:
+
+* channel.settings.js
+* channel.secret.js
+* channel.credentials.js
+
+#### channel.settings.js
+
+Channel's default options usually will do just fine. However, the
+channel.settings.js file will allow you to configure the channel to a
+very low level of detail.
+
+Each channel is divided into two internal servers: 'player' and
+'admin.' Each server has a different endpoint, and connecting to it
+grants different privileges in what kind of messages and commands can
+be executed. The endpoint is an address to which socket.io will
+connect from the index file of the game.
+
+The options for the player and admin server are specified inside the
+`playerServer` and `adminServer` properties. However, if both servers
+share the same options, then just a string with the name of the two
+different endpoints must be specified.
+
+If different options apply to each server, `playerServer` and
+`adminServer`, then they must be specified as configuration objects,
+and the name of the _endpoint_ specified as a key in the object.
+
+An example of configuration object follows:
+
+module.exports = {
+
+    // By default the name of the channel is the name of the game,
+    // as found in the package.json file. This means that files will
+    // be served from the address http://myserver/gameName/
+    // Here you can add aliases to enable urls like: http://myserver/alias/
+    // alias: [],
+
+    // Name of the endpoint for socket.io player connections
+    playerServer: 'mygame',
+
+    // Name of the endpoint for the socket.io admin connections
+    adminServer: 'mygame/admin',
+
+    // All options below are shared by player and admin servers.
+
+    // Default verbosity for node instances running in the channel,
+    // e.g.: logics, bots, etc.
+    verbosity: 100,
+
+    // If TRUE, players can invoke GET commands on admins.
+    getFromAdmins: true,
+
+    // Unauthorized clients will be redirected here.
+    // (defaults: "/pages/accessdenied.htm")
+    accessDeniedUrl: 'unauth.htm',
+
+    // By default player actions are notified to admins only. Force
+    // notification to other players connected in the same game room:
+    notify: {
+
+        // When a player connects / disconnects.
+        onConnect: false,
+
+        // When a player changes a stage / step.
+        onStageUpdate: false,
+
+        // When the 'LOADED' stageLevel is fired (useful to sync players)
+        onStageLoadedUpdate: false,
+
+        // When any change of stageLevel happens (e.g. INIT, CALLBACK_EXECUTED)
+        // Notice: generates a bit overhead of messages.
+        onStageLevelUpdate: false,
+
+    },
+
+    // If TRUE, only one TAB per browser will be allowed.
+    enableReconnections: true
+
+};
+
+
+
+#### channel.secret.js
+
+Contains a secret string with whom all json web tokens are
+signed. This file is used only if authorization is enabled.
+
+#### channel.credentials.js 
+
+Contains user name and password to access the monitor interface. This
+file is used only if authorization is enabled.
 
 ### To be updated.
 
