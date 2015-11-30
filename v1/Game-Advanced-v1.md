@@ -18,7 +18,7 @@ game folder will contain the following sub-folders and files:
 * **package.json**
 
 In this advanced guide we focus on the items in bold. The other items
-were covered in the [Game-Basics](Game-Basics-v1) page.
+were covered in the [Game Basics](Game-Basics-v1) page.
 
 ### auth/ folder
 
