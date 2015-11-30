@@ -177,6 +177,7 @@ and the name of the _endpoint_ specified as a key in the object.
 
 An example of configuration object follows:
 
+```javascript
 module.exports = {
 
     // By default the name of the channel is the name of the game,
@@ -227,7 +228,7 @@ module.exports = {
     enableReconnections: true
 
 };
-
+```
 
 
 #### channel.secret.js
