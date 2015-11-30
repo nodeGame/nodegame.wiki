@@ -1,6 +1,6 @@
 - status: complete
 - version: 1.x
-- follow from: [Game-Basics](#client_types)
+- follow from: [Game-Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v1#client_types)
 
 ## Overview
 
