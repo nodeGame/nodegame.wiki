@@ -26,7 +26,7 @@ choice type the following commands:
     cd bin
     node nodegame create-game gamename
 ```    
-
+<a name=directory_structure"></a>
 ## Directory Structure
 
 When you create a new game with the nodegame-generator utility the
@@ -42,7 +42,9 @@ game folder will contain the following sub-folders and files:
 * views/
 * package.json
 
-In this basic guide we focus only on the items in bold. 
+In this basic guide we focus only on the items in bold. They are
+enough to get you started. For information about the other folders and
+files refers to the [Game-Advanced](Game-Advanced-v1) page.
 
 ### game/ folder
 
