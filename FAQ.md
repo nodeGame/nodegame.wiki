@@ -1,7 +1,7 @@
 # F.A.Q.
 
-- status: incomplete
-- version: 0.9.x
+- status: complete
+- version: 0.1.x
 
 ## Frequently Asked Questions
 

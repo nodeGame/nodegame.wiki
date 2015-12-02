@@ -25,7 +25,7 @@ available:
 * Other resources:
 
   - [Developer Guide](Developer-Guide)
-  - [Frequently asked questions](FAQ)
+  - [FAQ](FAQ)
 
 
 Important! nodeGame v. 1.0-beta is a major update compared to v. 0.9,
