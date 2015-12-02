@@ -5,15 +5,15 @@
 
 ## Frequently Asked Questions
 
-1. I used `node.emit`, but no message was sent. What is the difference
-between `node.say` and `node.emit` ?
+1. **I used `node.emit`, but no message was sent. What is the difference
+between `node.say` and `node.emit` ?**
 
    `node.say` sends a message to a recipient, while `node.emit` emits an
    event locally. If there no event listener listening on that event,
    simply nothing will happen.
 
 
-2. Why do I get the message "_Error: EMFILE, too many open files_" ?
+2. **Why do I get the message "_Error: EMFILE, too many open files_" ?**
 
    It can happens when the number of simultaneous connections is very
    high. The actual limit depends on the settings of your operating
@@ -28,7 +28,7 @@ between `node.say` and `node.emit` ?
    - http://stackoverflow.com/questions/8965606/node-and-error-emfile-too-many-open-files
    
    
-3. How can I get the address of the page currently loaded in the
-iframe?
+3. **How can I get the address of the page currently loaded in the
+iframe?**
 
   Open the browser's javascript console and type: ``W.getFrameWindow().location.href``.
