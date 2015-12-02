@@ -5,6 +5,97 @@
 
 ## Frequently Asked Questions
 
+### General Questions
+
+1. **Which languages do I need to know to create games in nodeGame?**
+
+   You need low/medium knowledge of the
+   [JavaScript](http://javascript.info/) language, and you need to
+   understand how to create HTML pages. Knowing
+   [Node.JS](https://nodejs.org/en/) specific syntax will help you to
+   extend the platform or to create more complex games, but it is not
+   a requirement. If you want to create rich user interfaces,
+   knowledge of [jQuery](https://jquery.com/) and of the
+   [Bootstrap](http://getbootstrap.com/) framework will help. Finally,
+   if you want to dynamically build the HTML pages of your game you
+   should also have a basic understanding of the
+   [Jade](http://jade-lang.com/) templating language.
+
+2. **What does nodeGame offer? What are its strengths and
+weaknesses?**
+
+   NodeGame is particularly suited for performing synchronous
+   interactive behavioral economics experiments online or in the
+   laboratory. 
+   
+   nodeGame is designed to scale up to hundreds of simultaneous
+   players, and each new release is carefully tested to meet the
+   standard.
+   
+   nodeGame can run multiple experiments at the same time in separate
+   channels, and the same game can have different entry points.  Each
+   game has an integrated waiting room which controls when and how a
+   new game session is dispatched, and a monitor interface showing the
+   current state of the game and allowing to interact with the
+   players.
+   
+   nodeGame offers easy authorization rules and allows to check
+   browsers technical requirements before they enter the waiting room.
+         
+   At the moment, nodeGame does not offer support for 2D or 3D
+   graphics.
+   
+   nodeGame does not provide the recruitment of participants of
+   games/experiments, and does not handle the payments to third party
+   online labor markets. However, a specific module has been developed
+   to provide integration with the
+   [DeSciL](http://www.descil.ethz.ch/) Mturk platform of ETH Zurich,
+   which can handle recruitment and payment of participants for a
+   fee. If interested please contact the administrative staff of
+   DeSciL.
+
+3. **What is the learning curve, how much do I need to code for
+running a game/experiment?**
+
+   It really depends on your knowledge of JavaScript. For a developer
+   familiar with other languages, but with little knowledge of
+   JavaScript, it might take 4-5 days to understand the
+   framework. Once a developer is familiar with the framework, it
+   usually takes a couple of days to come with a testable prototype of
+   a game/experiment.
+   
+   
+4. **How much do I need to code?**
+
+   NodeGame is a programming framework, so programming is required. A
+   command line utility is provided to generate a game template that
+   can be modified and adapted to your needs.
+   
+   The following resources are provided by the framework:
+   
+   - Waiting room
+   - JavaScript database
+   - Synchronization rules
+   - Timers
+   - Pausing / Resuming game
+   - Page customization (e.g. disable right click, prompt on leave
+     messages, waiting screens, etc.)
+   - Widgets (visualize timers, rounds number, language selector,
+     debug information, chat, etc.)
+   - Several event handlers (on disconnect, on entering a new step,
+     etc.)
+   - Authorization rules
+   - Requirements rules
+   
+   The following resources must be coded by the developer:
+   
+   - The HTML pages
+   - What actions to take when a disconnected player reconnects
+   - The game sequence
+   - The interaction among players
+
+### Technical Questions
+
 1. **I used `node.emit`, but no message was sent. What is the difference
 between `node.say` and `node.emit` ?**
 
