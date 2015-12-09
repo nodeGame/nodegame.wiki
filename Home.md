@@ -1,8 +1,5 @@
 ## nodeGame v. 1.0 User Manual
 
-The documentation for v1.0 is being updated. The following topics are
-available:
-
 * **Tutorial:**
 
   - [Getting Started](Getting-Started-v1)
