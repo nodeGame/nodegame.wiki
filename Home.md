@@ -43,16 +43,6 @@ question to the <a
 href="https://groups.google.com/forum/?fromgroups#!forum/nodegame">mailing
 list</a>.
 
-## nodeGame v. 0.9 User Manual
-
-- [User Guide](User-Guide-v09)
-- [Client API](Client-API)
-- [Widgets API](Widgets-API)
-- [Window API](Window-API)
-- [Server API](Server-API)
-- [Frequently asked questions](FAQ)
-- [Developer Guide](Developer-Guide)
-
 ## Literature on Web-Experiments
 
 - [Collection of references about Amazon Mechanical Turk]
