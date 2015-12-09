@@ -3,6 +3,12 @@
  - version : '0.3.1'
 
 ## Illustration
+<figure>
+  <img src="http://nodegame.org/images/wiki/LanguageSelector.png" alt="Illustration of the LanguageSelector widget.">
+  <br>
+  <figcaption>Appearance of the LanguageSelector widget when two
+  languages are available.</figcaption>
+</figure>
 
 
 ## Introduction
