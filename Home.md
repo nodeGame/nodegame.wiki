@@ -3,7 +3,7 @@
 The documentation for v1.0 is being updated. The following topics are
 available:
 
-* Tutorial:
+* **Tutorial:**
 
   - [Getting Started](Getting-Started-v1)
   - [Game Basics](Game-Basics-v1)
@@ -12,7 +12,7 @@ available:
   - [Game Advanced](Game-Advanced-v1)
   - [Views](Views-v1)
 
-* API Reference:
+* **API Reference:**
 
   - [Stager API](Stager-API-v1)
   - [Timer API](Timer-API-v1)
@@ -21,14 +21,14 @@ available:
   - [Window API](Window-API-v1)
   - [Server API](Server-API-v1)
 
-* Technical Topics
+* **Technical Topics:**
   
   - [List of nodeGame Events](Events-v1)
   - [Game Messages](Game-Messages-v1)
   - [Client Configuration](Client-Configuration-v1)
   - [Server Configuration](Server-Configuration-v1)
 
-* Other resources:
+* **Other resources:**
 
   - [Developer Guide](Developer-Guide)
   - [FAQ](FAQ)
@@ -42,6 +42,7 @@ For all topics not covered in the 1.0 documentation feel free to ask a
 question to the <a
 href="https://groups.google.com/forum/?fromgroups#!forum/nodegame">mailing
 list</a>.
+
 
 ## Literature on Web-Experiments
 
