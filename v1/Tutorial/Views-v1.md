@@ -133,7 +133,7 @@ and allows to select one from a list.
 *
   [nodegame-server Page-Manager file](https://github.com/nodeGame/nodegame-server/blob/master/lib/PageManager.js)
   
-## Go Back to
+## Next
 
-* [Home](Home)
+* [Game Advanced](Game-Advanced-v1)
 
