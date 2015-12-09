@@ -338,3 +338,7 @@ https://www.npmjs.com/) for packaging the game as a publishable module.
     "homepage": "http://nodegame.org"
 }
 ```
+
+## Go Back to 
+
+- [Game Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v1#directory_structure)
