@@ -53,9 +53,9 @@ assuming your experiment is called _myexperiment_
 Notice that the password parameter can be omitted if it not specified
 in the codes array (see below).
 
-Any other property exported in this file will be passed as a parameter
-of the function exported in the codes file. A property called `mode`
-controls how the codes are generated in the default code function.
+All the variables in this file are then passed as a parameter of the
+function exported in the codes file. The property `mode` controls how
+the codes are generated in the default code function.
 
 #### auth.codes.js
 
