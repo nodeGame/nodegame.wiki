@@ -1,4 +1,4 @@
-- status: incomplete
+- status: complete
 - version: 1.x
 - follows from: [Game Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v1#directory_structure)
 
