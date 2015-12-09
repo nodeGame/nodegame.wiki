@@ -45,8 +45,10 @@ exporting a function returning the array of codes. The default name
 codes file is "auth.codes.js".
 
 If authorization is enabled, players must connect to the address:
-http://localhost:8080/myexperiment/auth/id/password (assuming your
-experiment is called _myexperiment_)
+
+    http://localhost:8080/myexperiment/auth/id/password 
+
+assuming your experiment is called _myexperiment_
 
 Notice that the password parameter can be omitted if it not specified
 in the codes array (see below).
