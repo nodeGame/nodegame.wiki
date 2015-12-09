@@ -9,6 +9,7 @@ available:
   - [Game Basics](Game-Basics-v1)
   - [Client Types](Client-Types-v1)
   - [Step Callback Functions](Step-Callback-Functions-v1)
+  - [Game Advanced](Game-Advanced-v1)
   - [Views](Views-v1)
 
 * API Reference:
