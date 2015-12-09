@@ -320,3 +320,21 @@ the content of the templates.
 
 For a full guide about how to create views see the [Views](Views-v1)
 page.
+
+### package.json
+
+This file contains general information such as the name of the game,
+its version and the name of author. The same file is used by [npm](
+https://www.npmjs.com/) for packaging the game as a publishable module.
+
+
+```javascript
+{
+    "name": "ultimatum",
+    "version": "0.1.0",
+    "description": "This is an ultimaum game",
+    "author": "Author Name <author@email.com>",
+    "license": "MIT/X11",
+    "homepage": "http://nodegame.org"
+}
+```
