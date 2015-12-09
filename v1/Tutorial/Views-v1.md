@@ -130,5 +130,10 @@ and allows to select one from a list.
 
 * [ultimatum game views/ folder](https://github.com/nodeGame/ultimatum/tree/master/views)
 * [nodegame-server HTTP configuration file](https://github.com/nodeGame/nodegame-server/blob/master/conf/http.js)
-* [nodegame-server Page-Manager file](https://github.com/nodeGame/nodegame-server/blob/master/lib/PageManager.js)
+*
+  [nodegame-server Page-Manager file](https://github.com/nodeGame/nodegame-server/blob/master/lib/PageManager.js)
+  
+## Go Back to
+
+* [Home](Home)
 
