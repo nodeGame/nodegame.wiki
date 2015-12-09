@@ -175,7 +175,7 @@ as input parameter.
 
 ```javascript
 // 'receiver' node instance handle the incoming _DATA_ message
-node.on.('in.say.DATA', function(msg) {
+node.on('in.say.DATA', function(msg) {
    if (msg.text === 'myData') {
        // Do something with the data.
        console.log(msg.data); // [ 0, 1, 2, 3 ]
