@@ -19,7 +19,11 @@ available:
   - [Client API](Client-API-v1)
   - [Widgets API](Widgets-API-v1)
   - [Window API](Window-API-v1)
-  - [Server API](Server-API-v1)  
+  - [Server API](Server-API-v1)
+
+* Technical Topics
+  
+  - [Events List](Events-v1)
   - [Game Messages](Game-Messages-v1)
   - [Client Configuration](Client-Configuration-v1)
 
