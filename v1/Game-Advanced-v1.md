@@ -243,11 +243,68 @@ file is used only if authorization is enabled.
 
 ### requirements/ folder
 
-todo
+The files in this folder specify the technical requirements for
+accessing the channel. Some basic features of the browser are checked,
+as well as the connection speed. It is possible to specify custom
+requirements as well.
+
+The following files are available:
+
+* requirements.settings.js
+* requirements.room.js
+* requirements.js
+
+#### requirements.settings.js 
+
+Contains the settings for the requirements checkings. At the moment,
+the only two options available are whether the requirement room is
+`enabled` (true or false), and whether a custom requirements room
+should be used (`logicPath`).
+
+
+#### requirements.room.js 
+
+Contains the code for the requirements room. If you are OK with the
+default room, you should not change this file.
+
+
+#### requirements.js 
+
+Contains the list of requirements being evaluated on the connecting
+client machines. This file must export a function that takes as input
+two parameters:
+
+ - the `requirements` object, and
+ - the requirements settings, as defined in requirements.settings.js 
+
+The `requirements` object exposes the following methods:
+
+  - `.add(function)`: adds a requirements callback which will be
+    evaluated on the connecting client. The function must return an
+    object of the type:
+
+         { success: false|false, errors: ['err 1', 'err2', ... ] };
+
+    The requirement callback can also return asynchronously, by
+    calling the _result_ function passed as first input parameter
+    
+  - `.onFailure(function)`: adds a callback function which will be
+    executed on the client machine if at least one test fails.
+    
+  - `.onSuccess(function)`: adds a callback function which will be
+    executed on the client machine if at least no test fails.
+ 
+ - `.onComplete(function)`: adds a callback function which will be
+    executed after all tests have been executed, regardless of the
+    result.
+  
+  - `setMaxExecutionTime(number)`: sets the maximum execution time for
+    all tests.
 
 ### data/ folder
 
-todo
+In this directory is where the results of the experiments are supposed
+to be saved. The experimenter must specify what to save.
 
 ### views/ folder
 
@@ -263,7 +320,3 @@ the content of the templates.
 
 For a full guide about how to create views see the [Views](Views-v1)
 page.
-
-## Next Topics
-
-Next: 
