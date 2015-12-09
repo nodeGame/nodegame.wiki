@@ -14,14 +14,14 @@ available:
 
 * API Reference:
 
-  - [Game Messages](Game-Messages-v1)
-  - [Client Configuration](Client-Configuration-v1)
   - [Stager API](Stager-API-v1)
   - [Timer API](Timer-API-v1)
   - [Client API](Client-API-v1)
   - [Widgets API](Widgets-API-v1)
   - [Window API](Window-API-v1)
-  - [Server API](Server-API-v1)
+  - [Server API](Server-API-v1)  
+  - [Game Messages](Game-Messages-v1)
+  - [Client Configuration](Client-Configuration-v1)
 
 * Other resources:
 
