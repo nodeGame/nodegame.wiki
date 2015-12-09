@@ -204,5 +204,4 @@ waiting room. The meaning of the main options is described below.
 
 * Next:
   [Learn how to implement client types for your game](Client-Types-v1)
-* Next: [Learn about how to dynamically create pages and views](Views-v1)
-* Next: [Learn more about the nodeGame game folder (to be updated)](Game-Advanced-v1)
+* Next: [Learn more about the nodeGame game folder](Game-Advanced-v1)
