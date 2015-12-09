@@ -44,7 +44,7 @@ This file configures the basic routes of the Express HTTP server
 inside the nodeGame server.
 
 The file must export a function taking as first input parameter the
-[Express app](http://expressjs.com/guide.html) and as second parameter
+[Express app](http://expressjs.com/en/guide/routing.html) and as second parameter
 a reference to the current instance of the nodeGame server object.
         
 See the default
