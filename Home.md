@@ -23,9 +23,10 @@ available:
 
 * Technical Topics
   
-  - [Events List](Events-v1)
+  - [List of nodeGame Events](Events-v1)
   - [Game Messages](Game-Messages-v1)
   - [Client Configuration](Client-Configuration-v1)
+  - [Server Configuration](Server-Configuration-v1)
 
 * Other resources:
 
