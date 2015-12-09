@@ -183,4 +183,3 @@ node.game.memory.select('done').first();
 ## Next Topics
 
 * Next: [Learn about how to dynamically create pages and views](Views-v1)
-* Next: [Learn more about the nodeGame game folder](Game-Advanced-v1)
