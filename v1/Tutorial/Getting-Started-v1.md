@@ -30,14 +30,14 @@ computer.
  2. Right click and 'save as' the installer into your computer. If you are using Windows make sure to save the installer as a normal file, and not as a text file.
  3. If you are using Mac/Linux, open a terminal and type the following commands: 
  
- ```
- chmod +x install.stable.sh
- ./install.stable.sh
-  ```
+    ```
+    chmod +x install.stable.sh
+    ./install.stable.sh
+    ```
  4. If you are in Windows, open a terminal and type the following commands: 
-   ```
-   start install.stable.cmd
-   ```
+    ```
+    start install.stable.cmd
+    ```
 
 ### Development version
 
@@ -50,12 +50,14 @@ computer.
 are using Windows make sure to save the installer as a normal file,
 and not as a text file.
  4. If you are using Mac/Linux, open a terminal
-and type the following commands: 
+and type the following commands:
+
     ```
     chmod +x install.latest.sh
     ./install.latest.sh
     ```
  4. If you are in Windows, open a terminal and type the following commands: 
+    
     ```
     start install.latest.cmd
     ```
