@@ -3,7 +3,7 @@
 
 ## Installation
 
-First, make sure to have a recent version of node.js installed on your
+First, make sure to have a recent version of [node.js](http://nodejs.org) installed on your
 computer. 
 
 ### Stable version
@@ -22,7 +22,7 @@ start install.stable.cmd
 
 ### Development version
 
- 1. Make sure you have a recent version of git installed on your computer
+ 1. Make sure you have a recent version of [git](http://www.git-scm.com)installed on your computer
  2. Choose the installer for your operating system: Mac/Linux or Windows
  3. Right click and 'save as' the installer into your computer. If you
 are using Windows make sure to save the installer as a normal file,
