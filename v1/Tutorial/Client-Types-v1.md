@@ -81,7 +81,7 @@ step object. For example:
 stager.extendStep('instructions', {
     init: function() {
         // See the next section of the tutorial
-        // to know more about this command.
+        // to know more about the `node.on` command.
         node.on('myEvent', function() {
              console.log('I am valid only during this step');
         });
