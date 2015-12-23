@@ -1,6 +1,21 @@
 - status: complete
 - version: 1.x
 
+## Installation and Quick start
+
+- Download the latest version of  for your
+  platform
+- Download the latest version of  for
+  your platform
+- Download and run the install scripts for
+  [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.sh)
+  or
+  [Windows](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.cmd)
+- Open a terminal and browse to the `nodegame/` folder
+- Start the server with the command: `node launcher.js`
+- Open two or more browser tabs pointing to `localhost:8080/ultimatum`
+- Open one browser tab pointing to `localhost:8080/ultimatum/monitor/`
+
 ## Installation
 
 First, make sure to have a recent version of [node.js](http://nodejs.org) installed on your
@@ -8,7 +23,10 @@ computer.
 
 ### Stable version
 
- 1. Choose the installer for your operating system: Mac/Linux or Windows
+ 1. Choose the installer for your operating system:
+ [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.sh)
+ or
+ [Windows](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.cmd)
  2. Right click and 'save as' the installer into your computer. If you are using Windows make sure to save the installer as a normal file, and not as a text file.
  3. If you are using Mac/Linux, open a terminal and type the following commands: 
 ```
@@ -23,7 +41,10 @@ start install.stable.cmd
 ### Development version
 
  1. Make sure you have a recent version of [git](http://www.git-scm.com)installed on your computer
- 2. Choose the installer for your operating system: Mac/Linux or Windows
+ 2. Choose the installer for your operating system: 
+ [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.sh)
+ or
+ [Windows](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.cmd)
  3. Right click and 'save as' the installer into your computer. If you
 are using Windows make sure to save the installer as a normal file,
 and not as a text file.
