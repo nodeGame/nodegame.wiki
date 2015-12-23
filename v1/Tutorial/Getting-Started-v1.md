@@ -51,12 +51,12 @@ and not as a text file.
  4. If you are using Mac/Linux, open a terminal
 and type the following commands: 
 ```
-chmod +x install.stable.sh
-./install.stable.sh
+chmod +x install.latest.sh
+./install.latest.sh
 ```
  4. If you are in Windows, open a terminal and type the following commands: 
 ```
-start install.stable.cmd
+start install.latest.cmd
 ```
 
 ## Running the demo game
