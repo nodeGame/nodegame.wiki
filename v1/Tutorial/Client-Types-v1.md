@@ -97,7 +97,18 @@ Likewise, it is possible to add `init` and `exit` callbacks to the
 stage object as well.
 
 Important! Event listeners registered inside the init function of a
-stage / step are valid only for the duration of the stage / step.
+stage / step are valid only for the duration of the stage / step. To
+register an event listener valid throughout the game, set an
+initialization function of the game.
+
+
+```javascript
+stager.setOnInit(function() {
+    node.on('myEvent', function() {
+        console.log('I am valid throughout the whole game.');
+    });
+});
+```
 
 
 ### Default Callback
