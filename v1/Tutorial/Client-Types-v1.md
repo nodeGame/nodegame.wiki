@@ -88,7 +88,7 @@ stager.extendStep('instructions', {
         console.log('I am executed before the step callback');
     },
     exit: function() {
-        console.log('I come after the step is done, before new ones begins.);
+        console.log('I come after the step is done, before new ones begins.');
     }
 });
 ```
