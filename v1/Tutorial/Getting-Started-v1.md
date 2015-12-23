@@ -16,6 +16,53 @@
 - Open two or more browser tabs pointing to `localhost:8080/ultimatum`
 - Open one browser tab pointing to `localhost:8080/ultimatum/monitor/`
 
+## Installation
+
+First, make sure to have a recent version of node.js installed on your
+computer. 
+
+### Stable version
+
+ 1. Choose the installer for your operating system: Mac/Linux or Windows
+ 2. Right click and 'save as' the installer into your computer. If you are using Windows make sure to save the installer as a normal file, and not as a text file.
+ 3. If you are using Mac/Linux, open a terminal and type the following commands: 
+```
+chmod +x install.stable.sh
+./install.stable.sh
+```
+ 4. If you are in Windows, open a terminal and type the following commands: 
+```
+start install.stable.cmd
+```
+
+### Development version
+
+ 1. Make sure you have a recent version of git installed on your computer
+ 2. Choose the installer for your operating system: Mac/Linux or Windows
+ 3. Right click and 'save as' the installer into your computer. If you
+are using Windows make sure to save the installer as a normal file,
+and not as a text file.
+ 4. If you are using Mac/Linux, open a terminal
+and type the following commands: 
+```
+chmod +x install.stable.sh
+./install.stable.sh
+```
+ 4. If you are in Windows, open a terminal and type the following commands: 
+```
+start install.stable.cmd
+```
+
+## Running the demo game
+
+1. After the installation is complete a folder named `nodegame/` is created
+2. Open a terminal and browse to the nodegame/ folder
+3. Start the server with the command: node launcher.js
+4. Open two or more browser tabs pointing to `localhost:8080/ultimatum`
+5. Alternatively, launch a bot connecting to: `localhost:8080/ultimatum/?clientType=autoplay`
+6. Open a browser tab pointing to: `localhost:8080/ultimatum/monitor`
+
+
 ## Next Topics
 
 Next: [Learn about how to create new games in nodeGame](Game-basics-v1)
