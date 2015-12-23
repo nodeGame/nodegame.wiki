@@ -34,7 +34,9 @@ computer.
     chmod +x install.stable.sh
     ./install.stable.sh
     ```
- 4. If you are in Windows, open a terminal and type the following commands: 
+ 4. If you are in Windows, open a terminal and type the following
+ commands:
+ 
     ```
     start install.stable.cmd
     ```
