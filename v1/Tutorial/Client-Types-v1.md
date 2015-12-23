@@ -71,8 +71,50 @@ stager.extendStep('instructions', {
 });
 ```
 
-Notice that if a client type does need not perform any operation in a
-given game step, it is not necessary to extend such a step.
+### Init and Exit Functions
+
+It is possible to execute callbacks just before and after a certain
+step is executed. Just add the `init` and `exit` properties to the
+step object. For example: 
+
+```javascript
+stager.extendStep('instructions', {
+    init: function() {
+        // See the next section of the tutorial
+        // to know more about this command.
+        node.on('myEvent', function() {
+             console.log('I am valid only during this step');
+        });
+        console.log('I am executed before the step callback');
+    },
+    exit: function() {
+        console.log('I come after the step is done, before new ones begins.);
+    }
+});
+```
+
+Likewise, it is possible to add `init` and `exit` callbacks to the
+stage object as well.
+
+Important! Event listeners registered inside the init function of a
+stage / step are valid only for the duration of the stage / step.
+
+
+### Default Callback
+
+Notice that if the callback property (`cb`) of a step is not defined
+nor extended, the default callback is applied. The default callback
+just prints the name of the step, and calls `node.done()`.
+
+It is possible to overwrite the default callback with a custom one:
+
+```javascript
+stager.setDefaultCallback(function() {
+    console.log('I am the new default callback, and I don't call node.done()');
+});
+````
+
+### Returning the State of the Stager
 
 When all necessary steps have been extended, the function returns a
 game object containing the state of the extended stager, and the setup
@@ -89,3 +131,7 @@ object.
 ## Next Topics
 
 Next: [Step Callback Functions](Step-Callback-Functions-v1)
+
+## See Also
+
+- The full [Stager API](Stager-API-v1)

@@ -162,7 +162,14 @@ Here is the list of standard nodeGame properties and their explanation:
    be executed.
 
 * `init`: function <br>
-   Defines an initialization function for the stage / step.
+   Defines an initialization function executed before each stage /
+   step. Listeners registered here are available throughout the stage
+   / step.
+
+* `exit`: function <br>
+   Defines an exit function executed before after the stage / step
+   was completed, and before the next one begins. Listeners registered
+   here are deleted immediately.
 
 * `minPlayers`: array [number, function] <br>
    Defines the minimum number of players that need to be connected
@@ -182,9 +189,6 @@ Here is the list of standard nodeGame properties and their explanation:
 * `globals`: object <br>
    Defines properties that will be available at run-time under
    `node.game.globals`.
-
-* `on`: object <br>
-   Maps events and callback functions for the stage / step.
    
 * `frame`: string|object <br> An HTML resource to load in the
    frame. Available only if nodeGame client is executed in the
