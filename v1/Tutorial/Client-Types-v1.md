@@ -110,7 +110,7 @@ It is possible to overwrite the default callback with a custom one:
 
 ```javascript
 stager.setDefaultCallback(function() {
-    console.log('I am the new default callback, and I don't call node.done()');
+    console.log('I am the new default callback, and I do not call node.done()');
 });
 ````
 
