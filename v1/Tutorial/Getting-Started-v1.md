@@ -3,8 +3,8 @@
 
 ## Quick start
 
-- Download the latest version of nodeGame for
-  your platform
+- Download the latest version of [node.js](http://nodejs.org) for your
+  platform
 - Download and run the install scripts for
   [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.sh)
   or
