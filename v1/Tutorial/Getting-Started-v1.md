@@ -1,7 +1,7 @@
 - status: complete
 - version: 1.x
 
-## Installation and Quick start
+## Quick start
 
 - Download the latest version of  for your
   platform
