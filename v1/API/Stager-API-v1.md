@@ -29,6 +29,8 @@ When the game will run `step 1.1` will be execute first, and `step
 1.2` second. In this example `stage 1` is just a container for the two
 steps.
 
+#### Repeating a stage
+
 It is also possible to repeat a stage a certain number of times. For
 example:
 
@@ -64,6 +66,8 @@ leads to the following game sequence: `stage 1`, `step 2.1`, `step
 Notice that no step was added to `stage 1` and `stage 3`. In this
 case, a default step named with the same name of the containing stage
 is added automatically.
+
+#### Looping a stage
 
 Finally, it is possible to specify the stage and its steps in one
 command. For example:
