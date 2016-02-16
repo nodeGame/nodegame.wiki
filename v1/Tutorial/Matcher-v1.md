@@ -71,16 +71,17 @@ and a configuration object. Available options for the configuration
 objects are:
 
   - `bye`: _number_ (Default: -1) sets the number assigned to dummy
-       players in tournaments with odd number of participants.
-  - `skypBye`: _boolean_ (Default: false)
+       players in tournament tables with odd number of participants.
+  - `skypBye`: _boolean_ (Default: false) controls whether matches
+       with dummy players are included in the final schedule.
   - `missingId`: _string_ (Default: 'bot') sets the id for players
     whose number in the tournament table cannot be resolved.
-
-When creating tournaments with an odd number of participants, one
-player will be unpaired in each round, that is for that round he/she
-will receive a _bye_. The `bye` option . The `skypBye`
-options controls whether or not to include pairs with dummy players in
-the final schedule.
+  - `assignerCb`: _function_ (Default: Matcher.randomAssigner) sets
+    the assigner callback
+  - `x`: _number_ (Default 0) sets the round index for method
+    _getMatch_ when no arguments are used.
+  - `x`: _number_ (Default 0) sets the match index for method
+    _getMatch_ when no arguments are used.
 
 The matcher can be re-initialized calling the _init_ method any time.
 
