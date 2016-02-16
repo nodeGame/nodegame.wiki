@@ -10,7 +10,7 @@ players into _pairs_.
 
 The only matching algorithm is already implemented is _round robin_
 (also known as _perfect stranger_), but custom matching algorithms can
-be plugged into the api easily, as explained below.
+be plugged into the api easily.
 
 ### Matcher API example
 
@@ -73,7 +73,7 @@ matcher.getMatch(1,1); // ['c', 'b']
 matcher.getMatch(3,1); // null (out of bounds)
 ```
 
-#### Get all matches of a round
+#### Get all round matches
 
 It is possible to get all the matches of a round by leaving out the
 second parameter to `getMatch`
@@ -82,7 +82,7 @@ second parameter to `getMatch`
 matcher.getMatch(1); // [ ['c', 'b'], ['a', 'd'] ]
 ```
 
-#### Get matches of a round as key-value pairs
+#### Get round matches as key-value pairs
 
 To get all the matches of a round in one object use the
 `getMatchObject` method, with or without the round parameter.
