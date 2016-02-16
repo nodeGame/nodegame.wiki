@@ -7,7 +7,17 @@
 
 ### General Questions
 
-1. **Which languages do I need to know to create games in nodeGame?**
+1. [Which languages do I need to know to create games in
+nodeGame?](#q_language)
+2. [What does nodeGame offer? What are its strengths and
+weaknesses?](#q_strength_weak)
+3. [What is the learning curve for nodeGame?](#q_learning)
+4. [How much do I need to code for running a game/experiment?](#q_howmuch)
+
+
+<a name= q_language"></a>
+1. **Which languages do I need to know to create games in
+nodeGame?**
 
    You need low/medium knowledge of the
    [JavaScript](http://javascript.info/) language, and you need to
@@ -21,6 +31,7 @@
    should also have a basic understanding of the
    [Jade](http://jade-lang.com/) templating language.
 
+<a name= q_strength_weak"></a>
 2. **What does nodeGame offer? What are its strengths and
 weaknesses?**
 
@@ -54,8 +65,8 @@ weaknesses?**
    fee. If interested please contact the administrative staff of
    DeSciL.
 
-3. **What is the learning curve, how much do I need to code for
-running a game/experiment?**
+<a name= q_learning"></a>
+3. **What is the learning curve?**
 
    It really depends on your knowledge of JavaScript. For a developer
    familiar with other languages, but with little knowledge of
@@ -64,8 +75,8 @@ running a game/experiment?**
    usually takes a couple of days to come with a testable prototype of
    a game/experiment.
    
-   
-4. **How much do I need to code?**
+<a name= q_howmuch"></a>
+4. **How much do I need to code for running a game/experiment?**
 
    NodeGame is a programming framework, so programming is required. A
    command line utility is provided to generate a game template that
@@ -96,6 +107,13 @@ running a game/experiment?**
 
 ### Technical Questions
 
+1. [I used `node.emit`, but no message was sent. What is the difference
+between `node.say` and `node.emit`?](#q_emit)
+2. [Why do I get the message "_Error: EMFILE, too many open files_"?](#q_strength_weak)
+3. [How can I get the address of the page currently loaded in the
+iframe?](#q_iframe)
+
+<a name= q_emit"></a>
 1. **I used `node.emit`, but no message was sent. What is the difference
 between `node.say` and `node.emit` ?**
 
@@ -103,7 +121,7 @@ between `node.say` and `node.emit` ?**
    event locally. If there no event listener listening on that event,
    simply nothing will happen.
 
-
+<a name= q_emfile"></a>
 2. **Why do I get the message "_Error: EMFILE, too many open files_" ?**
 
    It can happens when the number of simultaneous connections is very
@@ -118,7 +136,7 @@ between `node.say` and `node.emit` ?**
    - http://tgriff3.com/post/44864365776/fixing-error-emfile-too-many-open-files-in-node-js
    - http://stackoverflow.com/questions/8965606/node-and-error-emfile-too-many-open-files
    
-   
+<a name= q_iframe"></a>
 3. **How can I get the address of the page currently loaded in the
 iframe?**
 
