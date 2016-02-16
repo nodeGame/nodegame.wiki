@@ -21,14 +21,15 @@ var Matcher = node.Matcher;
 var matcher = new Matcher();
 ```
 
-Select the algorithm to generate the matches (`roundrobin` is the only
-option for now), and add any extra option.
+Generate the tournament table with a given matching algorithm
+(`roundrobin` is the only option for now), and pass any extra option.
 
 ```javascript
 matcher.generateMatches('roundrobin', 4); 
 ```
 
-Set the ids of the players.
+Set the ids of the players. They will substitute the numbers in the
+tournament table.
 
 ```javascript
 matcher.setIds([ 'a', 'b', 'c', 'd' ])
@@ -69,15 +70,24 @@ The round robin scheduler accept two options: the number of players
 and a configuration object. Available options for the configuration
 objects are:
 
-  - `bye`: 100 (Default: -1)
-  - `skypBye`: true/false (Default: false)
+  - `bye`: _number_ (Default: -1) sets the number assigned to dummy
+       players in tournaments with odd number of participants.
+  - `skypBye`: _boolean_ (Default: false)
+  - `missingId`: _string_ (Default: 'bot') sets the id for players
+    whose number in the tournament table cannot be resolved.
 
 When creating tournaments with an odd number of participants, one
 player will be unpaired in each round, that is for that round he/she
-will receive a _bye_. The `bye` option controls the symbol used to
-create the tournament schedule for dummy players. The `skypBye`
+will receive a _bye_. The `bye` option . The `skypBye`
 options controls whether or not to include pairs with dummy players in
 the final schedule.
+
+The matcher can be re-initialized calling the _init_ method any time.
+
+```javascript
+matcher.init(options);
+```
+
 
 #### Get specific matches
 
@@ -124,17 +134,6 @@ matcher.setAssignerCb(function(ids) {
 The assigner callback is called before performing a matching. The
 order of the ids inside the array returned by the functions determines
 how the players are assigned to the schedule.
-
-
-#### Replace missing id
-
-In case less ids than tournament participants are set, participants
-without an id get assigned the same id, by default equal to 'bot'. To
-change the default assignment
-
-```javascript
-matcher.init({ missingId: 'miss' });
-```
 
 ## Next Topics
 
