@@ -8,14 +8,14 @@
 ### General Questions
 
 1. [Which languages do I need to know to create games in
-nodeGame?](#q_language)
+nodeGame?](https://github.com/nodeGame/nodegame/wiki/FAQ#q_language)
 2. [What does nodeGame offer? What are its strengths and
-weaknesses?](#q_strength_weak)
-3. [What is the learning curve for nodeGame?](#q_learning)
-4. [How much do I need to code for running a game/experiment?](#q_howmuch)
+weaknesses?](https://github.com/nodeGame/nodegame/wiki/FAQ#q_strength_weak)
+3. [What is the learning curve for nodeGame?](https://github.com/nodeGame/nodegame/wiki/FAQ#q_learning)
+4. [How much do I need to code for running a game/experiment?](https://github.com/nodeGame/nodegame/wiki/FAQ#q_howmuch)
 
 
-<a name= q_language"></a>
+<a name="q_language"></a>
 1. **Which languages do I need to know to create games in
 nodeGame?**
 
@@ -31,7 +31,7 @@ nodeGame?**
    should also have a basic understanding of the
    [Jade](http://jade-lang.com/) templating language.
 
-<a name= q_strength_weak"></a>
+<a name="q_strength_weak"></a>
 2. **What does nodeGame offer? What are its strengths and
 weaknesses?**
 
@@ -65,7 +65,7 @@ weaknesses?**
    fee. If interested please contact the administrative staff of
    DeSciL.
 
-<a name= q_learning"></a>
+<a name="q_learning"></a>
 3. **What is the learning curve?**
 
    It really depends on your knowledge of JavaScript. For a developer
@@ -75,7 +75,7 @@ weaknesses?**
    usually takes a couple of days to come with a testable prototype of
    a game/experiment.
    
-<a name= q_howmuch"></a>
+<a name="q_howmuch"></a>
 4. **How much do I need to code for running a game/experiment?**
 
    NodeGame is a programming framework, so programming is required. A
@@ -113,7 +113,7 @@ between `node.say` and `node.emit`?](#q_emit)
 3. [How can I get the address of the page currently loaded in the
 iframe?](#q_iframe)
 
-<a name= q_emit"></a>
+<a name="q_emit"></a>
 1. **I used `node.emit`, but no message was sent. What is the difference
 between `node.say` and `node.emit` ?**
 
@@ -121,7 +121,7 @@ between `node.say` and `node.emit` ?**
    event locally. If there no event listener listening on that event,
    simply nothing will happen.
 
-<a name= q_emfile"></a>
+<a name="q_emfile"></a>
 2. **Why do I get the message "_Error: EMFILE, too many open files_" ?**
 
    It can happens when the number of simultaneous connections is very
@@ -136,7 +136,7 @@ between `node.say` and `node.emit` ?**
    - http://tgriff3.com/post/44864365776/fixing-error-emfile-too-many-open-files-in-node-js
    - http://stackoverflow.com/questions/8965606/node-and-error-emfile-too-many-open-files
    
-<a name= q_iframe"></a>
+<a name="q_iframe"></a>
 3. **How can I get the address of the page currently loaded in the
 iframe?**
 
