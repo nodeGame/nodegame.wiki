@@ -1,6 +1,5 @@
 - status: complete
 - version: 1.x _Development_
-- follows from: [Views](Views-v1)
 
 ## Overview
 

@@ -13,6 +13,7 @@
 
   - [Stager API](Stager-API-v1)
   - [Timer API](Timer-API-v1)
+  - [Matcher](Matcher-API-v1)
   - [Client API](Client-API-v1)
   - [Widgets API](Widgets-API-v1)
   - [Window API](Window-API-v1)
