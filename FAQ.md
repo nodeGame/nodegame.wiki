@@ -109,7 +109,7 @@ weaknesses?**
 
 1. [I used `node.emit`, but no message was sent. What is the difference
 between `node.say` and `node.emit`?](#q_emit)
-2. [Why do I get the message "_Error: EMFILE, too many open files_"?](#q_strength_weak)
+2. [Why do I get the message "_Error: EMFILE, too many open files_"?](#q_emfile)
 3. [How can I get the address of the page currently loaded in the
 iframe?](#q_iframe)
 
