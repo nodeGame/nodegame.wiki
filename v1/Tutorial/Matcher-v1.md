@@ -6,9 +6,11 @@
 
 Matching players is a new feature supported only in the development
 version of nodeGame for the moment. The api is limited to matching
-players into _pairs_. A default round robin algorithm is already
-implemented, but custom matches can be plugged into the api easily, as
-explained below.
+players into _pairs_.
+
+The only matching algorithm is already implemented is _round robin_
+(also known as _perfect stranger_), but custom matching algorithms can
+be plugged into the api easily, as explained below.
 
 ### Matcher API example
 
