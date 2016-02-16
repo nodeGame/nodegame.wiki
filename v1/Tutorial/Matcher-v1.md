@@ -79,9 +79,9 @@ objects are:
   - `assignerCb`: _function_ (Default: Matcher.randomAssigner) sets
     the assigner callback
   - `x`: _number_ (Default 0) sets the round index for method
-    _getMatch_ when no arguments are used.
-  - `x`: _number_ (Default 0) sets the match index for method
-    _getMatch_ when no arguments are used.
+    _getMatch_ when called with no parameter.
+  - `y`: _number_ (Default 0) sets the match index for method
+    _getMatch_ when called with no parameter.
 
 The matcher can be re-initialized calling the _init_ method any time.
 
