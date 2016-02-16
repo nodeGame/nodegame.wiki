@@ -5,7 +5,7 @@
 
 ## Frequently Asked Questions
 
-### General Questions
+** General Questions **
 
 1. [Which languages do I need to know to create games in
 nodeGame?](https://github.com/nodeGame/nodegame/wiki/FAQ#q_language)
@@ -13,6 +13,17 @@ nodeGame?](https://github.com/nodeGame/nodegame/wiki/FAQ#q_language)
 weaknesses?](https://github.com/nodeGame/nodegame/wiki/FAQ#q_strength_weak)
 3. [What is the learning curve for nodeGame?](https://github.com/nodeGame/nodegame/wiki/FAQ#q_learning)
 4. [How much do I need to code for running a game/experiment?](https://github.com/nodeGame/nodegame/wiki/FAQ#q_howmuch)
+
+** Technical Questions **
+
+1. [I used `node.emit`, but no message was sent. What is the difference
+between `node.say` and `node.emit`?](#q_emit)
+2. [Why do I get the message "_Error: EMFILE, too many open files_"?](#q_emfile)
+3. [How can I get the address of the page currently loaded in the
+iframe?](#q_iframe)
+
+
+### General Questions
 
 
 <a name="q_language"></a>
@@ -106,12 +117,6 @@ weaknesses?**
    - The interaction among players
 
 ### Technical Questions
-
-1. [I used `node.emit`, but no message was sent. What is the difference
-between `node.say` and `node.emit`?](#q_emit)
-2. [Why do I get the message "_Error: EMFILE, too many open files_"?](#q_emfile)
-3. [How can I get the address of the page currently loaded in the
-iframe?](#q_iframe)
 
 <a name="q_emit"></a>
 1. **I used `node.emit`, but no message was sent. What is the difference
