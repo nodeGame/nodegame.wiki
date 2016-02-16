@@ -63,6 +63,22 @@ matcher.getMatch(); // Returns ['c', 'b']
 
 ### Round Robin API advanced
 
+#### Available options
+
+The round robin scheduler accept two options: the number of players
+and a configuration object. Available options for the configuration
+objects are:
+
+  - `bye`: 100 (Default: -1)
+  - `skypBye`: true/false (Default: false)
+
+When creating tournaments with an odd number of participants, one
+player will be unpaired in each round, that is for that round he/she
+will receive a _bye_. The `bye` option controls the symbol used to
+create the tournament schedule for dummy players. The `skypBye`
+options controls whether or not to include pairs with dummy players in
+the final schedule.
+
 #### Get specific matches
 
 It is possible to request specific matches by passing parameters to
@@ -92,21 +108,6 @@ matcher.getMatchObject(); // {a: 'b', c: 'd' }
 matcher.getMatchObject(1); // { c: 'b', a: 'd' }
 ```
 
-#### Handle odd number of participants
-
-The round robin scheduler accept two options: the number of players
-and a configuration object. Available options for the configuration
-objects are:
-
-  - `bye`: 100 (Default: -1)
-  - `skypBye`: true/false (Default: false)
-
-When creating tournaments with an odd number of participants, one
-player will be unpaired in each round, that is for that round he/she
-will receive a _bye_. The `bye` option controls the symbol used to
-create the tournament schedule for dummy players. The `skypBye`
-options controls whether or not to include pairs with dummy players in
-the final schedule.
 
 #### Custom id assignment
 
