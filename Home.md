@@ -8,6 +8,7 @@
   - [Step Callback Functions](Step-Callback-Functions-v1)
   - [Game Advanced](Game-Advanced-v1)
   - [Views](Views-v1)
+  - [Go Live](Go-Live-v1)
 
 * **API Reference:**
 
