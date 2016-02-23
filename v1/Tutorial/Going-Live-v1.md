@@ -1,0 +1,91 @@
+- status: complete
+- version: 1.x
+
+## Overview
+
+Before you run your experiment (online or in the lab) you need to make
+sure that the environment is properly configured for "production"
+(that is when the application is accessed by real users). Production
+settings differ from "development" settings, and below a checklist of
+settings is provided.
+
+
+### Go-Live checklist
+
+1. **Disable `debug` mode.** When debug mode is enabled runtime errors
+and exception will cause the server to stop. This is useful when
+developing and debugging the application, but undesirable in
+production mode. To disable debug mode edit file _game/game.setup.js_
+and set `game.debug = false`.
+
+2. **Set verbosity level of the clients.** Clients log a lot of useful
+information while running a game. It is usually a good idea to hide
+away this information from end-users for two reasons: to prevent
+malicious usage of such information, and also because excessive
+console printing can lower the game performance in older browser. To
+control the level of output edit file _game/game.setup.js_ and set
+`game.verbosity = 0` (only errors and warnings will be printed).
+
+3. **Setup the UI of the browser.** Depending if you are running the
+game in the lab or online the recommended settings differ. In the lab,
+ideally you should try to run the browser in
+[kiosk mode](https://en.wikipedia.org/wiki/Kiosk_software). Kiosk mode
+is independent of nodeGame, and must be configured separately. If
+kiosk mode is not available in your university lab, you should at
+least block right-clicking _game/game.setup.js_
+`game.window.disableRightClick = true` and display a message if a user
+tries to close the browser `game.window.promptOnleave =
+true`. However, it is never recommended to disable right click for
+online games.
+
+4. **Enable reconnection.** When reconnection is on, clients
+refreshing the page (accidentally or on purpose) are put back into the
+game room (instead of the waiting room). Reconnection requires
+authorization to be correctly set to work, it is not necessary for lab
+experiments, but still recommended. To enable it modify
+_channel/channel.settings.js_ and set `enableReconnections` equal to
+true. Depending on the design of your game, you might have to write a
+custom reconnection handler.
+
+5. **Add authorization rules.** When authorization is on, only one tab
+per browser is allowed to connect to the game. Connecting a second tab
+will cause disconnecting the previous one. To enable authorization
+make sure you have valid `channel.credentials.js` and
+`channel.secret.js` files (not the sample ones) inside the `channel/`
+folder. Then in file `auth/auth.settings.js` set `enabled` equal to
+true. Finally, create your codes in file `auth/auth.codes.js`. When
+authorization is correctly setup, all players must connect through the
+address `http://yourserver/yourgame/auth/id/password`, where id and
+password are as you specified in your codes list. See the
+[Game Advanced](Game-Advanced-v1) page for details.
+
+5. **Set auto-push/disconnect feature.** _Experimental_. This feature
+is only available in the development version of nodeGame, and it is
+recommended for online games. If enabled, non-responsive clients will
+be pinged and asked to advance to the next step. If still
+unresponsive, clients will be force to disconnect. To enable add
+`pushClients: true` to all the steps and/or stages of the game
+sequence where you would like the logic to execute this feature.
+
+
+6. **Make sure have removed all `debugger` statements.** If you made
+use of the Node.js debugger there is a good chance that you forgot a
+debugger statement. To check for forgotten debugger statements you can
+run the _grep_ program in your `game/` folder: `grep debugger ./
+-R`. In Windows you must download an equivalent grep program, for
+example [wingrep](http://www.wingrep.com/).
+
+7. **Run jshint on your sources.** [JSHint](http://jshint.com/) is a
+tool that helps to detect errors and potential problems in your
+JavaScript code. No matter how good a programmer you (think) you are,
+you will always benefit from using jshint. Install jshint globally
+with the command `npm install -g jshint` (might need admin rights),
+and then run jshint inside your `game/` folder: `jshint
+--show-non-errors *`.
+
+
+  
+## Go Back to 
+
+* [Home](Home)
+
