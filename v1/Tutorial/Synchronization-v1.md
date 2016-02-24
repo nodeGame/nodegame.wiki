@@ -73,10 +73,10 @@ A step-rule function must return TRUE to make the client enter the
 step, or FALSE to make the client wait. It accept four input
 parameters that could be useful for checking conditions:
 
-* stage {object} The current stage
-* stageLevel {number} The current stage level (100 = DONE)
-* pl {PlayerList} A reference to the list of connected players
-* game {Game} A reference to the whole game object
+* stage _{object}_ The current stage
+* stageLevel _{number}_ The current stage level (100 = DONE)
+* pl _{PlayerList}_ A reference to the list of connected players
+* game _{Game}_ A reference to the whole game object
 
 For example:
 
