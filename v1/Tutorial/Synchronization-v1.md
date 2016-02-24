@@ -86,6 +86,7 @@ function myStepRule(step, myStageLevel, pl, game) {
    if (myStageLevel !== node.constants.stageLevels.DONE) return false;
    if (!pl.isStepDone(step)) return false;
    return true;
+}
 ```
 
 returns TRUE only if the client itself and all other connected players
