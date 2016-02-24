@@ -37,8 +37,8 @@ stager.extendStep('mystep', {
 ```
 
 will make a client wait for an explicit command to step from the
-server. This is also the default step-rule for players in all steps,
-and does not need to be specified.
+server. This is the default step-rule for players in all steps, and
+does not need to be specified.
 
 If you would like the players to step automatically when `node.done()`
 is called you should specify the _SOLO_ step-rule.
@@ -52,18 +52,19 @@ stager.extendStep('mystep', {
 });
 ```
 
-The default step-rule of the logic is to wait for all the connected
-players to have finished the current step. When the logic steps will
-send the message to step synchronously to all connected players.
+The default step-rule of the logic is _SYNC_STEP_, that is waiting for
+all the connected players to have finished the current step; when this
+happens the logic steps and sends the message to synchronously step to
+all connected players.
 
 #### Default Step Rules
 
-* `SYNC\_WAIT` waits for a message to step.
-* `SYNC\_SOLO` advances freely through the steps, regardless of other
+* `WAIT` waits for a message to step.
+* `SOLO` advances freely through the steps, regardless of other
   connected players.
-* `SYNC\_STEP` waits for all the players to have terminated the
+* `SYNC_STEP` waits for all the players to have terminated the
 current step.
-* `SYNC\_STAGE` advances freely trough the steps of the same stage,
+* `SYNC_STAGE` advances freely trough the steps of the same stage,
 but waits before entering a new stage.
 
 #### Custom step-rules
