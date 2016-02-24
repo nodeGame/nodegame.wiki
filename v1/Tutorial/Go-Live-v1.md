@@ -59,7 +59,21 @@ address `http://yourserver/yourgame/auth/id/password`, where id and
 password are as you specified in your codes list. See the
 [Game Advanced](Game-Advanced-v1) page for details.
 
-5. **Set auto-push/disconnect feature.** _Experimental_. This feature
+6. **Add aliases.** If the address bar of the browser is visible (this
+is normally the case online), the name of the game will be readable
+there. It might be that such a name is already indicative of the
+research question at stake, and in such a case it is a good idea to
+add an alias that does not hint to the experimental question. For
+example, if the name of the game contains the word "sharing," this
+might prime participants towards more cooperative behavior. To avoid
+this, you can setup a neutral alias, such as "game", or "experiment",
+that will be displayed instead of the actual game name. Notice that
+the name of the pages and treatments are never displayed in the
+address bar, but only the name of the game is. To add one or more
+aliases edit the file `channel/channel.settings.js` and type the name
+of the aliases inside the `alias` field.
+
+7. **Set auto-push/disconnect feature.** _Experimental_. This feature
 is only available in the development version of nodeGame, and it is
 recommended for online games. If enabled, non-responsive clients will
 be pinged and asked to advance to the next step. If still
@@ -67,15 +81,14 @@ unresponsive, clients will be force to disconnect. To enable add
 `pushClients: true` to all the steps and/or stages of the game
 sequence where you would like the logic to execute this feature.
 
-
-6. **Make sure have removed all `debugger` statements.** If you made
+8. **Make sure have removed all `debugger` statements.** If you made
 use of the Node.js debugger there is a good chance that you forgot a
 debugger statement. To check for forgotten debugger statements you can
 run the _grep_ program in your `game/` folder: `grep debugger ./
 -R`. In Windows you must download an equivalent grep program, for
 example [wingrep](http://www.wingrep.com/).
 
-7. **Run jshint on your sources.** [JSHint](http://jshint.com/) is a
+9. **Run jshint on your sources.** [JSHint](http://jshint.com/) is a
 tool that helps to detect errors and potential problems in your
 JavaScript code. No matter how good a programmer you (think) you are,
 you will always benefit from using jshint. Install jshint globally
@@ -85,7 +98,7 @@ and then run jshint inside your `game/` folder: `jshint
 
 
   
-## Next
+## Go Back to
 
 * [Home](Home)
 
