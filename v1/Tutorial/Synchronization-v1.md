@@ -91,11 +91,12 @@ function myStepRule(step, myStageLevel, pl, game) {
 returns TRUE only if the client itself and all other connected players
 are `DONE`.
 
-## See also
-
-- Source code [stepRules.js](https://github.com/nodeGame/nodegame-client/blob/master/lib/modules/stepRules.js)
   
 ## Next
 
 * [Learn about how to dynamically create pages and views](Views-v1)
 
+
+## See Also
+
+- Source code [stepRules.js](https://github.com/nodeGame/nodegame-client/blob/master/lib/modules/stepRules.js)
