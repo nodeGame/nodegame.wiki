@@ -93,7 +93,7 @@ are `DONE`.
 
 ## See also
 
-- [StepRules.js Source Code](https://github.com/nodeGame/nodegame-client/blob/master/lib/modules/stepRules.js)
+- Source code [stepRules.js](https://github.com/nodeGame/nodegame-client/blob/master/lib/modules/stepRules.js)
   
 ## Next
 
