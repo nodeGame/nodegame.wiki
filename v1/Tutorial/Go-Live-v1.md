@@ -64,9 +64,9 @@ is normally the case online), the name of the game will be readable
 there. It might be that the name is already indicative of the research
 question at stake. For example, if the name of the game contains the
 word "sharing," this might prime participants towards more cooperative
-behavior. To avoid this, you can setup a neutral alias, such as
-"game", or "experiment", that will be displayed instead of the actual
-game name. Notice that the name of the pages and treatments are never
+behavior. To avoid this, you can setup a neutral alias, such as "game"
+or "experiment" that will be displayed instead of the actual game
+name. Notice that the name of the pages and treatments are never
 displayed in the address bar, so you don't have to worry about
 those. To add one or more aliases edit the file
 `channel/channel.settings.js` and type the name of the aliases inside
