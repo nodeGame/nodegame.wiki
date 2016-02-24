@@ -1,5 +1,6 @@
 - status: complete
 - version: 1.x
+- follows from: [Synchronization](Synchronization-v1)
 
 ## Overview
 
@@ -132,8 +133,8 @@ and allows to select one from a list.
 * [nodegame-server HTTP configuration file](https://github.com/nodeGame/nodegame-server/blob/master/conf/http.js)
 * [nodegame-server Page-Manager file](https://github.com/nodeGame/nodegame-server/blob/master/lib/PageManager.js)
   
-## Next
+## Go back to
 
-* [Game Advanced](Game-Advanced-v1)
+* [Home](Home)
 
 

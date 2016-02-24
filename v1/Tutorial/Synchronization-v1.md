@@ -1,5 +1,6 @@
 - status: complete
 - version: 1.x
+- follows from: [Game Advanced](Game-Advanced-v1)
 
 ## Overview
 
@@ -96,5 +97,5 @@ are `DONE`.
   
 ## Next
 
-* [Go Live](Go-Live-v1)
+* [Learn about how to dynamically create pages and views](Views-v1)
 
