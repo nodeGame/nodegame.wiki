@@ -343,7 +343,7 @@ https://www.npmjs.com/) for packaging the game as a publishable module.
 
 ## Next
 
-* [Go Live](Go-Live-v1)
+* [Synchronization](Synchronization-v1)
 
 ## Go Back to 
 
