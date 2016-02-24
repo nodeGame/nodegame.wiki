@@ -73,7 +73,7 @@ A step-rule function must return TRUE to make the client enter the
 step, or FALSE to make the client wait. It accept four input
 parameters that could be useful for checking conditions:
 
-* stage _{object}_ The current stage
+* step _{object}_ The current game step
 * stageLevel _{number}_ The current stage level (100 = DONE)
 * pl _{PlayerList}_ A reference to the list of connected players
 * game _{Game}_ A reference to the whole game object
@@ -81,9 +81,9 @@ parameters that could be useful for checking conditions:
 For example:
 
 ```javascript
-function myStepRule(stage, myStageLevel, pl, game) {
+function myStepRule(step, myStageLevel, pl, game) {
    if (myStageLevel !== node.constants.stageLevels.DONE) return false;
-   if (!pl.isStepDone(stage)) return false;
+   if (!pl.isStepDone(step)) return false;
    return true;
 ```
 
