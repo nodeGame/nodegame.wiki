@@ -22,7 +22,7 @@ conventions.
 
 #### Stager
 
-- Support for timer on stages
+- Support for timer on stages (not just steps)
 
 #### Window
 
