@@ -2,7 +2,7 @@
 
 ## Installation
 
-1. Download the latest version of [Node.js](http://nodejs.org) for your
+1. Download the version 4.x of [Node.js](http://nodejs.org) for your
    platform.
 2. Download the latest version of [Git](http://www.git-scm.com) for your
    platform.
