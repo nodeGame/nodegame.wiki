@@ -9,16 +9,20 @@ conventions.
 
 ### List of new features
 
+#### Waiting Room
 
-- Enhanced Waiting Room _(In progress)_
+- Enhanced Waiting Room _(In progress)_ 
 
 #### Reliability
 
-- Autopush feature _(In progress)_
+- Autopush/disconnect unresponsive clients _(In progress)_
 - Better Requirement Testing
 - Check support for node v. 5.x
 - Fix Travis Testing node v 5.x
 
+#### Stager
+
+- Support for timer on stages
 
 #### Window
 
