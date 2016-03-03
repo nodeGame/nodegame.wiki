@@ -17,7 +17,6 @@ conventions.
 
 - Autopush/disconnect unresponsive clients _(In progress)_
 - Better Requirement Testing
-- Check support for node v. 5.x
 - Fix Travis Testing node v 5.x
 
 #### Stager
@@ -30,7 +29,6 @@ conventions.
 - Window: auto-substitute settings variables into HTML
 - Views: pass only current treatment variables to context files
 
-
 #### Widgets
 
 - Rethink Widgets architecture
@@ -38,13 +36,12 @@ conventions.
 - Create new widgets, port old ones to current nodeGame version
 - Planned widgets: SVO measure widget, Real-Effort widget
 
-
 #### Monitor interface
 
 - Add API to create real-time visualization of game runs
 
-
 #### Server-Side
 
+- Rewrite installer script in JavaScript. 
 - Integrate VORPAL http://vorpal.js.org/ to create nodegame cli application
 - Update nodegame-generator to support different templates (maybe integrate with nodegame cli)
