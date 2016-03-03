@@ -4,7 +4,7 @@ This page contains the list of new features and improvements currently
 under development or to be developed in the near future. Feel free to
 contact the developers at <mailto:info@nodegame.org> to suggest to new
 features or to collaborate in their creation. Please review the
-[Developer Guide](Developer-Guide) for learning nodeGame's coding
+[Developer guide](Developer-Guide) for learning nodeGame's coding
 conventions.
 
 ### List of new features
