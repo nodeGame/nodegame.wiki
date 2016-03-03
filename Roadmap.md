@@ -28,6 +28,7 @@ conventions.
 - Defining standard game frames, one-line load
 - Window: auto-substitute settings variables into HTML
 - Views: pass only current treatment variables to context files
+- Add out-of-focus detection
 
 #### Widgets
 
