@@ -1,0 +1,45 @@
+## Towards NodeGame v. 2.0
+
+This page contains the list of new features and improvements currently
+under development or to be developed in the near future. Feel free to
+contact the developers at <mailto:info@nodegame.org> to suggest to new
+features or to collaborate in their creation. Please review the
+[Developer Guide](Developer-Guide) for learning nodeGame's coding
+conventions.
+
+### List of new features
+
+
+- Enhanced Waiting Room _(In progress)_
+
+#### Reliability
+
+- Autopush feature _(In progress)_
+- Better Requirement Testing
+- Check support for node v. 5.x
+- Fix Travis Testing node v 5.x
+
+
+#### Window
+
+- Defining standard game frames, one-line load
+- Window: auto-substitute settings method / variables
+
+
+#### Widgets
+
+- Rethink Widgets architecture
+- Rewrite widgets documentation
+- Create new widgets, port old ones to current nodeGame version
+- Planned widgets: SVO measure widget, Real-Effort widget
+
+
+#### Monitor interface
+
+- Add API to create real-time visualization of game runs
+
+
+#### Server-Side
+
+- Integrate VORPAL http://vorpal.js.org/ to create nodegame cli application
+- Update nodegame-generator to support different templates (maybe integrate with nodegame cli)

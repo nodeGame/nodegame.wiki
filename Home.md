@@ -30,18 +30,20 @@
 
 * **Other resources:**
 
+  - [Roadmap](Roadmap)
   - [Developer Guide](Developer-Guide)
   - [FAQ](FAQ)
 
 
-Important! nodeGame v. 1.0-beta is a major update compared to v. 0.9,
+Important! nodeGame v. 1.x is a major update compared to v. 0.9,
 therefore the two versions are incompatible. However, the design
 principles still applies across versions.
 
-For all topics not covered in the 1.0 documentation feel free to ask a
+For all topics not covered in the documentation feel free to ask a
 question to the <a
 href="https://groups.google.com/forum/?fromgroups#!forum/nodegame">mailing
-list</a>.
+list</a> or contact directly the main developer at
+<mailto:info@nodegame.org>.
 
 
 ## Literature on Web-Experiments
