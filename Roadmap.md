@@ -27,7 +27,8 @@ conventions.
 #### Window
 
 - Defining standard game frames, one-line load
-- Window: auto-substitute settings method / variables
+- Window: auto-substitute settings variables into HTML
+- Views: pass only current treatment variables to context files
 
 
 #### Widgets
