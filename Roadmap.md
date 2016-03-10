@@ -44,5 +44,7 @@ learning about nodeGame's coding conventions.
 #### Server-Side
 
 - Rewrite installer script in JavaScript. 
-- Integrate VORPAL http://vorpal.js.org/ to create nodegame cli application
+- Integrate VORPAL http://vorpal.js.org/ to create nodegame cli
+  application
+- Support auto-build when server is launched
 - Update nodegame-generator to support different templates (maybe integrate with nodegame cli)
