@@ -72,7 +72,19 @@ those. To add one or more aliases edit the file
 `channel/channel.settings.js` and type the name of the aliases inside
 the `alias` field.
 
-7. **Set auto-push/disconnect feature.** _Experimental_. This feature
+7. **Disable Channel Query Parameters.** Channel query parameters
+(also called socket-io query parameters) are passed as extra
+parameters along the url of the nodeGame server and channel. They
+instruct the nodeGame channel to setup the incoming connection in a
+given way, for example defining the client type and connecting
+room. This option should be disabled when running experiments online
+(remember you can still add computer-controlled players from the
+monitor interface), while it might be kept on in the lab as long the
+browser runs in kiosk mode (see point 3.). To disable channel query
+parameters edit the file `channel/channel.settings.js` and add a
+`sioQuery = false` field.
+
+8. **Set auto-push/disconnect feature.** _Experimental_. This feature
 is only available in the development version of nodeGame, and it is
 recommended for online games. If enabled, non-responsive clients will
 be pinged and asked to advance to the next step. If still
@@ -80,14 +92,14 @@ unresponsive, clients will be force to disconnect. To enable add
 `pushClients: true` to all the steps and/or stages of the game
 sequence where you would like the logic to execute this feature.
 
-8. **Make sure have removed all `debugger` statements.** If you made
+9. **Make sure have removed all `debugger` statements.** If you made
 use of the Node.js debugger there is a good chance that you forgot a
 debugger statement. To check for forgotten debugger statements you can
 run the _grep_ program in your `game/` folder: `grep debugger ./
 -R`. In Windows you must download an equivalent grep program, for
 example [wingrep](http://www.wingrep.com/).
 
-9. **Run jshint on your sources.** [JSHint](http://jshint.com/) is a
+10. **Run jshint on your sources.** [JSHint](http://jshint.com/) is a
 tool that helps to detect errors and potential problems in your
 JavaScript code. No matter how good a programmer you (think) you are,
 you will always benefit from using jshint. Install jshint globally
