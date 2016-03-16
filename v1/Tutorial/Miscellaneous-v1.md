@@ -23,9 +23,11 @@ There are two channel parameters that can be set:
 
 * clientType: sets the [client type](Client-Types-v1) that will be
   assigned the connecting client.
-* startingRoom: sets the initial room the client will be placed to. If
-  not otherwise specified, clients are placed first in the requirement
-  room, and then moved into a waiting room.
+* startingRoom: sets the initial room where the client will be
+  placed. If not specified, clients are placed first in the
+  requirement room, and then moved into a waiting room.
+
+### Enabled / disable channel parameters
 
 Channel parameters from connecting client should be disabled when
 clients are connecting from the web (i.e. through the Socket.Io
