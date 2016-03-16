@@ -4,7 +4,8 @@
 
 ## Overview
 
-Here is a collection of additional settings and features for your 
+Here is a collection of additional settings and features that might be
+useful for the game developer.
 
 ## Channel Query Parameters
 
