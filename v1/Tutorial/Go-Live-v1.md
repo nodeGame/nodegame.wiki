@@ -1,5 +1,6 @@
 - status: complete
 - version: 1.x
+- follows from: [Miscellaneous](Miscellaneous-v1)
 
 ## Overview
 
@@ -74,15 +75,16 @@ the `alias` field.
 
 7. **Disable Channel Query Parameters.** Channel query parameters
 (also called socket-io query parameters) are passed as extra
-parameters along the url of the nodeGame server and channel. They
-instruct the nodeGame channel to setup the incoming connection in a
-given way, for example defining the client type and connecting
-room. This option should be disabled when running experiments online
-(remember you can still add computer-controlled players from the
-monitor interface), while it might be kept on in the lab as long the
-browser runs in kiosk mode (see point 3.). To disable channel query
-parameters edit the file `channel/channel.settings.js` and add a
-`sioQuery = false` field.
+parameters along the url of the nodeGame server. They instruct the
+nodeGame channel to setup the incoming connection in a given way, for
+example defining the client type and connecting room. For details see
+[here](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v1#client_types).
+Channel query parameters should be disabled when running experiments
+online (remember you can still add computer-controlled players from
+the monitor interface), while they might be kept on in the lab as long
+the browser runs in kiosk mode (see point 3. of this list). To disable
+channel query parameters edit the file `channel/channel.settings.js`
+and add a `sioQuery = false` field.
 
 8. **Set auto-push/disconnect feature.** _Experimental_. This feature
 is only available in the development version of nodeGame, and it is
