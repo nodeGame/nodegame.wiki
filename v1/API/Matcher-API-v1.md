@@ -16,7 +16,7 @@ be plugged into the api easily.
 Import the Matcher class into your code.
 
 ```javascript
-var Matcher = node.Matcher;
+var Matcher = require('nodegame-client').Matcher;
 var matcher = new Matcher();
 ```
 
