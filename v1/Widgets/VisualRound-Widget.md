@@ -23,10 +23,10 @@ VisualRound provides a constructor which accepts an options object.
 
 The options object can have the following attributes:
 - `stageOffset`:
-The value for current stage is reduced by stageOffset
+The value for current stage is reduced by `stageOffset`
 - `totStageOffset`:
-The value for total number of stages is reduced by totStageOffset (if
-not set, it is equal to stageOffset)
+The value for total number of stages is reduced by `totStageOffset` (if
+not set, it is equal to `stageOffset`)
 - `flexibleMode`:
 Set `true`, if number of rounds and/or stages can change dynamically
 - `curStage`:
