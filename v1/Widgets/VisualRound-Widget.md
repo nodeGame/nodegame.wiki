@@ -1,6 +1,6 @@
 # VisualRound Widget
  - status : complete
- - version : '0.2.0'
+ - version : 1.x
 
 ## Illustration
 <figure>
