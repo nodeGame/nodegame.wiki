@@ -198,27 +198,8 @@ waiting room. The meaning of the main options is described below.
   milliseconds a player is allowed to wait in the waiting room. If
   set, the player will be disconnected if the timer expires.
 
-* START_DATE: (integer|undefined) Time and date of the game start
-  can be specified. Input must be a valid for 'Date' constructor.
-
-* EXECUTION_MODE: (string) In the execution mode 'TIMEOUT', server
-  waits until the time is up (either specified by 'MAX_WAIT_TIME or
-  START_DATE), then it is checked whether enough players are
-  there to start the game. In the execution mode 'WAIT_FOR_N_PLAYERS',
-  the game starts right away if there are the desired number of
-  players. Otherwise, when the time is up, it will be checked if
-  there are at least a certain minimum numbers of players to start
-  the game.
-  
 * ON_TIMEOUT: (function) If set, this function will be executed on the
-  clients when the MAX_WAIT_TIME timer expires.
-
-* DISCONNECT_IF_NOT_SELECTED: (boolean) Indicates whether players, who
-  are not selected, should be disconnected.
-
-* N_GAMES: (integer) Number of games to be dispatched.
-
-
+  clients when the MAX_WAIT_TIME timer expires. 
 
 ## Next Topics
 
