@@ -93,8 +93,8 @@ be pinged and asked to advance to the next step. If still
 unresponsive, clients will be force to disconnect. To enable add
 `pushClients: true` to all the steps and/or stages of the game
 sequence where you would like the logic to execute this feature. As
-the option is still _experimental_, make sure to test the effect of
-this option before running your live session.
+this option is still _experimental_, make sure to test the effects of
+activating it before running your live session.
 
 9. **Make sure have removed all `debugger` statements.** If you made
 use of the Node.js debugger there is a good chance that you forgot a
