@@ -26,16 +26,16 @@ learning about nodeGame's coding conventions.
 #### Window
 
 - Defining standard game frames, one-line load
-- Window: auto-substitute settings variables into HTML
+- Window: auto-substitute settings variables into HTML **DONE**
 - Views: pass only current treatment variables to context files
-- Add out-of-focus detection
+- Add out-of-focus detection **DONE**
 
 #### Widgets
 
-- Rethink Widgets architecture
+- Rethink Widgets architecture _(In progress)_
 - Rewrite widgets documentation
 - Create new widgets, port old ones to current nodeGame version
-- Planned widgets: SVO measure widget, Real-Effort widget
+- Planned widgets: SVO measure widget **DONE**, Real-Effort widget
 
 #### Monitor interface
 
@@ -46,5 +46,5 @@ learning about nodeGame's coding conventions.
 - Rewrite installer script in JavaScript. 
 - Integrate VORPAL http://vorpal.js.org/ to create nodegame cli
   application
-- Support auto-build when server is launched
+- Support auto-build when server is launched **DONE**
 - Update nodegame-generator to support different templates (maybe integrate with nodegame cli)
