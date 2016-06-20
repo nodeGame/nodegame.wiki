@@ -1,5 +1,9 @@
 ## nodeGame v. 2.x-alpha User Manual
 
+**Important!** nodeGame 2.x has just been released and it is still an
+alpha version! Please report bugs in the software or incorrect
+information in the documentation to _info@nodegame.org_.
+
 * **Tutorial:**
 
   - [Getting Started](Getting-Started-v2)
