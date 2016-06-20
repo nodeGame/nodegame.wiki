@@ -1,3 +1,34 @@
+## nodeGame v. 2.x-alpha User Manual
+
+* **Tutorial:**
+
+  - [Getting Started](Getting-Started-v2)
+  - [Game Basics](Game-Basics-v2)
+  - [Client Types](Client-Types-v2)
+  - [Step Callback Functions](Step-Callback-Functions-v2)
+  - [Game Advanced](Game-Advanced-v2)
+  - [Synchronization](Synchronization-v2)
+  - [Views](Views-v2)
+  - [Miscellaneous](Miscellaneous-v2)
+  - [Go Live](Go-Live-v2)
+
+* **API Reference:**
+
+  - [Stager API](Stager-API-v2)
+  - [Timer API](Timer-API-v2)
+  - [Matcher API](Matcher-API-v2)
+  - [Client API](Client-API-v2)
+  - [Widgets API](Widgets-API-v2)
+  - [Window API](Window-API-v2)
+  - [Server API](Server-API-v2)
+
+* **Technical Topics:**
+  
+  - [List of nodeGame Events](Events-v2)
+  - [Game Messages](Game-Messages-v2)
+  - [Client Configuration](Client-Configuration-v2)
+  - [Server Configuration](Server-Configuration-v2)
+
 ## nodeGame v. 1.0 User Manual
 
 * **Tutorial:**
