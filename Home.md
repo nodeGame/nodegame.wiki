@@ -10,8 +10,9 @@ list</a> or contact directly the main developer at
 <mailto:info@nodegame.org>.
 
 
-* **Migrating from v.1.x to 2.x:**
-  - [Migrating from 1.x to v.2.x](Migrating-To-v2)
+* **Welcome 2.x:**
+  - [New Features](New-Features-v2)
+  - [Migrating to version 2.x](Migrating-To-v2)
 
 * **Tutorial:**
 
