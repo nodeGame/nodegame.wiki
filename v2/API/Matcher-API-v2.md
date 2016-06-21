@@ -1,5 +1,5 @@
 - status: complete
-- version: 1.x _Development_
+- version: 2.x _Development_
 
 ## Overview
 

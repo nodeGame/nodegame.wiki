@@ -1,6 +1,6 @@
 # VisualTimer Widget
  - status : complete
- - version : 1.x
+ - version : 2.x
 
 ## Illustration
 <figure>

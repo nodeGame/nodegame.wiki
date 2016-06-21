@@ -1,5 +1,5 @@
 - status: complete
-- version: 1.x
+- version: 2.x
 
 ## The Setup Method
 

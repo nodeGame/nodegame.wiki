@@ -1,5 +1,5 @@
 - status: requires updates
-- version: 0.6.x - 1.x
+- version: 0.6.x - 2.x
 
 ## Introduction
 
