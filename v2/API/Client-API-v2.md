@@ -43,7 +43,7 @@ browser window.
 ## Setting up a node Instance
 
 The `node.setup` method allows a fine-grained
-[configuration](Client-Configuration-v1).
+[configuration](Client-Configuration-v2).
 
 All settings specified with `node.setup` are stored in the `node.conf` object.
 
@@ -90,7 +90,7 @@ node.connect();
 
 The method `node.connect` accepts an optional second parameter that contains
 options for the socket object.
-Among other settings, it is possible to specify the [client type](Client-Types-v1)
+Among other settings, it is possible to specify the [client type](Client-Types-v2)
 and the starting room for the connection.
 Such parameters should be disabled in the [configuration](Server-Configuration)
 of a nodeGame server used in production.
@@ -114,7 +114,7 @@ node.connect(null, directOptions);
 
 ## Starting a New Game
 
-nodeGame games must be defined using the [Stager API](Stager-API-v1).
+nodeGame games must be defined using the [Stager API](Stager-API-v2).
 Once defined, they can be executed with the following commands.
 
 ```javascript
@@ -125,7 +125,7 @@ node.game.start();
 
 ## Creating and Exchanging Messages
 
-Clients communicate with other clients with [game messages](Game-Messages-v1).
+Clients communicate with other clients with [game messages](Game-Messages-v2).
 All game messages are routed through the nodeGame server that checks the
 permissions of the sender before delivering the message.
 
@@ -219,13 +219,13 @@ node.get('myData', 'receiver', function(response) {
 
 `in.say.DATA` and `in.get.DATA` are two examples of _events_ available
 in nodeGame. The full list of all nodeGame events to which you can
-listen is available [here](Events-v1).
+listen is available [here](Events-v2).
 
 ## Timers
 
 In nodeGame, it is easy to create timers, fire an event at a specific
 given interval, or measure the time passed between two events. For
-details, refer to the [Timer API page](Timer-API-v1).
+details, refer to the [Timer API page](Timer-API-v2).
 
 
 ## Controlling the Console Output

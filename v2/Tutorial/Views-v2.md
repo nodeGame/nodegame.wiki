@@ -1,6 +1,6 @@
 - status: complete
 - version: 2.x
-- follows from: [Synchronization](Synchronization-v1)
+- follows from: [Synchronization](Synchronization-v2)
 
 ## Overview
 
@@ -135,6 +135,6 @@ and allows to select one from a list.
   
 ## Next Topics
 
-Next: [Miscellaneous](Miscellaneous-v1)
+Next: [Miscellaneous](Miscellaneous-v2)
 
 

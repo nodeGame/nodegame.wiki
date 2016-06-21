@@ -1,6 +1,6 @@
 - status: complete
 - version: 2.x
-- follows from: [Miscellaneous](Miscellaneous-v1)
+- follows from: [Miscellaneous](Miscellaneous-v2)
 
 ## Overview
 
@@ -58,7 +58,7 @@ true. Finally, create your codes in file `auth/auth.codes.js`. When
 authorization is correctly setup, all players must connect through the
 address `http://yourserver/yourgame/auth/id/password`, where id and
 password are as you specified in your codes list. See the
-[Game Advanced](Game-Advanced-v1) page for details.
+[Game Advanced](Game-Advanced-v2) page for details.
 
 6. **Add aliases.** If the address bar of the browser is visible (this
 is normally the case online), the name of the game will be readable
@@ -78,7 +78,7 @@ the `alias` field.
 parameters along the url of the nodeGame server. They instruct the
 nodeGame channel to setup the incoming connection in a given way, for
 example defining the client type and connecting room. For details see
-[here](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v1#client_types).
+[here](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v2#client_types).
 Channel query parameters should be disabled when running experiments
 online (remember you can still add computer-controlled players from
 the monitor interface), while they might be kept on in the lab as long

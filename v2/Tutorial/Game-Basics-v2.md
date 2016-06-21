@@ -1,6 +1,6 @@
 - status: complete
 - version: 2.x
-- follows from: [Getting Started](Getting-Started-v1)
+- follows from: [Getting Started](Getting-Started-v2)
 
 ## Create a New Game Directory
 
@@ -45,7 +45,7 @@ game folder will contain the following sub-folders and files:
 
 In this basic guide we focus only on the items in bold. They are
 enough to get you started. For information about the other folders and
-files refers to the [Game Advanced](Game-Advanced-v1) page.
+files refers to the [Game Advanced](Game-Advanced-v2) page.
 
 ### game/ folder
 
@@ -135,7 +135,7 @@ stager.step('results');
 ```
 
 For a complete guide about how to define game sequences refer to the
-[Stager API](Stager-API-v1).
+[Stager API](Stager-API-v2).
 
 <a name="client_types"></a>
 #### The client_types/ folder
@@ -158,7 +158,7 @@ the name of the client type, that is the `player` client type is saved
 in the `player.js` file. 
 
 For a complete guide about how to implement client types refer to the
-page on [Client Types](Client-Types-v1).
+page on [Client Types](Client-Types-v2).
 
 ### The public/ folder
 
@@ -167,7 +167,7 @@ by the game. At least one index file must be specified here.
 
 If you wish to create HTML pages dynamically, for example customizing
 the language of each page, you should use the `views/` folder. See the
-[Views](Views-v1) page for help.
+[Views](Views-v2) page for help.
 
 ### The waitroom/ folder
 
@@ -204,4 +204,4 @@ waiting room. The meaning of the main options is described below.
 ## Next Topics
 
 * Next:
-  [Learn how to implement client types for your game](Client-Types-v1)
+  [Learn how to implement client types for your game](Client-Types-v2)
