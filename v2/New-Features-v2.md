@@ -1,9 +1,12 @@
 - status: incomplete
 - version: 2.x
 
-## New features
+## New features in nodeGame 2.x
 
-TODO: comment
+nodeGame 2.x introduced several stability and compatibility fixes (not
+listed below), and the following new features:
+
+TODO: add brief description.
 
 1. Game Levels
 
