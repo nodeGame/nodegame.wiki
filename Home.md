@@ -1,6 +1,6 @@
 ## nodeGame v. 2.x-alpha User Manual
 
-#### Expected Release Date: 21/06/2016 
+#### Release Date: 23/06/2016 
 
 **Important!** nodeGame 2.x is still an alpha version! Please report
 bugs in the software or incorrect information in the documentation to
