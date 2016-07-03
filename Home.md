@@ -8,8 +8,9 @@ href="https://groups.google.com/forum/?fromgroups#!forum/nodegame">mailing
 list</a> or contact directly the main developer at
 <mailto:info@nodegame.org>.
 
-The documentation is currently being ported from version 1.0, and some
-of the new features might not be documented yet. Hold on!
+**Hold on!** The documentation for v.2.0 is currently being ported
+from version 1.0, and some of the new features might not be documented
+yet.
 
 * **Welcome 2.x:**
   - [New Features](New-Features-v2)
