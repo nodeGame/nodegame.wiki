@@ -14,6 +14,7 @@ game might not run properly.
 2. `settings.TIMER` in file `game.settings.js` is now a default object
 containing the `timer` property of all the steps of the game. If your
 game had already an object with the same, it should be renamed or the
-game might not run properly
+game might not run properly.
 
-3. TODO: continue the list.
+3. `settings.WAIT_TIME` in file `game.settings.js` is now the default
+waiting time in case of disconnection of a player (in milliseconds).
