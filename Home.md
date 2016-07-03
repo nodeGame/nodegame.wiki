@@ -1,14 +1,15 @@
-## nodeGame v. 2.x-alpha User Manual
+## nodeGame v. 2.0 User Manual
 
-#### Release Date: 23/06/2016 
+#### Release Date: 2.0-alpha 23/06/2016 
 
-**Important!** nodeGame 2.x is still an alpha version! Please report
-bugs in the software or incorrect information in the documentation to
-the <a
+**Important!** nodeGame 2.0 is still in alpha version! Please report
+bugs in the software to the <a
 href="https://groups.google.com/forum/?fromgroups#!forum/nodegame">mailing
 list</a> or contact directly the main developer at
 <mailto:info@nodegame.org>.
 
+The documentation is currently being ported from version 1.0, and some
+of the new features might not be documented yet. Hold on!
 
 * **Welcome 2.x:**
   - [New Features](New-Features-v2)
