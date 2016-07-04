@@ -15,6 +15,7 @@ game folder will contain the following sub-folders and files:
 * **data/**
 * **requirements/**
 * **views/**
+* **levels/**
 * **package.json**
 
 In this advanced guide we focus on the items in bold. The other items
@@ -322,6 +323,25 @@ the content of the templates.
 
 For a full guide about how to create views see the [Views](Views-v2)
 page.
+
+### levels/ folder
+
+Game levels allow the division of the experiment in multiple parts,
+each of which can have a separate waiting room and separate
+synchronization rules. For example, an experiment could start with a
+first part where participants do not interact with each other, but
+they only answer some survey questions. Only in part 2, they would
+reach a waiting room and form groups for synchronous play. Introducing
+multiple game levels has the advantage to reduce the number of
+dropouts in later parts, for example where synchronous play is
+happening.  
+
+To create a new game level, create a new folder with the name of the
+level -- e.g. "part2" -- inside the `levels/` directory. Then, inside
+the new game level directory, add a `game/` folder, and optionally a
+`waitroom/` folder, following exactly the same structure as for the
+folders with the same name at the top-level of the directory.
+
 
 ### package.json
 
