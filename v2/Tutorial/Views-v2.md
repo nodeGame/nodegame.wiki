@@ -126,15 +126,16 @@ Such information will be collected and can be queried by connected
 clients. For example, the [Language Selector](LanguageSelector-Widget)
 widget automatically displays all the languages available for a game
 and allows to select one from a list.
+  
+## Next Topics
+
+Next: [Miscellaneous](Miscellaneous-v2)
 
 ## See Also
 
 * [ultimatum game views/ folder](https://github.com/nodeGame/ultimatum/tree/master/views)
 * [nodegame-server HTTP configuration file](https://github.com/nodeGame/nodegame-server/blob/master/conf/http.js)
 * [nodegame-server Page-Manager file](https://github.com/nodeGame/nodegame-server/blob/master/lib/PageManager.js)
-  
-## Next Topics
 
-Next: [Miscellaneous](Miscellaneous-v2)
 
 
