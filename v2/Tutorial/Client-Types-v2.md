@@ -15,6 +15,9 @@ the next stage.
 
 ## Implementation
 
+
+### Game Sequence
+
 Let us assume that the file `game.stages.js` contains the following
 game sequence definition:
 
@@ -31,9 +34,32 @@ a default callback function (property name `cb`), that the client
 types will extend / overwrite.
 
 
-Inside the `client_types/` directory each client type is contained in
-an own file and begins with a function definition:
+### Client Types
 
+Each client type is defined in a separate file inside the
+`game/client_types/` directory. Client types are constructed by adding
+properties to the "empty" stages and steps created in the game
+sequence, and available through the stager object. 
+
+By default, steps inherit all the properties defined by the stage in
+which they are included. Moreover, stages inherit all "default"
+properties defined at the stager level. For example, if we define the
+property coins as follows:
+
+
+```javascript
+stager.setDefaultProperty("coins", 100);
+stager.extendStage("game", { coins: 200 });
+stager.extendStep("decision", { coins: 50 });
+```
+
+then, during the game, invoking `node.game.getProperty("coins")` would
+return 50 in step "decision", 200 in steps "results" inside the "game"
+stage, and 100 in any other step.
+
+#### Definition
+
+Each client type begins with a function definition:
 
 ```javascript
 module.exports = function(treatmentName, settings, stager, setup, gameRoom) {
@@ -56,9 +82,7 @@ overwritten with the following call:
 stager.extendStep('instructions', {
     cb: function() {
         // The code defining what the stage instructions will do goes here.
-    },
-    // Injecting a game variable into the instructions step.
-    timer: settings.TIMER
+    }
 });
 ```
 
@@ -67,7 +91,7 @@ When extending the step, it is possible to add new properties as well.
 ```javascript
 stager.extendStep('instructions', {
     // Injecting a game variable into the instructions step.
-    timer: settings.TIMER
+    coins: settings.COINS
 });
 ```
 
