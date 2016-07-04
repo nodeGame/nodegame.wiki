@@ -115,7 +115,8 @@ default ones. For example:
 When a new game starts, a treatment is assigned to it. Then, all the
 game variables are sent automatically to every connected client and
 saved in the object `node.game.settings`; moreover, selected settings
-are also available during the definition of client types.
+are also available during the definition of client types (see Section
+[Client Type](Client-Types-v2).
 
 #### game.setup.js
 
