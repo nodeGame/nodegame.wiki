@@ -112,10 +112,24 @@ default ones. For example:
 }
 ```
 
-When a new game starts, a treatment is assigned to it. Then, all the
-game variables are sent automatically to every connected client and
-saved in the object `node.game.settings`; moreover, selected settings
-are also available during the definition of client types (see Section
+Game developers can define as many game variables as needed, however
+some names are reserved for special purposes. They are:
+
+ * TIMER: an object containing the values (in milliseconds) of the
+   timers of each step. If a step with the same of one of the
+   properties of the TIMER object is found, then a new timer is
+   instantiated with the duration (or options) containing in the TIMER
+   object.
+ * WAIT_TIME: the default waiting time (in seconds) for a disconnected
+   player to reconnect.
+
+##### Treatments
+
+When a new game starts, the waiting room assigns a treatment to
+it. All the game variables are sent automatically to every connected
+client and are available through the object `node.game.settings`.
+Moreover, treatment's settings are also available during the
+definition of client types (see Section
 [Client Types](Client-Types-v2)).
 
 #### game.setup.js
