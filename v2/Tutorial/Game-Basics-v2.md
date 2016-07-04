@@ -41,6 +41,7 @@ game folder will contain the following sub-folders and files:
 * data/
 * requirements/
 * views/
+* levels/
 * package.json
 
 In this basic guide we focus only on the items in bold. They are
@@ -82,6 +83,13 @@ default ones. For example:
   
   EXCHANGE_RATE: 0.0001,
   
+  TIMER: {  
+      instructions: 60000,
+      bidder: 30000,
+  },
+  
+  WAIT_TIME: 30000,
+  
   // The treatments object is a special default variable
   // which contains treatments objects.
   treatments: {
@@ -93,12 +101,12 @@ default ones. For example:
           // but still inherits EXCHANGE_RATE.
           COINS: 1000,
           
-          // Defines a new variable named TIMER.
-          TIMER: 5000
+          // Defines a new variable named TEXT.
+          TEXT: "You are rich now!"
           
-      },
+      }
       
-      // Other treatments would follow.
+      // Other treatments would follow below.
       
   }
 }
