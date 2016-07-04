@@ -26,7 +26,9 @@ computer.
  [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.sh)
  or
  [Windows](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.cmd)
- 2. Right click and 'save as' the installer into your computer. If you are using Windows make sure to save the installer as a normal file, and not as a text file.
+ 2. Right click and 'save as' the installer into your computer. If you
+ are using Windows make sure to save the installer as a normal file,
+ and not as a text file.
  3. If you are using Mac/Linux, open a terminal and type the following commands: 
  
     ```
