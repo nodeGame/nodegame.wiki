@@ -12,6 +12,7 @@
 - Open a terminal and browse to the `nodegame/` folder
 - Start the server with the command: `node launcher.js`
 - Open two or more browser tabs pointing to `localhost:8080/ultimatum`
+- Alternatively, launch a bot connecting to: `localhost:8080/ultimatum/?clientType=autoplay`
 - Open one browser tab pointing to `localhost:8080/ultimatum/monitor/`
 
 ## Installation
