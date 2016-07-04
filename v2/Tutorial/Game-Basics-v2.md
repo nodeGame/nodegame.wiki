@@ -88,7 +88,7 @@ default ones. For example:
       bidder: 30000,
   },
   
-  WAIT_TIME: 30000,
+  WAIT_TIME: 30,
   
   // The treatments object is a special default variable
   // which contains treatments objects.
