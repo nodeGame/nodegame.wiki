@@ -95,6 +95,22 @@ stager.extendStep('instructions', {
 });
 ```
 
+### Step Properties
+
+Game developers can define their as many properties as needed to steps
+and stages, but some names are already reserved by the nodeGame engine
+for special purposes. The most important reserved properties are:
+
+ * **frame**: the url of the page to load, or an object containing options.
+ * **cb**: the callback (cb) function to be executed after the frame
+ is loaded, but before the player can interact with it.
+ * **done**: the callback function that is executed when `node.done`
+ is executed to terminate a step.
+ * **timer**: the duration of the timer for current step (in milliseconds).
+ * **timeup**: the callback function execute when the timer of step
+ expires.
+ * **init**, **exit**: see below
+
 ### Init and Exit Functions
 
 It is possible to execute callbacks just before and after a certain
