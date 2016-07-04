@@ -182,4 +182,4 @@ node.game.memory.select('done').first();
 
 ## Next Topics
 
-* Next: [Game Advances](Game-Advanced-v2)
+* Next: [Game Advanced](Game-Advanced-v2)
