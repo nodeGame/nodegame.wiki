@@ -4,7 +4,7 @@
 ## Migrating to nodeGame 2.x
 
 nodeGame version 2.x introduced only minor changes that are backward
-incompatible. They are as listed here:
+incompatible. They are listed here:
 
 1. `node.game.timer` is now a default object, containing the default
 timer of the game. If your game already defined an object under the
@@ -13,16 +13,18 @@ game might not run properly.
 
 2. `settings.TIMER` in file `game.settings.js` is now a default object
 containing the `timer` property of all the steps of the game. If your
-game had already an object with the same, it should be renamed or the
-game might not run properly.
+setting file is already using a property with the same, it should be
+renamed or the game might not run properly.
 
 3. `settings.WAIT_TIME` in file `game.settings.js` is now the default
-waiting time in case of disconnection of a player (in milliseconds).
+waiting time in case of disconnection of a player (in
+milliseconds). If your setting file is already using a property with
+the same, it should be renamed or the game might not run properly.
 
 4. The following step-properties are now used by nodeGame: `init`,
-`exit`, `frame`, `widget`, `timeup`, `reconnect`, `pushClients`.
-
-5. The following step-properties are used by widgets: `donebutton`.
+`exit`, `frame`, `widget`, `timeup`, `reconnect`, `pushClients`. If
+your game had already an step-property with the same, it should be
+renamed or the game might not run properly.
 
 ## Next Topics
 
