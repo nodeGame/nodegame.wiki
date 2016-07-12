@@ -20,7 +20,7 @@ game might not run properly.
 waiting time in case of disconnection of a player (in milliseconds).
 
 4. The following step-properties are now used by nodeGame: `init`,
-`exit`, `frame`, `widget`, `timeup`, `reconnect`.
+`exit`, `frame`, `widget`, `timeup`, `reconnect`, `pushClients`.
 
 5. The following step-properties are used by widgets: `donebutton`.
 
