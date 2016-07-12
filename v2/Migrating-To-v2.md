@@ -28,4 +28,4 @@ renamed or the game might not run properly.
 
 ## Next Topics
 
-Next: [Read the Tutorial](Getting-Started-v2)
+Next: [Start the Tutorial v.2](Getting-Started-v2)
