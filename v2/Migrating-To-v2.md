@@ -1,4 +1,4 @@
-- status: incomplete
+- status: complete
 - version: 2.x
 
 ## Migrating to nodeGame 2.x
@@ -18,3 +18,12 @@ game might not run properly.
 
 3. `settings.WAIT_TIME` in file `game.settings.js` is now the default
 waiting time in case of disconnection of a player (in milliseconds).
+
+4. The following step-properties are now used by nodeGame: `init`,
+`exit`, `frame`, `widget`, `timeup`, `reconnect`.
+
+5. The following step-properties are used by widgets: `donebutton`.
+
+## Next Topics
+
+Next: [Read the Tutorial](Getting-Started-v2)
