@@ -18,7 +18,9 @@
 ## Installation
 
 First, make sure to have a recent version of [node.js](http://nodejs.org) installed on your
-computer. 
+computer. **Important**: the installer looks for an executable named _node_,
+and not _nodejs_ as installed by several linux distributions. If your
+executable is named _nodejs_, then make a symbolic link to _node_.
 
 ### Stable version
 
