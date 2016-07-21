@@ -12,16 +12,15 @@ in the client types files.
 
 ## Implementation
 
-A step callback must prepare the step to played, and flag it as _done_
-when certain conditions are met.
+A step callback must prepare the page, handle user interaction with
+it, and call `node.done()` when the step is completed.
 
-### Preparing the step: the node object, and the W object
+### The node object, and the W object
 
-The preparation of the step requires accessing methods of the `node`
-object which is available inside the step callback. When the step
-callback is executed in the browser, additionally the `node.window`
-object is available (aliased to the global `W` object), exposing
-methods to manipulate the browser's window.
+The `node` object which is available inside a step callback. When the
+step callback is executed in the browser, additionally the
+`node.window` object is available (aliased to the global `W` object),
+exposing methods to manipulate the browser's window.
 
 What to do here really depends on what the game designer is trying to
 achieve, and on the client type (`player` or `logic`).
