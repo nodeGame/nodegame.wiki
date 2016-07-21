@@ -57,7 +57,7 @@ then, during the game, invoking `node.game.getProperty("coins")` would
 return 50 in step "decision", 200 in steps "results" inside the "game"
 stage, and 100 in any other step.
 
-#### Definition
+#### Defining a client type
 
 Each client type begins with a function definition:
 
