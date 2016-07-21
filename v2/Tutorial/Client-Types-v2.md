@@ -158,19 +158,19 @@ stager.setOnInit(function() {
 
 Notice that if the callback property (`cb`) of a step is not defined
 nor extended, the default callback is applied. The default callback
-just prints the name of the step, and calls `node.done()`.
+just prints the name of the step, does nothing.
 
 It is possible to overwrite the default callback with a custom one:
 
 ```javascript
 stager.setDefaultCallback(function() {
-    console.log('I am the new default callback, and I do not call node.done()');
+    console.log('I am the new default callback!');
 });
 ```
 
-Changing the default callback affects all callbacks that were not
-explicitly defined before finalizing the state of the stager, e.g. by
-calling `stager.getState()`.
+The default callback is inserted into all steps that did not define
+one when the stager gets finalized, i.e. by calling
+`stager.getState()`.
 
 ### Returning the State of the Stager
 
