@@ -22,10 +22,7 @@ step callback is executed in the browser, additionally the
 `node.window` object is available (aliased to the global `W` object),
 exposing methods to manipulate the browser's window.
 
-What to do here really depends on what the game designer is trying to
-achieve, and on the client type (`player` or `logic`).
-
-However, common actions are as follows:
+Common operations the API to achieve them are:
 
 * loading a new frame (only in the browser):
   
