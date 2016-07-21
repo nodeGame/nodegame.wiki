@@ -74,9 +74,12 @@ The client type has access to following parameters:
 * a stager object initialized with the sequence from `game.stages`,
 * and a reference to the game room object.
 
-
-Then the `cb` (callback) property of the step object with is
-overwritten with the following call:
+The task of the game developer here is to add/extend the properties of
+each step (as defined in the game sequence) using the api
+`stager.extendStep`. One of the most important properties to extend is
+the `cb` (callback) property, that defines what will happen in the
+step after the page has been loaded. The `cb` property can be overwritten
+with the following call:
 
 ```javascript
 stager.extendStep('instructions', {
@@ -85,8 +88,7 @@ stager.extendStep('instructions', {
     }
 });
 ```
-
-When extending the step, it is possible to add new properties as well.
+and new properties can be added as well:
 
 ```javascript
 stager.extendStep('instructions', {
@@ -94,6 +96,7 @@ stager.extendStep('instructions', {
     coins: settings.COINS
 });
 ```
+
 
 ### Step Properties
 
