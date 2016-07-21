@@ -3,8 +3,8 @@
 
 ## Quick start
 
-- Download version 4.x of [node.js](http://nodejs.org) for your
-  platform
+- Download version 4.x (or higher) of [node.js](http://nodejs.org) for
+  your platform
 - Download and run the install scripts for
   [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.sh)
   or
@@ -17,10 +17,12 @@
 
 ## Installation
 
-First, make sure to have a recent version of [node.js](http://nodejs.org) installed on your
-computer. **Important**: the installer looks for an executable named _node_,
-and not _nodejs_ as installed by several linux distributions. If your
-executable is named _nodejs_, then make a symbolic link to _node_.
+First, make sure to have a recent version of
+[node.js](http://nodejs.org) installed on your
+computer. **Important**: some Linux distributions install an
+executable named _nodejs_, and it might cause the installation to
+break. If this is the case, then make a symbolic link from _nodejs_ to
+_node_.
 
 ### Stable version
 
