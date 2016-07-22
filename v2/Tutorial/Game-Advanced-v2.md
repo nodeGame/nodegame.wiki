@@ -30,7 +30,6 @@ The following files are available:
 
 * auth.settings.js
 * auth.js
-* auth.codes.js
 
 #### auth.settings.js
 
@@ -39,32 +38,38 @@ enable authorization for your channel. Just set:
 
     enabled: true
     
-If authorization is enabled, then the list of valid authorization
-codes must be provided in the `codes` property. It can contains
-directly an array of codes objects, or the path to the codes file,
-exporting a function returning the array of codes. The default name
-codes file is "auth.codes.js".
+If authorization is enabled, then the next variable examined is
+`mode`. There are five authorization modes:
 
-If authorization is enabled, players must connect to the address:
+   1. **dummy**: Creates a creates dummy ids and passwords in
+   sequential order. Useful for debugging purposes.
+   
+   2. **auto**: Creates random 8-digit alphanumeric ids and passwords.
+   
+   3. **local**: reads the authorization codes from a file. By
+                 default, `codes.json` and `code.csv` are tried in
+                 sequence. A custom file can be specified using the
+                 `inFile` variable (supported formats: json and csv).
+                 
+   4. **remote**: fetches the authorization codes from a remote URI.
+                 Supported protocol:
+                 (DeSciL)[http://www.descil.ethz.ch] protocol.
+                 
+   5 **custom**: The `customCb` property will be executed in order to
+                 get the authorization codes. The input parameters
+                 are: the settings object itself, and done callback
+                 for asynchronously returning the codes.
+
+If authorization is enabled, (assuming your experiment is called
+_myexperiment_) players must connect to the address:
 
     http://localhost:8080/myexperiment/auth/id/password 
 
-assuming your experiment is called _myexperiment_
 
 Notice that the password parameter can be omitted if it not specified
 in the codes array (see below).
 
-All the variables in this file are then passed as a parameter of the
-function exported in the codes file. The property `mode` controls how
-the codes are generated in the default code function.
-
-#### auth.codes.js
-
-If authorization is enabled in auth.settings.js, and the default
-`codes` option is not overridden, then this file must return a
-function that (synchronously or asynchronously) returns an array of
-code objects. 
-
+##### Codes format
 
 A code object contains an id field and optionally and pwd field. For
 example:
@@ -76,21 +81,32 @@ example:
 } 
 ```
 
-All the codes returned by the codes function will be loaded into the
-channel registry and will be available as long as the server is
-running. Notice that any additional property (besides `id`, and `pwd`)
-will also be added to the codes objects in the registry.
+Notice that any additional property (besides `id`, and `pwd`) will
+also be added to the code objects in the registry.
 
-The code function accepts two parameters: an object with the
-authorization settings as in auth.settings.js file, and a _done_
-function to return the array of codes asynchronously. For example:
 
-```javascript
-    loadCodesFromDatabase(function(err, codes) {
-        // Codes are loaded, return them.
-        done(err, codes);
-    });
-```
+##### Authorization variables
+
+
+- **nCodes**: (modes: 'dummy', 'auto') The number of codes to
+    create. Default: 100
+     
+- **addPwd**: (modes: 'dummy', 'auto') If TRUE, a password field is
+    added to each code. Default: FALSE
+
+- **codesLength**: (modes: 'auto') The length of generated
+    codes. Default: `{ id: 8, pwd: 8, AccessCode: 6, ExitCode: 6 }`
+
+- **inFile**: (modes: 'local') The name of the codes file inside `auth/`
+   directory or a full path to it. Supported formats: csv and json.
+     
+- **dumpCodes**: (all modes) If TRUE, all imported codes will be
+    dumped into file `outFile`. Default: TRUE
+
+- **outFile**: (all modes) The name of the codes dump file inside
+     *`auth/` directory or a full path to it. The variable is only
+     *used, if `dumpCodes` is TRUE. Available formats: csv and json.
+
 
 #### auth.js
 
@@ -171,12 +187,17 @@ connect from the index file of the game.
 
 The options for the player and admin server are specified inside the
 `playerServer` and `adminServer` properties. However, if both servers
-share the same options, then just a string with the name of the two
-different endpoints must be specified.
+share the same options, then there is no need to declare these
+objects. In this case, the default endpoints will be used: the name of
+the channel (for player server), and the name of channel /admin (for
+admin server). 
 
-If different options apply to each server, `playerServer` and
-`adminServer`, then they must be specified as configuration objects,
-and the name of the _endpoint_ specified as a key in the object.
+However, if only the endpoint is different between server and admin
+server, then `playerServer` and `adminServer` can be specified as
+string containing the names of the endpoints.
+
+If `playerServer` and `adminServer` are specified as objects, then
+property _endpoint_ contains the endpoints for each server.
 
 An example of configuration object follows:
 
@@ -196,10 +217,6 @@ module.exports = {
     adminServer: 'mygame/admin',
 
     // All options below are shared by player and admin servers.
-
-    // Default verbosity for node instances running in the channel,
-    // e.g.: logics, bots, etc.
-    verbosity: 100,
 
     // If TRUE, players can invoke GET commands on admins.
     getFromAdmins: true,
@@ -232,7 +249,6 @@ module.exports = {
 
 };
 ```
-
 
 #### channel.secret.js
 
