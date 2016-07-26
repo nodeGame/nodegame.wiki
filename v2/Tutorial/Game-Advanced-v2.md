@@ -207,7 +207,12 @@ module.exports = {
     // By default the name of the channel is the name of the game,
     // as found in the package.json file. This means that files will
     // be served from the address http://myserver/gameName/
-    // Here you can add aliases to enable urls like: http://myserver/alias/
+    // Here you can add aliases to enable urls like: http://myserver/alias/\
+    //
+    // Important! `node.connect()` (usually in `public/js/index.js`) needs 
+    // to use the real channel name, so you might need to pass it explicitly:
+    // `node.connect('/gameName').
+    //
     // alias: [],
 
     // Name of the endpoint for socket.io player connections
