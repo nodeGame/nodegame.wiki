@@ -93,7 +93,7 @@ are forced to disconnect. To enable, add `pushClients: true` to all
 the steps and/or stages of the game sequence where you would like the
 logic to execute this feature.
 
-9. **Make sure have removed all `debugger` statements.** If you made
+9. **Make sure to have removed all `debugger` statements.** If you made
 use of the Node.js debugger there is a good chance that you forgot a
 debugger statement. To check for forgotten debugger statements you can
 run the _grep_ program in your `game/` folder: `grep debugger ./
@@ -108,7 +108,10 @@ with the command `npm install -g jshint` (might need admin rights),
 and then run jshint inside your `game/` folder: `jshint
 --show-non-errors *`.
 
+### And then...
 
+Make sure you re-run your game at least once after having 
+edited your sources with production settings...and you are good to go!
   
 ## Go Back to
 
