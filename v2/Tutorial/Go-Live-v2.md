@@ -60,18 +60,22 @@ address `http://yourserver/yourgame/auth/id/password`, where id and
 password are as you specified in your codes list. See the
 [Game Advanced](Game-Advanced-v2) page for details.
 
-6. **Add aliases.** If the address bar of the browser is visible (this
-is normally the case online), the name of the game will be readable
-there. It might be that the name is already indicative of the research
-question at stake. For example, if the name of the game contains the
-word "sharing," this might prime participants towards more cooperative
-behavior. To avoid this, you can setup a neutral alias, such as "game"
-or "experiment" that will be displayed instead of the actual game
-name. Notice that the name of the pages and treatments are never
-displayed in the address bar, so you don't have to worry about
-those. To add one or more aliases edit the file
+6. **Add/remove aliases or set as default channel.** If the address
+bar of the browser is visible (as it is usually the case), the name of
+the game will be readable there. It might be that the name is already
+indicative of the research question at stake. For example, if the name
+of the game contains the word "sharing," this might prime participants
+towards more cooperative behavior. To avoid this, you can setup a
+neutral alias, such as "game" or "experiment" that will be displayed
+instead of the actual game name. Alternatively, you can set the
+channel of the game as the "default" channel, and in such a case no
+name will appear at all (when you specify a default channel, other
+games might no longer be reachable). Notice that the name of the pages
+and treatments are never displayed in the address bar, so you don't
+have to worry about those. To add one or more aliases edit the file
 `channel/channel.settings.js` and type the name of the aliases inside
-the `alias` field.
+the `alias` field. To set the game as the "default" channel, add
+`defaultChannel: true`.
 
 7. **Disable Channel Query Parameters.** Channel query parameters
 (also called socket-io query parameters) are passed as extra
