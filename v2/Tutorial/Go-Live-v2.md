@@ -50,12 +50,12 @@ custom reconnection handler.
 
 5. **Add authorization rules.** When authorization is on, only one tab
 per browser is allowed to connect to the game. Connecting a second tab
-will cause disconnecting the previous one. To enable authorization
-make sure you have valid `channel.credentials.js` and
-`channel.secret.js` files (not the sample ones) inside the `channel/`
-folder. Then in file `auth/auth.settings.js` set `enabled` equal to
-true and specify an authorization mode. When authorization is
-correctly setup, all players must connect through the address
+will disconnect the previous one. To enable authorization make sure
+you have valid `channel.credentials.js` and `channel.secret.js` files
+(not the sample ones) inside the `channel/` folder. Then in file
+`auth/auth.settings.js` set `enabled` equal to true and specify an
+authorization mode. When authorization is correctly setup, all players
+must connect through the address
 `http://yourserver/yourgame/auth/id/password`, where id and password
 are as you specified in your codes list. It is also a good idea to
 change the administrative endpoint from `/admin` to something else; to
