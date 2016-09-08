@@ -54,11 +54,14 @@ will cause disconnecting the previous one. To enable authorization
 make sure you have valid `channel.credentials.js` and
 `channel.secret.js` files (not the sample ones) inside the `channel/`
 folder. Then in file `auth/auth.settings.js` set `enabled` equal to
-true. Finally, create your codes in file `auth/auth.codes.js`. When
-authorization is correctly setup, all players must connect through the
-address `http://yourserver/yourgame/auth/id/password`, where id and
-password are as you specified in your codes list. See the
-[Game Advanced](Game-Advanced-v2) page for details.
+true and specify an authorization mode. When authorization is
+correctly setup, all players must connect through the address
+`http://yourserver/yourgame/auth/id/password`, where id and password
+are as you specified in your codes list. It is also a good idea to
+change the administrative endpoint from `/admin` to something else; to
+do so edit `channel.settings.js` and specify a new endpoint for
+`adminServer`. See the [Game Advanced](Game-Advanced-v2) page for
+details.
 
 6. **Add/remove aliases or set as default channel.** If the address
 bar of the browser is visible (as it is usually the case), the name of
