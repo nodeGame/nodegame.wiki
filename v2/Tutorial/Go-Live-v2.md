@@ -91,9 +91,7 @@ for online games. If enabled, non-responsive clients will be pinged
 and asked to advance to the next step. If still unresponsive, clients
 are forced to disconnect. To enable, add `pushClients: true` to all
 the steps and/or stages of the game sequence where you would like the
-logic to execute this feature. As this option is still _experimental_,
-make sure to test the effects of activating it before running your
-live session.
+logic to execute this feature.
 
 9. **Make sure have removed all `debugger` statements.** If you made
 use of the Node.js debugger there is a good chance that you forgot a
