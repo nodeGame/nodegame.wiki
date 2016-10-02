@@ -1,5 +1,5 @@
 - status: complete
-- version: 2.x
+- version: 3.x
 
 ## Top New features in nodeGame 3.x 
 
@@ -42,4 +42,4 @@ components.
 
 ## Next Topics
 
-Next: [Migrating to v.2](Migrating-To-v3)
+Next: [Migrating to v.3](Migrating-To-v3)

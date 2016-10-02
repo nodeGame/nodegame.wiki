@@ -1,5 +1,5 @@
 - status: complete
-- version: 2.x
+- version: 3.x
 - follows from: [Game-Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v3#client_types)
 
 ## Overview

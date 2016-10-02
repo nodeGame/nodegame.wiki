@@ -1,5 +1,5 @@
 - status: complete
-- version: 2.x
+- version: 3.x
 - follows from: [Game Advanced](Game-Advanced-v3)
 
 ## Overview

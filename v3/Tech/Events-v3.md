@@ -1,7 +1,7 @@
 # Events
 
 - status: complete
-- version: 2.x
+- version: 3.x
 
 ## Introduction
 

@@ -1,6 +1,6 @@
 # Language Selector Widget
  - status : incomplete
- - version : 2.x
+ - version : 3.x
 
 ## Illustration
 <figure>
