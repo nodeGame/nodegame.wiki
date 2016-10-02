@@ -21,11 +21,15 @@ to the new game room; and more.
 the interface. Results saved in the `data/` folder are automatically
 available for download. Server logs are also available for download.
 
-5. **Improved waiting room**: new options and methods to
-check requirements of incoming connections: 
+5. **Improved waiting room**: new options and methods to dispatch
+games (e.g. player grouping and sorting).
 
 6. **Improved requirements checkings**: new options and methods to
-check requirements of incoming connections: 
+check requirements of incoming connections (e.g. browser detect,
+resolution checkings)
+
+6. **Improved authorization settings**: new options and methods to
+authorize players (e.g. claiming id)
 
 7. **Default channel**: a game can now be set to be the "default
 game," and it will be served directly from the main server url.
