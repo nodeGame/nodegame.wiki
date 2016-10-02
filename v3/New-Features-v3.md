@@ -1,49 +1,40 @@
 - status: complete
 - version: 2.x
 
-## Top New features in nodeGame 2.x
+## Top New features in nodeGame 3.x 
 
-1. **Game Levels**: divide a game in multiple parts, each with a
-separate waiting room and game sequence.
+1. **Enhanced security**: fixed security issue that allowed clients to
+connect by-passing authorization rules.
 
-2. **Enhanced Waiting Room**: new features and criteria for
+2. **Amazon Mechanical Turk integration**: command line interactive
+utility for: (i) controlling the state of a HIT, and (ii) for handling
+the approval/rejection of a task, granting bonuses, and assigning
+qualifications.
+
+3. **Improved resource caching**: new features and criteria for
 dispatching game rooms, such as: title blinks and a sound is played to
 alert player of the start of a game; the start of a game can be
 set in the future; clients are pinged one more time before move them
 to the new game room; and more.
 
-3. **Matcher**: the Matcher class allows one to creates matches of
-players according to predefined algorithms. At the moment are
-available: *round-robin* (perfect stranger matching) and *random*.
+4. **Improved Monitor**: improved support for dispatching games from
+the interface. Results saved in the `data/` folder are automatically
+available for download. Server logs are also available for download.
 
-4. **Enhanced disconnection handler**: most of the complexity is now
-moved in the background and a default reconnection handler is added to
-every logic.
+5. **Improved waiting room**: new options and methods to
+check requirements of incoming connections: 
 
-5. **pushClients feature**: for selected steps, it is possible to
-enforce a time limit on clients and push them to the next step, even
-if a recoverable error has occurred on the remote machine.
+6. **Improved requirements checkings**: new options and methods to
+check requirements of incoming connections: 
 
-6. **New Window commands**: additional commands to interact with the
-DOM and the browser's window, such as `W.setInnerHTML`,
-`W.searchReplace`, `W.onFocusIn`, `W.onFocusOut`,
-`W.disableBackButton`, etc.
+7. **Default channel**: a game can now be set to be the "default
+game," and it will be served directly from the main server url.
 
-7. **New Step-Properties:** such as: `init`, `exit`, `timeup`, `frame`,
-`widget`, `reconnect`, and more.
+8. **Improved disconnection/reconnection cycle**: proper cleanup of
+previous game upon reconnection; avoiding infinite reconnection loops.
 
-8. **Widget-Steps**: A widget can take care of handling a whole
-step. No code needed from developer!
-
-9. **New Widgets**: such as: `DoneButton`, `ChoiceTable`, `ChoiceGroup`,
-`ChoiceManager`, `MoodGauge`, `SVOGauge`.
-
-10. **Enhanced Requirements Room**: new features added to measure
-connection speed, cookie support, etc.
-
-11. **New options on launcher file**: such as: automatic rebuild of
-selected nodeGame components (for developers), and support for SSL.
-
+9. **Several minor bug-fixes and improvements**: in all nodeGame's
+components.
 
 ## Next Topics
 
