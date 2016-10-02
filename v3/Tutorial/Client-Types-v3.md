@@ -1,6 +1,6 @@
 - status: complete
 - version: 2.x
-- follows from: [Game-Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v2#client_types)
+- follows from: [Game-Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v3#client_types)
 
 ## Overview
 
@@ -188,8 +188,8 @@ object.
 
 ## Next Topics
 
-Next: [Step Callback Functions](Step-Callback-Functions-v2)
+Next: [Step Callback Functions](Step-Callback-Functions-v3)
 
 ## See Also
 
-- The full [Stager API](Stager-API-v2)
+- The full [Stager API](Stager-API-v3)

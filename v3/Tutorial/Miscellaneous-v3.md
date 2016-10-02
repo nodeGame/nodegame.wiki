@@ -1,6 +1,6 @@
 - status: complete
 - version: 2.x
-- follows from: [Views](Views-v2)
+- follows from: [Views](Views-v3)
 
 ## Overview
 
@@ -21,7 +21,7 @@ then query parameters would be attached to the end as follows:
 
 There are two channel parameters that can be set:
 
-* clientType: sets the [client type](Client-Types-v2) that will be
+* clientType: sets the [client type](Client-Types-v3) that will be
   assigned the connecting client.
 * startingRoom: sets the initial room where the client will be
   placed. If not specified, clients are placed first in the
@@ -37,5 +37,5 @@ add a `sioQuery = false` field.
 
 ## Next Topics
 
-Next: [Configure nodeGame for live experiments](Go-Live-v2)
+Next: [Configure nodeGame for live experiments](Go-Live-v3)
 

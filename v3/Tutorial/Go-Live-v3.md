@@ -1,6 +1,6 @@
 - status: complete
 - version: 2.x
-- follows from: [Miscellaneous](Miscellaneous-v2)
+- follows from: [Miscellaneous](Miscellaneous-v3)
 
 ## Overview
 
@@ -60,7 +60,7 @@ must connect through the address
 are as you specified in your codes list. It is also a good idea to
 change the administrative endpoint from `/admin` to something else; to
 do so edit `channel.settings.js` and specify a new endpoint for
-`adminServer`. See the [Game Advanced](Game-Advanced-v2) page for
+`adminServer`. See the [Game Advanced](Game-Advanced-v3) page for
 details.
 
 6. **Add/remove aliases or set as default channel.** If the address
@@ -85,7 +85,7 @@ the `alias` field. To set the game as the "default" channel, add
 parameters along the url of the nodeGame server. They instruct the
 nodeGame channel to setup the incoming connection in a given way, for
 example defining the client type and connecting room. For details see
-[here](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v2#client_types).
+[here](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v3#client_types).
 Channel query parameters should be disabled when running experiments
 online (remember you can still add computer-controlled players from
 the monitor interface), while they might be kept on in the lab as long

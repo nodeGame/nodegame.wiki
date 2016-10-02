@@ -1,6 +1,6 @@
 - status: complete
 - version: 2.x
-- follows from: [Game Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v2#directory_structure)
+- follows from: [Game Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v3#directory_structure)
 
 ## Directory Structure
 
@@ -19,7 +19,7 @@ game folder will contain the following sub-folders and files:
 * **package.json**
 
 In this advanced guide we focus on the items in bold. The other items
-were covered in the [Game Basics](Game-Basics-v2) page.
+were covered in the [Game Basics](Game-Basics-v3) page.
 
 ### auth/ folder
 
@@ -342,7 +342,7 @@ Templates are [jade](http://jade-lang.com/) files which define the
 structure of the page. Contexts contain the variables used to fill in
 the content of the templates.
 
-For a full guide about how to create views see the [Views](Views-v2)
+For a full guide about how to create views see the [Views](Views-v3)
 page.
 
 ### levels/ folder
@@ -384,9 +384,9 @@ https://www.npmjs.com/) for packaging the game as a publishable module.
 
 ## Next
 
-* [Synchronization](Synchronization-v2)
+* [Synchronization](Synchronization-v3)
 
 ## Go Back to 
 
 * [Home](Home)
-- [Game Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v2#directory_structure)
+- [Game Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v3#directory_structure)

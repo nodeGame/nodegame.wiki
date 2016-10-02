@@ -1,6 +1,6 @@
 - status: complete
 - version: 2.x
-- follows from: [Client Types](Client-Types-v2)
+- follows from: [Client Types](Client-Types-v3)
 
 ## Overview
 
@@ -178,4 +178,4 @@ node.game.memory.select('done').first();
 
 ## Next Topics
 
-* Next: [Game Advanced](Game-Advanced-v2)
+* Next: [Game Advanced](Game-Advanced-v3)
