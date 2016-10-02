@@ -1,4 +1,4 @@
-## Towards NodeGame v. 2.0
+## Towards the next version of NodeGame 
 
 This page contains the list of new features and improvements currently
 under development or to be developed in the near future. Feel free to
@@ -11,12 +11,12 @@ learning about nodeGame's coding conventions.
 
 #### Waiting Room
 
-- Enhanced Waiting Room _(In progress)_ 
+- Enhanced Waiting Room **DONE**
 
 #### Reliability
 
-- Autopush/disconnect unresponsive clients _(In progress)_
-- Better Requirement Testing
+- Autopush/disconnect unresponsive clients **DONE**
+- Better Requirement Testing **DONE**
 - Fix Travis Testing node v 5.x
 
 #### Stager
@@ -34,17 +34,23 @@ learning about nodeGame's coding conventions.
 
 - Rethink Widgets architecture _(In progress)_
 - Rewrite widgets documentation
-- Create new widgets, port old ones to current nodeGame version
 - Planned widgets: SVO measure widget **DONE**, Real-Effort widget
 
 #### Monitor interface
 
+- Kick-out players
+- Show feedback from correctly executed commands
+- Easier chat window
+- Show logic stage in Room list
+- Show more ServerNode information
+- Improve the display of treatments
 - Add API to create real-time visualization of game runs
 
 #### Server-Side
 
-- Rewrite installer script in JavaScript. 
+- Rewrite installer script in JavaScript
 - Integrate VORPAL http://vorpal.js.org/ to create nodegame cli
   application
 - Support auto-build when server is launched **DONE**
-- Update nodegame-generator to support different templates (maybe integrate with nodegame cli)
+- Update nodegame-generator to support different templates (maybe
+  integrate with nodegame cli) _(In progress)_
