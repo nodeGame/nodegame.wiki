@@ -11,11 +11,8 @@ utility for: (i) controlling the state of a HIT, and (ii) for handling
 the approval/rejection of a task, granting bonuses, and assigning
 qualifications.
 
-3. **Improved resource caching**: new features and criteria for
-dispatching game rooms, such as: title blinks and a sound is played to
-alert player of the start of a game; the start of a game can be
-set in the future; clients are pinged one more time before move them
-to the new game room; and more.
+3. **Improved resource caching**: caching enabled by default on all
+files in `public/`.
 
 4. **Improved Monitor**: improved support for dispatching games from
 the interface. Results saved in the `data/` folder are automatically
