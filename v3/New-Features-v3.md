@@ -23,10 +23,10 @@ games (e.g. player grouping and sorting).
 
 6. **Improved requirements checkings**: new options and methods to
 check requirements of incoming connections (e.g. browser detect,
-resolution checkings)
+resolution checkings).
 
 6. **Improved authorization settings**: new options and methods to
-authorize players (e.g. claiming id)
+authorize players (e.g. claiming id).
 
 7. **Default channel**: a game can now be set to be the "default
 game," and it will be served directly from the main server url.
