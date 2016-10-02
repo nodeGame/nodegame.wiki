@@ -14,7 +14,7 @@ yet.
 
 * **Welcome 3.x:**
   - [New Features](New-Features-v3)
-  - [Migrating to version 2.x](Migrating-To-v3)
+  - [Migrating to version 3.x](Migrating-To-v3)
 
 * **Tutorial:**
 
