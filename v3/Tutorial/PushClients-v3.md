@@ -46,7 +46,8 @@ disconnected.
 
 5. If a reply is received in time, then another timer is started of
 duration `checkPushWaitTime`, after which it will be checked if the
-client has stepped forward. If not, the client will be disconnected.
+client has successfully stepped forward. If not, the client will be
+disconnected.
 
     
 ## Next
