@@ -1,0 +1,57 @@
+- status: complete
+- version: 3.x
+- follows from: XXX
+
+## How to Enable the Push Manager
+
+The push manager "pushes" clients that are lagging behind in the game
+sequence to go to the next step.
+
+To enable this feature, add the property `pushClients` to the steps
+and stages that require this feature, like in the example below:
+
+```
+stager.extendStep('step_with_default_push', {
+    pushClients: true,
+});
+// Or with custom settings.
+stager.extendStep('step_with_custom_push', {
+    pushClients: {
+        offsetWaitTime:  20000, // Default: 5000
+        replyWaitTime:    5000, // Default: 2000
+        checkPushWaitTime: 2000 // Default: 2000
+});
+```
+
+Also make sure that those steps have a timer property (either in the
+[TIMER][Game-Basics-v3] object in `game.settings.js` or directly in
+the step).
+
+### How does it work
+
+When the step timer expires, if any client has not yet finished the
+current step (stageLevel === DONE), then the push-manager will start a
+timer of duration `offsetWaitTime`; at the end of this timer, clients
+that are not yet DONE (or that have not stepped forward) will be
+pinged. Upon receiving the ping, the client will try to call the step
+timeup function and call `node.done()`. The reply to the ping must
+arrive to the logic before `replyWaitTime` milliseconds, otherwise the
+client will be disconnected. If a reply is received in time, then
+another timer is started of duration `checkPushWaitTime`, after which
+it will be checked if the client has stepped forward. If not, the
+client will be disconnected.
+
+    
+## Next
+
+* XXX
+
+## Source Code
+
+* [PushManager Class](https://github.com/nodeGame/nodegame-client/blob/master/lib/core/PushManager.js)
+* [Listener for Push Events](https://github.com/nodeGame/nodegame-client/blob/master/listeners/internal.js)
+* [Listener for Timeup](https://github.com/nodeGame/nodegame-server/blob/master/lib/rooms/GameRoom.js)
+  
+## Go Back to 
+
+* [Home](Home)

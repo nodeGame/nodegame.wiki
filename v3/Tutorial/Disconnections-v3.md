@@ -16,7 +16,6 @@ reconnect. Default 30.
     ' + 'do not reconnect within <span id="ng\_pause\_timer">' +
     waitTime + '</span> seconds the game will be terminated.`
     
-
 ## Next
 
 * XXX
