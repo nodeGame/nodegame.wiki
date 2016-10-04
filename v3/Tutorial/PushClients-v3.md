@@ -25,21 +25,27 @@ stager.extendStep('step_with_custom_push', {
 
 Also make sure that those steps have a timer property (either in the
 [TIMER](Game-Basics-v3) object in `game.settings.js` or directly in
-the step).
+the steps).
 
 ### How does it work
 
-When the step timer expires, if any client has not yet finished the
+1. When the step timer expires, if any client has not yet finished the
 current step (stageLevel === DONE), then the push-manager will start a
-timer of duration `offsetWaitTime`; at the end of this timer, clients
-that are not yet DONE (or that have not stepped forward) will be
-pinged. Upon receiving the ping, the client will try to call the step
-timeup function and call `node.done()`. The reply to the ping must
-arrive to the logic before `replyWaitTime` milliseconds, otherwise the
-client will be disconnected. If a reply is received in time, then
-another timer is started of duration `checkPushWaitTime`, after which
-it will be checked if the client has stepped forward. If not, the
-client will be disconnected.
+timer of duration `offsetWaitTime`.
+
+2. At the end of this timer, clients that are not yet DONE (or that
+have not stepped forward) will be pinged. 
+
+3. Upon receiving the ping, the client will try to call the step
+timeup function and call `node.done()`. 
+
+4. The reply to the ping must arrive to the logic before
+`replyWaitTime` milliseconds, otherwise the client will be
+disconnected. 
+
+5. If a reply is received in time, then another timer is started of
+duration `checkPushWaitTime`, after which it will be checked if the
+client has stepped forward. If not, the client will be disconnected.
 
     
 ## Next
