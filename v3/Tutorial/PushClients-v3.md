@@ -11,6 +11,7 @@ To enable this feature, add the property `pushClients` to the steps
 and stages that require this feature, like in the example below:
 
 ```javascript
+// Enable pushClients with default settings.
 stager.extendStep('step_with_default_push', {
     pushClients: true,
 });
