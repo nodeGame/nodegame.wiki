@@ -29,9 +29,9 @@ the steps).
 
 ### How does it work
 
-1. When the step timer expires, if any client has not yet finished the
-current step (stageLevel === DONE), then the push-manager will start a
-timer of duration `offsetWaitTime`.
+1. When the step timer expires, if there are still clients that have
+not yet finished the current step (stageLevel equal to DONE), then the
+push manager will start a timer of duration `offsetWaitTime`.
 
 2. At the end of this timer, clients that are not yet DONE (or that
 have not stepped forward) will be pinged. 
