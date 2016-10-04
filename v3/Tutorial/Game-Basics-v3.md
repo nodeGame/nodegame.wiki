@@ -90,6 +90,8 @@ default ones. For example:
 
   WAIT_TIME: 30,
 
+  WAIT\_TIME\_TEXT: 'Somebody disconnected!',
+
   // The treatments object is a special default variable
   // which contains treatments objects.
   treatments: {
@@ -113,15 +115,17 @@ default ones. For example:
 ```
 
 Game developers can define as many game variables as needed, however
-some names are reserved for special purposes. They are:
+some names are reserved for special purposes. For example,
 
  * TIMER: an object containing the values (in milliseconds) of the
    timers of each step. If a step with the same of one of the
    properties of the TIMER object is found, then a new timer is
    instantiated with the duration (or options) containing in the TIMER
-   object.
- * WAIT_TIME: the default waiting time (in seconds) for a disconnected
-   player to reconnect.
+   object.     
+ * WAIT\_TIME: the waiting time (in seconds) for a disconnected player
+   to reconnect.
+ * WAIT\_TIME\_TEXT: the text display to other players while waiting
+   for a player to reconnect.
 
 ##### Treatments
 
