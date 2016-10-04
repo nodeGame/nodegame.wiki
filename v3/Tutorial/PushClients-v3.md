@@ -10,7 +10,7 @@ sequence to go to the next step.
 To enable this feature, add the property `pushClients` to the steps
 and stages that require this feature, like in the example below:
 
-```
+```javascript
 stager.extendStep('step_with_default_push', {
     pushClients: true,
 });
@@ -24,7 +24,7 @@ stager.extendStep('step_with_custom_push', {
 ```
 
 Also make sure that those steps have a timer property (either in the
-[TIMER][Game-Basics-v3] object in `game.settings.js` or directly in
+[TIMER](Game-Basics-v3) object in `game.settings.js` or directly in
 the step).
 
 ### How does it work
