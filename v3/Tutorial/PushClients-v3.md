@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: XXX
+- follows from: [Go Live](Go-Live-v3)
 
 ## How to Enable the Push Manager
 
@@ -49,10 +49,6 @@ duration `checkPushWaitTime`, after which it will be checked if the
 client has successfully stepped forward. If not, the client will be
 disconnected.
 
-    
-## Next
-
-* XXX
 
 ## Source Code
 
@@ -62,4 +58,5 @@ disconnected.
   
 ## Go Back to 
 
+* [Go Live](Go-Live-v3)
 * [Home](Home)
