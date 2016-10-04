@@ -1,0 +1,26 @@
+- status: incomplete
+- version: 3.x
+- follows from: XXX
+
+## Game.settings
+
+In file `game/game.settings.js` the following options control what
+action to take when a player disconnects.
+
+
+* **WAIT\_TIME**: The amount of seconds to wait for a player to
+reconnect. Default 30.
+
+* **WAIT\_TIME\_TEXT**: The text to display when on screen to the
+    other players. Default: 'One or more players disconnected. If they
+    ' + 'do not reconnect within <span id="ng\_pause\_timer">' +
+    waitTime + '</span> seconds the game will be terminated.'
+    
+
+## Next
+
+* XXX
+
+## Go Back to 
+
+* [Home](Home)
