@@ -12,9 +12,9 @@ action to take when a player disconnects.
 reconnect. Default 30.
 
 * **WAIT\_TIME\_TEXT**: The text to display when on screen to the
-    other players. Default: 'One or more players disconnected. If they
+    other players. Default: `One or more players disconnected. If they
     ' + 'do not reconnect within <span id="ng\_pause\_timer">' +
-    waitTime + '</span> seconds the game will be terminated.'
+    waitTime + '</span> seconds the game will be terminated.`
     
 
 ## Next
