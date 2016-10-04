@@ -38,7 +38,7 @@ push manager will start a timer of duration `offsetWaitTime`.
 have not stepped forward) will be pinged.
 
 3. Upon receiving the ping, the client will try to call the step
-timeup function and call `node.done()`. 
+timeup function, and then try to step forward.
 
 4. The reply to the ping must arrive to the logic before
 `replyWaitTime` milliseconds, otherwise the client will be
