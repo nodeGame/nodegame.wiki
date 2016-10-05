@@ -18,9 +18,9 @@ stager.extendStep('step_with_default_push', {
 // Or with custom settings.
 stager.extendStep('step_with_custom_push', {
     pushClients: {
-        offsetWaitTime:  20000, // Default: 5000
-        replyWaitTime:    5000, // Default: 2000
-        checkPushWaitTime: 2000 // Default: 2000
+        offset: 20000, // Default: 5000
+        reply:   5000, // Default: 2000
+        check:   2000 // Default: 2000
 });
 ```
 
