@@ -123,7 +123,7 @@ some names are reserved for special purposes. For example,
    instantiated with the duration (or options) containing in the TIMER
    object.     
  * WAIT\_TIME: the waiting time (in seconds) for a disconnected player
-   to reconnect.
+   to reconnect (see 
  * WAIT\_TIME\_TEXT: the text display to other players while waiting
    for a player to reconnect.
 
@@ -202,55 +202,9 @@ The `waitroom/` folder contains the waitroom and the waitroom
 settings.
 
 The `waitingroom.settings.js` file controls the behavior of the
-waiting room. The meaning of the main options is described below.
+waiting room. The full list of options is described in the
+[Waiting Room](Waiting-Room-v3) page.
 
-* EXECUTION\_MODE: (string) The execution mode of the waiting
-room. Different modes might have different default values, and require
-different settings. Available modes:
-   - ´TIMEOUT´, waits until the time is up, then it checks
-        whether enough players are connected to start the game.
-   - ´WAIT_FOR_N_PLAYERS´, the game starts right away as soon as
-        the desired number of connected players is reached.
-
-* POOL\_SIZE: (integer) Waits for at least POOL_SIZE players before
-  starting a new game.
-
-* GROUP\_SIZE: (integer) When enough players are connected, GROUP_SIZE
-  players will be moved inside the new game room. GROUP_SIZE must be
-  smaller or equal to POOL_SIZE, and multiple game rooms will be
-  created at the same time if POOL_SIZE is a multiple of
-  GROUP\_SIZE. If POOL_SIZE is larger than GROUP_SIZE, but not a
-  multiple, the players that will be moved inside the game room will
-  be selected randomly, and the remaining will continue waiting until
-  conditions for creating new game rooms are met again.
-
-* CHOSEN\_TREATMENT: (string|undefined) The name of the treatment that
-  will be chosen for the game rooms. If undefined, a random treatment
-  will be chosen. If equal to `treatment_rotate`, treatments will be
-  assigned sequentially to new game rooms.
-
-* MAX\_WAI\T_TIME: (integer|undefined) The maximum number of
-  milliseconds a player is allowed to wait in the waiting room. If
-  set, the player will be disconnected if the timer expires.
-
-* ON\_TIMEOUT: (function) If set, this function will be executed on the
-  clients when the MAX\_WAIT\_TIME timer expires.
-
-* ON\_TIMEOUT\_SERVER (function) If set, this function will be
-  executed on the server the the MAX\_WAIT\_TIME timer expires. The
-  context of execution is `WaitingRoom`.
-    
-* START\_DATE: (string|object) Overrides `MAX_WAIT_TIME`. Accepted
-values are any valid argument to `Date` constructor, for example:
-`December 24, 2016 23:59:59`, or `new Date().getTime() + 30000`,
-
-* DISPATCH\_TO\_SAME\_ROOM: (boolean) If TRUE, every new group will be
-  added to the same game room -- the one created first. Default,
-  FALSE. Notice the game must support adding players while it is
-  running.
-  
-* logicPath: (string) If set, a custom implementation of the wait room
-  will be used.
     
 ## Next Topics
 

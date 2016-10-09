@@ -7,9 +7,11 @@
 
 ## Overview
 
-In every online experiment, deciding how to handle dropouts is key.
+In every online experiment, deciding how to handle dropouts is
+key. nodeGame offers a standard solution, and a large array of
+customization options.
 
-## Game.settings
+### Size Handlers
 
 In file `game/game.settings.js` the following options control what
 action to take when a player disconnects.
