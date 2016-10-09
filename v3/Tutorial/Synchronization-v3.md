@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Game Advanced](Game-Advanced-v3)
+- follows from: [Step Callback Functions](Step-Callback-Functions-v3)
 
 ## Overview
 
