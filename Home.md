@@ -58,13 +58,6 @@ yet.
   - [2.0](Home-v2)
   - [1.0](Home-v1)
 
-For all topics not covered in the documentation feel free to ask a
-question to the <a
-href="https://groups.google.com/forum/?fromgroups#!forum/nodegame">mailing
-list</a> or contact directly the main developer at
-<mailto:info@nodegame.org>.
-
-
 ## Literature on Web-Experiments
 
 - [Collection of references about Amazon Mechanical Turk]
