@@ -46,6 +46,7 @@ yet.
 
 * **Technical Topics:**
 
+  - [Launcher Options](Launcher-v3)
   - [List of nodeGame Events](Events-v3)
   - [Game Messages](Game-Messages-v3)
   - [Client Configuration](Client-Configuration-v3)

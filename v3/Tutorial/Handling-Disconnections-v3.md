@@ -24,8 +24,8 @@ are three types of size-handlers:
     reconnects.
 
 * **exactPlayers**: checked whenever a player disconnects or a new
-  player connects. Important: it cannot be defined if `minPlayers` or
-  `maxPlayers` are set.
+  player connects. _Important_: it cannot be defined if either
+  `minPlayers` or `maxPlayers` is also set.
 
 All the size-handlers follow the same syntax. The value can be a
 number (_threshold_), or an array containing up to three elements
@@ -70,24 +70,57 @@ reconnect. Default 30.
 * **WAIT\_TIME\_TEXT**: The text to display when on screen to the
     other players. 
    
+### The Reconnect Callback
+
+The _reconnect_ callback is a function that is executed in the logic
+whenever a client reconnects. It receives two parameters:
+
+* _player_: the object representation of the player that just
+  reconnected
+* _reconOptions_: a pre-initialized object containing the reconnection
+  options to be sent to the reconnecting client.
+  
+The _reconnect_ callback must decorate the _reconOptions_ object with
+the values
+
+Finally, if the callback returns FALSE, then the reconnection
+procedure is ended and the client disposed.
+
+
 ### Restoring the game state in reconnecting client
 
 When a client reconnects after a disconnection the following steps are
 taken:
 
 1. The game room in which the player was at the moment of
-disconnection is looked-up. If no longer existing, the client will
-either disposed or treated as a new connections, depending on the
-channel settings.
+disconnection is looked-up. If no longer existing, the client is
+either disposed or treated as a new connection, depending on the
+channel settings (see below "Channel Settings")
 
 2. The stage in which the player disconnected and the current logic's
 stage are compared. If `sameStepReconnectionOnly` is enabled (default
 FALSE), then the client is disposed if the stages are different.
 
-2. The client is setup again (the `node.game` object will be
-replaced).
+3. The client is setup again (the `node.game` object is
+recreated). Language settings are also sent, if different from
+English.
 
-3. If a language different from English was set for the client, i
+4. The client is initialized, but the game is not started yet.
+
+5. If a _reconnect_ step property is set in the logic, it is
+executed. If it returns FALSE, the client is disposed (see below
+"Reconnect Callback").
+
+6. The reconnection options, as prepared by the _reconnect_ callback
+is sent to the client, including the current value of the step timer.
+
+7. The client is advanced to the proper reconnecting step: whatever is
+more ahead in the game sequence between the step of disconnection, and
+the current logic's step.
+
+8. If any size-handler is defined, it is evaluated. If the number of
+players is still not correct, the reconnecting client is immediately
+paused.
 
 ## Next
 
