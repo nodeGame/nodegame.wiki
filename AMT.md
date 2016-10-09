@@ -1,4 +1,3 @@
-## Amazon Mechanical Turk (AMT)
 
 - [AMT web site](https://www.mturk.com/)
 - [Official Mechanical Turk blog] (https://blog.mturk.com/)

@@ -8,13 +8,42 @@
 ## Overview
 
 In every online experiment, deciding how to handle dropouts is
-key. nodeGame offers a standard solution, and a large array of
+key. nodeGame offers a standard solution and a large array of
 customization options.
 
 ### Size-Handlers
 
 The easiest way to handle dropouts is to setup a size-handler as a
-[step property](https://github.com/nodeGame/nodegame/wiki/Client-Types-v3#step-properties).
+[step property](https://github.com/nodeGame/nodegame/wiki/Client-Types-v3#step-properties). There
+are three types of size-handlers:
+
+* **minPlayers**: checked whenever a player disconnects.
+
+* **maxPlayers**: checked whenever a new player connects (notice
+  re-connections must be handled separately)
+
+* **exactPlayers**: checked whenever a player disconnects, or a new player
+  connects (notice re-connections must be handled
+  separately). Important: it cannot be defined if `minPlayers` or
+  `maxPlayers` are set.
+
+All the size handlers follow the same syntax. The value can be a
+number (_threshold_), or an array containing up to three elements
+ordered as follows:
+
+1. _threshold_: the desired value of min/max/exact connected players.
+
+2. _threshold\_cb_: a callback executed when the specified threshold
+is passed.
+
+3. _recovery\_cb_: a callback executed when the number of connected
+players is correct again (viz. after _threshold\_cb_ was executed
+once).
+
+#### Default behavior when a size handler is set.
+
+
+
 In file `game/game.settings.js` the following options control what
 action to take when a player disconnects.
 
