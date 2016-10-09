@@ -43,15 +43,16 @@ yet.
   - [Server API](Server-API-v3)
 
 * **Technical Topics:**
-  
+
   - [List of nodeGame Events](Events-v3)
   - [Game Messages](Game-Messages-v3)
   - [Client Configuration](Client-Configuration-v3)
   - [Server Configuration](Server-Configuration-v3)
 
-## Frequently Asked Questions
+## Additional Resources
 
-  - [FAQ](FAQ)
+  - [Developer Guide](Developer-Guide)  
+  - [Frequently Asked Questions (FAQ)](FAQ)
 
 ## Previous versions of nodeGame
 

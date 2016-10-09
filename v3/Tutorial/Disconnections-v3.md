@@ -5,6 +5,10 @@
 
 **Ehm...sorry, this wiki page is under construction!**
 
+## Overview
+
+In every online experiment, deciding how to handle dropouts is key.
+
 ## Game.settings
 
 In file `game/game.settings.js` the following options control what
