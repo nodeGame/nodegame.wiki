@@ -52,12 +52,12 @@ situation.
 3. If the correct number of players is not restored in time, the game
 is resumed normally.
 
-4. Otherwise, if a _threshold_cb_ was defined, it is executed. Here,
+4. Otherwise, if a _threshold\_cb_ was defined, it is executed. Here,
 the game developer could terminate the game, replace the player with a
 bot or do nothing.
 
 5. If the correct number of connected players is restored after
-_threshold_cb_ is executed once, then the _recovery\_cb_ is executed
+_threshold\_cb_ is executed once, then the _recovery\_cb_ is executed
 (if one is defined).
 
 It is possible to customize the default waiting time, and text
@@ -80,8 +80,11 @@ whenever a client reconnects. It receives two parameters:
 * _reconOptions_: a pre-initialized object containing the reconnection
   options to be sent to the reconnecting client.
   
-The _reconnect_ callback must decorate the _reconOptions_ object with
-the values
+The _reconnect_ callback must decorate the _reconOptions_ object 
+
+* willBeDone 
+* plot
+* cb
 
 Finally, if the callback returns FALSE, then the reconnection
 procedure is ended and the client disposed.
