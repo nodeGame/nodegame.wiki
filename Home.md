@@ -54,7 +54,7 @@ yet.
   - [Developer Guide](Developer-Guide)  
   - [Frequently Asked Questions (FAQ)](FAQ)
 
-## Running Experiments on Amazon Mechanical Turk (AMT)
+## Amazon Mechanical Turk (AMT)
 
 - [Running a nodeGame Experiment on AMT](nodeGame-Mturk)
 - [Literature and Other Readings on AMT]
