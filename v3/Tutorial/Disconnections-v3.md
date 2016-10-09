@@ -11,8 +11,10 @@ In every online experiment, deciding how to handle dropouts is
 key. nodeGame offers a standard solution, and a large array of
 customization options.
 
-### Size Handlers
+### Size-Handlers
 
+The easiest way to handle dropouts is to setup a size-handler as a
+[step property](https://github.com/nodeGame/nodegame/wiki/Client-Types-v3#step-properties).
 In file `game/game.settings.js` the following options control what
 action to take when a player disconnects.
 
