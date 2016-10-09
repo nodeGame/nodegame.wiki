@@ -1,7 +1,7 @@
 ## Amazon Mechanical Turk (AMT)
 
 - [AMT web site](https://www.mturk.com/)
-- [Official Mechanical Turk blog] (http://mechanicalturk.typepad.com/)
+- [Official Mechanical Turk blog] (https://blog.mturk.com/)
 
 ### Social experiments using AMT
 
@@ -11,13 +11,13 @@ A blog on social science experiments on Amazon Mechanical Turk
 
 ### Mturk Statistics
 
-- [Mturk Tracker](http://mturk-tracker.com/general/)
+- [Mturk Tracker](http://www.mturk-tracker.com/#/general)
 
 ### Forums and tools
 
 Turkers exchange information about best hits, and requesters. 
 
-- [Turkoptikon](http://turkopticon.differenceengines.com/)
+- [Turkoptikon](https://turkopticon.ucsd.edu/)
 - [TurkerNation](http://turkernation.com/)
 - [Mturk forum](http://www.mturkforum.com/)
 - [Hits worth turking for](http://www.reddit.com/r/HITsWorthTurkingFor/)
