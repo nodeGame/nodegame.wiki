@@ -60,7 +60,7 @@ yet.
 - [Literature and Other Readings on AMT]
   (https://github.com/nodeGame/nodegame/wiki/AMT)
   
-## Previous versions of nodeGame
+## Previous Versions of nodeGame
 
   - [2.0](Home-v2)
   - [1.0](Home-v1)
