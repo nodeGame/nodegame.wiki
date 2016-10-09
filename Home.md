@@ -54,13 +54,15 @@ yet.
   - [Developer Guide](Developer-Guide)  
   - [Frequently Asked Questions (FAQ)](FAQ)
 
+## Running Experiments on Amazon Mechanical Turk (AMT)
+
+- [Running a nodeGame Experiment on AMT](nodeGame-Mturk)
+- [Literature and Other Readings on AMT]
+  (https://github.com/nodeGame/nodegame/wiki/AMT)
+  
 ## Previous versions of nodeGame
 
   - [2.0](Home-v2)
   - [1.0](Home-v1)
 
-## Literature on Web-Experiments
-
-- [Collection of references about Amazon Mechanical Turk]
-  (https://github.com/nodeGame/nodegame/wiki/AMT)
 
