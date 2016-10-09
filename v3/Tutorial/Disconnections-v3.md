@@ -14,7 +14,8 @@ customization options.
 ### Size-Handlers
 
 The easiest way to handle dropouts is to setup a size-handler as a
-[step property](https://github.com/nodeGame/nodegame/wiki/Client-Types-v3#step-properties). There
+[step property](https://github.com/nodeGame/nodegame/wiki/Client-Types-v3#step-properties). Size-handlers
+are fired when a change in the size of the player list takeThere
 are three types of size-handlers:
 
 * **minPlayers**: checked whenever a player disconnects.
@@ -22,12 +23,12 @@ are three types of size-handlers:
 * **maxPlayers**: checked whenever a new player connects (notice
   re-connections must be handled separately)
 
-* **exactPlayers**: checked whenever a player disconnects, or a new player
-  connects (notice re-connections must be handled
+* **exactPlayers**: checked whenever a player disconnects or a new
+  player connects (notice re-connections must be handled
   separately). Important: it cannot be defined if `minPlayers` or
   `maxPlayers` are set.
 
-All the size handlers follow the same syntax. The value can be a
+All the size-handlers follow the same syntax. The value can be a
 number (_threshold_), or an array containing up to three elements
 ordered as follows:
 

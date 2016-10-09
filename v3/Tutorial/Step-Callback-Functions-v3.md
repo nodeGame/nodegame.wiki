@@ -178,4 +178,4 @@ node.game.memory.select('done').first();
 
 ## Next Topics
 
-* [Synchronization](Synchronization-v3)
+* [Player List](PlayerList-v3)

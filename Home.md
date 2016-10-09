@@ -22,6 +22,8 @@ yet.
   - [Game Basics](Game-Basics-v3)
   - [Client Types](Client-Types-v3)
   - [Step Callback Functions](Step-Callback-Functions-v3) 
+  - [Player List](PlayerList-v3) 
+  - [Memory Database](Memory-Database-v3) 
   - [Synchronization](Synchronization-v3)
   - [Game Advanced](Game-Advanced-v3)
   - [Waiting Room](Waiting-Room-v3)
