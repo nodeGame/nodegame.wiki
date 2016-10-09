@@ -82,10 +82,21 @@ whenever a client reconnects. It receives two parameters:
   
 The _reconnect_ callback must decorate the _reconOptions_ object 
 
-* willBeDone 
-* plot
-* cb
+* **plot**: an object whose properties will replace the step
+    properties of current step. It is preset with the "timer"
+    property, containing the time left in current step.
 
+* **cb**: this function is called in the client with the whole
+    _reconOptions_ object as input parameter. Its purpose is to do all
+    local modifications to prepare the client to run the current and
+    future steps.
+
+* **willBeDone**: this option is preset by the server, and should not be
+    modified. If TRUE, the client calls `node.done()`
+    immediately. However, the `done` handler is not invoked, and no
+    "set" message is sent to the server (supposedly, the client
+    disconnected already after being DONE in current step).
+    
 Finally, if the callback returns FALSE, then the reconnection
 procedure is ended and the client disposed.
 
