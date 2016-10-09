@@ -1,9 +1,6 @@
-- status: incomplete
+- status: complete
 - version: 3.x
 - follows from: [Authorization Rules](Authorization-Rules-v3)
-
-
-**Ehm...sorry, this wiki page is under construction!**
 
 ## Overview
 
@@ -101,7 +98,7 @@ Finally, if the callback returns FALSE, then the reconnection
 procedure is ended and the client disposed.
 
 
-### Restoring the game state in reconnecting client
+### What Happens When a Client Attempts to Reconnect
 
 When a client reconnects after a disconnection the following steps are
 taken:
@@ -135,6 +132,28 @@ the current logic's step.
 8. If any size-handler is defined, it is evaluated. If the number of
 players is still not correct, the reconnecting client is immediately
 paused.
+
+### Channel Reconnection Options
+
+Reconnections can be enabled/disabled as whole in file
+`channel/channel.settings.js`.
+
+* **enabledReconnections**: If TRUE, reconnections are enabled
+    (default TRUE).
+    
+* **sameStepReconnectionOnly**: If TRUE, reconnections are enabled
+    only within the same game step (default: FALSE).
+    
+* **disposeFailedReconnections**: If TRUE, clients that tried to
+    reconnect, but failed are disposed. If FALSE, instead failed
+    reconnections are treated as new connections (default FALSE).
+    A reconnection can fail for
+    any reason, but in particular, if:
+    - parameter `enabledReconnections` is FALSE.
+    - parameter `sameStepReconnectionOnly` is TRUE, and the
+    client's stage and the logic's stage are different.
+    - the room in which the client was at the moment of
+      disconnection cannot be located.
 
 ## Next
 
