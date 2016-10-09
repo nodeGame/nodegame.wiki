@@ -3,12 +3,6 @@
 
 **Ehm...sorry, this wiki page is under construction!**
 
-## Overview
-
-In every online experiment, deciding how to handle dropouts is
-key. nodeGame offers a standard solution, and a large array of
-customization options.
-
     
 ## Next
 
