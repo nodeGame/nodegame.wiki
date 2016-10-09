@@ -178,4 +178,4 @@ node.game.memory.select('done').first();
 
 ## Next Topics
 
-* Next: [Game Advanced](Game-Advanced-v3)
+* [Synchronization](Synchronization-v3)

@@ -1,6 +1,9 @@
 - status: incomplete
 - version: 3.x
-- follows from: XXX
+- follows from: [Authorization Rules](Authorization-Rules-v3)
+
+
+**Ehm...sorry, this wiki page is under construction!**
 
 ## Game.settings
 
@@ -18,7 +21,7 @@ reconnect. Default 30.
     
 ## Next
 
-* XXX
+* [Learn about how to dynamically create pages and views](Views-v3)
 
 ## Go Back to 
 

@@ -95,7 +95,7 @@ are `DONE`.
   
 ## Next
 
-* [Learn about how to dynamically create pages and views](Views-v3)
+* Next: [Game Advanced](Game-Advanced-v3)
 
 
 ## See Also
