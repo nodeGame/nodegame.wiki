@@ -8,6 +8,28 @@ In every online experiment, deciding how to handle dropouts is
 key. nodeGame offers a standard solution and a large array of
 customization options.
 
+### Channel Reconnection Options
+
+Reconnections can be enabled/disabled as whole in file
+`channel/channel.settings.js`.
+
+* **enabledReconnections**: If TRUE, reconnections are enabled
+    (default TRUE).
+    
+* **sameStepReconnectionOnly**: If TRUE, reconnections are enabled
+    only within the same game step (default: FALSE).
+    
+* **disposeFailedReconnections**: If TRUE, clients that tried to
+    reconnect, but failed are disposed. If FALSE, instead failed
+    reconnections are treated as new connections (default FALSE).
+    A reconnection can fail for
+    any reason, but in particular, if:
+    - parameter `enabledReconnections` is FALSE.
+    - parameter `sameStepReconnectionOnly` is TRUE, and the
+    client's stage and the logic's stage are different.
+    - the room in which the client was at the moment of
+      disconnection cannot be located.
+      
 ### Size-Handlers
 
 The easiest way to handle dropouts is to setup a size-handler as a
@@ -133,27 +155,6 @@ the current logic's step.
 players is still not correct, the reconnecting client is immediately
 paused.
 
-### Channel Reconnection Options
-
-Reconnections can be enabled/disabled as whole in file
-`channel/channel.settings.js`.
-
-* **enabledReconnections**: If TRUE, reconnections are enabled
-    (default TRUE).
-    
-* **sameStepReconnectionOnly**: If TRUE, reconnections are enabled
-    only within the same game step (default: FALSE).
-    
-* **disposeFailedReconnections**: If TRUE, clients that tried to
-    reconnect, but failed are disposed. If FALSE, instead failed
-    reconnections are treated as new connections (default FALSE).
-    A reconnection can fail for
-    any reason, but in particular, if:
-    - parameter `enabledReconnections` is FALSE.
-    - parameter `sameStepReconnectionOnly` is TRUE, and the
-    client's stage and the logic's stage are different.
-    - the room in which the client was at the moment of
-      disconnection cannot be located.
 
 ## Next
 
