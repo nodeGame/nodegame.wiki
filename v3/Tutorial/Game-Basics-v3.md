@@ -90,7 +90,7 @@ default ones. For example:
 
   WAIT_TIME: 30,
 
-  WAIT\_TIME\_TEXT: 'Somebody disconnected!',
+  WAIT_TIME_TEXT: 'Somebody disconnected!',
 
   // The treatments object is a special default variable
   // which contains treatments objects.
