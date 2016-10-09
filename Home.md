@@ -12,9 +12,6 @@ list</a> or contact directly the main developer at
 from version 2.0, and some of the new features might not be documented
 yet.
 
-* **Frequently Asked Questions**
-  - [FAQ](FAQ)
-
 * **Welcome 3.x:**
   - [New Features](New-Features-v3)
   - [Migrating to version 3.x](Migrating-To-v3)
@@ -51,6 +48,10 @@ yet.
   - [Game Messages](Game-Messages-v3)
   - [Client Configuration](Client-Configuration-v3)
   - [Server Configuration](Server-Configuration-v3)
+
+## Frequently Asked Questions
+
+  - [FAQ](FAQ)
 
 ## Previous versions of nodeGame
 
