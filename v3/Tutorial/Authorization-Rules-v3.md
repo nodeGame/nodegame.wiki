@@ -40,13 +40,13 @@ authorization `mode`:
                  are: the settings object itself, and a callback for
                  asynchronously returning the codes.
 
-If authorization is enabled, (assuming your experiment is called
-_myexperiment_) players must connect through the address:
+If authorization is enabled, assuming you are running your experiment
+in your local machine, and that experiment is called _myexperiment_,
+players must connect through the address:
 
     http://localhost:8080/myexperiment/auth/id/password 
 
-
-Notice that the password parameter can be omitted if it not specified
+ Notice that the password parameter can be omitted if it not specified
 in the codes array (see below).
 
 #### Codes format
