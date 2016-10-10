@@ -59,10 +59,9 @@ values are any valid argument to `Date` constructor, for example:
 ### Advanced Options
 
 * **PLAYER\_SORTING**: (function) Sorts the order of players before
-   dispatching them. Sorting takes place only if:
-      - the number of connected players > GROUP\_SIZE,
-      - PLAYER\_GROUPING is undefined
-    Accepted values:
+   dispatching them. Sorting takes place only if the number of
+   connected players > GROUP\_SIZE and option PLAYER\_GROUPING is
+   undefined. Accepted values:
    - 'timesNotSelected': (default) gives priority to players that
         have not been selected by a previous call to dispatch
    - undefined: rollback to default choice
