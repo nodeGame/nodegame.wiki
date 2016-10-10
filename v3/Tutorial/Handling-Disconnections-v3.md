@@ -106,7 +106,9 @@ function receives two parameters:
 * _reconOptions_: a pre-initialized object containing the reconnection
   options to be sent to the reconnecting client.
   
-The _reconnect_ callback must decorate the _reconOptions_ object 
+The _reconnect_ callback must decorate the _reconOptions_ object with
+any property that is necessary to resume the game properly. The
+following properties have a special meaning:
 
 * **plot**: an object whose properties will replace the step
     properties of current step. It is preset with the "timer"
