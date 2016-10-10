@@ -6,9 +6,9 @@ The waiting room is the component responsible for dispatching new
 games when certain criteria are met. It is highly configurable, and
 its settings are stored in file `waitroom/waitroom.js`.
 
-### List of options
+### Basic Options
 
-* EXECUTION\_MODE: (string) The execution mode of the waiting
+* **EXECUTION\_MODE**: (string) The execution mode of the waiting
 room. Each mode requires different settings, and might interpret the
 same option in a different way. Available modes:
 
@@ -18,10 +18,10 @@ same option in a different way. Available modes:
         waiting room still checks whether enough players are connected
         to start the game).
 
-* POOL\_SIZE: (integer) POOL_SIZE players must be connected to start a
+* **POOL\_SIZE**: (integer) POOL_SIZE players must be connected to start a
   new dispatch.
 
-* GROUP\_SIZE: (integer) When POOL\_SIZE players are connected, groups
+* **GROUP\_SIZE**: (integer) When POOL\_SIZE players are connected, groups
   of size GROUP\_SIZE will be formed and assigned to a new game
   room. GROUP\_SIZE must be smaller or equal to POOL\_SIZE, and
   multiple game rooms will be created at the same time if POOL\_SIZE
@@ -31,32 +31,56 @@ same option in a different way. Available modes:
   will continue waiting until conditions for creating new game rooms
   are met again.
 
-* CHOSEN\_TREATMENT: (string|undefined) The name of the treatment that
+* **CHOSEN\_TREATMENT**: (string|undefined) The name of the treatment that
   will be chosen for the game rooms. If undefined, a random treatment
   will be chosen. If equal to `treatment_rotate`, treatments will be
   assigned sequentially to new game rooms.
 
-* MAX\_WAIT\_TIME: (integer|undefined) The maximum number of
+* **MAX\_WAIT\_TIME**: (integer|undefined) The maximum number of
   milliseconds a player is allowed to wait in the waiting room. If
   set, the player will be disconnected if the timer expires.
 
-* ON\_TIMEOUT: (function) If set, this function will be executed on the
+* **ON\_TIMEOUT**: (function) If set, this function will be executed on the
   clients when the MAX\_WAIT\_TIME timer expires.
 
-* ON\_TIMEOUT\_SERVER (function) If set, this function will be
+* **ON\_TIMEOUT\_SERVER**: (function) If set, this function will be
   executed on the server the the MAX\_WAIT\_TIME timer expires. The
   context of execution is `WaitingRoom`.
     
-* START\_DATE: (string|object) Overrides `MAX_WAIT_TIME`. Accepted
+* **START\_DATE**: (string|object) Overrides `MAX_WAIT_TIME`. Accepted
 values are any valid argument to `Date` constructor, for example:
 `December 24, 2016 23:59:59`, or `new Date().getTime() + 30000`,
 
-* DISPATCH\_TO\_SAME\_ROOM: (boolean) If TRUE, every new group will be
+* **DISPATCH\_TO\_SAME\_ROOM**: (boolean) If TRUE, every new group will be
   added to the same game room -- the one created first. Default,
   FALSE. Notice the game must support adding players while it is
   running.
+
+### Advanced Options
+
+* **PLAYER\_SORTING**: (function) Sorts the order of players before
+   dispatching them. Sorting takes place only if:
+      - the number of connected players > GROUP\_SIZE,
+      - PLAYER\_GROUPING is undefined
+    Accepted values:
+   - 'timesNotSelected': (default) gives priority to players that
+        have not been selected by a previous call to dispatch
+   - undefined: rollback to default choice
+   - null: no sorting (players are anyway randomly shuffled).
+   - function: a comparator function implementing a criteria
+       for sorting two objects. E.g:
+
+        function timesNotSelected(a, b) {
+            if ((a.timesNotSelected || 0) < b.timesNotSelected) {
+                return -1;
+            }
+            else if ((a.timesNotSelected || 0) > b.timesNotSelected) {
+                return 1;
+            }
+            return 0;
+        }
   
-* logicPath: (string) If set, a custom implementation of the wait room
+* **logicPath**: (string) If set, a custom implementation of the wait room
   will be used.
 
 
