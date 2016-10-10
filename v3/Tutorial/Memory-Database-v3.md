@@ -73,7 +73,7 @@ node.game.memory.fooa.size(); // 1
 ```
 
 
-The memory database is an instance of the
+Finally, the memory database is an instance of the
 [NDDB](https://github.com/nodeGame/NDDB) database, and inherits all
 its methods.
 
