@@ -39,8 +39,7 @@ size-handlers:
 
 * **minPlayers**: checked whenever a player disconnects.
 
-* **maxPlayers**: checked whenever a new player connects or
-    reconnects.
+* **maxPlayers**: checked whenever a player connects or reconnects.
 
 * **exactPlayers**: checked whenever a player disconnects or a new
   player connects. _Important_: it cannot be defined if either
