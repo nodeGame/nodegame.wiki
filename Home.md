@@ -18,7 +18,7 @@ yet.
 
 * **Tutorial:**
 
-  _Basic_:
+  _Basics_:
 
   - [Getting Started](Getting-Started-v3)
   - [Game Basics](Game-Basics-v3)
