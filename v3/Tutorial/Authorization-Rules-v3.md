@@ -103,9 +103,9 @@ so enable _claimId_:
     '/claimid'. Default: FALSE.
     
 ClaimId GET request must contain at least an _id_ field (usually the
-id of the worker on the online labor market). This _id_ is traded with
-a valid nodeGame id, which is sent back to the client, and that can be
-used to create an authorization link.
+id of the worker on the online labor market). This _id_ is exchanged
+with a valid nodeGame id, which is sent back to the client, and that
+can be used to create an authorization link.
 
 Other useful options in the process are:
 
