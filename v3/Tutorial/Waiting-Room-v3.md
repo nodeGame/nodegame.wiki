@@ -36,7 +36,7 @@ same option in a different way. Available modes:
   will be chosen. If equal to `treatment_rotate`, treatments will be
   assigned sequentially to new game rooms.
 
-* MAX\_WAI\T_TIME: (integer|undefined) The maximum number of
+* MAX\_WAIT\_TIME: (integer|undefined) The maximum number of
   milliseconds a player is allowed to wait in the waiting room. If
   set, the player will be disconnected if the timer expires.
 
