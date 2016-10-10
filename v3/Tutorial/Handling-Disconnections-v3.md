@@ -142,8 +142,9 @@ either disposed or treated as a new connection, depending on the
 [channel settings](#channel).
 
 2. The stage in which the player disconnected and the current logic's
-stage are compared. If `sameStepReconnectionOnly` is enabled (default
-FALSE), then the client is disposed if the stages are different.
+stage are compared. If `sameStepReconnectionOnly` is enabled in the
+channel settings (default FALSE), then the client is disposed if the
+stages are different.
 
 3. The client is setup again (the `node.game` object is
 recreated). Language settings are also sent, if different from
