@@ -99,7 +99,7 @@ preregistering the id of incoming clients is a useful practice. To do
 so enable _claimId_:
      
 - **claimId**: (all modes) If TRUE, remote clients will be able to
-    claim an id via GET request to your channel address
+    claim an id via GET request to your channel address +
     '/claimid'. Default: FALSE.
     
 ClaimId GET request must contain at least an _id_ field (usually the
