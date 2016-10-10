@@ -31,7 +31,6 @@ There are two predefined sub-databases inside the memory database:
 
 ```javascript
 // Items indexed by player.
-node.game.memory.player.size(); // 2
 node.game.memory.player.A.size(); // 1
 node.game.memory.player.B.size(); // 2
 
