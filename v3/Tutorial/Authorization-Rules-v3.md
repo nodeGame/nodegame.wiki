@@ -52,18 +52,18 @@ in the codes (see below).
 
 #### Codes format
 
-A code object contains an id field and optionally and pwd field. For
+A code object contains an id field and optionally a pwd field. For
 example:
 
 ```javascript
 { 
     id: 'foo', 
-    pwd: 'optional_password'
+    pwd: 'optional_password',
 } 
 ```
 
-Notice that any additional property (besides `id`, and `pwd`) will
-also be added to the code objects in the registry.
+Moreover, any additional property (besides `id`, and `pwd`) will be
+added to the code objects stored in the channel registry.
 
 
 #### Authorization variables
