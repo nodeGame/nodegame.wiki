@@ -123,8 +123,8 @@ following properties have a special meaning:
     be modified. If TRUE, the client calls `node.done()` immediately
     after resuming. However, the `done` handler is not invoked, and no
     "set" message is sent to the server (supposedly, the client
-    disconnected already after being DONE in current step and this
-    information has already been sent to the server).
+    disconnected while being DONE in current step and this information
+    has already been sent to the server).
     
 Finally, if the callback returns FALSE, then the reconnection
 procedure is ended and the client disposed.
