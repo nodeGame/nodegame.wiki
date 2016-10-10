@@ -119,11 +119,12 @@ following properties have a special meaning:
     itself as input parameter. Its purpose is to do all local
     modifications to prepare the client for resuming the game.
 
-* **willBeDone**: this option is preset by the server, and should not be
-    modified. If TRUE, the client calls `node.done()`
-    immediately. However, the `done` handler is not invoked, and no
+* **willBeDone**: this option is preset by the server, and should not
+    be modified. If TRUE, the client calls `node.done()` immediately
+    after resuming. However, the `done` handler is not invoked, and no
     "set" message is sent to the server (supposedly, the client
-    disconnected already after being DONE in current step).
+    disconnected already after being DONE in current step and this
+    information has already been sent to the server).
     
 Finally, if the callback returns FALSE, then the reconnection
 procedure is ended and the client disposed.
