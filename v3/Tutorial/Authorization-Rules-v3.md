@@ -2,9 +2,9 @@
 - version: 3.x
 - follows from: [Requirements Checkings](Requirements-Checkings-v3)
 
-Authorization rules are optional, but most online experiments actually
-require them. They are specified in the folder `auth/` of the
-game. The following files are available:
+Authorization rules are optional, but highly recommended in online
+experiments. They are specified in the folder `auth/` of the game. The
+following files are available:
 
 * auth.settings.js
 * auth.js
@@ -12,14 +12,14 @@ game. The following files are available:
 ### File: auth.settings.js
 
 This file exports an object containing the authorization settings. To
-enable authorization for your channel. Just set:
+enable authorization for your channel set:
 
 ```javascript
 enabled: true
 ```
     
-If authorization is enabled, then the next variable examined is
-`mode`. There are five authorization modes:
+If authorization is enabled, then the next variable examined is the
+authorization `mode`:
 
    1. **dummy**: Creates dummy ids and passwords in sequential order
    starting from 0. Useful for debugging purposes.
