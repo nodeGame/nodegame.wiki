@@ -35,7 +35,7 @@ If authorization is enabled, then the next variable examined is
                  The only supported protocol is the
                  (DeSciL)[http://www.descil.ethz.ch] protocol.
                  
-   5 **custom**: The `customCb` property will be executed in order to
+   5. **custom**: The `customCb` property will be executed in order to
                  get the authorization codes. The input parameters
                  are: the settings object itself, and done callback
                  for asynchronously returning the codes.
