@@ -68,16 +68,17 @@ values are any valid argument to `Date` constructor, for example:
    - null: no sorting (players are anyway randomly shuffled).
    - function: a comparator function implementing a criteria
        for sorting two objects. E.g:
-
-        function timesNotSelected(a, b) {
-            if ((a.timesNotSelected || 0) < b.timesNotSelected) {
-                return -1;
-            }
-            else if ((a.timesNotSelected || 0) > b.timesNotSelected) {
-                return 1;
-            }
-            return 0;
-        }
+```javascript
+function timesNotSelected(a, b) {
+    if ((a.timesNotSelected || 0) < b.timesNotSelected) {
+        return -1;
+    }
+    else if ((a.timesNotSelected || 0) > b.timesNotSelected) {
+        return 1;
+    }
+    return 0;
+}
+```
   
 * **logicPath**: (string) If set, a custom implementation of the wait room
   will be used.
