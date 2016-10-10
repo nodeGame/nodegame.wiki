@@ -10,8 +10,8 @@ node.game.memory;
 ```
 
 By default, all `node.set` messages and all the parameters passed to
-`node.done` at the of a step are saved in the memory database of the
-logic [client type](Client-Types-v3) of the room.
+`node.done` at the end of a step are saved in the memory database of
+the logic [client type](Client-Types-v3) of the room.
 
 
 ```javascript
@@ -19,6 +19,7 @@ logic [client type](Client-Types-v3) of the room.
 node.set({ foo: "bar" });
 // Logic.
 node.game.memory.size(); // 1
+
 // Client B. (stage: 1.1.2).
 node.done({ foo: "bar1"}, { foo1: "bar2" });
 // Logic.
