@@ -157,11 +157,12 @@ English.
 it is executed. If it returns FALSE, the client is disposed.
 
 6. The reconnection options, as prepared by the _reconnect_ callback
-is sent to the client, including the current value of the step timer.
+are sent to the client, including the current value of the step timer,
+any modification to the plot object.
 
-7. The client is advanced to the proper reconnecting step: whatever is
-more ahead in the game sequence between the step of disconnection, and
-the current logic's step.
+7. The client is advanced to the proper reconnecting step: either the
+step of in which the disconnection had happened, or the current
+logic's step, whichever is more ahead in the game sequence.
 
 8. If any size-handler is defined, it is evaluated. If the number of
 players is still not correct, the reconnecting client is immediately
