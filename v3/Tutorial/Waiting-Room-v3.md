@@ -9,13 +9,14 @@ its settings are stored in file `waitroom/waitroom.js`.
 ### List of options
 
 * EXECUTION\_MODE: (string) The execution mode of the waiting
-room. Different modes might have different default values, and require
-different settings. Available modes:
+room. Each mode requires different settings, and might interpret the
+same option in a different way. Available modes:
 
-   - ´TIMEOUT´, waits until the time is up, then it checks
-        whether enough players are connected to start the game.
-   - ´WAIT_FOR_N_PLAYERS´, the game starts right away as soon as
-        the desired number of connected players is reached.
+   - ´WAIT_FOR_N_PLAYERS´: the game starts as soon as the desired
+        number of players is connected.
+   - ´TIMEOUT´: a date and a time in the future is scheduled. At that
+        moment in time, the waiting room checks whether enough players
+        are connected to start the game.
 
 * POOL\_SIZE: (integer) Waits for at least POOL_SIZE players before
   starting a new game.
