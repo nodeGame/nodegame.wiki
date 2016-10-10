@@ -62,8 +62,8 @@ values are any valid argument to `Date` constructor, for example:
    dispatching them. Sorting takes place only if the number of
    connected players > GROUP\_SIZE and option PLAYER\_GROUPING is
    undefined. Accepted values:
-   - 'timesNotSelected': (default) gives priority to players that
-        have not been selected by a previous call to dispatch
+   - "timesNotSelected": (default) gives priority to players that
+        have not been selected in previous dispatch calls
    - undefined: rollback to default choice
    - null: no sorting (players are anyway randomly shuffled).
    - function: a comparator function implementing a criteria
