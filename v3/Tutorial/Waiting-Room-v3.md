@@ -79,9 +79,28 @@ values are any valid argument to `Date` constructor, for example:
         return 0;
     }
     ```
-  
-* **logicPath**: (string) If set, a custom implementation of the wait room
-  will be used.
+
+* **PLAYER\_GROUPING**: (function) Creates groups of players to be
+     assigned to treatments. This method is alternative to "sorting"
+     and will be invoked only if the number of connected players >
+     GROUP\_SIZE. E.g:
+     ```javascript
+     function(playerList, groupsRequired) {
+         return [ [ pl1, pl2 ] [ pl3, pl4 ] ];
+     }
+     ```
+* **PING_BEFORE\_DISPATCH**: (boolean) If TRUE, all players are pinged
+     before a dispatch and non-responding clients are
+     disconnected. This option is particularly useful if the
+     POOL\_SIZE is large. Notice: if only one player is needed and
+     mode is 'WAIT\_FOR\_N\_PLAYERS' pinging is skipped. Default TRUE
+
+* **DISCONNECT\_IF\_NOT\_SELECTED**: (boolean) Forces the
+     disconnections of clients that have not been selected for a game
+     when dispatching. (Default: FALSE)
+     
+* **logicPath**: (string) The path to a custom implementation of the
+  wait room logic.
 
 
 ## Next
@@ -90,7 +109,7 @@ values are any valid argument to `Date` constructor, for example:
 
 ## Sources
 
- * [Waiting Room](https://github.com/nodeGame/nodegame-game-template/blob/master/waitroom/waitroom.js)
+ * [Waiting Room Logic](https://github.com/nodeGame/nodegame-game-template/blob/master/waitroom/waitroom.js)
  * [Waiting Room Server](https://github.com/nodeGame/nodegame-server/blob/master/lib/rooms/WaitingRoom.js)
 
 ## Go Back to 
