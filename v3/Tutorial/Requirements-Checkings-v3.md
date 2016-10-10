@@ -86,9 +86,9 @@ Firstly, you need to enable the
 
 ## File requirements.js 
 
-Contains the list of requirements being evaluated on the connecting
-client machines. This file must export a function that takes as input
-two parameters:
+This file is optional and it allows the game developer to add custom
+requirements. This file must export a function that takes as input two
+parameters:
 
  - the `requirements` object, and
  - the requirements settings, as defined in requirements.settings.js 
