@@ -91,7 +91,7 @@ reconnect. Default 30.
 ### The Reconnect Callback
 
 The _reconnect_ callback is a fine-grained recovery method for
-bringing reconnecting client back into the game. It allows a game
+bringing reconnecting clients back into the game. It allows a game
 developer to send them any information they might have missed while
 disconnected, and also to execute a custom function before their game
 is resumed.
@@ -99,9 +99,7 @@ is resumed.
 The _reconnect_ callback must be specified as a
 [step property](https://github.com/nodeGame/nodegame/wiki/Client-Types-v3#step-properties),
 and it is executed in the logic whenever a client reconnects. The
-function that is executed in the logic whenever a client reconnects.
-
-It receives two parameters:
+function receives two parameters:
 
 * _player_: the object representation of the player that just
   reconnected
