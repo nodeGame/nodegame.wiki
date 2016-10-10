@@ -41,9 +41,9 @@ size-handlers:
 
 * **maxPlayers**: checked whenever a player connects or reconnects.
 
-* **exactPlayers**: checked whenever a player disconnects or a new
-  player connects. _Important_: it cannot be defined if either
-  `minPlayers` or `maxPlayers` is also set.
+* **exactPlayers**: checked whenever player
+  connects/disconnects/reconnects. _Important_: it cannot be defined
+  if either `minPlayers` or `maxPlayers` is also set.
 
 All the size-handlers follow the same syntax. The value can be a
 number (_threshold_), or an array containing up to three elements
