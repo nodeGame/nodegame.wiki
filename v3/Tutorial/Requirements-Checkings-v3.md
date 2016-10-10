@@ -84,7 +84,7 @@ Firstly, you need to enable the
 * **logicPath**: Path to a custom requirements room logic.
 
 
-#### requirements.js 
+## File requirements.js 
 
 Contains the list of requirements being evaluated on the connecting
 client machines. This file must export a function that takes as input

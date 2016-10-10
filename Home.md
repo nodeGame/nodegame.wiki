@@ -18,6 +18,8 @@ yet.
 
 * **Tutorial:**
 
+  _Basic_:
+
   - [Getting Started](Getting-Started-v3)
   - [Game Basics](Game-Basics-v3)
   - [Client Types](Client-Types-v3)
@@ -25,6 +27,9 @@ yet.
   - [Player List](PlayerList-v3) 
   - [Memory Database](Memory-Database-v3) 
   - [Synchronization](Synchronization-v3)
+  
+  _Advanced_:
+  
   - [Game Advanced](Game-Advanced-v3)
   - [Waiting Room](Waiting-Room-v3)
   - [Requirements Checkings](Requirements-Checkings-v3)
