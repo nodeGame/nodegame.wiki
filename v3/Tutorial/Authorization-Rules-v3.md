@@ -14,7 +14,9 @@ game. The following files are available:
 This file exports an object containing the authorization settings. To
 enable authorization for your channel. Just set:
 
-    enabled: true
+```javascript
+enabled: true
+```
     
 If authorization is enabled, then the next variable examined is
 `mode`. There are five authorization modes:
