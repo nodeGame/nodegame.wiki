@@ -89,6 +89,7 @@ reconnect. Default 30.
 * **WAIT\_TIME\_TEXT**: The text to display when on screen to the
     other players. 
    
+<a name=reconnect"></a>
 ### The Reconnect Callback
 
 The _reconnect_ callback is a fine-grained recovery method for
@@ -153,8 +154,8 @@ English.
 4. The client is initialized, but the game is not started yet.
 
 5. If a _reconnect_ step property is set in the logic, it is
-executed. If it returns FALSE, the client is disposed (see below
-"Reconnect Callback").
+executed. If it returns FALSE, the client is disposed (see the
+["Reconnect Callback"](#reconnect) section).
 
 6. The reconnection options, as prepared by the _reconnect_ callback
 is sent to the client, including the current value of the step timer.
