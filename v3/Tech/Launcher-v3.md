@@ -34,20 +34,20 @@ The node launcher script comes in with a number of options as shown here:
 
 Connect 6 phantoms to the channel named 'foo'.
 
-```
+```javascript
 node launcher -p foo -n 6
 ```
 
 Connect 6 phantoms to the channel named 'foo' where authorization is
 enabled.
 
-```
+```javascript
 node launcher -p foo -n 6 -a
 ```
 
 Rebuild the specified modules before launching the server
 
-```
+```javascript
 node launcher -b window,widgets
 ```
 
