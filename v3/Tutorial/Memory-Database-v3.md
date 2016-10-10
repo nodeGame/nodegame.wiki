@@ -1,6 +1,6 @@
-- status: incomplete
+- status: complete
 - version: 3.x
-- follows from: [Waiting Room](Waiting-Room-v3)
+- follows from: [PlayerList](PlayerList-v3)
 
 The memory database is available as a property if the `node.game`
 object.
