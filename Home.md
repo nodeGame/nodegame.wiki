@@ -27,11 +27,12 @@ yet.
   - [Player List](PlayerList-v3) 
   - [Memory Database](Memory-Database-v3) 
   - [Synchronization](Synchronization-v3)
+  - [Waiting Room](Waiting-Room-v3)
   
   _Advanced_:
   
   - [Game Advanced](Game-Advanced-v3)
-  - [Waiting Room](Waiting-Room-v3)
+  - [Channel Configuration](Channel Configuration-v3)
   - [Requirements Checkings](Requirements-Checkings-v3)
   - [Authorization Rules](Authorization-Rules-v3)
   - [Handling Disconnections](Handling-Disconnections-v3)

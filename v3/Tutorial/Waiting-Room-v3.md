@@ -105,7 +105,7 @@ values are any valid argument to `Date` constructor, for example:
 
 ## Next
 
-* [Requirements Checkings](Requirements-Checkings-v3)
+* [Game Advanced](Game-Advanced-v3)
 
 ## Sources
 

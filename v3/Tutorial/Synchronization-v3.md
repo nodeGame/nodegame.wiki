@@ -95,7 +95,7 @@ are `DONE`.
   
 ## Next
 
-* Next: [Game Advanced](Game-Advanced-v3)
+* Next: [Waiting Room](Waiting-Room-v3)
 
 
 ## See Also
