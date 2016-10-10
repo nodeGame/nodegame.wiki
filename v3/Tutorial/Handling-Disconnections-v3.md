@@ -11,7 +11,7 @@ array of customization options.
 ### Channel Reconnection Options
 
 Reconnections can be enabled/disabled in file
-`channel/channel.settings.js`.
+`channel/channel.settings.js`, by changing the following options:
 
 * **enabledReconnections**: If TRUE, reconnections are enabled
     (default TRUE).
