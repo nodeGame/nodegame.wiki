@@ -37,8 +37,8 @@ authorization `mode`:
                  
    5. **custom**: The `customCb` property will be executed in order to
                  get the authorization codes. The input parameters
-                 are: the settings object itself, and done callback
-                 for asynchronously returning the codes.
+                 are: the settings object itself, and a callback for
+                 asynchronously returning the codes.
 
 If authorization is enabled, (assuming your experiment is called
 _myexperiment_) players must connect to the address:
