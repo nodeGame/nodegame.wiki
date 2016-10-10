@@ -21,8 +21,8 @@ enabled: true
 If authorization is enabled, then the next variable examined is
 `mode`. There are five authorization modes:
 
-   1. **dummy**: Creates a creates dummy ids and passwords in
-   sequential order. Useful for debugging purposes.
+   1. **dummy**: Creates dummy ids and passwords in sequential order
+   starting from 0. Useful for debugging purposes.
    
    2. **auto**: Creates random 8-digit alphanumeric ids and passwords.
    
@@ -32,7 +32,7 @@ If authorization is enabled, then the next variable examined is
                  `inFile` variable (supported formats: json and csv).
                  
    4. **remote**: fetches the authorization codes from a remote URI.
-                 Supported protocol:
+                 The only supported protocol is the
                  (DeSciL)[http://www.descil.ethz.ch] protocol.
                  
    5 **custom**: The `customCb` property will be executed in order to
