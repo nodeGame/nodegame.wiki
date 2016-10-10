@@ -14,9 +14,9 @@ same option in a different way. Available modes:
 
    - ´WAIT_FOR_N_PLAYERS´: the game starts as soon as the desired
         number of players is connected.
-   - ´TIMEOUT´: a date and a time in the future is scheduled. At that
-        moment in time, the waiting room checks whether enough players
-        are connected to start the game.
+   - ´TIMEOUT´: a date and a time in the future is scheduled (the
+        waiting room still checks whether enough players are connected
+        to start the game).
 
 * POOL\_SIZE: (integer) Waits for at least POOL_SIZE players before
   starting a new game.
