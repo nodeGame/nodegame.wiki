@@ -20,7 +20,7 @@ Firstly, you need to enable the
 
 * **speedTest**: If set, client must exchange messages with server
         "quickly enough", as defined by the settings. For example:
-        
+
         ```javascript 
         speedTest = {
             messages: 10,
