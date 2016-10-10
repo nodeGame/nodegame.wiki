@@ -71,14 +71,14 @@ player-list object in player client types is usually empty. To change
 this behavior edit the
 [channel configuration file](https://github.com/nodeGame/nodegame/wiki/Game-Advanced-v3).
 
+## Next
+
+* [Memory Database](Memory-Database-v3)
+
 ## Sources
 
 * [PlayerList.js](https://github.com/nodeGame/nodegame-client/blob/master/lib/core/PlayerList.js)
 * [NDDB](https://github.com/nodeGame/NDDB)
-
-## Next
-
-* [Memory Database](Memory-Database-v3)
 
 ## Go Back to 
 
