@@ -45,7 +45,7 @@ size-handlers:
   connects/disconnects/reconnects. _Important_: it cannot be defined
   if either `minPlayers` or `maxPlayers` is also set.
 
-All the size-handlers follow the same syntax. The value can be a
+All the size-handlers follow the same syntax. Their value can be a
 number (_threshold_), or an array containing up to three elements
 ordered as follows:
 
@@ -62,7 +62,7 @@ once).
 
 When a min|max|exact threshold is hit, the following steps are taken:
 
-1. The game is paused for 30 seconds.
+1. The game is paused (default: for 30 seconds).
 
 2. A message is displayed informing all connected clients of the
 situation.
