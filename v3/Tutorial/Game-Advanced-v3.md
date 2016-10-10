@@ -37,6 +37,9 @@ experiment:
 
     http://localhost:8080/myexperiment/        
     
+For further details and configuration options read the
+[channel configuration](Channel-Configuration-v3) page.
+    
 ### auth/ folder
 
 This folder contains the authorization rules for the channel. The
