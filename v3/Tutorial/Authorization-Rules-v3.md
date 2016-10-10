@@ -32,8 +32,8 @@ authorization `mode`:
                  `inFile` variable (supported formats: json and csv).
                  
    4. **remote**: fetches the authorization codes from a remote URI.
-                 The only supported protocol is the
-                 (DeSciL)[http://www.descil.ethz.ch] protocol.
+                 The only supported protocol at the moment is the
+                 [DeSciL](http://www.descil.ethz.ch) protocol.
                  
    5. **custom**: The `customCb` property will be executed in order to
                  get the authorization codes. The input parameters
