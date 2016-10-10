@@ -16,7 +16,7 @@ The following files are available:
 * channel.secret.js
 * channel.credentials.js
 
-#### channel.settings.js
+### File: channel.settings.js
 
 Channel's default options usually will do just fine. However, the
 channel.settings.js file will allow you to configure the channel to a
@@ -93,20 +93,44 @@ module.exports = {
     },
 
     // If TRUE, only one TAB per browser will be allowed.
-    enableReconnections: true
+    enableReconnections: true,
 
+    // If TRUE, only reconnections in the same step are allowed.
+    sameStepReconnectionOnly: false,
+
+    // If TRUE, a reconnection that fails for any reason is disposed,
+    // instead of being treated as new connection.
+    disposeFailedReconnections: false
 };
 ```
 
-#### channel.secret.js
+### File: channel.secret.js
 
 Contains a secret string with whom all json web tokens are
-signed. This file is used only if authorization is enabled.
+signed. For example:
 
-#### channel.credentials.js 
+```javascript
+module.exports = function(settings, done) {
+    return 'this is a secret';
+};
+```
 
-Contains user name and password to access the monitor interface. This
-file is used only if authorization is enabled.
+This file is used only if authorization is enabled.
+
+### File: channel.credentials.js 
+
+Contains user name and password to access the monitor interface. For example:
+
+```javascript
+module.exports = function(settings, done) { 
+    return {
+        user: 'admin',
+        pwd: 'password'
+    };    
+};
+```
+
+This file is used only if authorization is enabled.
 
 ## Next
 
