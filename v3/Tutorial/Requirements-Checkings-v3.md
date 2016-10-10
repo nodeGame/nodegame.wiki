@@ -27,6 +27,7 @@ Firstly, you need to enable the
             time: 1000
         };
         ```
+
 * **viewportSize**: If set, client must have a resolution between the
     min and max specified. For example:
      
