@@ -44,7 +44,8 @@ Firstly, you need to enable the
     connection. Available options:
     
      - parser: (optional) a function that will parse the userAgent.
-            Default function is [ua-parser-js](https://github.com/faisalman/ua-parser-js)
+         Default:
+         [ua-parser-js](https://github.com/faisalman/ua-parser-js)
      - cb: a callback that takes an object containing the parsed userAgent
         and must return an object of the type:
         { success: true/false, errors: undefined|array of strings }
