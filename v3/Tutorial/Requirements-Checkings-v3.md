@@ -19,20 +19,20 @@ Firstly, you need to enable the
     requirement tests. Default: 6000 ms.
 
 * **speedTest**: If set, client must exchange messages with server
-        "quickly enough", as defined by the settings. For example:
-
-        ```javascript 
-        speedTest = {
-            messages: 10,
-            time: 1000
-        };
-        ```
+    "quickly enough", as defined by the settings. For example:
+        
+    ```javascript 
+    speedTest = {
+        messages: 10,
+        time: 1000
+    };
+    ```
 
 * **viewportSize**: If set, client must have a resolution between the
     min and max specified. For example:
      
     ```javascript
-    viewportSize: {
+    viewportSize = {
         minX: 1366,
         minY: 768,
         maxX: 13660,
