@@ -34,6 +34,7 @@ There are two predefined sub-databases inside the memory database:
 node.game.memory.player.size(); // 2
 node.game.memory.player.A.size(); // 1
 node.game.memory.player.B.size(); // 2
+
 // Items indexed by the stage in which they have been created.
 node.game.memory.stage['1.1.1'].size(); // 1
 node.game.memory.stage['1.1.2'].size(); // 2
@@ -67,6 +68,7 @@ node.game.memory.hash('fooa', function(item) {
         return item;
     }
 });
+
 // During the game.
 node.game.memory.fooa.size(); // 1
 ```
