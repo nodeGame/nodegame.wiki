@@ -2,7 +2,7 @@
 - version: 3.x
 
 
-The node launcher script comes in with a number of options as shown here:
+The node launcher script comes in with a number of options as listed here:
 
 ```
   node launcher.js --help
