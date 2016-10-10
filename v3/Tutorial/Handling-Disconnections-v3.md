@@ -33,8 +33,9 @@ Reconnections can be enabled/disabled in file
 
 The easiest way to handle dropouts is to setup a size-handler as a
 [step property](https://github.com/nodeGame/nodegame/wiki/Client-Types-v3#step-properties). Size-handlers
-are fired when a change in the size of the player-list takes
-place. There are three types of size-handlers:
+are fired when a change in the size of the
+[player-list](PlayerList-v3) takes place. There are three types of
+size-handlers:
 
 * **minPlayers**: checked whenever a player disconnects.
 
