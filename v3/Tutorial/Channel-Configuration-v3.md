@@ -18,9 +18,9 @@ The following files are available:
 
 ### File: channel.settings.js
 
-Channel's default options usually will do just fine. However, the
-channel.settings.js file will allow you to configure the channel to a
-very low level of detail.
+Channel's default options usually will do just fine for most users.
+However, if in need, `channel/channel.settings.js` file will allow you
+to configure the channel to a very low level of detail.
 
 Each channel is divided into two internal servers: 'player' and
 'admin.' Each server has a different endpoint, and connecting to it
