@@ -2,13 +2,13 @@
 - version: 3.x
 - follows from: [Authorization Rules](Authorization-Rules-v3)
 
-## Overview
+## Available Methods for Handling Disconnections
 
 In every online experiment, deciding how to handle disconnections
 (dropouts) is key. nodeGame offers a standard solution and a large
 array of customization options.
 
-### Channel Reconnection Options
+### Channel Reconnection Options<a name="channel"></a>
 
 Reconnections can be enabled/disabled in file
 `channel/channel.settings.js`, by changing the following options:
@@ -126,11 +126,11 @@ following properties have a special meaning:
     disconnected while being DONE in current step and this information
     has already been sent to the server).
     
-Finally, if the callback returns FALSE, then the reconnection
-procedure is ended and the client disposed.
+Finally, if the _reconnect_ callback returns FALSE, then the
+reconnection procedure is ended immediately and the client disposed.
 
 
-### What Happens When a Client Attempts to Reconnect
+## What Happens When a Client Attempts to Reconnect
 
 When a client reconnects after a disconnection the following steps are
 taken:
@@ -138,7 +138,7 @@ taken:
 1. The game room in which the player was at the moment of
 disconnection is looked-up. If no longer existing, the client is
 either disposed or treated as a new connection, depending on the
-channel settings (see below "Channel Settings")
+[channel settings](#channel).
 
 2. The stage in which the player disconnected and the current logic's
 stage are compared. If `sameStepReconnectionOnly` is enabled (default
