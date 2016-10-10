@@ -9,7 +9,7 @@ following files are available:
 * auth.settings.js
 * auth.js
 
-### File: auth.settings.js
+## File: auth.settings.js
 
 This file exports an object containing the authorization settings. To
 enable authorization for your channel set:
@@ -50,7 +50,7 @@ that experiment is called _myexperiment_).
 Notice that the password parameter can be omitted if it not specified
 in the codes (see below).
 
-#### Codes format
+### Codes format
 
 A code object contains an id field and optionally a pwd field. For
 example:
@@ -66,7 +66,7 @@ Moreover, any additional property (besides `id`, and `pwd`) will be
 added to the code objects stored in the channel registry.
 
 
-#### Authorization variables
+### Authorization variables
 
 Additional variables are used by the different authorization modes, as
 explained below.
@@ -90,7 +90,7 @@ explained below.
      *`auth/` directory or a full path to it. The variable is only
      *used, if `dumpCodes` is TRUE. Available formats: csv and json.
      
-#### Claiming Ids
+### Claiming Ids
      
 Sometimes, the experimenter does not have full control on the clients
 arriving to the experimental server. This is often the case in online
@@ -126,7 +126,7 @@ Other useful options in the process are:
     }
     ```
     
-#### File: auth.js
+## File: auth.js
 
 This file allows the game developer to define a number of callbacks to
 fine-tune the authorization mechanisms of your channel. The file must
