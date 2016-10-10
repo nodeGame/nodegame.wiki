@@ -68,6 +68,8 @@ added to the code objects stored in the channel registry.
 
 #### Authorization variables
 
+Additional variables are used by the different authorization modes, as
+explained below.
 
 - **nCodes**: (modes: 'dummy', 'auto') The number of codes to
     create. Default: 100
