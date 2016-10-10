@@ -48,7 +48,7 @@ If authorization is enabled, players must connect through the address:
 that experiment is called _myexperiment_).
 
 Notice that the password parameter can be omitted if it not specified
-in the codes array (see below).
+in the codes (see below).
 
 #### Codes format
 
