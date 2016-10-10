@@ -1,15 +1,17 @@
-- status: incomplete
+- status: complete
 - version: 3.x
 - follows from: [Game Advanced](Game-Advanced-v3)
 
-
-**Ehm...sorry, this wiki page is under construction!**
+The waiting room is the component responsible for dispatching new
+games when certain criteria are met. It is highly configurable, and
+its settings are stored in file `waitroom/waitroom.js`.
 
 ### List of options
 
 * EXECUTION\_MODE: (string) The execution mode of the waiting
 room. Different modes might have different default values, and require
 different settings. Available modes:
+
    - ´TIMEOUT´, waits until the time is up, then it checks
         whether enough players are connected to start the game.
    - ´WAIT_FOR_N_PLAYERS´, the game starts right away as soon as
@@ -59,6 +61,11 @@ values are any valid argument to `Date` constructor, for example:
 ## Next
 
 * [Requirements Checkings](Requirements-Checkings-v3)
+
+## Sources
+
+ * [Waiting Room](https://github.com/nodeGame/nodegame-game-template/blob/master/waitroom/waitroom.js)
+ * [Waiting Room Server](https://github.com/nodeGame/nodegame-server/blob/master/lib/rooms/WaitingRoom.js)
 
 ## Go Back to 
 
