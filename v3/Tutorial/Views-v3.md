@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Synchronization](Synchronization-v3)
+- follows from: [Handling Disconnections](Handling-Disconnections-v3)
 
 ## Overview
 
