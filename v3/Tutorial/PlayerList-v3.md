@@ -25,12 +25,12 @@ accessed if the id is of the player is known.
 
 ```javascript
 var player;
-if (node.game.pl.exist('MY_ID') {
-    player = node.game.pl.get('MY_ID');
+if (node.game.pl.exist('ID') {
+    player = node.game.pl.get('ID');
     console.log(player);
     
     // Player {    
-    //     id: "1",
+    //     id: "ID",
     //     sid: "ZmjmT_A6VQhTpY2CAAAA",
     //     clientType: null,
     //     stage: { stage: 1, step: 2, round: 1 },
