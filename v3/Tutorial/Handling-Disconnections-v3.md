@@ -8,7 +8,8 @@ In every online experiment, deciding how to handle disconnections
 (dropouts) is key. nodeGame offers a standard solution and a large
 array of customization options.
 
-### Channel Reconnection Options<a name="channel"></a>
+<a name="channel"></a>
+### Channel Reconnection Options
 
 Reconnections can be enabled/disabled in file
 `channel/channel.settings.js`, by changing the following options:
