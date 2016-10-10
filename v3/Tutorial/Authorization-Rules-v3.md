@@ -41,7 +41,7 @@ authorization `mode`:
                  asynchronously returning the codes.
 
 If authorization is enabled, (assuming your experiment is called
-_myexperiment_) players must connect to the address:
+_myexperiment_) players must connect through the address:
 
     http://localhost:8080/myexperiment/auth/id/password 
 
