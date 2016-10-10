@@ -171,7 +171,7 @@ paused.
 
 ## Next
 
-* [Learn about how to dynamically create pages and views](Views-v3)
+* [Push Manager](Push-Clients-v3)
 
 ## Go Back to 
 

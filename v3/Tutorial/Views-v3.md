@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Handling Disconnections](Handling-Disconnections-v3)
+- follows from: [Push Manager](Push-Clients-v3)
 
 ## Overview
 

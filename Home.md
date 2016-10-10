@@ -36,6 +36,7 @@ yet.
   - [Requirements Checkings](Requirements-Checkings-v3)
   - [Authorization Rules](Authorization-Rules-v3)
   - [Handling Disconnections](Handling-Disconnections-v3)
+  - [Push Manager](Push-Clients-v3)
   - [Views](Views-v3)
   - [Miscellaneous](Miscellaneous-v3)
   - [Go Live](Go-Live-v3)

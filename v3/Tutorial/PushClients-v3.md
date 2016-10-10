@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Go Live](Go-Live-v3)
+- follows from: [Handling Disconnections](Handling-Disconnections-v3)
 
 ## How to Enable the Push Manager
 
@@ -49,8 +49,11 @@ duration `checkPushWaitTime`, after which it will be checked if the
 client has successfully stepped forward. If not, the client will be
 disconnected.
 
+## Next
 
-## Source Code
+* [Learn about how to dynamically create pages and views](Views-v3)
+
+## Sources
 
 * [PushManager Class](https://github.com/nodeGame/nodegame-client/blob/master/lib/core/PushManager.js)
 * [Listener for Push Events](https://github.com/nodeGame/nodegame-client/blob/master/listeners/internal.js)
