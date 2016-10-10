@@ -33,9 +33,14 @@ choice type the following commands:
 When you create a new game with the nodegame-generator utility the
 game folder will contain the following sub-folders and files:
 
+Basics:
+
 * **game/**
 * **public/**
 * **waitroom/**
+
+Advanced:
+
 * auth/
 * channel/
 * data/
