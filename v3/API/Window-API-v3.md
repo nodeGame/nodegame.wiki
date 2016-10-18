@@ -101,7 +101,7 @@ tab's header, etc.
 - **W.playSound(sound)**: Plays a sound, if supported by browser.
 
 
-### Caching frames and other static resources
+### Caching frames and other static resources 
 
 Frames and other static resources can be explicitly cached at any time
 during an experiment. Caching provides a twofold advantage. Firstly,
@@ -145,23 +145,6 @@ W.loadFrame('page1.html', undefined, {
     loadMode: 'reload'
 });
 ```  
-  
-  
-### Injecting libraries in frames
-
-
-There is the possibility to specify JavaScript files to be inserted whenever
-frames are loaded.
-Scripts can be loaded for all pages or just specific pages.
-This is achieved with `initLibs`, which has to be called before using
-`loadFrame`:
-
-
-```javascript
-// Adds 'util.js' to all pages, 'intro-fun.js' just to 'intro.html'.
-W.initLibs(['/mygame/util.js'],
-    {'/mygame/intro.html': '/mygame/intro-fun.js'});
-```
 
 
 ## Sources
