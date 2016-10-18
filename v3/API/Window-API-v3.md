@@ -12,7 +12,7 @@ and it allows the game developer to load and cache pages, to
 manipulate the DOM (Document Object Model), and to setup the user
 interface. For example, it can do things like: disabling HTML inputs,
 disabling the right click of the mouse, locking the browser's window
-even completely, and much more.
+completely, and much more.
 
 This guide will briefly review the main features of the API. For a
 full description refer to the [inline documentation](
