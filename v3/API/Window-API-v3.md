@@ -19,9 +19,10 @@ This guide will briefly review the main features of the API:
  - [Loading and manipulating header and frame.](#frames)
  - [Searching and Manipulating the DOM](#dom)
  - [Manipulating the User Interface](#ui)
- - [ Caching frames and other static resources](#cache)
+ - [Caching frames and other static resources](#cache)
 
-For a full description refer to the [inline documentation](
+For a full description of other features refer to the
+[inline documentation](
 http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html).
 
 <a href="frames"></a>
