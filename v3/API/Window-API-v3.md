@@ -1,38 +1,22 @@
-- status: fairly complete
+- status: complete
 - version: 3.x
 
 ## Introduction
 
-`nodegame-window` provides a API to interface nodeGame with the
-browser window.
+The _Window API_ is nodeGame's cross-browser interface to the
+browser's window.
 
-It exposes method to creates a page header and a main iframe document,
-where html pages, CSS and javascript libraries, can be easily loaded
-and unloaded. 
+The API is accessible through the Window object, namely `node.window`
+or its shortcut `W`. It is available only in the browser environment
+and it allows the game developer to load and cache pages, to
+manipulate the DOM (Document Object Model), and to setup the user
+interface. For example, it can: disable HTML inputs, block the right
+click of the mouse, or lock the browser's window even completely.
 
-All loaded resources can be cached to guarantee a smooth and fast
-transition between thee different steps of a game.
-
-It also exposes methods that can limit user's interaction with the
-page, such as: disabling HTML input, blocking the right click of the
-mouse, or even completely locking the browser's screen (useful when,
-for example, when the game is paused).
-
-It automatically takes care of most cross-browsers incompatibilities.
-
-## Usage
-
-Refer to the documentation of [GameWindow](
-http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html) and its
-modules for a full description.
-The methods of `GameWindow` can be accessed over the global `W` object.
-
-Additionally, the client code of the Ultimatum game has some well-documented
-usage of the `GameWindow` [here](
-https://github.com/nodeGame/ultimatum/blob/master/game/client_types/player.js) and
-[here](
-https://github.com/nodeGame/ultimatum/blob/master/game/client_types/includes/player.callbacks.js
-).
+This guide will briefly review the main features of the API. Refer to
+the documentation of [GameWindow](
+http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html)
+and its modules for a full description.
 
 ### Frame loading
 
@@ -135,17 +119,11 @@ W.loadFrame('page1.html', undefined, {
 });
 ```
 
-## Building the Module
 
-You can create a custom build using the make.js script in the bin directory:
+## Sources
 
-```shell
-# Full build, about 20 KB minified.
-node bin/make.js build -a
-
-# Bare build, about 8 KB minified.
-node bin/make.js build -B
-
-# See output for advanced usage:
-node bin/make.js -h
-```
+-
+[Full source and documentation](http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html)
+-
+[Ultimatum Game Example](https://github.com/nodeGame/ultimatum/blob/master/game/client_types/includes/player.callbacks.js
+)
