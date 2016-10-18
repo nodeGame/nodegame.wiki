@@ -1,4 +1,4 @@
-- status: incomplete
+- status: complete
 - version: 3.x
 
 ## Introduction
@@ -17,7 +17,9 @@ completely, and much more.
 This guide will briefly review the main features of the API:
 
  - [Loading and manipulating header and frame.](#frames)
-
+ - [Searching and Manipulating the DOM](#dom)
+ - [Manipulating the User Interface](#ui)
+ - [ Caching frames and other static resources](#cache)
 
 For a full description refer to the [inline documentation](
 http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html).
@@ -50,7 +52,8 @@ easily manipulated via API.
   called whenever the `frame` property of a step is set.
 - **W.setUriPrefix(prefix)**: adds a prefix to the uris loaded with
   `W.loadFrame`.
-
+  
+<a href="dom"></a>
 ### Searching and Manipulating the DOM
 
 Elements of the frame might not be immediately accessible from the
@@ -71,6 +74,7 @@ access and manipulates them easily.
   string to the root element.
 - **W.hide/show(idOrObj)**: Hides/shows an HTML element.
 
+<a href="ui"></a>
 ### Manipulating the User Interface
 
 The `W` object also exposes methods to directly restrict or
@@ -105,7 +109,7 @@ tab's header, etc.
 
 - **W.playSound(sound)**: Plays a sound, if supported by browser.
 
-
+<a href="cache"></a>
 ### Caching frames and other static resources 
 
 Frames and other static resources can be explicitly cached at any time
