@@ -10,8 +10,9 @@ The API is accessible through the Window object, namely `node.window`
 or its shortcut `W`. It is available only in the browser environment
 and it allows the game developer to load and cache pages, to
 manipulate the DOM (Document Object Model), and to setup the user
-interface. For example, it can: disable HTML inputs, block the right
-click of the mouse, or lock the browser's window even completely.
+interface. For example, it can do things like: disabling HTML inputs,
+disabling the right click of the mouse, locking the browser's window
+even completely, and much more.
 
 This guide will briefly review the main features of the API. Refer to
 the documentation of [GameWindow](
