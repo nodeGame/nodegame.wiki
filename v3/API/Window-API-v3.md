@@ -22,7 +22,7 @@ This guide will briefly review the main features of the API:
 For a full description refer to the [inline documentation](
 http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html).
 
-<a href="frames></a>
+<a href="frames"></a>
 ### Loading and manipulating header and frame.
 
 Frames are HTML pages containing the interface of a game step. Unless
