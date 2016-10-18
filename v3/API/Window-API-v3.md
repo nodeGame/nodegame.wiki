@@ -86,27 +86,21 @@ tab's header, etc.
 
 - **W.disableRightClick()**: disable the right click menu.
 - **W.enableRightClick()**: enables the right click menu.
-
 - **W.lockScreen(text)**: disables all inputs, overlays a
   gray layer above the elements of the page and optionally writes a
   text on top of it.
 - **W.unlockScreen()**: undoes `W.lockScreen`.
-
 - **W.promptOnleave(text)**: displays a message if the user
   attempt to close the tab of the experiment.
 - **W.restoreOnleave()**: undoes `W.promptOnleave`
-
 - **W.disableBackButton(disable)**: disables the back button
   if parameter `disable` is true, re-enables it if false.
-
 - **W.onFocusIn(cb)**: executes a callback each time the
   players switches tab.
 - **W.onFocusOut(cb)**: executes a callback each time the
   players returns to the experiment's tab.
-
 - **W.blinkTitle()**: displays a rotating text on the tab of
   the experiment.
-
 - **W.playSound(sound)**: Plays a sound, if supported by browser.
 
 <a href="cache"></a>
