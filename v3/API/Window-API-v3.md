@@ -25,7 +25,7 @@ For a full description and other features refer to the
 [inline documentation](
 http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html).
 
-<a href="frames"></a>
+<a name="frames"></a>
 ### Loading and manipulating header and frame.
 
 Frames are HTML pages containing the interface of a game step. Unless
@@ -54,7 +54,7 @@ easily manipulated via API.
 - **W.setUriPrefix(prefix)**: adds a prefix to the uris loaded with
   `W.loadFrame`.
   
-<a href="dom"></a>
+<a name="dom"></a>
 ### Searching and Manipulating the DOM
 
 Elements of the frame might not be immediately accessible from the
@@ -74,7 +74,7 @@ access and manipulates them easily.
     root element.
 - **W.hide/show(idOrObj)**: Hides/shows an HTML element.
 
-<a href="ui"></a>
+<a name="ui"></a>
 ### Manipulating the User Interface
 
 The `W` object also exposes methods to directly restrict or
@@ -103,7 +103,7 @@ tab's header, etc.
   the experiment.
 - **W.playSound(sound)**: Plays a sound, if supported by browser.
 
-<a href="cache"></a>
+<a name="cache"></a>
 ### Caching frames and other static resources 
 
 Frames and other static resources can be explicitly cached at any time
