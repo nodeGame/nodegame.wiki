@@ -16,91 +16,116 @@ even completely, and much more.
 
 This guide will briefly review the main features of the API. For a
 full description refer to the [inline documentation](
-http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html)
+http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html).
 
-### Frame loading
+### Loading and manipulating header and frame.
 
-The main contents of a page are normally contained within an iFrame.
-This frame has to be created first if it doesn't exist yet:
+Frames are HTML pages containing the interface of a game step. Unless
+a widget is used, frames must be generally implemented by the game
+developer in one ore more separate files: as static resources (in
+\texttt{public/}), or as dynamic templates (in
+\texttt{views/}). Frames are loaded into a dedicated
+[iframe](http://en.wikipedia.org/wiki/HTML_element#Frames) which is
+separate from the rest of the page.
 
-```javascript
-if (!W.getFrame()) W.generateFrame();
-```
+The header is another special region of the page that can be
+appositely created to contain elements that need to persist throughout
+the whole game, e.g. a timer, or a counter with the accumulated
+earnings. The position of the header relative to the frame can be
+easily manipulated via API.
 
-After this, pages can be loaded from URLs using the `loadFrame` method.
-A callback can be given as an optional parameter which will be called once the
-page is fully loaded.
 
-```javascript
-W.loadFrame('/mygame/intro.html', function() {
-    W.getElementById('label').innerHTML = 'Loaded!';
-});
-```
+- **W.generateFrame()**: generates the frame.
+- **W.generateHeader()**: generates the header.
+- **W.setHeaderPosition(position)**: Moves the header in one
+  of the four cardinal positions: 'top', 'bottom', 'left', 'right.'
+- **W.loadFrame(uri, cb, options)**: loads a page from the
+  given uri, and then executes the callback cb. This function is
+  automatically called whenever the \texttt{frame} property of a step
+  is set.
+- **W.setUriPrefix(prefix)**: adds a prefix to the uris
+  loaded with \texttt{W.loadFrame}.
 
-There is the possibility to specify JavaScript files to be inserted whenever
-frames are loaded.
-Scripts can be loaded for all pages or just specific pages.
-This is achieved with `initLibs`, which has to be called before using
-`loadFrame`:
+### Searching and Manipulating the DOM
 
-```javascript
-// Adds 'util.js' to all pages, 'intro-fun.js' just to 'intro.html'.
-W.initLibs(['/mygame/util.js'],
-    {'/mygame/intro.html': '/mygame/intro-fun.js'});
-```
+Elements of the frame might not be immediately accessible from the
+parent page. Therefore, the \texttt{W} object offers a number of
+methods to access and manipulates them easily.
 
-### Screen locking
 
-The entire page can be grayed out and all inputs disabled using `lockScreen`.
-An optional parameter specifies a message to be shown over the screen.
-`unlockScreen` undoes the lock and the state of the lock can be queried with
-`isScreenLocked`.
+- **W.getElementById(id)**: Looks up an element with the
+  specified id in the frame of the page.
+- **W.setInnerHTML(search, replace, mod)**: Sets the content
+  of element/s with matching id or class name or both.
+- **W.searchReplace(elements, mod, prefix)**: Replaces the
+  content of the element/s with matching id or class name or both.
+- **W.write/writeln(text, root)**: Appends a text to the root
+  element.
+- **W.sprintf(string, args, root)**: Appends a formatted
+  string to the root element.
+- **W.hide/show(idOrObj)**: Hides/shows an HTML element.
 
-Example:
+### Manipulating the User Interface
 
-```javascript
-W.lockScreen('You must wait.');
-setTimeout(function() {
-    if (W.isScreenLocked()) W.unlockScreen();
-}, 3000);
-```
+The \texttt{W} object also exposes methods to directly restrict or
+control some types of user action, such as: disabling the back button,
+detecting when a user switches tab, displaying an animation in the
+tab's header, etc.
 
-### Header manipulation
+\subsubsection*{nodeGame Window API to manipulate the user interface}
 
-The header is an area separate from the main iFrame, useful for showing
-information that should persist over several frame loads.
+- **W.disableRightClick()**: disable the right click menu.
+- **W.enableRightClick()**: enables the right click menu.
 
-After generating the header, elements can be added to it and its position
-relative to the central frame can be changed:
+- **W.lockScreen(text)**: disables all inputs, overlays a
+  gray layer above the elements of the page and optionally writes a
+  text on top of it.
+- **W.unlockScreen()**: undoes \texttt{W.lockScreen}.
 
-```javascript
-var header = W.getHeader() || W.generateHeader();
-W.setHeaderPosition('bottom');
-header.appendChild(document.createTextNode('You are using a computer.'));
-```
+- **W.promptOnleave(text)**: displays a message if the user
+  attempt to close the tab of the experiment.
+- **W.restoreOnleave()**: undoes \texttt{W.promptOnleave}
 
-### Caching
+- **W.disableBackButton(disable)**: disables the back button
+  if parameter `disable` is true, re-enables it if false.
 
-**NOTE**: Caching is still an experimental feature.
+- **W.onFocusIn(cb)**: executes a callback each time the
+  players switches tab.
+- **W.onFocusOut(cb)**: executes a callback each time the
+  players returns to the experiment's tab.
 
-In the case that some pages are re-loaded frequently in the course of one game,
-`GameWindow` provides utilities to cache their contents once on the client side
-and load them from memory instead of requesting them from the server each time.
+- **W.blinkTitle()**: displays a rotating text on the tab of
+  the experiment.
 
-Controlling the caching is mainly done via the optional `options` argument of
+- **W.playSound(sound)**: Plays a sound, if supported by browser.
+
+
+### Caching frames and other static resources
+
+Frames and other static resources can be explicitly cached at any time
+during an experiment. Caching provides a twofold advantage. Firstly,
+it decreases the load on the server (specially stages are repeated for
+many rounds). Secondly, it guarantees a smoother game experience, by
+bringing down the transition-time between two subsequent
+steps. However, caching might not be available in older browser
+(e.g. IE8), therefore a pre-caching test is performed automatically
+upon loading nodeGame, and the results are saved in a global variable.
+  
+  
+- **W.preCache([res1, res2, ...], cb)**: caches the requested
+  resources, and executes the callback cb when finished.
+- **W.cacheSupported**: flags the support for caching
+  resources.
+  
+
+Caching can be enabled also via the optional `options` argument of
 [loadFrame](
 http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html#gamewindow.loadframe
-).
-Here it can be chosen whether a page should be loaded from the cache if it is
-found there and how to cache the page after it has been loaded.
-By default, the cache is read but not updated.
+). Here it can be chosen whether a page should be loaded from the
+cache if it is found there and how to cache the page after it has been
+loaded. By default, the cache is read but not updated.
 
-If it is known in advance which pages will be used frequently, one can pre-load
-them before the game is started using [preCache](
-http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html#gamewindow.precache
-).
-
-Examples:
+#### Examples:
 
 ```javascript
 // Pre-load some pages.
@@ -117,6 +142,23 @@ W.loadFrame('page3.html', undefined, {
 W.loadFrame('page1.html', undefined, {
     loadMode: 'reload'
 });
+```  
+  
+  
+### Injecting libraries in frames
+
+
+There is the possibility to specify JavaScript files to be inserted whenever
+frames are loaded.
+Scripts can be loaded for all pages or just specific pages.
+This is achieved with `initLibs`, which has to be called before using
+`loadFrame`:
+
+
+```javascript
+// Adds 'util.js' to all pages, 'intro-fun.js' just to 'intro.html'.
+W.initLibs(['/mygame/util.js'],
+    {'/mygame/intro.html': '/mygame/intro-fun.js'});
 ```
 
 
