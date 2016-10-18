@@ -34,6 +34,7 @@ the whole game, e.g. a timer, or a counter with the accumulated
 earnings. The position of the header relative to the frame can be
 easily manipulated via API.
 
+#### API methods
 
 - **W.generateFrame()**: generates the frame.
 - **W.generateHeader()**: generates the header.
@@ -51,6 +52,7 @@ Elements of the frame might not be immediately accessible from the
 parent page. Therefore, the `W` object offers a number of methods to
 access and manipulates them easily.
 
+#### API methods
 
 - **W.getElementById(id)**: Looks up an element with the
   specified id in the frame of the page.
@@ -70,6 +72,8 @@ The `W` object also exposes methods to directly restrict or
 control some types of user action, such as: disabling the back button,
 detecting when a user switches tab, displaying an animation in the
 tab's header, etc.
+
+#### API methods
 
 - **W.disableRightClick()**: disable the right click menu.
 - **W.enableRightClick()**: enables the right click menu.
@@ -107,7 +111,8 @@ bringing down the transition-time between two subsequent
 steps. However, caching might not be available in older browser
 (e.g. IE8), therefore a pre-caching test is performed automatically
 upon loading nodeGame, and the results are saved in a global variable.
-  
+
+#### API methods
   
 - **W.preCache([res1, res2, ...], cb)**: caches the requested
   resources, and executes the callback cb when finished.
