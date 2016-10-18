@@ -149,8 +149,6 @@ W.loadFrame('page1.html', undefined, {
 
 ## Sources
 
--
-[Full source and documentation](http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html)
--
-[Ultimatum Game Example](https://github.com/nodeGame/ultimatum/blob/master/game/client_types/includes/player.callbacks.js
+- [Full source and documentation](http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html)
+- [Ultimatum Game Example](https://github.com/nodeGame/ultimatum/blob/master/game/client_types/includes/player.callbacks.js
 )
