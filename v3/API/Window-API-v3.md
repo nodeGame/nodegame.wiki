@@ -23,8 +23,8 @@ http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html).
 Frames are HTML pages containing the interface of a game step. Unless
 a widget is used, frames must be generally implemented by the game
 developer in one ore more separate files: as static resources (in
-\texttt{public/}), or as dynamic templates (in
-\texttt{views/}). Frames are loaded into a dedicated
+`public/`), or as dynamic templates (in `views/`). Frames are loaded
+into a dedicated
 [iframe](http://en.wikipedia.org/wiki/HTML_element#Frames) which is
 separate from the rest of the page.
 
@@ -39,18 +39,17 @@ easily manipulated via API.
 - **W.generateHeader()**: generates the header.
 - **W.setHeaderPosition(position)**: Moves the header in one
   of the four cardinal positions: 'top', 'bottom', 'left', 'right.'
-- **W.loadFrame(uri, cb, options)**: loads a page from the
-  given uri, and then executes the callback cb. This function is
-  automatically called whenever the \texttt{frame} property of a step
-  is set.
-- **W.setUriPrefix(prefix)**: adds a prefix to the uris
-  loaded with \texttt{W.loadFrame}.
+- **W.loadFrame(uri, cb, options)**: loads a page from the given uri,
+  and then executes the callback cb. This function is automatically
+  called whenever the `frame` property of a step is set.
+- **W.setUriPrefix(prefix)**: adds a prefix to the uris loaded with
+  `W.loadFrame`.
 
 ### Searching and Manipulating the DOM
 
 Elements of the frame might not be immediately accessible from the
-parent page. Therefore, the \texttt{W} object offers a number of
-methods to access and manipulates them easily.
+parent page. Therefore, the `W` object offers a number of methods to
+access and manipulates them easily.
 
 
 - **W.getElementById(id)**: Looks up an element with the
@@ -67,12 +66,10 @@ methods to access and manipulates them easily.
 
 ### Manipulating the User Interface
 
-The \texttt{W} object also exposes methods to directly restrict or
+The `W` object also exposes methods to directly restrict or
 control some types of user action, such as: disabling the back button,
 detecting when a user switches tab, displaying an animation in the
 tab's header, etc.
-
-\subsubsection*{nodeGame Window API to manipulate the user interface}
 
 - **W.disableRightClick()**: disable the right click menu.
 - **W.enableRightClick()**: enables the right click menu.
@@ -80,11 +77,11 @@ tab's header, etc.
 - **W.lockScreen(text)**: disables all inputs, overlays a
   gray layer above the elements of the page and optionally writes a
   text on top of it.
-- **W.unlockScreen()**: undoes \texttt{W.lockScreen}.
+- **W.unlockScreen()**: undoes `W.lockScreen`.
 
 - **W.promptOnleave(text)**: displays a message if the user
   attempt to close the tab of the experiment.
-- **W.restoreOnleave()**: undoes \texttt{W.promptOnleave}
+- **W.restoreOnleave()**: undoes `W.promptOnleave`
 
 - **W.disableBackButton(disable)**: disables the back button
   if parameter `disable` is true, re-enables it if false.
