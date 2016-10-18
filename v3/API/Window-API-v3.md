@@ -36,7 +36,9 @@ easily manipulated via API.
 
 #### API methods
 
-- **W.generateFrame()**: generates the frame.
+-
+    **[W.generateFrame()](http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html#gamewindow.generateframe)**:
+    generates the frame.
 - **W.generateHeader()**: generates the header.
 - **W.setHeaderPosition(position)**: Moves the header in one
   of the four cardinal positions: 'top', 'bottom', 'left', 'right.'
