@@ -14,10 +14,9 @@ interface. For example, it can do things like: disabling HTML inputs,
 disabling the right click of the mouse, locking the browser's window
 even completely, and much more.
 
-This guide will briefly review the main features of the API. Refer to
-the [inline documentation](
+This guide will briefly review the main features of the API. For a
+full description refer to the [inline documentation](
 http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html)
-for a full description.
 
 ### Frame loading
 
