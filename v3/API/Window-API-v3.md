@@ -15,9 +15,9 @@ disabling the right click of the mouse, locking the browser's window
 even completely, and much more.
 
 This guide will briefly review the main features of the API. Refer to
-the documentation of [GameWindow](
+the [inline documentation](
 http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html)
-and its modules for a full description.
+for a full description.
 
 ### Frame loading
 
