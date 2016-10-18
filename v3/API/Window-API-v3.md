@@ -63,16 +63,15 @@ access and manipulates them easily.
 
 #### API methods
 
-- **W.getElementById(id)**: Looks up an element with the
-  specified id in the frame of the page.
-- **W.setInnerHTML(search, replace, mod)**: Sets the content
-  of element/s with matching id or class name or both.
-- **W.searchReplace(elements, mod, prefix)**: Replaces the
-  content of the element/s with matching id or class name or both.
-- **W.write/writeln(text, root)**: Appends a text to the root
-  element.
-- **W.sprintf(string, args, root)**: Appends a formatted
-  string to the root element.
+- **W.getElementById(id)**: Looks up an element with the specified id
+    in the frame of the page.
+- **W.setInnerHTML(search, replace, mod)**: Sets the content of
+    element/s with matching id or class name or both.
+- **W.searchReplace(elements, mod, prefix)**: Replaces the content of
+    the element/s with matching id or class name or both.
+- **W.write/writeln(text, root)**: Appends a text to the root element.
+- **W.sprintf(string, args, root)**: Appends a formatted string to the
+    root element.
 - **W.hide/show(idOrObj)**: Hides/shows an HTML element.
 
 <a href="ui"></a>
