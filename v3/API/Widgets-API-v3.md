@@ -41,8 +41,8 @@ experiment.
 - [Visual Stage](VisualStage-Widget): displays current, previous and
   next stage of the game.
 - [Wall](Wall-Widget): displays a short log of all exchanged messages.
-- [D3](D3-Widget): integrates the charting and network library
-  [D3](http://d3js.org/). Experimental.
+- [D3](D3-Widget): creates charts with the
+  [D3 library](http://d3js.org/). Experimental!
 
 ## Using Widgets
 
