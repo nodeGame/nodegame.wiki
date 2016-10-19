@@ -49,11 +49,14 @@ experiment.
 Loading a widget from a nodeGame game is very easy:
 
 ```js
+// Creating and appending a widget to the page.
 var root = W.getElementById('myRoot');
 var timer = node.widgets.append('VisualTimer', root);
 
-// or
+// Without generating HTML.
+var widget = node.widgets.get('MoodGauge');
 
+// Integrating a custom widget.
 var options = {};
 var customWidget = new MyCustomWidget(options);
 node.widgets.append(customWidget, root);
