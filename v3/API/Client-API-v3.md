@@ -396,11 +396,9 @@ In the browser the following objects are also available:
 
 ### Memory API
 
-_node.game.memory_
-
-The memory object is a special instance of the _NDDB_ database. For
-more information about the _node.game.memory_ API see the
-[Memory-Database page](Memory-Database-v3) or the
+The memory object `node.game.memory` is a special instance of the
+_NDDB_ database. For more information about the _node.game.memory_ API
+see the [Memory-Database page](Memory-Database-v3) or the
 [NDDB home page](http://nodegame.github.com/NDDB/).
 
 ### JSUS
