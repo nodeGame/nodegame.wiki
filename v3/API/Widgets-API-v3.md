@@ -1,49 +1,45 @@
-- status: requires updates
-- version: 0.6.x - 3.x
+- status: complete
+- version: 3.x
 
 ## Introduction
 
-Widgets are interface elements, contained in a panel, and available
-when nodegame-client runs in a browser. They can be re-used in
-various parts of the user interface.
+Widgets are reusable user interface components that can be loaded
+dynamically in a nodeGame game. They serve multiple purposes. For
+example, they can display the values of internal timer objects, the
+number of remaining rounds in a stage, the amount of monetary rewards
+gained by a player so far, etc. They can also offer a chat window to
+communicate between experimenter and participants, or simply display
+debugging information during the development and testing of the
+experiment.
 
 ## Available Widgets
 
-nodeGame comes with a set of pre-built widgets, including a timer, a round
-monitor, a chat widget and many more.
-
 - [Visual Timer](VisualTimer-Widget): displays a countdown in each
   game-step, offereing different visualization options.
-  
 - [Visual Round](VisualRound-Widget): displays a the count of the rounds,
   stages, and steps of the game, offering different visualization options.
-
+- [Choice Table](ChoiceTable-Widget):  
+- [Choice Table Group](ChoiceTableGroup-Widget):
+- [Choice Manager](ChoiceTableGroup-Widget):
+- [Mood Gauge](MoodGauge-Widget):
+- [Mood Gauge](SVOGauge-Widget):
+- [Done Button](DoneButton-Widget):
 - [Language Selector](LanguageSelector-Widget): builds a language
   selector form. The result of the selection are saved in `node.player.lang`.
-  
 - [Requirements](Requirements-Widget): executes a number of standard,
   and user-defined tests on the browser, and displays the results.
-
 - [Chat](Chat-Widget): builds a chat interface, offering different
   communication options (one-to-many, one-to-one, etc.).
-  
 - [Chernoff Faces](ChernoffFaces-Widget): builds a interface to create
   configurable Chernoff faces. Also available in a simplified version.
-
 - [Feedback](ChernoffFaces-Widget): builds a configurable feedback form.
-
 - [Visual State](VisualState-Widget): displays a box with standard
   information such as client-id and socket-id.
-  
 - [Wall](Wall-Widget): displays a short log of all exchanged messages.
-
 - [Money Talks](MoneyTalks-Widget): displays a box to visualize
   monetary earnings during a game.
-  
 - [D3](D3-Widget): integrates the charting and network library
   [D3](http://d3js.org/). Experimental.
-
-And more...
 
 ## Using Widgets
 
