@@ -66,7 +66,38 @@ See the documentation of [Widgets.append](
 http://nodegame.github.io/nodegame-widgets/docs/lib/Widgets.js.html#widgets.append
 ) for a detailed description.
 
-## Creating Widgets
+### Widgets methods and properties
+
+All widgets implement a set of standard methods, that is:
+
+- **hide/show**: makes the widget visible or invisible.
+- **disable/enable**: the widget stays visible, but it is not
+  clickable.
+- **unhighlight/highlight**: highlights the widget in some way, or
+  restores its appearance to default.
+
+- **getValues/setValues**: gets/sets the current selection of the
+  widget (when available).
+- **destroy**: removes any listener defined by the widget, removes
+  HTML created by the widget from the DOM, and removes its reference
+  from \texttt{node.widgets.instances}.
+- **setTitle**: writes content to the HTML title of the widget.
+- **setFooter**: writes content to the HTML footer of the widget.
+- **setContext**: sets the Twitter-Bootstrap context, i.e. 'primary',
+  'info', 'success', 'warning', or 'danger.'
+
+
+Moreover, after a widget has been appended the following references to
+the HTML elements of the interface are added as properties of the
+widget:
+
+- **panelDiv**: the main div containing all sub-elements.
+- **headingDiv**: the div containing the title of the widget.
+- **bodyDiv**: the div containing the main content of the widget.
+- **footerDiv**: the div containing the footer of the widget (hidden
+  by default).
+
+## Creating a New Widget
 
 New widgets should follow the structure of
 [Widget](http://nodegame.github.io/nodegame-widgets/docs/lib/Widget.js.html).
@@ -114,17 +145,3 @@ widget for an example of a minimal yet useful example:
 })(node);
 ```
 
-## Building the Module
-
-You can create a custom build using the make.js script in the bin directory:
-
-```shell
-# Full build.
-node bin/make.js build -a
-
-# Select which widgets to include.
-node bin/make.js build -w msgbar,visualstate -o mywidgets.js
-
-# See output for advanced usage:
-node bin/make.js -h
-```
