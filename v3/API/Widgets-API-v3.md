@@ -17,26 +17,30 @@ experiment.
 - [Visual Timer](VisualTimer-Widget): displays a countdown-timer.
 - [Visual Round](VisualRound-Widget): displays a the count of rounds,
   stages, and steps.
-- [Choice Table](ChoiceTable-Widget):  
-- [Choice Table Group](ChoiceTableGroup-Widget):
-- [Choice Manager](ChoiceTableGroup-Widget):
-- [Mood Gauge](MoodGauge-Widget):
-- [Mood Gauge](SVOGauge-Widget):
-- [Done Button](DoneButton-Widget):
+- [Choice Table](ChoiceTable-Widget): creates a configurable table
+  that reacts to user's clicks.
+- [Choice Table Group](ChoiceTableGroup-Widget): groups together and
+  manage multiple choice tables.
+- [Choice Manager](ChoiceTableGroup-Widget): groups together and
+  manage multiple choice-type widgets.
+- [Mood Gauge](MoodGauge-Widget): displays an interface to measure
+  mood.
+- [SVO Gauge](SVOGauge-Widget): displays an interface to measure
+  Social Value Orientation (S.V.O.).
+- [Done Button](DoneButton-Widget): displays a configurable button
+  that calls `node.done`.
+- [Money Talks](MoneyTalks-Widget): displays a box to visualize
+  monetary earnings during a game.
 - [Language Selector](LanguageSelector-Widget): builds a language
   selector form. The result of the selection are saved in `node.player.lang`.
-- [Requirements](Requirements-Widget): executes a number of standard,
-  and user-defined tests on the browser, and displays the results.
 - [Chat](Chat-Widget): builds a chat interface, offering different
   communication options (one-to-many, one-to-one, etc.).
 - [Chernoff Faces](ChernoffFaces-Widget): builds a interface to create
   configurable Chernoff faces. Also available in a simplified version.
 - [Feedback](ChernoffFaces-Widget): builds a configurable feedback form.
-- [Visual State](VisualState-Widget): displays a box with standard
-  information such as client-id and socket-id.
+- [Visual Stage](VisualStage-Widget): displays current, previous and
+  next stage of the game.
 - [Wall](Wall-Widget): displays a short log of all exchanged messages.
-- [Money Talks](MoneyTalks-Widget): displays a box to visualize
-  monetary earnings during a game.
 - [D3](D3-Widget): integrates the charting and network library
   [D3](http://d3js.org/). Experimental.
 
