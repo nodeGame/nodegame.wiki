@@ -14,10 +14,9 @@ experiment.
 
 ## Available Widgets
 
-- [Visual Timer](VisualTimer-Widget): displays a countdown in each
-  game-step, offereing different visualization options.
-- [Visual Round](VisualRound-Widget): displays a the count of the rounds,
-  stages, and steps of the game, offering different visualization options.
+- [Visual Timer](VisualTimer-Widget): displays a countdown-timer.
+- [Visual Round](VisualRound-Widget): displays a the count of rounds,
+  stages, and steps.
 - [Choice Table](ChoiceTable-Widget):  
 - [Choice Table Group](ChoiceTableGroup-Widget):
 - [Choice Manager](ChoiceTableGroup-Widget):
