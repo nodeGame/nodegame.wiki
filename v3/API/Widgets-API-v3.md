@@ -44,9 +44,9 @@ experiment.
 - [D3](D3-Widget): creates charts with the
   [D3 library](http://d3js.org/). Experimental!
 
-## Using Widgets
+## Creating and destroying widgets
 
-Widgets are created accessing the property `node.widgets`.
+Widgets are created accessing through the object `node.widgets`.
 
 ```js
 // Creating and appending a widget to the page.
@@ -61,6 +61,9 @@ var options = {};
 var customWidget = new MyCustomWidget(options);
 node.widgets.append(customWidget, root);
 ```
+
+After a new widget is created a reference to is added inside the array
+`node.widgets.instances`.
 
 ### Widgets methods and properties
 
@@ -111,46 +114,51 @@ stager.extendStep("mood", { widget: "MoodGauge" });
 
 ## Creating a New Widget
 
-New widgets should follow the structure of
-[Widget](http://nodegame.github.io/nodegame-widgets/docs/lib/Widget.js.html).
-When a new widget is registered, missing methods are copied over from this base
-class.
+New widgets are created by registering a class to the widgets
+collection `node.widgets`. All the default widgets methods and
+properties will be added to the every new instance. 
 
-On calling `Widgets.append`, a panel is created for the widget object, which can
-contain a heading, a body and a footer.
-These are stored in the widget object `w` as `w.panelDiv`, `w.headingDiv`,
-`w.bodyDiv` and `w.footerDiv` respectively.
-The body is created automatically and so is the heading/footer as long as the
-widget class has a `title`/`footer` field.
-
-The widget's `append` method should pack all necessary HTML elements into its
-`bodyDiv`.
-
+The method `append` needs to be implemented in order to make sure that
+the widget is correctly added to the DOM. 
 
 ```javascript
 (function(node) {  // self-executing function for encapsulation
-    ...
-    // Register the widget to be findable by Widgets.append.
-    node.widgets.register('StateBar', StateBar);
+    
+    // Register the widget in the widgets collection.
+    node.widgets.register('DoneButton', DoneButton);
 
-    // Widget description.
-    StateBar.version = '0.4.0';
-    StateBar.description =
-        'Provides a simple interface to change the stage of a game.';
+    // Add Meta-data
 
-    // This title will be placed in the heading by default.
-    StateBar.title = 'Change GameStage';
-    // The widget's panel will receive this class.
-    StateBar.className = 'statebar';
+    DoneButton.version = '0.2.0';
+    DoneButton.description = 'Creates a button that if ' +
+        'pressed emits node.done().';
 
-    function StateBar(options) { ... }
+    // Title is displayed in the header.
+    DoneButton.title = 'Done Button';
+    // Classname is added to the widgets.
+    DoneButton.className = 'donebutton';
 
-    StateBar.prototype.append = function() {
-        ...
-        // Add elements to the bodyDiv.
-        this.bodyDiv.appendChild(document.createTextNode('Stage:'));
-        ...
+    // Dependencies are checked when the widget is created.
+    DoneButton.dependencies = { JSUS: {} };
+    
+    // Constructor taking a configuration parameter.
+    // The options object is always existing even if no
+    // 
+    function DoneButton(options) {
+        // ...
+    }
+    
+    // Implements the Widget.append method.
+    DoneButton.prototype.append = function() {
+        this.bodyDiv.appendChild(this.button);
     };
+    
+    // Implements the Widget.listeners method.
+    DoneButton.prototype.listeners = function() {
+        // Listeners added here are automatically removed
+        // when the widget is destroyed.
+    };
+    
 })(node);
 ```
 
