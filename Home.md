@@ -1,17 +1,5 @@
 ## nodeGame v. 3.x User Manual
 
-#### Release Date: 02/10/2016 (alpha version)
-
-**Important!** nodeGame 3.0 alpha has just been released publicly!
-Please report bugs in the software to the <a
-href="https://groups.google.com/forum/?fromgroups#!forum/nodegame">mailing
-list</a> or contact directly the main developer at
-<mailto:info@nodegame.org>.
-
-**Hold on!** The documentation for v.3.0 is currently being ported
-from version 2.0, and some of the new features might not be documented
-yet.
-
 * **Welcome 3.x:**
   - [New Features](New-Features-v3)
   - [Migrating to version 3.x](Migrating-To-v3)
@@ -63,6 +51,9 @@ yet.
 
   - [Developer Guide](Developer-Guide)  
   - [Frequently Asked Questions (FAQ)](FAQ)
+  - [Report a bug in the software](https://github.com/nodeGame/nodegame/issues)
+  - [Mailing List](https://groups.google.com/forum/?fromgroups#!forum/nodegame)
+  - [Contact Developer](mailto:info@nodegame.org)
 
 ## Amazon Mechanical Turk (AMT)
 
