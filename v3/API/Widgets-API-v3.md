@@ -108,7 +108,7 @@ stored and sent to the server when the game advances.
 To create a widget-step, just add a `widget` property to an existing
 step:
 
-```
+```javascript
 stager.extendStep("mood", { widget: "MoodGauge" });
 ```
 
