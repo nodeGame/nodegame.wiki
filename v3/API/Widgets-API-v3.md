@@ -126,9 +126,6 @@ widget class has a `title`/`footer` field.
 The widget's `append` method should pack all necessary HTML elements into its
 `bodyDiv`.
 
-See the [StateBar](
-https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/StateBar.js)
-widget for an example of a minimal yet useful example:
 
 ```javascript
 (function(node) {  // self-executing function for encapsulation
@@ -164,3 +161,4 @@ widget for an example of a minimal yet useful example:
 - [Inline Documentation](http://nodegame.github.io/nodegame-widgets/docs/index.js.html)
 - [Widgets class (node.widgets)](https://github.com/nodeGame/nodegame-widgets/blob/master/lib/Widgets.js)
 - [Widget class](https://github.com/nodeGame/nodegame-widgets/blob/master/lib/Widget.js)
+- [Widgets folder](https://github.com/nodeGame/nodegame-widgets/blob/master/lib/widgets/)
