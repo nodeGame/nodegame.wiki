@@ -16,4 +16,6 @@
 The language selector widget allows to select the language for a game
 from a list of available languages retrieved from the server.
 
+The result of the selection are saved in `node.player.lang`.
+
 TODO: complete widget description.

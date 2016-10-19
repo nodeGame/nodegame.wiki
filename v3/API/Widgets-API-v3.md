@@ -14,8 +14,8 @@ experiment.
 
 ## Available Widgets
 
-- [Visual Timer](VisualTimer-Widget): displays a countdown-timer.
-- [Visual Round](VisualRound-Widget): displays a the count of rounds,
+- [Visual Timer](VisualTimer-Widget-v3): displays a countdown-timer.
+- [Visual Round](VisualRound-Widget-v3): displays a the count of rounds,
   stages, and steps.
 - [Choice Table](ChoiceTable-Widget): creates a configurable table
   that reacts to user's clicks.
@@ -31,8 +31,8 @@ experiment.
   that calls `node.done`.
 - [Money Talks](MoneyTalks-Widget): displays a box to visualize
   monetary earnings during a game.
-- [Language Selector](LanguageSelector-Widget): builds a language
-  selector form. The result of the selection are saved in `node.player.lang`.
+- [Language Selector](LanguageSelector-Widget-v3): builds a language
+  selector form.
 - [Chat](Chat-Widget): builds a chat interface, offering different
   communication options (one-to-many, one-to-one, etc.).
 - [Chernoff Faces](ChernoffFaces-Widget): builds a interface to create
