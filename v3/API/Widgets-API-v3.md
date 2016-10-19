@@ -62,10 +62,6 @@ var customWidget = new MyCustomWidget(options);
 node.widgets.append(customWidget, root);
 ```
 
-See the documentation of [Widgets.append](
-http://nodegame.github.io/nodegame-widgets/docs/lib/Widgets.js.html#widgets.append
-) for a detailed description.
-
 ### Widgets methods and properties
 
 All widgets implement a set of standard methods, that is:
@@ -145,3 +141,10 @@ widget for an example of a minimal yet useful example:
 })(node);
 ```
 
+## 
+
+## Sources
+
+- [Inline Documentation](http://nodegame.github.io/nodegame-widgets/docs/index.js.html)
+- [Widgets class (node.widgets)](https://github.com/nodeGame/nodegame-widgets/blob/master/lib/Widgets.js)
+- [Widget class](https://github.com/nodeGame/nodegame-widgets/blob/master/lib/Widget.js)
