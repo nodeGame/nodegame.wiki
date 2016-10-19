@@ -33,10 +33,10 @@ experiment.
   monetary earnings during a game.
 - [Language Selector](LanguageSelector-Widget-v3): builds a language
   selector form.
-- [Chat](Chat-Widget): builds a chat interface, offering different
-  communication options (one-to-many, one-to-one, etc.).
+- [Chat](Chat-Widget): builds a chat interface with different
+  communication options.
 - [Chernoff Faces](ChernoffFaces-Widget): builds a interface to create
-  configurable Chernoff faces. Also available in a simplified version.
+  configurable Chernoff faces.
 - [Feedback](ChernoffFaces-Widget): builds a configurable feedback form.
 - [Visual Stage](VisualStage-Widget): displays current, previous and
   next stage of the game.
