@@ -46,7 +46,7 @@ experiment.
 
 ## Using Widgets
 
-Loading a widget from a nodeGame game is very easy:
+Widgets are created accessing the property `node.widgets`.
 
 ```js
 // Creating and appending a widget to the page.
