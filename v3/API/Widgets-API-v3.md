@@ -161,4 +161,4 @@ The widget's `append` method should pack all necessary HTML elements into its
 - [Inline Documentation](http://nodegame.github.io/nodegame-widgets/docs/index.js.html)
 - [Widgets class (node.widgets)](https://github.com/nodeGame/nodegame-widgets/blob/master/lib/Widgets.js)
 - [Widget class](https://github.com/nodeGame/nodegame-widgets/blob/master/lib/Widget.js)
-- [Widgets folder](https://github.com/nodeGame/nodegame-widgets/blob/master/lib/widgets/)
+- [Widgets folder](https://github.com/nodeGame/nodegame-widgets/tree/master/widgets)
