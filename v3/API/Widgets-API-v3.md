@@ -83,8 +83,8 @@ All widgets implement a set of standard methods, that is:
   'info', 'success', 'warning', or 'danger.'
 
 
-Moreover, after a widget has been appended the following references to
-the HTML elements of the interface are added as properties of the
+After a widget has been appended to the DOM, the following references
+to the HTML elements of the interface are added as properties of the
 widget:
 
 - **panelDiv**: the main div containing all sub-elements.
