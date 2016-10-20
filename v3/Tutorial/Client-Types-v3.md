@@ -31,25 +31,6 @@ Each client type is defined in a separate file inside the
 properties to the "empty" stages and steps created in the game
 sequence, and available through the [stager object](Stager-API-v3).
 
-### The inheritance chain
-
-An inheritance chain is defined for global, stage and step
-properties. That is, steps inherit all the properties defined by the
-stage in which they are included; stages inherit all "default"
-properties defined at the stager level. For example, if we define the
-property coins as follows:
-
-
-```javascript
-stager.setDefaultProperty("coins", 100);
-stager.extendStage("game", { coins: 200 });
-stager.extendStep("decision", { coins: 50 });
-```
-
-then, during the game, invoking `node.game.getProperty("coins")` would
-return 50 in step "decision", 200 in steps "results" inside the "game"
-stage, and 100 in any other step.
-
 ### Defining a client type
 
 Each client type begins with a function definition:
@@ -146,6 +127,24 @@ stager.setOnInit(function() {
 });
 ```
 
+### The inheritance chain
+
+An inheritance chain is defined for global, stage and step
+properties. That is, steps inherit all the properties defined by the
+stage in which they are included; stages inherit all "default"
+properties defined at the stager level. For example, if we define the
+property coins as follows:
+
+
+```javascript
+stager.setDefaultProperty("coins", 100);
+stager.extendStage("game", { coins: 200 });
+stager.extendStep("decision", { coins: 50 });
+```
+
+then, during the game, invoking `node.game.getProperty("coins")` would
+return 50 in step "decision", 200 in steps "results" inside the "game"
+stage, and 100 in any other step.
 
 ## Next Topics
 
