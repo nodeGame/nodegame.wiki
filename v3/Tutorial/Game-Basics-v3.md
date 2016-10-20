@@ -106,17 +106,17 @@ Each client type must be saved in its own file that determines also
 the name of the client type, that is the `player` client type is saved
 in the `player.js` file.
 
-For a complete guide about how to implement client types refer to the
-page on [Client Types](Client-Types-v3).
+For more details, refer to the [client types page](Client-Types-v3).
 
 ### The public/ folder
 
 The `public/` folder contains all the static files that will be served
-by the game. At least one index file must be specified here.
+by the game. A file `index.htm` must be found here.
 
 If you wish to create HTML pages dynamically, for example customizing
-the language of each page, you should use the `views/` folder. See the
-[Views](Views-v3) page for help.
+the language of each page, you should use the `views/` folder. Views
+are explained in the advanced guide. See the [Views](Views-v3) page
+for help.
 
 ### The waitroom/ folder
 
