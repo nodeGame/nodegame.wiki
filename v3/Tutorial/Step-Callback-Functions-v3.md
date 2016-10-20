@@ -4,16 +4,14 @@
 
 ## Overview
 
-Step callback functions are executed when a client enters a new step
-of the game sequence.
+Step callback functions are executed each time the game enters into a
+new step of the game sequence.
 
-They are stored in the `cb` property of the step objects and defined
-in the client types files.
+Step callbacks must prepare the page, handle user interaction with it,
+and finally call `node.done()` when the step is completed.
 
 ## Implementation
 
-A step callback must prepare the page, handle user interaction with
-it, and call `node.done()` when the step is completed.
 
 ### The node object, and the W object
 
