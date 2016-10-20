@@ -59,10 +59,9 @@ of the levels described above:
 
 * [EventEmitter.js](https://github.com/nodeGame/nodegame-client/blob/master/lib/core/EventEmitter.js)
     
-## Next Topics
+## Next
 
-* Next:
-  [Waiting Room](Waiting-Room-v3)
+* [Waiting Room](Waiting-Room-v3)
 
 
 ## Go Back to 
