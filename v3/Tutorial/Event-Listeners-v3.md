@@ -16,6 +16,23 @@ occurs. There exists two types of events:
     function receive as parameter the game message sent from the
     server.
 
+```javascript
+// Registering an internal event listener.
+node.on('LOCAL_EVENT', function(a, b) {
+    // This is local event.
+});
+// Triggering a local event.
+node.emit('LOCAL_EVENT', 1, 2);
+// Registering an incoming event listener
+node.on('in.say.DATA', function(msg) {
+    // I got a data msg!
+});
+// Registering an incoming event listener for DATA msgs.
+node.on.data('foo', function(msg) {
+    // I got a data msg labeled "foo"!
+});
+```
+
 ## The Hierarchy of Event Listeners
 
 The level in which an event listener is registered determine how long
