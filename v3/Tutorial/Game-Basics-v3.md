@@ -70,14 +70,8 @@ files are available:
 The `game.settings` file contains all the game variables. Examples of
 game variables are: the number of coins that two players would divide
 in an ultimatum game, or the exchange rate between experimental coins
-and some real world currency.
-
-It is possible to group together game variables under a common label
-to define a _treatment_. Treatments are defined inside a special game
-variable: the `treatments` object. Each treatment inherits all the
-default game variables (defined outside the `treatments` object). In
-addition, treatments can also define own game variables, or overwrite
-default ones. 
+and some real world currency. More details in the
+[settings and treatments page](Settings-and-Treatments-v3).
 
 #### game.setup.js
 
