@@ -29,7 +29,7 @@ to test the correct functioning of the experiment.
 Each client type is defined in a separate file inside the
 `game/client_types/` directory. Client types are constructed by adding
 properties to the "empty" stages and steps created in the game
-sequence, and available through the stager object. 
+sequence, and available through the [stager object](Stager-API-v3).
 
 By default, steps inherit all the properties defined by the stage in
 which they are included. Moreover, stages inherit all "default"
