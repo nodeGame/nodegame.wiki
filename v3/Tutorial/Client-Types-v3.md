@@ -144,38 +144,6 @@ stager.setOnInit(function() {
 ```
 
 
-### Default Callback
-
-Notice that if the callback property (`cb`) of a step is not defined
-nor extended, the default callback is applied. The default callback
-just prints the name of the step, does nothing.
-
-It is possible to overwrite the default callback with a custom one:
-
-```javascript
-stager.setDefaultCallback(function() {
-    console.log('I am the new default callback!');
-});
-```
-
-The default callback is inserted into all steps that did not define
-one when the stager gets finalized, i.e. by calling
-`stager.getState()`.
-
-### Returning the State of the Stager
-
-When all necessary steps have been extended, the function returns a
-game object containing the state of the extended stager, and the setup
-object.
-
-
-```javascript
-    game = setup;
-    game.plot = stager.getState();
-    return game;
-```
-
-
 ## Next Topics
 
 Next: [Step Callback Functions](Step-Callback-Functions-v3)
