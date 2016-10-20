@@ -23,8 +23,7 @@ interface.
 
 ### Loading the API
 
-The API is normally available in the HTML pages of the experiment, but
-it can also be explicitly loaded:
+In the browser:
 
 ```html
 // Add socket.io for communication.
@@ -33,7 +32,7 @@ it can also be explicitly loaded:
 <script src="/javascript/nodegame-full.js" charset="utf-8"></script>
 ```
 
-In Node.js, you can explicitly require the `nodegame-client` module.
+In Node.js:
 
 ```javascript
 var ngc  = require('nodegame-client');
