@@ -77,69 +77,7 @@ to define a _treatment_. Treatments are defined inside a special game
 variable: the `treatments` object. Each treatment inherits all the
 default game variables (defined outside the `treatments` object). In
 addition, treatments can also define own game variables, or overwrite
-default ones. For example:
-
-```javascript
-
-{
-  // Default game variables are specified here.
-
-  COINS: 100,
-
-  EXCHANGE_RATE: 0.0001,
-
-  TIMER: {
-      instructions: 60000,
-      bidder: 30000,
-  },
-
-  WAIT_TIME: 30,
-
-  WAIT_TIME_TEXT: 'Somebody disconnected!',
-
-  // The treatments object is a special default variable
-  // which contains treatments objects.
-  treatments: {
-
-      // Name of the treatment.
-      'rich_treatment': {
-
-          // Overwrites the default variable COINS,
-          // but still inherits EXCHANGE_RATE.
-          COINS: 1000,
-
-          // Defines a new variable named TEXT.
-          TEXT: "You are rich now!"
-
-      }
-
-      // Other treatments would follow below.
-
-  }
-}
-```
-
-Game developers can define as many game variables as needed, however
-some names are reserved for special purposes. For example,
-
- * TIMER: an object containing the values (in milliseconds) of the
-   timers of each step. If a step with the same of one of the
-   properties of the TIMER object is found, then a new timer is
-   instantiated with the duration (or options) containing in the TIMER
-   object.     
- * WAIT\_TIME: the waiting time (in seconds) for a disconnected player
-   to reconnect (see 
- * WAIT\_TIME\_TEXT: the text display to other players while waiting
-   for a player to reconnect.
-
-##### Treatments
-
-When a new game starts, the waiting room assigns a treatment to
-it. All the game variables are sent automatically to every connected
-client and are available through the object `node.game.settings`.
-Moreover, treatment's settings are also available during the
-definition of client types (see Section
-[Client Types](Client-Types-v3)).
+default ones. 
 
 #### game.setup.js
 
@@ -151,23 +89,8 @@ update messages to exchange with the server.
 #### game.stages.js
 
 The `game.stages.js` file defines the _sequence_ of stages and steps
-of the game.
-
-An example of game sequence would be: first stage _instructions_,
-second stage a _verification quiz_, third stage _game_ with two nested
-steps _decision_ and _results_ repeated 3 times each. Here is how it
-would be implemented in code:
-
-```javascript
-stager.stage('instructions');
-stager.stage('verification_quiz');
-stager.repeatStage('game', 3);
-stager.step('decision');
-stager.step('results');
-```
-
-For a complete guide about how to define game sequences refer to the
-[Stager API](Stager-API-v3).
+of the game. More details in the
+[game sequence page](Game-Sequence-v3).
 
 <a name="client_types"></a>
 #### The client_types/ folder
@@ -214,4 +137,4 @@ waiting room. The full list of options is described in the
 ## Next Topics
 
 * Next:
-  [Learn how to implement client types for your game](Client-Types-v3)
+  [Learn how to define game variables and treatments](Settings-and-Treatments-v3)

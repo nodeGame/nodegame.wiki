@@ -1,0 +1,34 @@
+- status: complete
+- version: 3.x
+- follows from: [Getting Started](Getting-Started-v3)
+
+
+The _Game Sequence_ is the sequence of the stages and steps of the
+game. An example of game sequence could be the following. First, the
+_instructions_ are shown to the participants; second, a _verification
+quiz_ is performed; third, a _game_ is repeated for 3 rounds where the
+participants take a _decision_ simultaneously, and then the _results_
+are displayed.
+
+The game sequence is defined in file `game/game.stages.js` using the
+[Stager-API](Stager-API-v3). Here is how the game sequence described
+above would be implemented:
+
+
+```javascript
+stager.stage('instructions');
+stager.stage('verification_quiz');
+stager.repeatStage('game', 3);
+stager.step('decision');
+stager.step('results');
+```
+
+
+The game sequence at this point is empty, and must be implemented in a
+[client type](Client-Types-v3).
+
+    
+## Next Topics
+
+* Next:
+  [Learn how to implement a game sequence into a client type](Client-Types-v3)

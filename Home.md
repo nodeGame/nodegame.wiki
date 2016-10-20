@@ -10,10 +10,13 @@
 
   - [Getting Started](Getting-Started-v3)
   - [Game Basics](Game-Basics-v3)
+  - [Settings and Treatments](Settings-and-Treatments-v3)
+  - [Game Sequence](Game-Sequence-v3)
   - [Client Types](Client-Types-v3)
-  - [Step Callback Functions](Step-Callback-Functions-v3) 
+  - [Game Object](Game-Object-v3)
   - [Player List](PlayerList-v3) 
   - [Memory Database](Memory-Database-v3) 
+  - [Step Callback Functions](Step-Callback-Functions-v3) 
   - [Synchronization](Synchronization-v3)
   - [Waiting Room](Waiting-Room-v3)
   
