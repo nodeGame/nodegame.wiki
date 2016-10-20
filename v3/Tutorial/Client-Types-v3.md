@@ -24,7 +24,7 @@ Other optional client types can be defined, for example to create
 automated players (bots), used to interact with human participants, or
 to test the correct functioning of the experiment.
 
-### Implementation
+## Implementation
 
 Each client type is defined in a separate file inside the
 `game/client_types/` directory. Client types are constructed by adding
@@ -47,7 +47,7 @@ then, during the game, invoking `node.game.getProperty("coins")` would
 return 50 in step "decision", 200 in steps "results" inside the "game"
 stage, and 100 in any other step.
 
-#### Defining a client type
+### Defining a client type
 
 Each client type begins with a function definition:
 
