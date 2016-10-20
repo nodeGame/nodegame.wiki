@@ -42,16 +42,16 @@ node.connect();
 ### Connect parameters
 
 The method `node.connect` accepts an optional second parameter that
-contains options for the socket object.  Among other settings, it is
-possible to specify the [client type](Client-Types-v3) and the
-starting room for the connection.
+contains options to instruct the server how to handle the new
+connection. For example, it is possible to specify the
+[client type](Client-Types-v3) and the starting room for the
+connection.
 
 ```javascript
 // SocketIO options.
 var ioOptions = {
     query: 'clientType=player&startingRoom=myRoom'
 };
-
 node.connect('/mychannel', directOptions);
 
 // SocketDirect options.
@@ -59,7 +59,6 @@ var directOptions = {
     clientType: 'player',
     startingRoom: 'myRoom'
 };
-
 node.connect(null, directOptions);
 ```
 
