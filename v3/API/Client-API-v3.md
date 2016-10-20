@@ -57,7 +57,7 @@ following properties and objects:
   Can create custom [game messages](Game-Messages-v3).
 - `node.events`<br>
   The event manager.
-  Registers a executes function listeners.
+  Registers a executes [event listeners](Event-Listeners-v3).
 - `node.socket`<br>
   The connection socket with the server.
 - `node.player`<br>
