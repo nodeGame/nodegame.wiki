@@ -71,8 +71,8 @@ server. If multiple values need to be sent, they must be encapsulated
 in an array. Any value returned by the `done` callback will overwrite
 the input parameters of `node.done()`.
 
-4. The state of the client then marked as `DONE`, and no further
-actions are possible in this step. 
+4. The state of the client then marked as `DONE`, and no other action
+is possible in this step.
 
 5. Depending on the [synchronization rule](Synchronization-v3) of the
 step, the game will enter into the next step or wait for all the
