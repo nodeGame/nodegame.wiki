@@ -25,24 +25,6 @@ stager.extendStep('instructions', {
     cb: function() {
         console.log('I am the step callback.');
         console.log('I decide when terminate this step!');
-        // ...
-    }
-});
-```
-
-### Terminate the step: the node.done() procedure
-
-The step callback must also listen to the action or condition that
-makes the step _done_. For example, a step is _done_ if the user
-clicks a certain button on screen, or a specific game message is
-received from the server, or a timeout expires, etc. When this happens
-`node.done()` must be invoked. For example:
-
-```javascript
-stager.extendStep('instructions', {
-    cb: function() {
-        console.log('I am the step callback.');
-        console.log('I decide when terminate this step!');
         // The user clicks a button when he/she finished
         // reading the instructions page.
         var button = W.getElementById('read');
@@ -53,64 +35,7 @@ stager.extendStep('instructions', {
 });
 ```
 
-1. When `node.done()` is called the `done` callback is triggered (if
-defined). The callback receives any parameter passed to `node.done()`
-and evaluates them and any other condition necessary to finish the
-game. In case a condition is not satisfied, and step should not be
-terminated, the `done` callback can return false to abort the
-`node.done()` procedure. 
-
-2. In case everything is OK, the `done` callback can simply exit, and
-in this case every parameter passed to `node.done()` will be sent to
-the server, along with data about the duration of the step, and
-whether a 'TIMEUP' event occurred. If multiple parameters are
-specified, separate entries will be sent.
-
-3. The `done` callback can also have its own return value to send to
-server. If multiple values need to be sent, they must be encapsulated
-in an array. Any value returned by the `done` callback will overwrite
-the input parameters of `node.done()`.
-
-4. The state of the client then marked as `DONE`, and no other action
-is possible in this step.
-
-5. Depending on the [synchronization rule](Synchronization-v3) of the
-step, the game will enter into the next step or wait for all the
-players to be done (default).
-
-### Retrieving the value of a done message
-
-The _done_ message is stored in the internal database of the logic,
-together with any parameter that are passed along, and other important
-information such as the player id, the time passed within the step,
-and if a timeup event was registered. For example:
-
-
-```javascript
-// Client side (player.js).
-node.done({ offer: 100 });
-
-// Server side (logic.js).
-// The message was saved into the memory and can be accessed.
-node.game.memory.select('done').first();
-
-//   {
-//      "time": 10313,
-//        "timeup": false,
-//        "done": true,
-//        "player": "f18a4b6560d145008e6f951154d74d86",
-//         "stage": {
-//            "stage": 1,
-//            "step": 1,
-//            "round": 1
-//        },
-//        "offer: 100,
-//        "timestamp": 1440000935392
-//    }
-```
-
-
-#### The Client API and the Window API
+#### What to put in a step callback
 
 In a step callback the game developer should make use of the
 [Window API](Window-API-v3) to handle the interaction with the page,
@@ -191,7 +116,7 @@ loading of a frame) are buffered and emitted only afterward.
    });
 ```
 
-### Default Callback
+### Specifying a default callback
 
 Notice that if the callback property (`cb`) of a step is not defined
 nor extended, the default callback is applied. The default callback
@@ -208,6 +133,74 @@ stager.setDefaultCallback(function() {
 The default callback is inserted into all steps that did not define
 one when the stager gets finalized, i.e. by calling
 `stager.getState()`.
+
+### Terminating the step: the node.done() procedure
+
+1. When `node.done()` is called the `done` callback is triggered (if
+defined). The callback receives any parameter passed to `node.done()`
+and evaluates them and any other condition necessary to finish the
+game. In case a condition is not satisfied, and step should not be
+terminated, the `done` callback can return false to abort the
+`node.done()` procedure. 
+
+2. In case everything is OK, the `done` callback can simply exit, and
+in this case every parameter passed to `node.done()` will be sent to
+the server, along with data about the duration of the step, and
+whether a 'TIMEUP' event occurred. If multiple parameters are
+specified, separate entries will be sent.
+
+3. The `done` callback can also have its own return value to send to
+server. If multiple values need to be sent, they must be encapsulated
+in an array. Any value returned by the `done` callback will overwrite
+the input parameters of `node.done()`.
+
+4. The state of the client then marked as `DONE`, and no other action
+is possible in this step.
+
+5. Depending on the [synchronization rule](Synchronization-v3) of the
+step, the game will enter into the next step or wait for all the
+players to be done (default).
+
+
+#### Timeup events
+
+If a timer is defined as a step property (or in the
+[settings](Settings-and-Treatments-v3)) when it expires it will invoke
+the `timeup` function. The default `timeup` function invokes
+`node.done()` and triggers the procedure above.
+
+
+#### Done messages
+
+The _done_ message is sent from a client and stored in the internal
+database of the logic. It contains any parameter that is passed to
+`node.done()`, and other important information such as the player id,
+the time passed within the step, and if a timeup event was
+registered. For example:
+
+
+```javascript
+// Client side (player.js).
+node.done({ offer: 100 });
+
+// Server side (logic.js).
+// The message was saved into the memory and can be accessed.
+node.game.memory.select('done').first();
+
+//   {
+//      "time": 10313,
+//        "timeup": false,
+//        "done": true,
+//        "player": "f18a4b6560d145008e6f951154d74d86",
+//         "stage": {
+//            "stage": 1,
+//            "step": 1,
+//            "round": 1
+//        },
+//        "offer: 100,
+//        "timestamp": 1440000935392
+//    }
+```
 
 ## Next Topics
 
