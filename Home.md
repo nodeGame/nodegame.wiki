@@ -13,7 +13,6 @@
   - [Settings and Treatments](Settings-and-Treatments-v3)
   - [Game Sequence](Game-Sequence-v3)
   - [Client Types](Client-Types-v3)
-  - [Game Object](Game-Object-v3)
   - [Player List](PlayerList-v3) 
   - [Memory Database](Memory-Database-v3) 
   - [Step Callback Functions](Step-Callback-Functions-v3)
