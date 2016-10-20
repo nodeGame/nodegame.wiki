@@ -100,7 +100,34 @@ module.exports = {
 
     // If TRUE, a reconnection that fails for any reason is disposed,
     // instead of being treated as new connection.
-    disposeFailedReconnections: false
+    disposeFailedReconnections: false,
+    
+    /**
+     * ### cacheMaxAge (number) Optional
+     *
+     * The duration in ms of the browser cache for public/ resources
+     *
+     * Default: 0 (no cache)
+     */
+    // cacheMaxAge: 360000,
+
+    // If TRUE, clients connecting via Socket.io can set own parameters
+    // Available parameters:     
+    // - clientType: sets the client type
+    // - startingRoom: sets the room in which the client will be placed first
+    //
+    // It is recommended to disable sioQuery in production. Default: TRUE
+    sioQuery: FALSE,
+    
+    // If TRUE, it will be the default channel of the server.
+    // All the static files will be served from '/'.
+    // The route `/channelName` will be disabled, while aliases,
+    // if defined, will continue to work.
+    // Important! Socket.io connection must still be established
+    // with the right endpoint (e.g. /channelName).
+    // Important! Other games might not be reachable any more.
+    // Important! Server info query will be disabled.
+    // defaultChannel: false
 };
 ```
 

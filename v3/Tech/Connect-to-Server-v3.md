@@ -1,36 +1,37 @@
 - status: complete
 - version: 3.x
 
+## Introduction
+
 A `node` instance can connect to a nodeGame server through two types
 of sockets:
 
-- **SocketIO**: Connects to the server via HTTP, using the library
-  [Socket.IO](http://socket.io).
-  It used for example for the connection from a browser.
-- **SocketDirect**: Connects to the server via a shared object in the server.
-  It is used for example by a logic, or a bot to connect to a game room.
+- **SocketIO**: connects to the server through different network
+  protocols using [Socket.IO](http://socket.io). It used, for example,
+  for connections coming from a browser.
+- **SocketDirect**: connects to the server via a shared object in the
+  server. It is used for example by a logic, or a bot to connect to a
+  game room.
 
-To connect via SocketIO the following steps are needed.
+### Selecting a socket and connecting
+
+Connect via _SocketIO_:
 
 ```javascript
-// Connecting using SocketIO.
-
-node.setup('host', 'myhost.com');
-
-// Type plus other options.
 node.setup('socket', {
     type: 'SocketIo',
+    // Other Socket.Io options, e.g:
     reconnect: false
 });
 
 node.connect('/mychannel');
 ```
 
-To connect via SocketDirect the following steps are needed.
+Connect via _SocketDirect_:
 
 ```javascript
-// Connecting using SocketDirect.
-
+// A reference to the channel's socket must be obtained.
+var channelSocketObject = channel.socket.
 node.socket.setSocketType('SocketDirect', {
     socket: channelSocketObject
 });
@@ -38,12 +39,12 @@ node.socket.setSocketType('SocketDirect', {
 node.connect();
 ```
 
-The method `node.connect` accepts an optional second parameter that contains
-options for the socket object.
-Among other settings, it is possible to specify the [client type](Client-Types-v3)
-and the starting room for the connection.
-Such parameters should be disabled in the [configuration](Server-Configuration)
-of a nodeGame server used in production.
+### Connect parameters
+
+The method `node.connect` accepts an optional second parameter that
+contains options for the socket object.  Among other settings, it is
+possible to specify the [client type](Client-Types-v3) and the
+starting room for the connection.
 
 ```javascript
 // SocketIO options.
@@ -61,3 +62,7 @@ var directOptions = {
 
 node.connect(null, directOptions);
 ```
+
+In production, it is recommended to disable connect parameters for
+SocketIo connection. To do so, modify the `sioQuery` option in the
+[channel configuration file](Server-Configuration).
