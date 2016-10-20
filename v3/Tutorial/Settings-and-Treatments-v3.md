@@ -89,4 +89,4 @@ update messages to exchange with the server.
 ## Next Topics
 
 * Next:
-  [Learn how to implement client types for your game](Client-Types-v3)
+  [Create the game sequence](Game-Sequence-v3)
