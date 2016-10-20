@@ -23,6 +23,7 @@ node.on('LOCAL_EVENT', function(a, b) {
 });
 // Triggering a local event.
 node.emit('LOCAL_EVENT', 1, 2);
+
 // Registering an incoming event listener
 node.on('in.say.DATA', function(msg) {
     // I got a data msg!
