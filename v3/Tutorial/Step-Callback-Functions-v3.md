@@ -35,7 +35,7 @@ stager.extendStep('instructions', {
 });
 ```
 
-### How to write a step callback
+### Handling user interaction
 
 In a step callback the game developer should make use of the
 [Window API](Window-API-v3) to handle the interaction with the page,
@@ -116,24 +116,6 @@ loading of a frame) are buffered and emitted only afterward.
    });
 ```
 
-### Specifying a default callback
-
-Notice that if the callback property (`cb`) of a step is not defined
-nor extended, the default callback is applied. The default callback
-just prints the name of the step, does nothing.
-
-It is possible to overwrite the default callback with a custom one:
-
-```javascript
-stager.setDefaultCallback(function() {
-    console.log('I am the new default callback!');
-});
-```
-
-The default callback is inserted into all steps that did not define
-one when the stager gets finalized, i.e. by calling
-`stager.getState()`.
-
 ### Terminating the step: the node.done() procedure
 
 1. When `node.done()` is called the `done` callback is triggered (if
@@ -201,6 +183,23 @@ node.game.memory.select('done').first();
 //        "timestamp": 1440000935392
 //    }
 ```
+### Specifying a default callback
+
+Notice that if the callback property (`cb`) of a step is not defined
+nor extended, the default callback is applied. The default callback
+just prints the name of the step, does nothing.
+
+It is possible to overwrite the default callback with a custom one:
+
+```javascript
+stager.setDefaultCallback(function() {
+    console.log('I am the new default callback!');
+});
+```
+
+The default callback is inserted into all steps that did not define
+one when the stager gets finalized, i.e. by calling
+`stager.getState()`.
 
 ## Next Topics
 
