@@ -1,10 +1,8 @@
 - status: complete
 - version: 3.x
 
-Each `node` instance must connect to a channel of a nodeGame server in
-order to communicate with other `node` instances.  This is slightly
-different depending on the type of socket used.  Two types of sockets
-are available:
+A `node` instance can connect to a nodeGame server through two types
+of sockets:
 
 - **SocketIO**: Connects to the server via HTTP, using the library
   [Socket.IO](http://socket.io).
