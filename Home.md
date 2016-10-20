@@ -44,6 +44,7 @@
   - [Launcher Options](Launcher-v3)
   - [List of nodeGame Events](Events-v3)
   - [Game Messages](Game-Messages-v3)
+  - [Connection Options](Connect-to-Server-v3)
   - [Client Configuration](Client-Configuration-v3)
   - [Server Configuration](Server-Configuration-v3)
 
