@@ -12,8 +12,8 @@ callback is finished.
 
 Step callbacks have two purposes:
 
-- handle user interaction with the page
-- call `node.done()` when the step is completed.
+- handling user interaction with the page,
+- terminating the step with `node.done()`
 
 ## Implementation
 
