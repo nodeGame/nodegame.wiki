@@ -30,7 +30,7 @@ stager.extendStep('instructions', {
 });
 ```
 
-### Terminate the step: node.done()
+### Terminate the step: the node.done() procedure
 
 The step callback must also listen to the action or condition that
 makes the step _done_. For example, a step is _done_ if the user
@@ -47,17 +47,38 @@ stager.extendStep('instructions', {
         // reading the instructions page.
         var button = W.getElementById('read');
         button.onclick = function() {
-            node.done();
+            node.done('ok!');
         };
     }
 });
 ```
 
-When `node.done()` is called the state of the client is marked as
-`DONE`, and no further actions are possible in this step. A message is
-automatically sent to the game room _logic_ client type, communicating
-the change of state. When all the players are done, the _logic_
-communicates to all the players to execute the next step.
+1. When `node.done()` is called the `done` callback is triggered (if
+defined). The callback receives any parameter passed to `node.done()`
+and evaluates them and any other condition necessary to finish the
+game. In case a condition is not satisfied, and step should not be
+terminated, the `done` callback can return false to abort the
+`node.done()` procedure. 
+
+2. In case everything is OK, the `done` callback can simply exit, and
+in this case every parameter passed to `node.done()` will be sent to
+the server, along with data about the duration of the step, and
+whether a 'TIMEUP' event occurred. If multiple parameters are
+specified, separate entries will be sent.
+
+3. The `done` callback can also have its own return value to send to
+server. If multiple values need to be sent, they must be encapsulated
+in an array. Any value returned by the `done` callback will overwrite
+the input parameters of `node.done()`.
+
+4. The state of the client then marked as `DONE`, and no further
+actions are possible in this step. 
+
+5. Depending on the [synchronization rule](Synchronization-v3) of the
+step, the game will enter into the next step or wait for all the
+players to be done (default).
+
+### Retrieving the value of a done message
 
 The _done_ message is stored in the internal database of the logic,
 together with any parameter that are passed along, and other important
@@ -87,7 +108,6 @@ node.game.memory.select('done').first();
 //        "timestamp": 1440000935392
 //    }
 ```
-
 
 
 #### The Client API and the Window API
