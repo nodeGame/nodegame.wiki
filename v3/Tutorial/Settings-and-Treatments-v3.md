@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Getting Started](Getting-Started-v3)
+- follows from: [Game Basics](Game-Basics-v3)
 
 All game settings and treatments are contained in file
 `game/game.settings`. Examples of the variables contained in this file
