@@ -7,7 +7,7 @@
 Client types are particular implementations of a
 [game sequence](Game-Sequence), and each one can be radically
 different depending on what its purpose is. Two client types are
-mandatory: _player_, and _logic_. 
+mandatory: _player_ and _logic_.
 
 The _player_ type is assigned to participants connecting to the
 experiment with a browser. It has the purpose to load the pages of the
