@@ -39,7 +39,7 @@ Each client type begins with a function definition:
 module.exports = function(treatmentName, settings, stager, setup, gameRoom) {
 ```
 
-The client type has access to following parameters:
+where the input parameters mean:
 
 * **treatmentName**: the name of the treatment (chosen by the waiting room)
 * **settings**: the game variables associated with the chosen
