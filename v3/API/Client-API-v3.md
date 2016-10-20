@@ -47,7 +47,7 @@ following properties and objects:
 - `node.game`<br> 
   The game being played. It is the most important
   object of the API, and it controls and executes all the stages and
-  steps of the game.
+  steps of the [game](Game-Object-v3).
 - `node.widgets`<br>
   Creates and manages the [widgets](Widgets-API-v3).
 - `node.window`<br>
@@ -56,7 +56,7 @@ following properties and objects:
   The msg generator object.
   Can create custom [game messages](Game-Messages-v3).
 - `node.events`<br>
-  The event emitter object.
+  The event manager.
   Registers a executes function listeners.
 - `node.socket`<br>
   The connection socket with the server.
@@ -65,7 +65,12 @@ following properties and objects:
 - `node.conf`<br>
   The configuration values used by setup functions.
 - `node.timer`<br>
-  The timer object to create new timers and handle timing events.
+  The timer object to create new timers and handle
+  [timing events](Timer-API-v3).
+- `node.JSUS` <br>
+   Collection of helper functions for diverse purpose, from
+   randomization and sorting, to creation of a Latin square.
+   See the [JSUS home page](http://nodegame.github.com/JSUS/) for the full API.
   
 ### Connecting to a server
 
@@ -227,51 +232,29 @@ node.error(text, prefix);
 
 ## Admin Commands
 
-Some commands are available only to `node` clients with higher privileges.
-They allow to setup, and execute commands on remote `node` instances.
+Some commands are available only to `node` clients with higher
+privileges.  They allow to setup, and execute commands on remote
+`node` instances.
 
-### remoteSetup
+- `node.remoteSetup(feature, to)`<br>
+  can setup remotely any of the features that `node.setup()` locally.
+  Keep in mind that  some features might be locked when a game is running.
+- `node.remoteCommand(command, to, options)`<br>
+  Executes a game command on a remote client. Available game commands are:
+  - 'start'
+  - 'pause'
+  - 'resume'
+  - 'stop'
+  - 'restart'
+  - 'step'
+  - 'push_step'
+  - 'goto_step'
+  - 'clear_buffer'
+  - 'erase_buffer'
+- `node.remoteAlert(command, to)`<br>
+  Displays an alert message in the screen of the
+  remote client. If the client is a bot, the message will be printed to console.
+- `node.redirect(url, who)`<br>
+  redirects a remote client to the specified URL.
+  If the client is a bot the message will be ignored.
 
-`node.remoteSetup(feature, to)` can setup remotely any of the features that
-`node.setup()` locally.
-Keep in mind that  some features might be locked when a game is running.
-
-### remoteCommand
-
-`node.remoteCommand(command, to, options)` executes a game command on a remote
-client.
-Available game commands are:
-
-- 'start'
-- 'pause'
-- 'resume'
-- 'stop'
-- 'restart'
-- 'step'
-- 'goto_step'
-- 'clear_buffer'
-- 'erase_buffer'
-
-### remoteAlert
-
-`node.remoteAlert(command, to)` displays an alert message in the screen of the
-remote client.
-If the client is a bot, the message will be printed to console.
-
-### redirect
-
-`node.redirect(url, who)` redirects a remote client to the specified URL.
-If the client is a bot the message will be ignored.
-
-### Memory API
-
-The memory object `node.game.memory` is a special instance of the
-_NDDB_ database. For more information about the _node.game.memory_ API
-see the [Memory-Database page](Memory-Database-v3) or the
-[NDDB home page](http://nodegame.github.com/NDDB/).
-
-### JSUS
-
-`node.JSUS` contains a collection of helper functions for diverse purpose, from
-randomization and sorting, to creation of a Latin square.
-See the [JSUS home page](http://nodegame.github.com/JSUS/) for the full API.
