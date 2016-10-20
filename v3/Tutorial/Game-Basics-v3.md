@@ -115,8 +115,7 @@ by the game. A file `index.htm` must be found here.
 
 If you wish to create HTML pages dynamically, for example customizing
 the language of each page, you should use the `views/` folder. Views
-are explained in the advanced guide. See the [Views](Views-v3) page
-for help.
+are explained in the [Views](Views-v3) of the advanced guide.
 
 ### The waitroom/ folder
 
