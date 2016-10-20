@@ -203,4 +203,4 @@ one when the stager gets finalized, i.e. by calling
 
 ## Next Topics
 
-* [Event Listener](Event Listener-v3)
+* [Learn when and how to define event listeners](Event-Listeners-v3)

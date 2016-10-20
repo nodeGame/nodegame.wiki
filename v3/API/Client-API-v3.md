@@ -193,7 +193,7 @@ After invoking `node.setup`, all settings are stored in the
 `node.conf` object.
 
 
-## Controlling the Console Output
+### Controlling the Console Output
 
 The amount of text logged to console is controlled by the parameter
 `node.verbosity`.
@@ -230,7 +230,7 @@ node.error(text, prefix);
 // the node.nodename variable and the error level.
 ```
 
-## Admin Commands
+### Admin Commands
 
 Some commands are available only to `node` clients with higher
 privileges.  They allow to setup, and execute commands on remote
