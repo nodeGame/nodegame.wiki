@@ -64,4 +64,4 @@ node.connect(null, directOptions);
 
 In production, it is recommended to disable connect parameters for
 SocketIo connection. To do so, modify the `sioQuery` option in the
-[channel configuration file](Server-Configuration).
+[channel configuration file](Server-Configuration-v3).
