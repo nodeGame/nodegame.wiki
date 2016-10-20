@@ -30,5 +30,4 @@ The game sequence at this point is empty, and must be implemented in a
     
 ## Next Topics
 
-* Next:
-  [Learn how to implement a game sequence into a client type](Client-Types-v3)
+* Next: [Learn how to implement client types](Client-Types-v3)
