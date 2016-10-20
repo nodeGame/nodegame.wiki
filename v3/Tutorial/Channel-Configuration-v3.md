@@ -58,23 +58,28 @@ module.exports = {
     //
     // alias: [],
 
-    // Name of the endpoint for socket.io player connections
+    // Name of the endpoint for socket.io player connections.
+    //
     playerServer: 'mygame',
 
-    // Name of the endpoint for the socket.io admin connections
+    // Name of the endpoint for the socket.io admin connections.
+    //
     adminServer: 'mygame/admin',
 
     // All options below are shared by player and admin servers.
 
     // If TRUE, players can invoke GET commands on admins.
+    //
     getFromAdmins: true,
 
     // Unauthorized clients will be redirected here.
     // (defaults: "/pages/accessdenied.htm")
+    //
     accessDeniedUrl: 'unauth.htm',
 
     // By default player actions are notified to admins only. Force
     // notification to other players connected in the same game room:
+    //
     notify: {
 
         // When a player connects / disconnects.
@@ -93,22 +98,22 @@ module.exports = {
     },
 
     // If TRUE, only one TAB per browser will be allowed.
+    //
     enableReconnections: true,
 
     // If TRUE, only reconnections in the same step are allowed.
+    //
     sameStepReconnectionOnly: false,
 
     // If TRUE, a reconnection that fails for any reason is disposed,
     // instead of being treated as new connection.
+    //
     disposeFailedReconnections: false,
     
-    /**
-     * ### cacheMaxAge (number) Optional
-     *
-     * The duration in ms of the browser cache for public/ resources
-     *
-     * Default: 0 (no cache)
-     */
+
+    // The duration in ms of the browser cache for public/ resources
+    // Default: 0 (no cache)
+    //
     // cacheMaxAge: 360000,
 
     // If TRUE, clients connecting via Socket.io can set own parameters
@@ -117,6 +122,7 @@ module.exports = {
     // - startingRoom: sets the room in which the client will be placed first
     //
     // It is recommended to disable sioQuery in production. Default: TRUE
+    //
     sioQuery: false,
     
     // If TRUE, it will be the default channel of the server.
@@ -127,6 +133,7 @@ module.exports = {
     // with the right endpoint (e.g. /channelName).
     // Important! Other games might not be reachable any more.
     // Important! Server info query will be disabled.
+    //
     // defaultChannel: false
 };
 ```
