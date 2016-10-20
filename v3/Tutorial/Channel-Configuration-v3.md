@@ -114,7 +114,7 @@ module.exports = {
     // The duration in ms of the browser cache for public/ resources
     // Default: 0 (no cache)
     //
-    // cacheMaxAge: 360000,
+    cacheMaxAge: 360000,
 
     // If TRUE, clients connecting via Socket.io can set own parameters
     // Available parameters:     
@@ -134,7 +134,7 @@ module.exports = {
     // Important! Other games might not be reachable any more.
     // Important! Server info query will be disabled.
     //
-    // defaultChannel: false
+    defaultChannel: false
 };
 ```
 
