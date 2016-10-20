@@ -70,12 +70,12 @@ some names are reserved for special purposes. For example,
 
 ### Assigning a treatment to a game room
 
-When a new game starts, the waiting room assigns a treatment to
-it. All the game variables are sent automatically to every connected
-client and are available through the object `node.game.settings`.
-Moreover, treatment's settings are also available during the
-definition of client types (see Section
-[Client Types](Client-Types-v3)).
+When a new game starts, the [waiting room](Waiting-Room-v3) selects
+and assigns a treatment among those available. All the game variables
+of the selected treatment are automatically sent to every connected
+client and stored as `node.game.settings`. Moreover, all treatment's
+settings are also available during the definition of client types (see
+Section [Client Types](Client-Types-v3)).
 
 #### game.setup.js
 
@@ -84,9 +84,7 @@ to the game, but rather to the nodeGame engine. For example, if the
 game should be executed in _debug_ mode or not, and the frequency of
 update messages to exchange with the server.
 
-
     
 ## Next Topics
 
-* Next:
-  [Create the game sequence](Game-Sequence-v3)
+* Next: [How to create the game sequence](Game-Sequence-v3)
