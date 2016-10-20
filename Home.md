@@ -16,7 +16,8 @@
   - [Game Object](Game-Object-v3)
   - [Player List](PlayerList-v3) 
   - [Memory Database](Memory-Database-v3) 
-  - [Step Callback Functions](Step-Callback-Functions-v3) 
+  - [Step Callback Functions](Step-Callback-Functions-v3)
+  - [Event Listeners](Event-Listeners-v3) 
   - [Synchronization](Synchronization-v3)
   - [Waiting Room](Waiting-Room-v3)
   
