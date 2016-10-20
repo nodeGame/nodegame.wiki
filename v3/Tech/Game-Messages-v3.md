@@ -102,10 +102,7 @@ By default, players can send only `DATA` and `PLAYER_UPDATE` messages.
 
 ### Creating and sending custom game messages
 
-All game messages are routed through the nodeGame server that checks
-the permissions of the sender before delivering the message.
-
-To create a new game message, you can use the method
+To create a custom game message, you can use the method
 `node.msg.create`. All the game message's properties that are not
 specified are set to their default values.
 
@@ -143,3 +140,7 @@ takes the game message as the input parameter.
 ```javascript
 // Sending the _DATA_ message previously created to 'receiver'.
 node.socket.send(myMsg);
+```
+
+The nodeGame server will then check the permissions of the sender
+before delivering the message.
