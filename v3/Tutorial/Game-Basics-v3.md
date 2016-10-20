@@ -15,7 +15,7 @@ This will create a new game folder named _gamename_ containing all the
 necessary files that you can then modify to suit your needs.
 
 Important! If your installation does not contain `bin/nodegame` file,
-you can manually download <a
+you can manually download the <a
 href="https://github.com/nodeGame/nodegame-generator"
 target="_blank">nodegame-generator</a> package. In a directory of your
 choice type the following commands:
