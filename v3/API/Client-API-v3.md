@@ -168,7 +168,7 @@ node.get('myData', 'receiver', function(response) {
 
 - `node.alias('myalias', event, modifier)`<br>
   Creates a shortcut for registering event handlers for specific events.
-  The alias will be available under node.on.myalias. (For example,
+  The alias will be available under node.on.myalias (for example,
   `node.on.data` is an alias for both 'in.say.DATA' and 'in.set.DATA' messages).
 
 ### Setup
