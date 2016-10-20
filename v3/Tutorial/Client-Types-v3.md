@@ -1,40 +1,28 @@
 - status: complete
 - version: 3.x
-- follows from: [Game-Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v3#client_types)
+- follows from: [Game-Sequence](Game-Sequence-v3)
 
 ## Overview
 
-Client types are particular implementations of the game sequence. 
+Client types are particular implementations of a
+[game sequence](Game-Sequence), and each one can be radically
+different depending on what its purpose is.
 
-For example, when the _instructions_ stage is played the _player_
-client type will display the instruction page and wait for the user to
-click on the _continue_ button; at the same time during the
-_instructions_ stage the _logic_ client type will simply wait for all
-the connected players to be done, and then will advance the game to
-the next stage.
+Two client types are mandatory: _player_, and _logic_. The player type
+is assigned to participants connecting to the experiment with a
+browser. It has the purpose to load the pages of the game, to handle
+users' interaction with the screen (e.g. the movement of the mouse, or
+the click on a button) and to exchange messages with the server. The
+logic type is executed on the server and controls the flow of
+operations of a game room, such as creating sub-groups, accessing
+external datasets, handling player disconnections, etc. Its
+implementation obviously varies depending on the experimental design.
 
-## Implementation
+Other optional client types are automated players, used to interact
+with human participants, or to test the correct functioning of the
+experiment.
 
-
-### Game Sequence
-
-Let us assume that the file `game.stages.js` contains the following
-game sequence definition:
-
-```javascript
-stager.stage('instructions');
-stager.stage('verification_quiz');
-stager.repeatStage('game', 3);
-stager.step('decision');
-stager.step('results');
-```
-
-At this point all the steps of the sequence have been initialized with
-a default callback function (property name `cb`), that the client
-types will extend / overwrite.
-
-
-### Client Types
+### Implementation
 
 Each client type is defined in a separate file inside the
 `game/client_types/` directory. Client types are constructed by adding
