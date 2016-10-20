@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Authorization Rules](Authorization-Rules-v3)
+- follows from: [Synchronization](Synchronization-v3)
 
 ## Available Methods for Handling Disconnections
 

@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Memory-Database](Memory-Database-v3)
+- follows from:  [Authorization Rules](Authorization-Rules-v3)
 
 ## Overview
 
@@ -95,7 +95,7 @@ are `DONE`.
   
 ## Next
 
-* Next: [Waiting Room](Waiting-Room-v3)
+* Next: [Handling Disconnections](Handling-Disconnections-v3)
 
 
 ## See Also

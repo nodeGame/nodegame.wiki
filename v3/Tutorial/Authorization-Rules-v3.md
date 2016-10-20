@@ -176,7 +176,7 @@ only the callback is provided, then it is applied to both 'player' and
 
 ## Next
 
-* [Handling Disconnections](Handling-Disconnections-v3)
+* [Synchronization](Synchronization-v3)
 
 ## Go Back to 
 
