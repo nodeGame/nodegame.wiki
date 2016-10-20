@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Getting Started](Settings-and-Treatments-v3)
+- follows from: [Settings and Treatments](Settings-and-Treatments-v3)
 
 
 The _Game Sequence_ is the sequence of the stages and steps of the
