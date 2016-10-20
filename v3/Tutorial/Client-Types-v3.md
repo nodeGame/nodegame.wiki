@@ -31,8 +31,9 @@ Each client type is defined in a separate file inside the
 properties to the "empty" stages and steps created in the game
 sequence, and available through the [stager object](Stager-API-v3).
 
-By default, steps inherit all the properties defined by the stage in
-which they are included. Moreover, stages inherit all "default"
+A inheritance chain is defined for global, stage and step
+properties. That is, steps inherit all the properties defined by the
+stage in which they are included; stages inherit all "default"
 properties defined at the stager level. For example, if we define the
 property coins as follows:
 
