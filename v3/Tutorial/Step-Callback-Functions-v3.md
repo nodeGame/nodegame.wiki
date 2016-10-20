@@ -4,12 +4,14 @@
 
 ## Overview
 
-The step callback is the `cb` (callback) step property associated with
-a step. The callback is executed as the game enters into a new step of
-the game sequence.
+The step callback is defined in the `cb` (callback) step property
+associated with a step. The step callback is executed after a step has
+been initialized, and its frame -- if defined -- fully loaded.
 
-Step callbacks must prepare the page, handle user interaction with it,
-and finally call `node.done()` when the step is completed.
+Step callbacks have two purposes:
+
+- handle user interaction with the page
+- call `node.done()` when the step is completed.
 
 ## Implementation
 
