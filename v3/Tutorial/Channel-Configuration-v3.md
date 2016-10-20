@@ -117,7 +117,7 @@ module.exports = {
     // - startingRoom: sets the room in which the client will be placed first
     //
     // It is recommended to disable sioQuery in production. Default: TRUE
-    sioQuery: FALSE,
+    sioQuery: false,
     
     // If TRUE, it will be the default channel of the server.
     // All the static files will be served from '/'.
