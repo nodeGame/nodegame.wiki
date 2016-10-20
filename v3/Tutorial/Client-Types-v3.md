@@ -20,9 +20,9 @@ operations of a game room, such as creating sub-groups, accessing
 external datasets, handling player disconnections, etc. Its
 implementation obviously varies depending on the experimental design.
 
-Other optional client types are automated players, used to interact
-with human participants, or to test the correct functioning of the
-experiment.
+Other optional client types can be defined, for example to create
+automated players (bots), used to interact with human participants, or
+to test the correct functioning of the experiment.
 
 ### Implementation
 
