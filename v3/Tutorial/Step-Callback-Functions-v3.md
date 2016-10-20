@@ -35,7 +35,7 @@ stager.extendStep('instructions', {
 });
 ```
 
-#### What to put in a step callback
+### How to write a step callback
 
 In a step callback the game developer should make use of the
 [Window API](Window-API-v3) to handle the interaction with the page,
