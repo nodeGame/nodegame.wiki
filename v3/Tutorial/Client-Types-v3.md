@@ -76,7 +76,7 @@ for special purposes. The most important reserved properties are:
  expires.
  * **init**, **exit**: see below.
 
-### Init and Exit Functions
+#### Init and Exit Functions
 
 It is possible to execute callbacks just before and after a certain
 step is executed. Just add the `init` and `exit` properties to the
