@@ -41,12 +41,13 @@ module.exports = function(treatmentName, settings, stager, setup, gameRoom) {
 
 The client type has access to following parameters:
 
-* the name of the treatment (chosen by the waiting room)
-* the game variables associated with the chosen treatment (as in
-`game.settings.js`)
-* the nodeGame setup (as in `game.setup.js`)
-* a stager object initialized with the sequence from `game.stages`,
-* and a reference to the game room object.
+* **treatmentName**: the name of the treatment (chosen by the waiting room)
+* **settings**: the game variables associated with the chosen
+treatment (as in `game.settings.js`)
+* **stager**: a stager object initialized with the sequence from
+    `game.stages`,
+* **setup**: the nodeGame setup (as in `game.setup.js`)
+* **gameRoom**: a reference to the game room object.
 
 The task of the game developer here is to add/extend the properties of
 each step (as defined in the game sequence) using the api
