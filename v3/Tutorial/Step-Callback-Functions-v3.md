@@ -6,7 +6,9 @@
 
 The step callback is defined in the `cb` (callback) step property
 associated with a step. The step callback is executed after a step has
-been initialized, and its frame -- if defined -- fully loaded.
+been initialized, and its frame -- if defined -- fully loaded. The
+user cannot yet interact with the page until the execution of the step
+callback is finished.
 
 Step callbacks have two purposes:
 

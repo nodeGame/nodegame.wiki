@@ -51,19 +51,7 @@ treatment (as in `game.settings.js`)
 
 The task of the game developer here is to add/extend the properties of
 each step (as defined in the game sequence) using the api
-`stager.extendStep`. One of the most important properties to extend is
-the `cb` (callback) property, that defines what will happen in the
-step after the page has been loaded. The `cb` property can be overwritten
-with the following call:
-
-```javascript
-stager.extendStep('instructions', {
-    cb: function() {
-        // The code defining what the stage instructions will do goes here.
-    }
-});
-```
-and new properties can be added as well:
+`stager.extendStep`.
 
 ```javascript
 stager.extendStep('instructions', {
@@ -71,7 +59,6 @@ stager.extendStep('instructions', {
     coins: settings.COINS
 });
 ```
-
 
 ### Step Properties
 
@@ -87,13 +74,13 @@ for special purposes. The most important reserved properties are:
  * **timer**: the duration of the timer for current step (in milliseconds).
  * **timeup**: the callback function execute when the timer of step
  expires.
- * **init**, **exit**: see below
+ * **init**, **exit**: see below.
 
 ### Init and Exit Functions
 
 It is possible to execute callbacks just before and after a certain
 step is executed. Just add the `init` and `exit` properties to the
-step object. For example: 
+step object. For example:
 
 ```javascript
 stager.extendStep('instructions', {
@@ -146,6 +133,8 @@ stager.extendStep("decision", { coins: 50 });
 then, during the game, invoking `node.game.getProperty("coins")` would
 return 50 in step "decision", 200 in steps "results" inside the "game"
 stage, and 100 in any other step.
+
+Important! Properties `init` and `exit` are not inherited.
 
 ## Next Topics
 
