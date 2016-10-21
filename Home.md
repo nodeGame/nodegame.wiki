@@ -13,12 +13,11 @@
   - [Settings and Treatments](Settings-and-Treatments-v3)
   - [Game Sequence](Game-Sequence-v3)
   - [Client Types](Client-Types-v3)
-  - [Player List](PlayerList-v3) 
-  - [Memory Database](Memory-Database-v3) 
   - [Step Callback Functions](Step-Callback-Functions-v3)
+  - [Player List](PlayerList-v3) 
+  - [Memory Database](Memory-Database-v3)
   - [Event Listeners](Event-Listeners-v3)
   - [Waiting Room](Waiting-Room-v3)
-  
   _Advanced_:
   
   - [Game Advanced](Game-Advanced-v3)

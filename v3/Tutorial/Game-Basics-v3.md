@@ -127,7 +127,6 @@ waiting room. The full list of options is described in the
 [Waiting Room](Waiting-Room-v3) page.
 
     
-## Next Topics
+## Next
 
-* Next:
-  [Learn how to define game variables and treatments](Settings-and-Treatments-v3)
+* [Learn how to define game variables and treatments](Settings-and-Treatments-v3)

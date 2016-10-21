@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Step Callback Functions](Step-Callback-Functions-v3)
+- follows from: [Memory Database](Memory-Database-v3)
 
 Event listeners are functions that are executed when a specific event
 occurs. There exists two types of events:
@@ -80,8 +80,3 @@ of the levels described above:
 ## Next
 
 * [Waiting Room](Waiting-Room-v3)
-
-
-## Go Back to 
-
-* [Home](Home)

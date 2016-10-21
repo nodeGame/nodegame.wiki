@@ -80,7 +80,7 @@ its methods.
     
 ## Next
 
-* [Synchronization](Synchronization-v3)
+* [Learn when and how to define event listeners](Event-Listeners-v3)
 
 ## Sources
 

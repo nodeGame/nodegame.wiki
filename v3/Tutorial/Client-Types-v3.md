@@ -136,9 +136,9 @@ stage, and 100 in any other step.
 
 Important! Properties `init` and `exit` are not inherited.
 
-## Next Topics
+## Next
 
-Next: [Step Callback Functions](Step-Callback-Functions-v3)
+[Step Callback Functions](Step-Callback-Functions-v3)
 
 ## See Also
 
