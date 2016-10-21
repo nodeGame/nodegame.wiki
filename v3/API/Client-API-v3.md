@@ -47,7 +47,7 @@ following properties and objects:
 - `node.game`<br> 
   The game being played. It is the most important
   object of the API, and it controls and executes all the stages and
-  steps of the [game](Game-Object-v3).
+  steps of the [game](Game-API-v3).
 - `node.widgets`<br>
   Creates and manages the [widgets](Widgets-API-v3).
 - `node.window`<br>

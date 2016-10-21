@@ -34,10 +34,11 @@
 
 * **API Reference:**
 
+  - [Client API](Client-API-v3)
+  - [Game API](Game-API-v3)
   - [Stager API](Stager-API-v3)
   - [Timer API](Timer-API-v3)
   - [Matcher API](Matcher-API-v3)
-  - [Client API](Client-API-v3)
   - [Widgets API](Widgets-API-v3)
   - [Window API](Window-API-v3)
   - [Server API](Server-API-v3)
