@@ -3,7 +3,14 @@
 
 **Ehm...sorry, this wiki page is under construction!**
 
-## Bots
+## Overview
+
+All logic [client types](Client-Types-v3) have access to the _Game
+Room_ object in which they are instantiated. This object, in turn,
+contains a reference to the _Channel_ object in which it is embedded.
+
+
+### Bots and Phantoms
 
 There are two types of bot clients that can be set up to play a game, either as
 a replacement for human players or for testing purposes.
@@ -16,7 +23,7 @@ emulate a browser connection.
 This way, the environment of the bot is very similar to that of a human player
 which makes it useful for testing.
 
-Example for the first kind:
+For example, to connect a bot:
 
 ```javascript
 channel.connectBot({
@@ -28,14 +35,14 @@ channel.connectBot({
 
 This will initialize a client with type 'bot' on the server, place it in the
 given room and set up the game associated with that type.
-The code that will be loaded for the game is looked up in the gamePaths object
-in `game.settings.js`, in this case `gamePaths['bot']`.
+The code that will be loaded from the `game/client_types/` directory
+inside the root folder of the game.
 
 See the documentation of [ServerChannel](
-https://nodegame.github.io/nodegame-server/docs/lib/ServerChannel.js.html) for a
-full description of the two methods.
+https://nodegame.github.io/nodegame-server/docs/lib/ServerChannel.js.html)
+for a full description of the two methods.
 
-## Server Messages
+### Server Messages
 
 The nodeGame servers can be controlled and queried via messages.
 
@@ -91,3 +98,4 @@ node.on.data('INFO_CHANNELS', function(msg) {
     });
 });
 ```
+
