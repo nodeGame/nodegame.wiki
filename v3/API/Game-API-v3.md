@@ -1,8 +1,9 @@
 - status: complete
 - version: 3.x
 
-The _Game API_ controls the flow of the game. Below the most common
-methods and properties are described.
+The _Game API_ controls the flow of the game. It is accessible through
+the object `node.game` and the most common methods and properties are
+described below.
 
 ### Game properties
 
