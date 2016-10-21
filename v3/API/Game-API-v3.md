@@ -32,10 +32,15 @@ below.
 
 ### Game methods
 
+#### Fetching properties of the game sequence
+
 - **Game.getProperty(name)**: Returns the requested step property from
     the game plot
 - **Game.getCurrentStepObj()**: Returns the current step object from
     the game plot.
+    
+#### Get current/previous/next game-stage
+
 - **Game.getCurrentGameStage()**: Return the GameStage that is
     currently being executed.
 - **Game.getPreviousStep(delta)**: Returns the game-stage that was
@@ -45,19 +50,21 @@ below.
 - **Game.compareCurrentStep(gameStage)**: compare the given game stage
     against current game stage.
 
+#### Altering the game flow
+
 - **Game.pause()**: Pauses the game.
 - **Game.resume()**: Resumes the game.
 - **Game.stop()**: Stops the game.
 
+#### Checking the state of the game
+
 - **Game.isReady()**: Returns TRUE, if game is fully initialized.
 - **Game.isPaused()**: Returns TRUE, if game is paused.
 - **Game.isGameover()**: Returns TRUE, if game over has been called.
-
 - **Game.isStoppable()**: Returns TRUE, if game can be stopped.
 - **Game.isPausable()**: Returns TRUE, if game can be paused.
 - **Game.isResumable()**: Returns TRUE, if game can be resumed.
 - **Game.isSteppable()**: Returns TRUE, if game can be stopped.
-
 
 
 ## Sources
