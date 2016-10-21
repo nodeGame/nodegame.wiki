@@ -28,7 +28,7 @@ below.
 - `node.sizeManager`<br>
    The object responsible for taking actions when the number of
    connected players changes. For more information see the page on 
-   [how to handle disconnections](Disconnections-v3)
+   [how to handle disconnections](Handling-Disconnections-v3).
 
 ### Game methods
 
