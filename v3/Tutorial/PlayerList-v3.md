@@ -79,7 +79,3 @@ this behavior edit the
 
 * [PlayerList.js](https://github.com/nodeGame/nodegame-client/blob/master/lib/core/PlayerList.js)
 * [NDDB](https://github.com/nodeGame/NDDB)
-
-## Go Back to 
-
-* [Home](Home)

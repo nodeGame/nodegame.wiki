@@ -86,7 +86,3 @@ its methods.
 
 * [GameDB](https://github.com/nodeGame/nodegame-client/blob/master/lib/core/GameDB.js)
 * [NDDB](https://github.com/nodeGame/NDDB)
-
-## Go Back to 
-
-* [Home](Home)
