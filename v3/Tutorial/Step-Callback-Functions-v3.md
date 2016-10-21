@@ -39,8 +39,8 @@ stager.extendStep('instructions', {
 
 In a step callback the game developer usually makes use of the
 [Window API](Window-API-v3) to handle the interaction of the user with
-the page, and of the [Client API](Client-API-v3) to exchange game
-messages and perform other game-related tasks. 
+the page, and of other methods of the [Client API](Client-API-v3) to
+exchange game messages and perform other game-related tasks.
 
 The API is available through the following objects:
 
