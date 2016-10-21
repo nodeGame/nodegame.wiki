@@ -72,11 +72,11 @@ of the levels described above:
 * `node.events.game`
 * `node.events.stage`
 * `node.events.step`
+    
+## Next
+
+* [Learn how to configure the waiting room](Waiting-Room-v3)
 
 ## Sources
 
 * [EventEmitter.js](https://github.com/nodeGame/nodegame-client/blob/master/lib/core/EventEmitter.js)
-    
-## Next
-
-* [Waiting Room](Waiting-Room-v3)
