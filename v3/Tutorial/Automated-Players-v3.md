@@ -2,7 +2,6 @@
 - version: 3.x
 - follows from: [Synchronization](Synchronization-v3)
 
-## Overview
 
 Automated players are created as new [client types](Client-Types-v3) 
 by adding a new file the `game/client_types/` folder.
@@ -87,6 +86,16 @@ possible to simulate game events, such as disconnections and timeups.
             node.timer.randomDone(1500);
          }
     }
+```
+
+## Launching an automated player
+
+Automated players can be launched from the monitor interface, via the
+[server API](Server-API-v3), or by specifying the client type as a
+query parameter in the uri of the server, e.g:
+
+```
+http://localhost:8080/?clientType=autoplay
 ```
 
 ## Next
