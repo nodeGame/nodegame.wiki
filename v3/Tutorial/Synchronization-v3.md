@@ -95,9 +95,9 @@ are `DONE`.
   
 ## Next
 
-* Next: [Handling Disconnections](Handling-Disconnections-v3)
+* [Automated Players](Automated-Players-v3)
 
 
-## See Also
+## Sources
 
-- Source code [stepRules.js](https://github.com/nodeGame/nodegame-client/blob/master/lib/modules/stepRules.js)
+- [stepRules.js](https://github.com/nodeGame/nodegame-client/blob/master/lib/modules/stepRules.js)

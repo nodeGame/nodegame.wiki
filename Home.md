@@ -26,6 +26,7 @@
   - [Requirements Checkings](Requirements-Checkings-v3)
   - [Authorization Rules](Authorization-Rules-v3)   
   - [Synchronization](Synchronization-v3)
+  - [Automated Players](Automated-Players-v3)
   - [Handling Disconnections](Handling-Disconnections-v3)
   - [Push Manager](Push-Clients-v3)
   - [Views](Views-v3)
