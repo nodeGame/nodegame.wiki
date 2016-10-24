@@ -26,6 +26,19 @@ the same, it should be renamed or the game might not run properly.
 your game had already an step-property with the same, it should be
 renamed or the game might not run properly.
 
+### Recommended adjustments
+
+While your game will run by taking care of all the points in the list
+above, some other adjustments are recommended. In fact, some functions
+that were present in the game folder have now been standardized in the
+server. These functions include the logic files for the waiting and
+requirements rooms. If you have not customized any of the following
+files, you should delete them, so that the server will use its
+internal functions instead:
+
+- requirements/requirements.js
+- waitroom/waitroom.js
+
 ## Next Topics
 
 Next: [Start the Tutorial v.2](Getting-Started-v2)
