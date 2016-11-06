@@ -53,18 +53,17 @@ easily manipulated via API.
   called whenever the `frame` property of a step is set. The `options`
   argument can be used to alter how frames are loaded and cached the
   displayed frames. Available options: 'loadMode' and 'storeMode'.
-    - 'loadMode': specifies whether the frame should be reloaded
-    regardless of caching (loadMode = 'reload') or whether the
-    frame should be looked up in the cache (loadMode = 'cache',
-    default).  If the frame is not in the cache, it is always
+    - _loadMode_: specifies whether the frame should be reloaded
+    regardless of caching (`loadMode: 'reload'`) or whether the
+    frame should be looked up in the cache (`loadMode: 'cache'`,
+    default). If the frame is not in the cache, it is always
     loaded from the server.
-    - 'storeMode': says when, if at all, to store the loaded frame.
-    By default the cache isn't updated (`storeMode = 'off'`). The
-    other options are to cache the frame right after it has been
-    loaded (storeMode = 'onLoad') and to cache it when it is
-    closed, that is, when the frame is replaced by other
-    contents (storeMode = 'onClose'). This last mode preserves
-    all the changes done while the frame was open. 
+    - _storeMode_: specifies when a loaded frame should be stored for
+    caching. By default the cache isn't updated (`storeMode:
+    'off'`). The other options are to cache the frame right after it
+    has been loaded (`storeMode: 'onLoad'`) and to cache it when it is
+    closed, that is (`storeMode: 'onClose'`). This last mode preserves
+    all the changes done while the frame was open.
 - **W.setUriPrefix(prefix)**: adds a prefix to the uris loaded with
   `W.loadFrame`.
   
