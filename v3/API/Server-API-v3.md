@@ -28,15 +28,13 @@ For example, to connect a bot:
 ```javascript
 channel.connectBot({
     room:       room,
-    clientType: 'bot',
-    loadGame:   true
+    clientType: 'bot'
 });
 ```
 
-This will initialize a client with type 'bot' on the server, place it in the
-given room and set up the game associated with that type.
-The code that will be loaded from the `game/client_types/` directory
-inside the root folder of the game.
+This will initialize a client with type 'bot' on the server, place it
+in the given room. The code that will be loaded from the
+`game/client_types/` directory inside the root folder of the game.
 
 See the documentation of [ServerChannel](
 https://nodegame.github.io/nodegame-server/docs/lib/ServerChannel.js.html)
