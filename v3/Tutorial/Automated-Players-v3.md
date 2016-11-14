@@ -101,8 +101,3 @@ http://localhost:8080/?clientType=autoplay
 ## Next
 
 * Next: [Handling Disconnections](Handling-Disconnections-v3)
-
-
-## See Also
-
-- Source code [stepRules.js](https://github.com/nodeGame/nodegame-client/blob/master/lib/modules/stepRules.js)
