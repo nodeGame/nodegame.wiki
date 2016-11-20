@@ -1,7 +1,6 @@
 - status: complete
 - version: 3.x
 
-## The node.setup method
 
 Usually, there is no need to manually configure a node instance, as
 all default values are chosen automatically. However, the `node.setup`
@@ -12,7 +11,7 @@ it is needed. The syntax is the following:
 node.setup('feature', settings);
 ```
 
-### Features configurable via setup
+## Features configurable via setup
 
 - **"verbosity"**:
 ```javascript
@@ -111,7 +110,7 @@ node.setup('timer', options);
 node.setup('plot', plot, updateRule);
 ```
 
-- **plist**:
+- **"plist"**:
 ```javascript
 // Modifies the current list of connected players.
 // plist must be an array of players, and updateRule
@@ -146,9 +145,9 @@ node.setup('socket', {
 });
 ```
 
-#### Features available in the browser only
+## Features available in the browser only
 
-##### Window
+### Window
 
 - **"window"**:
 ```javascript
@@ -241,7 +240,7 @@ node.setup('header', {
 });
 ```
 
-##### Widgets
+#### Widgets
 
 - **"widgets"**:
 ```javascript
@@ -278,7 +277,7 @@ node.setup('waitroom', { ... } });
 node.setup('requirements', { ... } });
 ```
 
-### Configure them all
+## Configure them all
 
 Alternatively, the configuration for each element can be grouped
 together in a single object and call the setup method with the
@@ -292,7 +291,7 @@ node.setup('nodegame', {
 });
 ```
 
-### Remote configuration
+## Remote configuration
 
 Every logic can remotely invoke setup functions via the following command:
 
@@ -300,6 +299,6 @@ Every logic can remotely invoke setup functions via the following command:
 node.remoteSetup('feature', 'recipientId');
 ```
 
-### Current configuration
+## Current configuration
 
 All settings specified with `node.setup` are stored in the `node.conf` object.
