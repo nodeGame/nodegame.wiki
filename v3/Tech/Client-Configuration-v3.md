@@ -39,7 +39,7 @@ node.setup('events', {
 });
 
 // Game Settings.
-node.setup(settings', {
+node.setup('settings', {
     // Adds/updates variables to node.game.settings
     foo: 'bar',
     foo2: 'bar2'
