@@ -10,6 +10,7 @@ it is needed.
 
 ### Available setup functions.
 
+```javascript
 // Sets the verbosity level for console output.
 // Verbosity is an integer value, or one of the available levels:
 // 
@@ -23,10 +24,13 @@ it is needed.
 //
 // Current value is stored in node.verbosity. Default: 'warn'.
 node.setup('verbosity', 'warn');
+```
 
+```javascript
 // Sets environment variables.
 // Environment variables can be retrieved with node.env('myenv').
 node.setup('env', { myenv: true });
+```
 
 // Assigns a name to the node instance.
 node.setup('nodename', 'mynode');
