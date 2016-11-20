@@ -19,7 +19,8 @@ node.setup('socket', {
 // Verbosity level.
 node.setup('verbosity', 'warn');
 
-// Global environment variables.
+// Sets environment variables.
+// Environment variables can be retrieved with `node.env('myenv')`.
 node.setup('env', { myenv: true });
 
 // Assigns a name to the node instance.
