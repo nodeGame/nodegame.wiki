@@ -148,23 +148,27 @@ node.setup('socket', {
 
 #### Features available in the browser only
 
-- **"env"**:
+##### Window
+
+- **"window"**:
 ```javascript
 node.setup('window', {
-
-    // Displays a confirmation message
-    // if the user tries to leave the page.
+    // Displays a confirmation message if the user tries to leave the page.
     promptOnleave: false,
-
     // Pressing escape does not close the connection.
     noEscape: true,
-
     // Default position of the header.
     defaultHeaderPosition: 'left',
-
-    // Does not display a context menu
-    // with the right click.
-    disableRightClick: false
+    // Does not display a context menu with the right click.
+    disableRightClick: false,
+    // Disables the back button in the browser interface.
+    disableBackButton: true,
+    // Sets the uri prefix for every new frame load (see W.setUriPrefix).
+    uriPrefix: 'en-us',
+    // Creates and configures a new wait screen (see WaitScreen).
+    waitScreen: { ... },
+    // Destroys the wait screen.
+    waitScreen: false    
 });
 ```
 
@@ -187,7 +191,7 @@ node.setup('page', {
 
 - **"frame"**:
 ```javascript
-node.setup('page', {
+node.setup('frame', {
    // Generates a new frame.
    generate: {
        // The id of the HTML element to which to append the frame.
@@ -195,7 +199,7 @@ node.setup('page', {
        // If TRUE, a new frame is created even if an existing one is found.
        force: true,
        // The name of the frame (default: 'ng_mainframe').
-       frameName: 'foo',       
+       name: 'foo',       
    },
    // Load a new frame.
    load: 'myframe.html',
@@ -216,21 +220,85 @@ node.setup('page', {
 });
 ```
 
+- **"header"**:
+```javascript
+node.setup('header', {
+   // Generates a new frame.
+   generate: {
+       // The id of the HTML element to which to append the header.
+       root: 'myid',
+       // If TRUE, a new header is created even if an existing one is found.
+       force: true,
+       // The name of the header (default: 'ng_header').
+       name: 'foo',       
+   },
+   // Sets the position of the header on the page.
+   position: 'top', // or 'bottom', 'left', 'right'.
+   // Clears the header contents.
+   clear: true,
+   // Destroys the header and removes it from DOM.
+   destroy: true
+});
+```
+
+##### Widgets
+
+- **"widgets"**:
+```javascript
+node.setup('widgets', {
+   // Registers new widgets.
+   widgets: {
+       // Widget 1.
+       mywidget: function() { ... },
+       // Widget 2.
+       mywidget2: function() { ... }
+   },
+   // Destroys all widgets.
+   destroyAll: true,
+   // Appends a new widget.
+   append: {
+      VisualRound: {
+          // The id of the root element (default: append to page).
+          root: 'rootId', 
+          // Other options for the widget.
+      }
+   }
+});
+```
+
+- **waitroom"**:
+```javascript
+// See WaitingRoom widget for all configuration options.
+node.setup('waitroom', { ... } });
+```
+
+- **requirements"**:
+```javascript
+// See Requirements widget for all configuration options.
+node.setup('requirements', { ... } });
+```
+
 ### Configure them all
-Alternatively, the configuration for each element can be grouped together in a
-single object and call the setup method with the 'nodegame' label.
+
+Alternatively, the configuration for each element can be grouped
+together in a single object and call the setup method with the
+'nodegame' label.
 
 ```javascript
 node.setup('nodegame', {
     debug:  true,
     window: { ... },
-    env:    { ... }
+    // ...
 });
 ```
 
 ### Remote configuration
 
+Every logic can remotely invoke setup functions via the following command:
 
+```javascript
+node.remoteSetup('feature', 'recipientId');
+```
 
 ### Current configuration
 
