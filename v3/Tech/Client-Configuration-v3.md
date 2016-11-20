@@ -39,18 +39,14 @@ node.setup('events', {
 });
 
 // Game Settings.
-node.setup('game_settings', {
-
-    // How many update of stage / stageLevel, etc. to publish.
-    publishLevel: 0,
-
-    // Will send a start / step command to the other clients
-    // as this clients will step through the game stages.
-    syncStepping: true
+node.setup(settings', {
+    // Adds/updates variables to node.game.settings
+    foo: 'bar',
+    foo2: 'bar2'
 });
 
 // Adds game metadata.
-node.setup('game_metadata', {
+node.setup('metadata', {
     name: 'The name of the Game',
     version: '1.0.0'
 });
