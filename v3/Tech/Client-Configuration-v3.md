@@ -1,26 +1,31 @@
 - status: complete
 - version: 3.x
 
-## The Setup Method
+## The node.setup method
 
-The `node.setup` method allows a fine-grained configuration of a `node`
-instance.
+Usually, there is no need to manually configure a node instance, as
+all default values are chosen automatically. However, the `node.setup`
+method allows one to obtain a fine-grained configuration in cases when
+it is needed.
 
-```javascript
-// Address of the host to connect to.
-node.setup('host', 'http://myhost.com');
+### Available setup functions.
 
-// Type of socket connections with additional options.
-node.setup('socket', {
-    type: 'SocketIo',
-    reconnect: false
-});
-
-// Verbosity level.
+// Sets the verbosity level for console output.
+// Verbosity is an integer value, or one of the available levels:
+// 
+//   - 'ALWAYS': -Number.MAX_VALUE,
+//   - 'error': -1,
+//   - 'warn': 0,
+//   - 'info': 1,
+//   - 'silly': 10,
+//   - 'debug': 100,
+//   - 'NEVER': Number.MAX_VALUE
+//
+// Current value is stored in node.verbosity. Default: 'warn'.
 node.setup('verbosity', 'warn');
 
 // Sets environment variables.
-// Environment variables can be retrieved with `node.env('myenv')`.
+// Environment variables can be retrieved with node.env('myenv').
 node.setup('env', { myenv: true });
 
 // Assigns a name to the node instance.
@@ -78,6 +83,17 @@ node.setup('lang', {
     shortName: 'en',
     nativeName: 'English',
     path: 'en/'
+});
+
+```javascript
+// Sets the uri of the host to connect to.
+// By default, the host is retrieved from the value of window.location.
+node.setup('host', 'http://myhost.com');
+
+// Sets the type of socket connections with additional options.
+node.setup('socket', {
+    type: 'SocketIo',
+    reconnect: false
 });
 
 // Only available in the browser.
