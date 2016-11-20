@@ -206,7 +206,7 @@ node.setup('frame', {
    load: {
        url: 'myframe.html',
        // Callback to execute after the frame has been loaded.
-       cb: function() { console.log('loaded!; },
+       cb: function() { console.log('loaded!'); },
        // Options to pass to W.loadFrame.
        options: { cache: { loadMode: 'reload' } }
    },
