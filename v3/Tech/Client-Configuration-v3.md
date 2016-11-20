@@ -8,7 +8,9 @@ all default values are chosen automatically. However, the `node.setup`
 method allows one to obtain a fine-grained configuration in cases when
 it is needed. The syntax is the following:
 
-    node.setup('feature', settings);
+```javascript
+node.setup('feature', settings);
+```
 
 ### Features configurable via setup
 
