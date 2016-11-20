@@ -23,8 +23,10 @@ emulate a browser connection.
 This way, the environment of the bot is very similar to that of a human player
 which makes it useful for testing.
 
-For example, to connect a bot of [client type](Client-Types-v3) equal
-to 'bot' to the [waiting room](Waiting-Room-v3):
+#### Bots
+
+To connect a bot of [client type](Client-Types-v3) equal to 'bot' to
+the [waiting room](Waiting-Room-v3):
 
 ```javascript
 channel.connectBot();
@@ -44,6 +46,36 @@ channel.connectBot({
 });
 ```
 
+#### Phantoms
+
+To connect a phantom of [client type](Client-Types-v3) equal to
+'autoplay' to the [requirements room](Requirements-Checkings-v3):
+
+```javascript
+channel.connectPhantom();
+```
+
+To connect a custom phantom with or without authorization:
+
+```javascript
+channel.connectPhantom({
+    // Sets custom client type.
+    clientType: 'phantom',
+    // Passes additional parameters to the query string.
+    queryString: 'foo="bar"',
+    // Passes authorization credentials (id only).
+    auth: 'myId',
+    // Passes authorization credentials (id and password).
+    auth: {
+        id: 'myId',
+        pwd: 'myPassword'
+    },
+    // Creates new valid credentials automatically.
+    auth: 'createNew',
+    // Uses the next available credentials (if any).
+    auth: 'nextAvaiable'    
+});
+```
 
 See the documentation of [ServerChannel](
 https://nodegame.github.io/nodegame-server/docs/lib/ServerChannel.js.html)
