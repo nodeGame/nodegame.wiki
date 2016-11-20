@@ -40,13 +40,14 @@ node.setup('events', {
 
 // Game Settings.
 node.setup('settings', {
-    // Adds/updates variables to node.game.settings
+    // Adds/updates variables to node.game.settings.
     foo: 'bar',
     foo2: 'bar2'
 });
 
 // Adds game metadata.
 node.setup('metadata', {
+    // Adds/updates variables to node.game.metadata.
     name: 'The name of the Game',
     version: '1.0.0'
 });
