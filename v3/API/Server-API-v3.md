@@ -23,18 +23,27 @@ emulate a browser connection.
 This way, the environment of the bot is very similar to that of a human player
 which makes it useful for testing.
 
-For example, to connect a bot:
+For example, to connect a bot of [client type](Client-Types-v3) equal
+to 'bot' to the [waiting room](Waiting-Room-v3):
+
+```javascript
+channel.connectBot();
+```
+
+To connect a custom bot and place it in any given room, with special
+[setup](Client-Configuration-v3) configuration:
 
 ```javascript
 channel.connectBot({
-    room:       room,
-    clientType: 'bot'
+    room:       'roomId', // Or room object itself.
+    clientType: 'bot2',
+    setup: {
+       // Add extra setup options here.
+       settings: { foo: 'bar' } // node.game.settings.foo = 'bar'.
+    }
 });
 ```
 
-This will initialize a client with type 'bot' on the server, place it
-in the given room. The code that will be loaded from the
-`game/client_types/` directory inside the root folder of the game.
 
 See the documentation of [ServerChannel](
 https://nodegame.github.io/nodegame-server/docs/lib/ServerChannel.js.html)
