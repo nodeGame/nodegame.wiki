@@ -31,62 +31,96 @@ node.setup('feature', settings);
 node.setup('verbosity', 'warn');
 ```
 
-- **env**:
+- **"env"**:
 ```javascript
 // Sets environment variables.
 // Environment variables can be retrieved with node.env('myenv').
 node.setup('env', { myenv: true });
 ```
 
+- **"nodename"**:
+```javascript
 // Assigns a name to the node instance.
+// The name is stored under node.nodename, and it is added to every
+// log message. Default: 'ng'.
 node.setup('nodename', 'mynode');
+```
 
-// If TRUE, throws all errors.
+- **"debug"**:
+```javascript
+// If TRUE, errors are thrown, otherwise they are caught.
+// In production, 'debug' should be set to FALSE.
 node.setup('debug', true);
+```
 
-// Event Emitter settings.
+- **"events"**:
+```javascript
+// Configures the Event Emitter.
 node.setup('events', {
-
     // Logs to console all fired events.
     dumpEvents: false,
-
     // Stores a record of all fired events.
     history: false
 });
+```
 
-// Game Settings.
+- **"settings"**:
+```javascript
+// Adds/updates variables in node.game.settings.   
 node.setup('settings', {
-    // Adds/updates variables to node.game.settings.
     foo: 'bar',
     foo2: 'bar2'
 });
+```
 
-// Adds game metadata.
+- **"metadata"**:
+```javascript
+// Adds/updates variables in node.game.metadata.
 node.setup('metadata', {
-    // Adds/updates variables to node.game.metadata.
     name: 'The name of the Game',
     version: '1.0.0'
 });
+```
 
+- **"player"**:
+```javascript
 // Setups a new player object.
-// A new player cannot be created when a game is running.
+// A new player cannot be created while a game is running.
 node.setup('player', conf);
+```
 
-// Operates an existing timer with the specified name.
-// options must contain the property action:
-// 'start', 'stop', 'restart', 'pause', or resume.
-node.setup('timer', name, options);
+- **"timer"**:
+```javascript
+// Setup an existing timer object.
+// Accepts one configuration parameter of the type:
+//
+//   - 'name': name of the timer. Default: node.game.timer.name
+//   - options: configuration options to pass to the init method
+//   - action: an action to call on the timer (start, stop, etc.)
+//
+// If options is an array, it will repeat the configuration of
+// timers for each element in it.
+node.setup('timer', options);
+```
 
-// Modifies the current list stages of the game
+- **"plot"**:
+```javascript
+// Modifies the current list stages and steps of the game
 // plot must be an object containing the updated stages,
 // and updateRule the string 'replace', or 'append'.
 node.setup('plot', plot, updateRule);
+```
 
+- **plist**:
+```javascript
 // Modifies the current list of connected players.
 // plist must be an array of players, and updateRule
 // the string 'replace', or 'append'.
 node.setup('plist', plist, updateRule);
+```
 
+- **"lang"**:
+```javascript
 // Sets the default language
 node.setup('lang', {
     name: 'English',
@@ -94,20 +128,28 @@ node.setup('lang', {
     nativeName: 'English',
     path: 'en/'
 });
+```
 
+- **"host"**:
 ```javascript
 // Sets the uri of the host to connect to.
 // By default, the host is retrieved from the value of window.location.
 node.setup('host', 'http://myhost.com');
+```
 
+- **"socket"**:
+```javascript
 // Sets the type of socket connections with additional options.
 node.setup('socket', {
     type: 'SocketIo',
     reconnect: false
 });
+```
 
-// Only available in the browser.
+#### Features available in the browser only
 
+- **"env"**:
+```javascript
 node.setup('window', {
 
     // Displays a confirmation message
@@ -126,6 +168,55 @@ node.setup('window', {
 });
 ```
 
+- **"page"**:
+```javascript
+node.setup('page', {
+   // Removes all elements in the body of the page.
+   clearBody: true,
+   // Removes all elements from page.
+   clear: true,
+   // Sets the title of the page.
+   title: 'ABC',
+   // Sets the title of the page and also adds a H1 block in the body.
+   title: {
+       title: 'ABC',
+       addToBody: true
+   }
+});
+```
+
+- **"frame"**:
+```javascript
+node.setup('page', {
+   // Generates a new frame.
+   generate: {
+       // The id of the HTML element to which to append the frame.
+       root: 'myid',
+       // If TRUE, a new frame is created even if an existing one is found.
+       force: true,
+       // The name of the frame (default: 'ng_mainframe').
+       frameName: 'foo',       
+   },
+   // Load a new frame.
+   load: 'myframe.html',
+   // Load a new frame with options.
+   load: {
+       url: 'myframe.html',
+       // Callback to execute after the frame has been loaded.
+       cb: function() { console.log('loaded!; },
+       // Options to pass to W.loadFrame.
+       options: { cache: { loadMode: 'reload' } }
+   },
+   // Sets the uri prefix for every new frame load (see W.setUriPrefix).
+   uriPrefix: 'en-us',
+   // Clears the frame contents.
+   clear: true,
+   // Destroys the frame and removes it from DOM.
+   destroy: true
+});
+```
+
+### Configure them all
 Alternatively, the configuration for each element can be grouped together in a
 single object and call the setup method with the 'nodegame' label.
 
@@ -136,5 +227,11 @@ node.setup('nodegame', {
     env:    { ... }
 });
 ```
+
+### Remote configuration
+
+
+
+### Current configuration
 
 All settings specified with `node.setup` are stored in the `node.conf` object.
