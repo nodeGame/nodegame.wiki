@@ -10,6 +10,7 @@ it is needed.
 
 ### Available setup functions.
 
+- **verbosity**:
 ```javascript
 // Sets the verbosity level for console output.
 // Verbosity is an integer value, or one of the available levels:
@@ -26,6 +27,7 @@ it is needed.
 node.setup('verbosity', 'warn');
 ```
 
+- **env**:
 ```javascript
 // Sets environment variables.
 // Environment variables can be retrieved with node.env('myenv').
