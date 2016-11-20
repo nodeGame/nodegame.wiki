@@ -6,11 +6,13 @@
 Usually, there is no need to manually configure a node instance, as
 all default values are chosen automatically. However, the `node.setup`
 method allows one to obtain a fine-grained configuration in cases when
-it is needed.
+it is needed. The syntax is the following:
 
-### Available setup functions.
+    node.setup('feature', settings);
 
-- **verbosity**:
+### Features configurable via setup
+
+- **"verbosity"**:
 ```javascript
 // Sets the verbosity level for console output.
 // Verbosity is an integer value, or one of the available levels:
