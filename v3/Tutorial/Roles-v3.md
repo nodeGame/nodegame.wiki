@@ -5,8 +5,8 @@
 ## Roles and Partners
 
 Sometimes, even within the same [client type](Client-Types-v3), the
-same step should behave differently depending on the role that each
-player assumes in the game.
+same step should behave differently depending on the _role_ that each
+player assumes in that particular game step.
 
 For example, in an ultimatum game, one player is making an offer
 (role = 'BIDDER') and the other one is waiting to receive it
