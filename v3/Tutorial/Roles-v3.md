@@ -18,8 +18,9 @@ matching in pairs supported_) as explained in the code example below.
 
 ### Logic code
 
-The code below matches the players in pairs so that each one meet his
-or her partner once in every role.
+Match the players in pairs so that each player meets his or her
+partner once in every role. If many rounds are played, the matching is
+repeated in cycle.
 
 ```javascript
 stager.extendStep('step1_bidder', {
