@@ -5,18 +5,24 @@
 ## Roles and Partners
 
 Sometimes, even within the same [client type](Client-Types-v3), the
-same step should behave differently depending on the role of each
-player.For example, in a ultimatum game, during the same step, one
-player is making an offer (role='BIDDER'), and the other one is
-waiting to receive it (role='RESPONDENT').
+same step should behave differently depending on the role that each
+player assumes in the game.
 
-It is possible to define `roles` and to automatically assign them (if
-roles 
+For example, in an ultimatum game, one player is making an offer
+(role='BIDDER') and the other one is waiting to receive it
+(role='RESPONDENT').
+
+It is possible to define roles and to automatically assign them (_only
+matching in pairs supported!_). See example below
+
 
 ### Logic code
 
+The code below matches the players in pairs so that each one meet his
+or her partner once in every role.
+
 ```javascript
-stager.extendStep('bidder', {
+stager.extendStep('step1_bidder', {
     matcher: {
         // Available roles in this stage.
         // Will be automatically assigned according to the matching algorithm.
@@ -37,7 +43,7 @@ stager.extendStep('bidder', {
 ### Player code
 
 ```javascript
-stager.extendStep('bidder', {
+stager.extendStep('step1_bidder', {
     roles: {
         BIDDER: {
             frame: 'bidder.html',
@@ -67,12 +73,12 @@ stager.extendStep('bidder', {
 ```
 
 ```javascript
-The step after step _bidder_ the roles are reset, unless diversely
-specified.
 
-
+By default `role` and a `partner` are valid only within a step, unless
+diversely specified.
+        
 ```javascript
-stager.extendStep('respondent', {
+stager.extendStep('step2_respondent', {
     // Role and partner meaning:
     //   - falsy      -> delete (default),
     //   - true       -> keep current value,
