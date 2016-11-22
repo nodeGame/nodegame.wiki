@@ -13,7 +13,7 @@ For example, in an ultimatum game, one player is making an offer
 (role = 'RESPONDENT').
 
 It is possible to define roles and to automatically assign them (_only
-matching in pairs supported!_). See example below
+matching in pairs supported_) as explained in the code example below.
 
 
 ### Logic code
