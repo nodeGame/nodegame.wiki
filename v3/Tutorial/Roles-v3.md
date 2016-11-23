@@ -112,8 +112,6 @@ stager.extendStep('step1_bidder', {
 });
 ```
 
-```javascript
-
 By default `role` and a `partner` are valid only within a step, unless
 diversely specified.
 
