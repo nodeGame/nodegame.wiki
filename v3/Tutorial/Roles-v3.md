@@ -23,7 +23,7 @@ below.
 ### Logic code
 
 The logic must pick a matching algorithm and specify the roles inside
-the `matcher` step properties. Here, we match the players in pairs so
+the `matcher` step property. Here, we match the players in pairs so
 that each player meets his or her partner once in the role of 'BIDDER'
 and once in the role of 'RESPONDENT.' If many rounds are played, the
 matching is repeated in cycle.
