@@ -9,8 +9,7 @@ step should behave differently depending on the _role_ that each
 player assumes in that particular game step.
 
 For example, in an <a
-href="https://en.wikipedia.org/wiki/Ultimatum_game"
-target="_blank">ultimatum game</a>, players are paired together, and
+href="https://en.wikipedia.org/wiki/Ultimatum_game" target="_blank">ultimatum game</a>, players are paired together, and
 in the same step one player is making an offer (role = 'BIDDER') and
 the other one is waiting to receive it (role = 'RESPONDENT').
 
