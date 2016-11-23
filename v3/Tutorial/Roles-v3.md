@@ -59,12 +59,12 @@ stager.extendStep('step1_bidder', {
 
         // If the number of players is odd, it is possible to exclude
         // from the matches those who received the _bye_. Default: false
-        // skipBye: false,
+        skipBye: false,
 
         // Normally, a player receives the role and the id of the
         // partner. However, it is possible to avoid sending the id
         // of the partner. Default: false.
-        // sayPartner: false,
+        sayPartner: false,
 
         // Overwrites the number of requested matches. Default:
         // one for every possible combination, but no more
