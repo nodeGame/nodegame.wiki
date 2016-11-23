@@ -8,9 +8,9 @@ Sometimes, even within the same [client type](Client-Types-v3), the
 same step should behave differently depending on the _role_ that each
 player assumes in that particular game step.
 
-For example, in an ultimatum game, one player is making an offer
-(role = 'BIDDER') and the other one is waiting to receive it
-(role = 'RESPONDENT').
+For example, in the same game step of an ultimatum game, one player is
+making an offer (role = 'BIDDER') and the other one is waiting to
+receive it (role = 'RESPONDENT').
 
 It is possible to define roles and to automatically assign them (_only
 matching in pairs supported_) as explained in the code example below.
