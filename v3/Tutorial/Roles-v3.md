@@ -4,13 +4,15 @@
 
 ## Roles and Partners
 
-Sometimes, even within the same [client type](Client-Types-v3), the
-same step should behave differently depending on the _role_ that each
+Often, even within the same [client type](Client-Types-v3), the same
+step should behave differently depending on the _role_ that each
 player assumes in that particular game step.
 
-For example, in the same game step of an ultimatum game, one player is
-making an offer (role = 'BIDDER') and the other one is waiting to
-receive it (role = 'RESPONDENT').
+For example, in an <a
+href="https://en.wikipedia.org/wiki/Ultimatum_game"
+target="_blank">ultimatum game</a>, players are paired together, and
+in the same step one player is making an offer (role = 'BIDDER') and
+the other one is waiting to receive it (role = 'RESPONDENT').
 
 It is possible to define roles and to automatically assign them (_only
 matching in pairs supported_) by adding properties to game steps using
