@@ -72,6 +72,7 @@ stager.extendStep('step1_bidder', {
         // rounds: 2
     }
 });
+```
 
 ### Player code
 
