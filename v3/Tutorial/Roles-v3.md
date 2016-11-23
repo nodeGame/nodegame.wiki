@@ -32,7 +32,7 @@ matching is repeated in cycle.
 stager.extendStep('step1_bidder', {
     matcher: {
 
-        // The available roles  are automatically assigned according
+        // The available roles are automatically assigned according
         // to the matching algorithm. If the number of players is odd, 
         // in turns, each player receives a _bye_, that is the 'SOLO' role.
         // If roles are not specified only partner matching takes place.
