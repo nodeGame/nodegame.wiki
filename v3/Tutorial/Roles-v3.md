@@ -150,6 +150,8 @@ stager.extendStep('step2_respondent', {
 
 ## Sources
 
+* [Ultimatum Game - Logic Client Type](https://github.com/nodeGame/ultimatum/blob/roles/game/client_types/logic.js)
+* [Ultimatum Game - Player Client Type](https://github.com/nodeGame/ultimatum/blob/roles/game/client_types/player.js)
 * [MatcherManager](https://github.com/nodeGame/nodegame-client/blob/roles/lib/matcher/MatcherManager.js)
 * [Matcher](https://github.com/nodeGame/nodegame-client/blob/roles/lib/matcher/Matcher.js)
 * [Roler](https://github.com/nodeGame/nodegame-client/blob/roles/lib/matcher/Roler.js)
