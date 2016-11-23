@@ -13,36 +13,70 @@ making an offer (role = 'BIDDER') and the other one is waiting to
 receive it (role = 'RESPONDENT').
 
 It is possible to define roles and to automatically assign them (_only
-matching in pairs supported_) as explained in the code example below.
+matching in pairs supported_) by adding properties to game steps using
+the [stager API](Stager-API-v3), as explained in the code examples
+below.
 
 
 ### Logic code
 
-Match the players in pairs so that each player meets his or her
-partner once in the role of 'BIDDER' and once in the role of
-'RESPONDENT.' If many rounds are played, the matching is repeated in
-cycle.
+The logic must pick a matching algorithm and specify the roles inside
+the `matcher` step properties. Here, we match the players in pairs so
+that each player meets his or her partner once in the role of 'BIDDER'
+and once in the role of 'RESPONDENT.' If many rounds are played, the
+matching is repeated in cycle.
 
 ```javascript
 stager.extendStep('step1_bidder', {
     matcher: {
-        // Available roles in this stage.
-        // Will be automatically assigned according to the matching algorithm.
+
+        // The available roles  are automatically assigned according
+        // to the matching algorithm. If the number of players is odd, 
+        // in turns, each player receives a _bye_, that is the 'SOLO' role.
+        // If roles are not specified only partner matching takes place.
         roles: [ 'BIDDER', 'RESPONDENT', 'SOLO' ],
+
         // The matching algorithm: 'random' or 'roundrobin'.
+        // Each player is matched with a partner and is assigned a role.
         match: 'roundrobin',
+
         // If there are more rounds in the stage than possible
         // matches between players, specifies  what to do when
-        // all matches are used.
-        cycle: 'repeat_invert', // Or: 'repeat', 'mirror', 'mirror_invert'.
+        // all matches are used. Available cycle options:
+        //   - 'repeat': repeats exactly same partner and role matching
+        //   - 'repeat_invert': repeats same matching, but inverts
+        //         the roles.
+        //   - 'mirror': inverts the order of matching, but keeps
+        //         the same roles.
+        //   - 'mirror_invert': inverts both the order of the
+        //         matching and the roles.
+        cycle: 'repeat_invert',
+
+        // Additional options:
+
+        // If the number of players is odd, it is possible to exclude
+        // from the matches those who received the _bye_. Default: false
+        // skipBye: false,
+
+        // Normally, a player receives the role and the id of the
+        // partner. However, it is possible to avoid sending the id
+        // of the parter. Default: false.
+        // sayPartner: false,
+
+        // Overwrites the number of requested matches. Default:
+        // one for every player for every round (but no more
+        // than the number of rounds in the game stage).
         // rounds: 2, // default: as many as required in stage
-        // n: pl.size(),
-        // skipBye: false // default
-        // sayPartner: true // default
     }
 });
 
 ### Player code
+
+The player client type must implement the roles in the corresponding
+game step. Roles are nested inside the `roles` object, where the name
+of the properties match the names of the roles defined in the logic
+code. All the properties inside a role define/overwrite current step
+properties.
 
 ```javascript
 stager.extendStep('step1_bidder', {
@@ -55,7 +89,7 @@ stager.extendStep('step1_bidder', {
             }
         },
         RESPONDENT: {
-            init: function() {                    
+            init: function() {
                 node.game.offerReceived = null;
             },
             frame: 'resp.html',
@@ -78,7 +112,7 @@ stager.extendStep('step1_bidder', {
 
 By default `role` and a `partner` are valid only within a step, unless
 diversely specified.
-        
+
 ```javascript
 stager.extendStep('step2_respondent', {
     // Role and partner meaning:
@@ -93,7 +127,7 @@ stager.extendStep('step2_respondent', {
             timeup: function() {
                 node.game.resTimeup();
             },
-            cb: function() {                
+            cb: function() {
                 // Say to BIDDER the offer was rejected.
                 node.say('REJECT', this.partner);
             }
