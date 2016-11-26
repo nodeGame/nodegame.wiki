@@ -8,7 +8,7 @@
 
   _Basics_:
 
-  - [Installation/Get Started](Getting-Started-v3)
+  - [Installation / Getting Started](Getting-Started-v3)
   - [Game Basics](Game-Basics-v3)
   - [Settings and Treatments](Settings-and-Treatments-v3)
   - [Game Sequence](Game-Sequence-v3)
