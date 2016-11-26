@@ -82,4 +82,9 @@ and type the following commands:
 
 ## Next Topics
 
-Next: [Learn about how to create new games in nodeGame](Game-basics-v3)
+Next:
+[Learn about how to create new games in nodeGame](Game-basics-v3)
+
+## Back to
+
+[Home](Home)
