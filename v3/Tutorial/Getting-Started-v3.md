@@ -137,7 +137,7 @@
 
 NodeGame has by default an <a
 href="https://en.wikipedia.org/wiki/Ultimatum_game"
-target="_blank">"Ultimatum Game</a> included. To start the server and
+target="_blank">Ultimatum Game</a> included. To start the server and
 play the game follow these steps:
 
 1. Open a terminal and navigate to the `nodegame` folder.
