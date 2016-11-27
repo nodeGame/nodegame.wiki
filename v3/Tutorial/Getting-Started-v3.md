@@ -41,14 +41,15 @@
  1. Right click and 'save as' the installer for your operating system:
  [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.sh)
  or
- [Windows](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.cmd). 
- 2. If you are using Mac/Linux, open a terminal and type the following commands: 
+ [Windows](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.cmd).
+ 
+ 2. If you are using **Mac/Linux**, open a terminal and type the following commands: 
  
     - Navigate to the folder where you have saved the installer, for
     example in Downloads.
 
     ```
-    cd Downloads/
+    cd Downloads
     ```
     
     - Make the installer executable, and start the installation.
@@ -58,9 +59,16 @@
     ./install.stable.sh
     ```
     
- 3. If you are in Windows, open a terminal and type the following
+ 3. If you are in **Windows**, open a terminal and type the following
  commands:
  
+    - Navigate to the folder where you have saved the installer, for
+    example in Downloads.
+
+    ```
+    cd Downloads
+    ```
+    
     - If the installer was accidentally saved as a text file, you need
     to rename it first.
  
@@ -83,14 +91,14 @@
  or
  [Windows](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.cmd).
  
- 3. If you are using Mac/Linux, open a terminal and type the following
+ 3. If you are using **Mac/Linux**, open a terminal and type the following
  commands:
  
    - Navigate to the folder where you have saved the installer, for
      example in Downloads.
  
     ```
-    cd Downloads/
+    cd Downloads
     ```
  
    - Make the installer executable, and start the installation.
@@ -100,8 +108,21 @@
     ./install.latest.sh
     ```
     
- 4. If you are in Windows, open a terminal and type the following commands: 
+ 4. If you are in **Windows**, open a terminal and type the following commands: 
+      
+    - Navigate to the folder where you have saved the installer, for
+    example in Downloads.
+
+    ```
+    cd Downloads
+    ```
     
+    - If the installer was accidentally saved as a text file, you need
+    to rename it first.
+ 
+    ```
+    rename install.latest.cmd.txt install.latest.cmd
+    ```
     ```
     start install.latest.cmd
     ```
