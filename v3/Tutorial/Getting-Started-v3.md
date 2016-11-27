@@ -10,20 +10,20 @@
 - Check that _node_ and _git_ are installed. Open a
   [terminal](https://en.wikipedia.org/wiki/Terminal_(macOS)) and type:
   
-  ```bash
+  ```
   node --version
   ```
   
   You should see something like: v4.3.2
 
-  ```bash
+  ```
   npm --version
   ```
   
   You should see something like: 2.14.12
   
 
-  ```bash
+  ```
   git --version
   ```  
 
@@ -47,13 +47,13 @@
     - Navigate to the folder where you have saved the installer, for
     example in Downloads.
 
-    ```bash
+    ```
     cd Downloads/
     ```
     
     - Make the installer executable, and start the installation.
     
-    ```bash
+    ```
     chmod +x install.stable.sh
     ./install.stable.sh
     ```
@@ -63,13 +63,13 @@
     - If the installer was accidentally saved as a text file, you need
     to rename it first.
  
-    ```bash
+    ```
     rename install.stable.cmd.txt install.stable.cmd
     ```
  
     - Start the installation.
  
-    ```bash
+    ```
     start install.stable.cmd
     ```
 
