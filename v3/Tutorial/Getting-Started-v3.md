@@ -94,12 +94,12 @@
  3. If you are using **Mac/Linux**, open a terminal and type the following
  commands:
  
-   - Navigate to the folder where you have saved the installer, for
-   example in Downloads.
+    - Navigate to the folder where you have saved the installer, for
+    example in Downloads.
 
-   ```
-   cd Downloads
-   ```
+    ```
+    cd Downloads
+    ```
  
    - Make the installer executable, and start the installation.
  
