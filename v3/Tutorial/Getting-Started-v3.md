@@ -95,8 +95,7 @@
  commands:
  
    - Navigate to the folder where you have saved the installer, for
-     example in Downloads.
-  
+     example in Downloads.  
    ```
    cd Downloads
    ```
