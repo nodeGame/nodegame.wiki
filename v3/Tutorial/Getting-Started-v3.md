@@ -97,11 +97,9 @@
    - Navigate to the folder where you have saved the installer, for
      example in Downloads.
   
-  
-  
-     ```
-     cd Downloads
-     ```
+   ```
+   cd Downloads
+   ```
  
    - Make the installer executable, and start the installation.
     
