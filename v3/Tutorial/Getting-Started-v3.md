@@ -8,7 +8,7 @@
 - Optionally, install [git](https://git-scm.com/) for your platform
   (necessary for nodeGame development version).
 - Check that _node_ and _git_ are installed. Open a
-  [terminal](https://en.wikipedia.org/wiki/Terminal_(macOS)) and type
+  [terminal](https://en.wikipedia.org/wiki/Terminal_(macOS)) and type:
   
   ```
   node --version
@@ -44,6 +44,15 @@
  [Windows](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.cmd). 
  2. If you are using Mac/Linux, open a terminal and type the following commands: 
  
+    - Navigate to the folder where you have saved the installer, for
+      example the Downloads folder.
+    
+    ```
+    cd Downloads/
+    ```
+    
+    - Make the installer executable, and start the installation.
+    
     ```
     chmod +x install.stable.sh
     ./install.stable.sh
