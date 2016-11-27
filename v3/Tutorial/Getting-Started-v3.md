@@ -123,6 +123,9 @@
     ```
     rename install.latest.cmd.txt install.latest.cmd
     ```
+    
+    - Start the installation.
+    
     ```
     start install.latest.cmd
     ```
