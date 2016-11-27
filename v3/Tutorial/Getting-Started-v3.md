@@ -47,7 +47,7 @@
     - Navigate to the folder where you have saved the installer, for
     example in Downloads.
 
-    ```
+    ```bash
     cd Downloads/
     ```
     
