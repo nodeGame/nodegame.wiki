@@ -113,25 +113,25 @@
  4. If you are in **Windows**, open a command prompt and type the
  following commands:
       
-    - Navigate to the folder where you have saved the installer, for
-    example in Downloads.
+   - Navigate to the folder where you have saved the installer, for
+     example in Downloads.
 
-      ```
-      cd Downloads
-      ```
+     ```
+     cd Downloads
+     ```
     
-    - If the installer was saved as a text file, you need to rename it
-    first.
+   - If the installer was saved as a text file, you need to rename it
+     first.
  
-      ```
-      rename install.latest.cmd.txt install.latest.cmd
-      ```
+     ```
+     rename install.latest.cmd.txt install.latest.cmd
+     ```
     
-    - Start the installation.
+   - Start the installation.
 
-      ```
-      start install.latest.cmd
-      ```
+     ```
+     start install.latest.cmd
+     ```
 
 ## Running your first game
 
