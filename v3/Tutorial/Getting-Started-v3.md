@@ -113,22 +113,22 @@
     - Navigate to the folder where you have saved the installer, for
     example in Downloads.
 
-    ```
-    cd Downloads
-    ```
+      ```
+      cd Downloads
+      ```
     
     - If the installer was accidentally saved as a text file, you need
     to rename it first.
  
-    ```
-    rename install.latest.cmd.txt install.latest.cmd
-    ```
+      ```
+      rename install.latest.cmd.txt install.latest.cmd
+      ```
     
     - Start the installation.
 
-    ```
-    start install.latest.cmd
-    ```
+      ```
+      start install.latest.cmd
+      ```
 
 ## Running the demo game
 
