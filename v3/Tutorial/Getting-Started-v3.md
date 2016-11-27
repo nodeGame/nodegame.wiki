@@ -7,12 +7,34 @@
   your platform.
 - Optionally, install [git](https://git-scm.com/) for your platform
   (necessary for nodeGame development version).
+- Check that _node_ and _git_ are installed. Open a
+  [terminal](https://en.wikipedia.org/wiki/Terminal_(macOS)) and type
+  
+  ```
+  node --version
+  ```
+  
+  You should see something like: v4.3.2
+
+  ```
+  npm --version
+  ```
+  
+  You should see something like: 2.14.12
+  
+
+  ```
+  git --version
+  ```  
+
+  You should see something like: git version 1.7.7
+
+
+- **Important**: some Linux distributions install an executable named
+  _nodejs_, and it might cause the installation to break. If this is the
+  case, make a symbolic link from _nodejs_ to _node_.
 
 ## Installation
-
-**Important**: some Linux distributions install an executable named
-_nodejs_, and it might cause the installation to break. If this is the
-case, make a symbolic link from _nodejs_ to _node_.
 
 ### Stable version (for most users)
 
