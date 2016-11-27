@@ -103,7 +103,7 @@
  
    - Make the installer executable, and start the installation.
  
-    - ```
+    ```
     chmod +x install.latest.sh
     ./install.latest.sh
     ```
