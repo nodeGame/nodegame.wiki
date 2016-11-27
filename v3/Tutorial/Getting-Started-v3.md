@@ -17,7 +17,7 @@ executable named _nodejs_, and it might cause the installation to
 break. If this is the case, then make a symbolic link from _nodejs_ to
 _node_.
 
-### Stable version
+### Stable version (for most users)
 
  1. Choose the installer for your operating system:
  [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.sh)
@@ -39,7 +39,7 @@ _node_.
     start install.stable.cmd
     ```
 
-### Development version
+### Development version (latest features)
 
  1. Make sure you have a recent version of
  [git](http://www.git-scm.com) installed on your computer
