@@ -92,7 +92,7 @@
     ```
     cd Downloads/
     ```
-    
+ 
    - Make the installer executable, and start the installation.
     
     ```
