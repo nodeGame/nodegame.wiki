@@ -23,8 +23,7 @@
   npm --version
   ```
   
-  You should see something like: 2.14.12
-  
+  You should see something like: 2.14.12  
 
   ```
   git --version
@@ -62,8 +61,8 @@
       ./install.stable.sh
       ```
     
- 3. If you are in **Windows**, open a terminal and type the following
- commands:
+ 3. If you are in **Windows**, open a command prompt and type the
+ following commands:
  
     - Navigate to the folder where you have saved the installer, for
     example in Downloads.
@@ -111,7 +110,8 @@
      ./install.latest.sh
      ```
 
- 4. If you are in **Windows**, open a terminal and type the following commands: 
+ 4. If you are in **Windows**, open a command prompt and type the
+ following commands:
       
     - Navigate to the folder where you have saved the installer, for
     example in Downloads.
