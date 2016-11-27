@@ -130,14 +130,17 @@
       start install.latest.cmd
       ```
 
-## Running the demo game
+## Running your first game
 
-1. After the installation is complete a folder named `nodegame/` is created
-2. Open a terminal and browse to the nodegame/ folder
-3. Start the server with the command: node launcher.js
-4. Open two or more browser tabs pointing to `localhost:8080/ultimatum`
-5. Alternatively, launch a bot connecting to: `localhost:8080/ultimatum/?clientType=autoplay`
-6. Open a browser tab pointing to: `localhost:8080/ultimatum/monitor`
+NodeGame has by default an
+[Ultimatum Game](https://en.wikipedia.org/wiki/Ultimatum_game)
+included. To start the server and play the game follow these steps:
+
+1. Open a terminal and navigate to the `nodegame` folder
+2. Start the server with the command: node launcher.js
+3. Open two or more browser tabs pointing to `localhost:8080/ultimatum`
+4. Alternatively, launch a bot connecting to: `localhost:8080/ultimatum/?clientType=autoplay`
+5. Open a browser tab pointing to: `localhost:8080/ultimatum/monitor`
 
 
 ## Next Topics
