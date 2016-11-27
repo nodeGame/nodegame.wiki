@@ -57,6 +57,7 @@
     chmod +x install.stable.sh
     ./install.stable.sh
     ```
+    
  3. If you are in Windows, open a terminal and type the following
  commands:
  
@@ -85,6 +86,15 @@
  3. If you are using Mac/Linux, open a terminal and type the following
  commands:
  
+   - Navigate to the folder where you have saved the installer, for
+     example in Downloads.
+ 
+    ```
+    cd Downloads/
+    ```
+    
+   - Make the installer executable, and start the installation.
+    
     ```
     chmod +x install.latest.sh
     ./install.latest.sh
