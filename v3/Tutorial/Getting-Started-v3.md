@@ -99,6 +99,7 @@
     chmod +x install.latest.sh
     ./install.latest.sh
     ```
+    
  4. If you are in Windows, open a terminal and type the following commands: 
     
     ```
