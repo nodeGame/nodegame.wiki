@@ -95,13 +95,14 @@
  commands:
  
    - Navigate to the folder where you have saved the installer, for
-     example in Downloads.  
+   example in Downloads.
+
    ```
    cd Downloads
    ```
  
    - Make the installer executable, and start the installation.
-    
+ 
     ```
     chmod +x install.latest.sh
     ./install.latest.sh
