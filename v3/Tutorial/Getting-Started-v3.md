@@ -16,21 +16,19 @@ case, make a symbolic link from _nodejs_ to _node_.
 
 ### Stable version (for most users)
 
- 1. Right click and save as the installer for your operating system:
+ 1. Right click and 'save as' the installer for your operating system:
  [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.sh)
  or
  [Windows](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.cmd)
- (right-click and save as).
- 2. Right click and 'save as' the installer into your computer. If you
- are using Windows make sure to save the installer as a normal file,
- and not as a text file.
- 3. If you are using Mac/Linux, open a terminal and type the following commands: 
+ If you are using Windows make sure to save the installer as a normal
+ file, and not as a text file.
+ 2. If you are using Mac/Linux, open a terminal and type the following commands: 
  
     ```
     chmod +x install.stable.sh
     ./install.stable.sh
     ```
- 4. If you are in Windows, open a terminal and type the following
+ 3. If you are in Windows, open a terminal and type the following
  commands:
  
     ```
@@ -45,12 +43,11 @@ case, make a symbolic link from _nodejs_ to _node_.
  [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.sh)
  or
  [Windows](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.cmd)
- 3. Right click and 'save as' the installer into your computer. If you
-are using Windows make sure to save the installer as a normal file,
-and not as a text file.
- 4. If you are using Mac/Linux, open a terminal
-and type the following commands:
-
+ If you are using Windows make sure to save the installer as a normal
+ file, and not as a text file.
+ 3. If you are using Mac/Linux, open a terminal and type the following
+ commands:
+ 
     ```
     chmod +x install.latest.sh
     ./install.latest.sh
