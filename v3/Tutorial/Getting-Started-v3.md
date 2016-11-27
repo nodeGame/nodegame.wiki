@@ -29,12 +29,14 @@ case, make a symbolic link from _nodejs_ to _node_.
  3. If you are in Windows, open a terminal and type the following
  commands:
  
-    If the installer was accidentally saved as a text file, you need
+    - If the installer was accidentally saved as a text file, you need
     to rename it first.
  
     ```
     rename install.stable.cmd.txt install.stable.cmd
     ```
+ 
+    - Start the installation.
  
     ```
     start install.stable.cmd
