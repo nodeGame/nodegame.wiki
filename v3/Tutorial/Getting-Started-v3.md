@@ -4,7 +4,7 @@
 ## Preparation
 
 - Download version 4.x (or higher) of [node.js](http://nodejs.org) for
-  your platform
+  your platform.
 - Optionally, install the version control system
   [git](https://git-scm.com/) for your platform (necessary for
   nodeGame development version).
