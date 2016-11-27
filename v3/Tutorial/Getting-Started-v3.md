@@ -20,8 +20,6 @@ case, make a symbolic link from _nodejs_ to _node_.
  [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.sh)
  or
  [Windows](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.cmd). 
- If you are using Windows make sure to save the installer as a normal
- file, and not as a text file.
  2. If you are using Mac/Linux, open a terminal and type the following commands: 
  
     ```
@@ -30,6 +28,13 @@ case, make a symbolic link from _nodejs_ to _node_.
     ```
  3. If you are in Windows, open a terminal and type the following
  commands:
+ 
+    If the installer was accidentally saved as a text file, you need
+    to rename it first.
+ 
+    ```
+    rename install.stable.cmd.txt install.stable.cmd
+    ```
  
     ```
     start install.stable.cmd
@@ -43,8 +48,7 @@ case, make a symbolic link from _nodejs_ to _node_.
  [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.sh)
  or
  [Windows](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.cmd).
- If you are using Windows make sure to save the installer as a normal
- file, and not as a text file.
+ 
  3. If you are using Mac/Linux, open a terminal and type the following
  commands:
  
