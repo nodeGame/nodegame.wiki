@@ -48,16 +48,16 @@
     - Navigate to the folder where you have saved the installer, for
     example in Downloads.
 
-    ```
-    cd Downloads
-    ```
+      ```
+      cd Downloads
+      ```
     
     - Make the installer executable, and start the installation.
     
-    ```
-    chmod +x install.stable.sh
-    ./install.stable.sh
-    ```
+      ```
+      chmod +x install.stable.sh
+      ./install.stable.sh
+      ```
     
  3. If you are in **Windows**, open a terminal and type the following
  commands:
