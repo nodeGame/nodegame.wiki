@@ -69,8 +69,8 @@
     cd Downloads
     ```
     
-    - If the installer was accidentally saved as a text file, you need
-    to rename it first.
+    - If the installer was saved as a text file, you need to rename it
+    first.
  
     ```
     rename install.stable.cmd.txt install.stable.cmd
@@ -117,8 +117,8 @@
       cd Downloads
       ```
     
-    - If the installer was accidentally saved as a text file, you need
-    to rename it first.
+    - If the installer was saved as a text file, you need to rename it
+    first.
  
       ```
       rename install.latest.cmd.txt install.latest.cmd
