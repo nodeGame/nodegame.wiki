@@ -10,9 +10,7 @@
 
 ## Installation
 
-First, make sure to have a recent version of
-[node.js](http://nodejs.org) installed on your
-computer. **Important**: some Linux distributions install an
+**Important**: some Linux distributions install an
 executable named _nodejs_, and it might cause the installation to
 break. If this is the case, then make a symbolic link from _nodejs_ to
 _node_.
