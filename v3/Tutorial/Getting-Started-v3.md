@@ -133,7 +133,7 @@
      start install.latest.cmd
      ```
 
-## Running your First Game
+## Running Your First Game
 
 NodeGame has by default an <a
 href="https://en.wikipedia.org/wiki/Ultimatum_game"
