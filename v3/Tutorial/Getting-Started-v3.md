@@ -16,7 +16,7 @@ case, make a symbolic link from _nodejs_ to _node_.
 
 ### Stable version (for most users)
 
- 1. Choose the installer for your operating system:
+ 1. Right click and save as the installer for your operating system:
  [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.sh)
  or
  [Windows](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.cmd)
@@ -41,11 +41,10 @@ case, make a symbolic link from _nodejs_ to _node_.
 
  1. Make sure you have a recent version of
  [git](http://www.git-scm.com) installed on your computer
- 2. Choose the installer for your operating system:
+ 2. Right click and save as the installer for your operating system:
  [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.sh)
  or
  [Windows](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.cmd)
- (right-click and save as).
  3. Right click and 'save as' the installer into your computer. If you
 are using Windows make sure to save the installer as a normal file,
 and not as a text file.
