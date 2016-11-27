@@ -9,7 +9,7 @@
   (necessary for nodeGame development version).
 - Check that _node_ and _git_ are installed. Open a <a
   href="https://en.wikipedia.org/wiki/Terminal_(macOS)"
-  target="_blank">terminal</a> and type:
+  target="_blank">terminal/command prompt</a> and type:
   
   ```
   node --version
