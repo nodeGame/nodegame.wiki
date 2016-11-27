@@ -10,10 +10,9 @@
 
 ## Installation
 
-**Important**: some Linux distributions install an
-executable named _nodejs_, and it might cause the installation to
-break. If this is the case, then make a symbolic link from _nodejs_ to
-_node_.
+**Important**: some Linux distributions install an executable named
+_nodejs_, and it might cause the installation to break. If this is the
+case, make a symbolic link from _nodejs_ to _node_.
 
 ### Stable version (for most users)
 
