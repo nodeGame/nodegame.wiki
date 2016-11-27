@@ -7,8 +7,9 @@
   your platform.
 - Optionally, install [git](https://git-scm.com/) for your platform
   (necessary for nodeGame development version).
-- Check that _node_ and _git_ are installed. Open a
-  [terminal](https://en.wikipedia.org/wiki/Terminal_(macOS)) and type:
+- Check that _node_ and _git_ are installed. Open a <a
+  href="https://en.wikipedia.org/wiki/Terminal_(macOS)"
+  target="_blank">terminal</a> and type:
   
   ```
   node --version
@@ -132,9 +133,10 @@
 
 ## Running your first game
 
-NodeGame has by default an
-[Ultimatum Game](https://en.wikipedia.org/wiki/Ultimatum_game)
-included. To start the server and play the game follow these steps:
+NodeGame has by default an <a
+href="https://en.wikipedia.org/wiki/Ultimatum_game"
+target="_blank">"Ultimatum Game</a> included. To start the server and
+play the game follow these steps:
 
 1. Open a terminal and navigate to the `nodegame` folder.
 2. Start the server with the command: `node launcher.js`
