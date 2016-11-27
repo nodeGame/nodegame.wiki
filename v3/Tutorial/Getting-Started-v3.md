@@ -76,8 +76,7 @@
 ### Development version (latest features)
 
  1. Make sure you have a recent version of
- [git](http://www.git-scm.com) installed on your computer (see
- Preparation above).
+ [git](http://www.git-scm.com) installed (see Preparation above).
  2. Right click and 'save as' the installer for your operating system:
  [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.sh)
  or
