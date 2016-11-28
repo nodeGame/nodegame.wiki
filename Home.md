@@ -63,6 +63,7 @@
 
 ## Amazon Mechanical Turk (AMT)
 
+- [Running nodeGame on the Heroku Cloud](nodeGame-on-Heroku)
 - [Running a nodeGame Experiment on AMT](nodeGame-Mturk)
 - [Literature and Other Readings on AMT]
   (https://github.com/nodeGame/nodegame/wiki/AMT)
