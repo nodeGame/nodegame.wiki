@@ -9,7 +9,7 @@ occurs. There exists two types of events:
     engine. The event can have any name; a full list is available of
     nodeGame events can be found [here](Events-v3).
     
-- **incoming**: they are trigger by an incoming message from the
+- **incoming**: they are triggered by an incoming message from the
     server. The generated event is in the form of
     'in.[target].[action]', where [target] and [action] are properties
     of the incoming [game message](Game-Message-v3). They listener
