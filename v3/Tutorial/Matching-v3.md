@@ -163,7 +163,7 @@ stager.extendStep('step2_respondent', {
 The logic can access all the matches and roles in the step callback
 via the method:
 
-``` matcher.getMatches(mod, round)```
+``` matcher.getMatches(<mod>, <round>);```
 
 For example:
 
@@ -228,6 +228,13 @@ values according to the value of the first input parameter:
 
 The second optional input parameter select a round different than
 current to retrieve the matches.
+
+Other useful API methods include:
+
+* matcher.getRoleFor(id, <round>);
+* matcher.getMatchFor(id, <round>);
+* matcher.getIdForRole(role, <round>);
+
 
 ## Sources
 
