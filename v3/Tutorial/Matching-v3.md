@@ -120,9 +120,10 @@ stager.extendStep('step1_bidder', {
 });
 ```
 
-By default, `role` and a `partner` are valid only within a step, and
-they need to be sent again by the server, or being "copied over" the
-next step explicitly.
+By default, the `role` and `partner` properties are valid only within
+the same step. To re-use them across steps they either need to be sent
+again by the server, or being "copied over" the next step explicitly,
+like in the example below:
 
 ```javascript
 stager.extendStep('step2_respondent', {
