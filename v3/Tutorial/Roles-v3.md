@@ -74,7 +74,7 @@ stager.extendStep('step1_bidder', {
 });
 ```
 
-#### matcher.getMatches
+#### Accessing the matches: matcher.getMatches(mod, round)
 
 The logic can access all the matches and roles in the step callback.
 
