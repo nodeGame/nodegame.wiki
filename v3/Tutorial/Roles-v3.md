@@ -104,6 +104,8 @@ stager.extendStep('step1_bidder', {
 });
 ```
 
+#### matcher.getMatches
+
 The method `matcher.getMatches()` can automatically format its return
 values according to the value of the first input parameter:
 
