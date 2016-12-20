@@ -74,6 +74,8 @@ stager.extendStep('step1_bidder', {
 });
 ```
 
+#### matcher.getMatches
+
 The logic can access all the matches and roles in the step callback.
 
 ```javascript
@@ -103,8 +105,6 @@ stager.extendStep('step1_bidder', {
     }
 });
 ```
-
-#### matcher.getMatches
 
 The method `matcher.getMatches()` can automatically format its return
 values according to the value of the first input parameter:
