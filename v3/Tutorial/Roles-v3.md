@@ -109,7 +109,7 @@ stager.extendStep('step1_bidder', {
 The method `matcher.getMatches()` can automatically format its return
 values according to the value of the first input parameter:
 
- - 'ARRAY' (default):
+ - **'ARRAY'** (default):
  
  ```[ [ 'id1', 'id2' ], [ 'id3', 'id4' ], ... ]```
 
