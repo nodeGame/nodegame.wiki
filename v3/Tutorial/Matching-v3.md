@@ -1,5 +1,5 @@
 - status: complete
-- version: >3.5
+- version: 3.5+
 - follows from: [Step Callback Functions](Step-Callback-Functions-v3)
 
 ## Matching: Roles and Partners
