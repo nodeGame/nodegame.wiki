@@ -3,7 +3,8 @@
 
 ## Migrating to nodeGame 3.0 and 3.2
 
-nodeGame version 3.x is fully backward-compatible from version
+nodeGame version 3.0 and 3.2 are fully backward-compatible with
+version
 2.x. For information about migrating from earlier versions refer to
 the [Migrate to v.2](Migrating-To-v2) page.
 
