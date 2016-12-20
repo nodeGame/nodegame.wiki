@@ -76,10 +76,10 @@ stager.extendStep('step1_bidder', {
 
 ### Player code
 
-Unless differently specified the role and the partner are
-automatically sent and stored by each client:
+By default, the role and the partner are automatically sent to each
+client, which stores them under the following location:
 
-```
+```javascript
 node.game.role = 'ROLE1';
 node.game.partner = 'PARTNER_ID';
 ```
