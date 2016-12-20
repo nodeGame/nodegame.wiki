@@ -113,27 +113,27 @@ values according to the value of the first input parameter:
  
  ```[ [ 'id1', 'id2' ], [ 'id3', 'id4' ], ... ]```
 
- - 'ARRAY_ROLES':
+ - **'ARRAY_ROLES'**:
  
  ```[ [ 'ROLE1', 'ROLE2' ], [ 'ROLE1', 'ROLE2' ] ]```
 
- - 'ARRAY\_ROLES\_ID':
+ - **'ARRAY\_ROLES\_ID'**:
  
  ```[ { ROLE1: 'id1', ROLE2: 'id2' }, { ROLE1: 'id3', ROLE2: 'id4' }, ... ]```
 
- - 'ARRAY\_ID\_ROLES':
+ - **'ARRAY\_ID\_ROLES'**:
  
  ```[ { id1: 'ROLE1', id2: 'ROLE2' }, { id3: 'ROLE1', id4: 'ROLE4' }, ... ]```
 
- - 'OBJ':
+ - **'OBJ'**:
  
  ```{ id1: 'id2', id2: 'id1', id3: 'id4', id4: 'id3' }```
 
- - 'OBJ\_ROLES\_ID':
+ - **'OBJ\_ROLES\_ID'**:
  
  ```{ ROLE1: [ 'id1', 'id3' ], ROLE2: [ 'id2', 'id4' ] }```
 
- - 'OBJ\_ID\_ROLES':
+ - **'OBJ\_ID\_ROLES'**:
  
  ```{ id1: 'ROLE1', id2: 'ROLE2', id3: 'ROLE1', id4: 'ROLE2' }```
 
@@ -141,6 +141,14 @@ The second optional input parameter select a round different than
 current to retrieve the matches.
 
 ### Player code
+
+Unless differently specified the role and the partner are
+automatically sent and stored by each client:
+
+```
+node.game.role = 'ROLE1';
+node.game.partner = 'PARTNER_ID';
+```
 
 The player client type must implement the roles in the corresponding
 game step. Roles are nested inside the `roles` object, where the name
@@ -178,8 +186,9 @@ stager.extendStep('step1_bidder', {
 });
 ```
 
-By default `role` and a `partner` are valid only within a step, unless
-diversely specified.
+By default, `role` and a `partner` are valid only within a step, and
+they need to be sent again by the server, or being "copied over" the
+next step explicitly.
 
 ```javascript
 stager.extendStep('step2_respondent', {
