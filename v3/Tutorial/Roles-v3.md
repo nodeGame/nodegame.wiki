@@ -1,5 +1,5 @@
-- status: incomplete _development version only_
-- version: 3.x
+- status: complete _development version only_
+- version: >3.5
 - follows from: --
 
 ## Roles and Partners
@@ -73,6 +73,54 @@ stager.extendStep('step1_bidder', {
     }
 });
 ```
+
+The logic can access all the matches and roles in step callback.
+
+```javascript
+stager.extendStep('step1_bidder', {
+    matcher: {
+        roles: [ 'BIDDER', 'RESPONDENT', 'SOLO' ],
+        match: 'roundrobin',
+        cycle: 'repeat_invert'
+    },
+    cb: function() {
+        var matches, i;
+        // Get matches for current round.
+        matches = this.matcher.getMatches('ARRAY_ROLES_ID');
+        // Inform each player of its own role and partner id.
+        // (note: informing players of role and partner is done
+        //  automatically by nodeGame, this is just an example).
+        for (i = 0 ; i < matches.length ; i++) {
+            node.say('YOU_ARE_BIDDER', matches[i].BIDDER, {
+                partner: matches[i].RESPONDENT
+            });
+            node.say('YOU_ARE_RESPONDENT', matches[i].RESPONDENT, {
+                partner: matches[i].BIDDER
+            });
+        }
+    }
+});
+```
+
+The method `matcher.getMatches()` can return different return values
+depending on the input parameter:
+
+ - 'ARRAY' (default): [ [ 'id1', 'id2' ], [ 'id3', 'id4' ], ... ]
+
+ - 'ARRAY_ROLES': [ [ 'ROLE1', 'ROLE2' ], [ 'ROLE1', 'ROLE2' ] ]
+
+ - 'ARRAY\_ROLES\_ID': [ { ROLE1: 'id1', ROLE2: 'id2' },
+                    { ROLE1: 'id3', ROLE2: 'id4' }, ... ]
+
+ - 'ARRAY\_ID\_ROLES': [ { id1: 'ROLE1', id2: 'ROLE2' },
+                       { id3: 'ROLE1', id4: 'ROLE4' }, ... ]
+
+ - 'OBJ': { id1: 'id2', id2: 'id1', id3: 'id4', id4: 'id3' }
+
+ - 'OBJ\_ROLES\_ID': { ROLE1: [ 'id1', 'id3' ], ROLE2: [ 'id2', 'id4' ] }
+
+ - 'OBJ\_ID\_ROLES': { id1: 'ROLE1', id2: 'ROLE2',
+                     id3: 'ROLE1', id4: 'ROLE2' }
 
 ### Player code
 
