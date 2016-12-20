@@ -1,7 +1,7 @@
 - status: complete
 - version: 3.x
 
-## Migrating to nodeGame 3.0,3.2
+## Migrating to nodeGame 3.0 and 3.2
 
 nodeGame version 3.x is fully backward-compatible from version
 2.x. For information about migrating from earlier versions refer to
@@ -20,7 +20,7 @@ backward incompatible:
 - API changes:
      - `node.game.getProperty(property, notFound)`. The second
        parameter is now a value that should be returned in case the
-       property is not found (before was gameStage). Use
+       property is not found (before was gameStage). Replace with
        `node.game.plot.getProperty(gameStage, property, notFound)`.
 - If you make use of the [Matcher API](Matching-v3), and you had an
   autoplay player, it might need to be adapted. See the
