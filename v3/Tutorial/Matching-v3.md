@@ -1,8 +1,8 @@
-- status: complete _development version only_
+- status: complete
 - version: >3.5
 - follows from: --
 
-## Roles and Partners
+## Matching: Roles and Partners
 
 Often, even within the same [client type](Client-Types-v3), the same
 step should behave differently depending on the _role_ that each
