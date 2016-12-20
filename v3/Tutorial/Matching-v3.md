@@ -84,10 +84,10 @@ node.game.role = 'ROLE1';
 node.game.partner = 'PARTNER_ID';
 ```
 
-The player client type must implement the roles in the corresponding
-game step. Roles are nested inside the `roles` object, where the name
-of the properties match the names of the roles defined in the logic
-code. All the properties inside a role define/overwrite current step
+The player client type must now implement the roles in the
+corresponding game step. Roles are nested inside the `roles` object,
+where the name of the properties must match the names of the
+roles. All the properties inside a role define/overwrite current step
 properties.
 
 ```javascript
