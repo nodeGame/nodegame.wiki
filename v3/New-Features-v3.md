@@ -37,6 +37,13 @@ previous game upon reconnection; avoiding infinite reconnection loops.
 9. **Several minor bug-fixes and improvements**: in all nodeGame's
 components.
 
+## Update: v.3.5
+
+Version 3.5 introduces **automatic matching** of players in pairs, and
+automatic assignments of roles to matches. Roles can then trigger
+different step properties on each client. For more info refer to the
+[Matching page](Matching-v3).
+
 ## Next Topics
 
 Next: [Migrating to v.3](Migrating-To-v3)
