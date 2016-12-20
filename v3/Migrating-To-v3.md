@@ -13,17 +13,14 @@ the [Migrate to v.2](Migrating-To-v2) page.
 Version 3.5 introduced new features that could be potentially be
 backward incompatible:
 
-- New properties of the game object: 
+- New properties of the game object (rename accordingly)
      - `node.game.matcher`
      - `node.game.role`
      - `node.game.partner`
-  If your game was making use of any of those objects, they should be
-  renamed.
   
-- New step properties:
+- New step properties (rename accordingly):
      - `matcher`
      - `roles`
-  If your game was defining such step properties, they should be renamed.
   
 - API changes:
      - `node.game.getProperty(property, notFound)`. The second
