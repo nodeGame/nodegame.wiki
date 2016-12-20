@@ -10,8 +10,8 @@ the [Migrate to v.2](Migrating-To-v2) page.
 
 ### Update! Version 3.5
 
-Version 3.5 introduced new features that could be potentially be
-backward incompatible:
+Version 3.5 introduced new features that could potentially be
+backward-incompatible:
 
 - New properties of the game object (rename accordingly)
      - `node.game.matcher`
