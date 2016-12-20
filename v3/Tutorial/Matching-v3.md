@@ -157,9 +157,14 @@ stager.extendStep('step2_respondent', {
 });
 ```
 
-### Accessing the matches: matcher.getMatches(mod, round)
+### Accessing the Matches
 
-The logic can access all the matches and roles in the step callback.
+The logic can access all the matches and roles in the step callback
+via the method:
+
+``` matcher.getMatches(mod, round)```
+
+For example:
 
 ```javascript
 stager.extendStep('step1_bidder', {
@@ -230,3 +235,7 @@ current to retrieve the matches.
 * [MatcherManager](https://github.com/nodeGame/nodegame-client/blob/roles/lib/matcher/MatcherManager.js)
 * [Matcher](https://github.com/nodeGame/nodegame-client/blob/roles/lib/matcher/Matcher.js)
 * [Roler](https://github.com/nodeGame/nodegame-client/blob/roles/lib/matcher/Roler.js)
+
+## Next Topics
+
+* [Have a closer look at how the player list works](PlayerList-v3) 
