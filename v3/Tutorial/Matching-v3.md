@@ -231,9 +231,9 @@ current to retrieve the matches.
 
 Other useful API methods include:
 
-* matcher.getRoleFor(id, <round>);
-* matcher.getMatchFor(id, <round>);
-* matcher.getIdForRole(role, <round>);
+* ```matcher.getRoleFor(id, <round>);```
+* ```matcher.getMatchFor(id, <round>);```
+* ```matcher.getIdForRole(role, <round>);```
 
 
 ## Sources
