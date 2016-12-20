@@ -74,7 +74,7 @@ stager.extendStep('step1_bidder', {
 });
 ```
 
-The logic can access all the matches and roles in step callback.
+The logic can access all the matches and roles in the step callback.
 
 ```javascript
 stager.extendStep('step1_bidder', {
@@ -85,8 +85,10 @@ stager.extendStep('step1_bidder', {
     },
     cb: function() {
         var matches, i;
+        
         // Get matches for current round.
         matches = this.matcher.getMatches('ARRAY_ROLES_ID');
+        
         // Inform each player of its own role and partner id.
         // (note: informing players of role and partner is done
         //  automatically by nodeGame, this is just an example).
@@ -102,8 +104,8 @@ stager.extendStep('step1_bidder', {
 });
 ```
 
-The method `matcher.getMatches()` can return different return values
-depending on the input parameter:
+The method `matcher.getMatches()` can automatically format its return
+values according to the value of the first input parameter:
 
  - 'ARRAY' (default): [ [ 'id1', 'id2' ], [ 'id3', 'id4' ], ... ]
 
@@ -121,6 +123,9 @@ depending on the input parameter:
 
  - 'OBJ\_ID\_ROLES': { id1: 'ROLE1', id2: 'ROLE2',
                      id3: 'ROLE1', id4: 'ROLE2' }
+
+The second optional input parameter select a round different than
+current to retrieve the matches.
 
 ### Player code
 
