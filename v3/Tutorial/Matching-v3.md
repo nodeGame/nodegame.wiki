@@ -4,9 +4,9 @@
 
 ## Matching: Roles and Partners
 
-Often, even within the same [client type](Client-Types-v3), the same
-step should behave differently depending on the _role_ that each
-player assumes in that particular game step.
+Sometimes, the same [client type](Client-Types-v3) in the same step
+should behave differently depending on the _role_ that each player
+assumes in that particular game step.
 
 For example, in an <a
 href="https://en.wikipedia.org/wiki/Ultimatum_game"
