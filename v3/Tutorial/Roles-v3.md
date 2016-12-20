@@ -110,24 +110,31 @@ The method `matcher.getMatches()` can automatically format its return
 values according to the value of the first input parameter:
 
  - 'ARRAY' (default):
+ 
  ```[ [ 'id1', 'id2' ], [ 'id3', 'id4' ], ... ]```
 
  - 'ARRAY_ROLES':
+ 
  ```[ [ 'ROLE1', 'ROLE2' ], [ 'ROLE1', 'ROLE2' ] ]```
 
  - 'ARRAY\_ROLES\_ID':
+ 
  ```[ { ROLE1: 'id1', ROLE2: 'id2' }, { ROLE1: 'id3', ROLE2: 'id4' }, ... ]```
 
  - 'ARRAY\_ID\_ROLES':
+ 
  ```[ { id1: 'ROLE1', id2: 'ROLE2' }, { id3: 'ROLE1', id4: 'ROLE4' }, ... ]```
 
  - 'OBJ':
+ 
  ```{ id1: 'id2', id2: 'id1', id3: 'id4', id4: 'id3' }```
 
  - 'OBJ\_ROLES\_ID':
+ 
  ```{ ROLE1: [ 'id1', 'id3' ], ROLE2: [ 'id2', 'id4' ] }```
 
  - 'OBJ\_ID\_ROLES':
+ 
  ```{ id1: 'ROLE1', id2: 'ROLE2', id3: 'ROLE1', id4: 'ROLE2' }```
 
 The second optional input parameter select a round different than
