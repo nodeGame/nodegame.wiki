@@ -1,6 +1,6 @@
 - status: complete
 - version: >3.5
-- follows from: --
+- follows from: [Step Callback Functions](Step-Callback-Functions-v3)
 
 ## Matching: Roles and Partners
 
@@ -15,9 +15,9 @@ in the same step one player is making an offer (role = 'BIDDER') and
 the other one is waiting to receive it (role = 'RESPONDENT').
 
 It is possible to define roles and to automatically assign them (_only
-matching in pairs supported_) by adding properties to game steps using
-the [stager API](Stager-API-v3), as explained in the code examples
-below.
+matching in pairs is currently supported_) by adding properties to
+game steps using the [stager API](Stager-API-v3), as explained in the
+code examples below.
 
 
 ### Logic code
