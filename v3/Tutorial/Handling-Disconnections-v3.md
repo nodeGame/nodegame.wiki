@@ -121,6 +121,11 @@ following properties have a special meaning:
     itself as input parameter. Its purpose is to do all local
     modifications to prepare the client for resuming the game.
 
+* **targetStep**: this option is preset by the server, and should not
+    be modified. The step of reconnection for the client. Default: the
+    step in which the client disconnected, or the step at which the
+    logic currently is, if more advanced.
+    
 * **willBeDone**: this option is preset by the server, and should not
     be modified. If TRUE, the client calls `node.done()` immediately
     after resuming. However, the `done` handler is not invoked, and no
