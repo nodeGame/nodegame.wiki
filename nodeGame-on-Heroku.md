@@ -1,6 +1,7 @@
 
 
-1. First, install the heroku CLI tools & create an account
+1. First, install the heroku CLI tools & create an
+[account](https://www.heroku.com/).
  
 2. Clone the
     [nodegame-heroku](https://github.com/nodeGame/nodegame-heroku)
