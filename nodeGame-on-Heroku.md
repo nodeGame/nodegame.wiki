@@ -15,8 +15,8 @@
 3. You can replace the default ultimatum game inside the games/ folder
    with the game of your own.
     
-4. Run heroku create, which prepares Heroku to receive the code. Makes
-   sure to be at the top level of the repository.
+4. Run heroku create, which prepares Heroku to receive the
+   code. _Makes sure to be at the top level of the repository_.
 
     ```
     heroku create
