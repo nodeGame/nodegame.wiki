@@ -12,8 +12,13 @@
     cd nodegame-heroku
     ```
 
-3. You can replace the default ultimatum game inside the games/ folder
-   with the game of your own. 
+3. Replace the default ultimatum game inside the games/ folder with
+   the game of your own. Important! If you adding a _git_ repository
+   make sure to add it as _submodule_:
+         
+   ```
+   git submodule add https://github.com/user/mygame games/mygame
+   ```
    
    
 4. Make sure to be at the top level of your nodegame-heroku
