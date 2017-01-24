@@ -109,7 +109,7 @@ node.on.data('level_done', function(msg) {
         channel.moveClientToGameLevel(msg.from, 'part2', 'newWaitRoomName');
     }, 100);
 });
-
+```
 
 ### package.json
 
