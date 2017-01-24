@@ -94,6 +94,22 @@ the new game level directory, add a `game/` folder, and optionally a
 `waitroom/` folder, following exactly the same structure as for the
 folders with the same name at the top-level of the directory.
 
+Moving clients between levels must be done manually. For example, the
+client finishing a level could send a message to the logic. Upon
+receiving it, the logic would then use the [Server API](Server-API-v3)
+to move the client to next room (usually the waiting room of the next
+level).
+
+```javascript
+node.on.data('level_done', function(msg) {
+    // Move client to the next level.
+    // (async so that it finishes all current step operations).
+    setTimeout(function() {
+        console.log('moving client to next level: ', msg.from);
+        channel.moveClientToGameLevel(msg.from, 'part2', 'newWaitRoomName');
+    }, 100);
+});
+
 
 ### package.json
 
