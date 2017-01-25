@@ -1,0 +1,87 @@
+# ChoiceTable Widget
+ - status : incomplete
+ - version : 3.x
+
+## Illustration
+
+TODO
+
+## Introduction
+
+ChoiceTable creates a configurable table where each cell is a
+selectable choice.
+
+
+## Main Options
+
+- **orientation**: orientation of the table: vertical ('V') or
+    horizontal ('H')
+
+- **choices**: the array of available choices. Elements inside the
+    array can be of type: string, number, or array. If array, the
+    first element is the 'value' (incorporated in the `id` field) and
+    the second the text to display as choice. However, if a custom
+    `renderer` function is defined there are no restriction on the
+    format.
+
+- **selectMultiple**: if TRUE multiple cells can be selected.
+    
+- **correctChoice**: the array|number|string of correct choice/s.
+    
+- **shuffleChoices**: if TRUE, choices are shuffled before being added
+    to the table.
+
+- **left**: If set, an additional non-clickable cell is added _before_
+    all clickable cells (to the left, or on top, depending on
+    orientation) with the content of this option.
+
+- **right**: If set, an additional non-clickable cell is added _after_
+    all clickable cells (to the left, or on top, depending on
+    orientation) with the content of this option.
+
+- **mainText**: a text to be displayed above the table
+
+- **freeText**: if TRUE, a textarea will be added under the table,
+    if 'string', the text will be added inside the textarea
+    
+- **timeFrom**: The timestamp as recorded by
+    [`node.timer.setTimestamp`](Timer-API-v3) or FALSE, to measure
+    absolute time for current choice. Default: from the beginning of
+    current step.
+    
+
+### Additional Options
+
+- **group**: the name of the group (number or string), if any.
+
+- **groupOrder**: the order of the table in the group, if any.
+
+- **onclick**: a custom onclick listener function. Context is `this`
+    instance.
+    
+- **renderer**: a function that will render the choices.
+
+- **className**: the className of the table (string, array), or false
+    to have none.
+
+## Main methods
+
+
+## Usecase
+
+```js
+
+var root = W.getElementById('root');
+
+var ageForm = w.append('ChoiceTable', root, {
+    id: 'age',
+    mainText: 'What is your age group?',
+    choices: [
+        '18-20', '21-30', '31-40', '41-50',
+        '51-60', '61-70', '71+', 'Do not want to say'
+    ],
+    title: false,
+    requiredChoice: true
+});
+
+```
