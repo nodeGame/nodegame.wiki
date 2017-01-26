@@ -43,7 +43,7 @@ instead:
 Dependency `JSUS` has been updated, and method
 `JSUS.mkdirSyncRecursive` (as well as other file system related
 methods) has been discontinued. If you were use that method, require
-the `fs-extra` method, and execute `fs.mkdirsSync`.
+the `fs-extra` module, and call `fs.mkdirsSync`.
 
 
 ## Next Topics
