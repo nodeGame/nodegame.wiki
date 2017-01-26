@@ -17,31 +17,31 @@ experiment.
 - [Visual Timer](VisualTimer-Widget-v3): displays a countdown-timer.
 - [Visual Round](VisualRound-Widget-v3): displays a the count of rounds,
   stages, and steps.
-- [Choice Table](ChoiceTable-Widget): creates a configurable table
+- [Choice Table](ChoiceTable-Widget-v3): creates a configurable table
   that reacts to user's clicks.
-- [Choice Table Group](ChoiceTableGroup-Widget): groups together and
+- [Choice Table Group](ChoiceTableGroup-Widget-v3): groups together and
   manage multiple choice tables.
-- [Choice Manager](ChoiceTableGroup-Widget): groups together and
+- [Choice Manager](ChoiceTableGroup-Widget-v3): groups together and
   manage multiple choice-type widgets.
-- [Mood Gauge](MoodGauge-Widget): displays an interface to measure
+- [Mood Gauge](MoodGauge-Widget-v3): displays an interface to measure
   mood.
-- [SVO Gauge](SVOGauge-Widget): displays an interface to measure
+- [SVO Gauge](SVOGauge-Widget-v3): displays an interface to measure
   Social Value Orientation (S.V.O.).
-- [Done Button](DoneButton-Widget): displays a configurable button
+- [Done Button](DoneButton-Widget-v3): displays a configurable button
   that calls `node.done`.
-- [Money Talks](MoneyTalks-Widget): displays a box to visualize
+- [Money Talks](MoneyTalks-Widget-v3): displays a box to visualize
   monetary earnings during a game.
 - [Language Selector](LanguageSelector-Widget-v3): builds a language
   selector form.
-- [Chat](Chat-Widget): builds a chat interface with different
+- [Chat](Chat-Widget-v3): builds a chat interface with different
   communication options.
-- [Chernoff Faces](ChernoffFaces-Widget): builds a interface to create
+- [Chernoff Faces](ChernoffFaces-Widget-v3): builds a interface to create
   configurable Chernoff faces.
-- [Feedback](ChernoffFaces-Widget): builds a configurable feedback form.
-- [Visual Stage](VisualStage-Widget): displays current, previous and
+- [Feedback](ChernoffFaces-Widget-v3): builds a configurable feedback form.
+- [Visual Stage](VisualStage-Widget-v3): displays current, previous and
   next stage of the game.
-- [Wall](Wall-Widget): displays a short log of all exchanged messages.
-- [D3](D3-Widget): creates charts with the
+- [Wall](Wall-Widget-v3): displays a short log of all exchanged messages.
+- [D3](D3-Widget-v3): creates charts with the
   [D3 library](http://d3js.org/). Experimental!
 
 ## Creating and destroying widgets
