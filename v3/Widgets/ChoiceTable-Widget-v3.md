@@ -5,7 +5,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/choice-table-widget.jpg" alt="Illustration of the ChoiceTable widget">
+  <img src="http://nodegame.org/images/wiki/choice-table-widget.jpeg" alt="Illustration of the ChoiceTable widget">
   <br>
   <figcaption>The ChoiceTable widget can keep one or multiple options
   selected at the same.</figcaption>
