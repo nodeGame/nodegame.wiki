@@ -16,7 +16,6 @@
 ChoiceTable creates a configurable table where each cell is a
 selectable choice.
 
-
 ## Main Options
 
 - **orientation**: orientation of the table: vertical ('V') or
