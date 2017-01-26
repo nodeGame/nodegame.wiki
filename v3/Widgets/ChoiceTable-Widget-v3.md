@@ -4,7 +4,12 @@
 
 ## Illustration
 
-TODO
+<figure>
+  <img src="http://nodegame.org/images/wiki/choice-table-widget.jpeg" alt="Illustration of the ChoiceTable widget">
+  <br>
+  <figcaption>The ChoiceTable widget can keep one or multiple options
+  selected at the same.</figcaption>
+</figure>
 
 ## Introduction
 
@@ -70,10 +75,9 @@ selectable choice.
 ## Usecase
 
 ```js
-
 var root = W.getElementById('root');
 
-var ageForm = w.append('ChoiceTable', root, {
+var ageForm = node.widgets.append('ChoiceTable', root, {
     id: 'age',
     mainText: 'What is your age group?',
     choices: [
@@ -83,5 +87,4 @@ var ageForm = w.append('ChoiceTable', root, {
     title: false,
     requiredChoice: true
 });
-
 ```
