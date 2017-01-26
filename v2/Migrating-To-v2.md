@@ -26,6 +26,9 @@ the same, it should be renamed or the game might not run properly.
 your game had already an step-property with the same, it should be
 renamed or the game might not run properly.
 
+5. The settings file for the waiting room `waitroom.settings.js`
+must have option `EXECUTION_MODE = 'WAIT_FOR_N_PLAYERS'` defined.
+
 ### Recommended adjustments
 
 Some files that were inside the game folder have now been moved into
@@ -33,8 +36,15 @@ the server. If you have not customized any of the following files, you
 should delete them, so that the server will use its internal functions
 instead:
 
+- requirements/requirements.room.js
 - requirements/requirements.js
 - waitroom/waitroom.js
+
+Dependency `JSUS` has been updated, and method
+`JSUS.mkdirSyncRecursive` (as well as other file system related
+methods) has been discontinued. If you were use that method, require
+the `fs-extra` method, and execute `fs.mkdirsSync`.
+
 
 ## Next Topics
 
