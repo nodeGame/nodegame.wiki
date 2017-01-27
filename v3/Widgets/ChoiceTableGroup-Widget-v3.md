@@ -1,4 +1,4 @@
- - status : incomplete
+ - status : complete
  - version : 3.x
 
 ## Illustration
@@ -77,4 +77,6 @@ var scoreTable2 = node.widgets.append('ChoiceTableGroup', root, commonOptions);
 ## Links
 
 - [ChoiceTable](ChoiceTable-Widget-v3)
+- [MoodGauge](MoodGauge-Widget-v3)
+- [SVOGauge](SVOGauge-Widget-v3)
 - [List of Widgets](Widgets-API-v3)
