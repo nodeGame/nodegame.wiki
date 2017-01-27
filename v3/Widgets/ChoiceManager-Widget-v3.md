@@ -26,8 +26,6 @@ or an array of configuration objects for each selector element.
 - **shuffleForms**: TRUE, if forms should be added in random order to
     the page.    
 - **mainText**: a text to be displayed above the list
-- **shuffleForms**: if TRUE, forms are shuffled before being added
-    to the list
 - **freeText**: if TRUE, a textarea will be added under the list,
     if 'string', the text will be added inside the the textarea.
 
