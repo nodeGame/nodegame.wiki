@@ -18,16 +18,59 @@ column) is composed of selectable cells.
 
 ## Main Options
 
-### Additional Options
+The options are the same as for
+[ChoiceTable](ChoiceTable-Widget-v3). 
+
+Options can be different across choice tables, but:
+
+- the orientation must be the same (vertical or horizontal) for all.
+- the number of available choices must be the same for all.
 
 
 ## Main methods
-
-              
+    
+The main methods are the same as for
+[ChoiceTable](ChoiceTable-Widget-v3), and apply to the cells of each
+choice table individually.
 
 ## Usecase
 
 ```js
+// Create a choice table group where all items have same settings.
+var commonOptions = {
+    mainText: 'Score the item above on a scale from 0 to 10',
+    items: [
+            'Overall Quality',
+            'Design',
+            'Creativity',
+            'Abstractness'
+        ],
+    choices: [ 1, 2, 3, 4, 5, 6, 7 ]
+    shuffleItems: true, 
+    requiredChoice: true,
+    left: 'Lowest',
+    right: 'Highest'
+};           
+var root = document.body;
+var scoreTable = node.widgets.append('ChoiceTableGroup', root, commonOptions);
+
+
+// Create a choice table with customized settings.
+var i, len, items;
+i = -1, len = commonOptions.items.length;
+items = new Array(len);
+for ( ; ++i < len ; ) {
+    items[i] = {
+        id: commonOptions.items[i],
+        choices: commonOptions.choices,
+        left: commonOptions.items[i]
+    };
+    if (i == 2 || i == 4) {
+        item.left = '<span class="class-name">' + item.left + '</span';
+    }
+}
+commonOptions.items = items;
+var scoreTable2 = node.widgets.append('ChoiceTableGroup', root, commonOptions);
 
 ```
 
