@@ -1,4 +1,4 @@
- - status : incomplete
+ - status : complete
  - version : 3.x
 
 ## Illustration
@@ -17,14 +17,31 @@
 The ChoiceManager widget is similar to the
 [ChoiceTableGroup](ChoiceTableGroup-Widget-v3), but it is more
 flexible, because it can handle different type of choice selector
-elements.
+elements (i.e. forms).
 
 ## Main Options
 
-TODO
+- **forms**: an array of containing the ids of each selector element,
+or an array of configuration objects for each selector element.
+- **shuffleForms**: TRUE, if forms should be added in random order to
+    the page.    
+- **mainText**: a text to be displayed above the list
+- **shuffleForms**: if TRUE, forms are shuffled before being added
+    to the list
+- **freeText**: if TRUE, a textarea will be added under the list,
+    if 'string', the text will be added inside the the textarea.
 
-## Main methods
+### Additional Options
+
+- **className**: the className of the widget (string or array), or
+  false to have none.
+- **group**: the name of the group (number or string), if any.
+- **groupOrder**: the order of the list in the group, if any.
     
+## Main methods
+
+The main methods are the same as for
+[ChoiceTable](ChoiceTable-Widget-v3).
 
 ## Usecase
 
