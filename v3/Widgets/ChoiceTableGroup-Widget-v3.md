@@ -19,10 +19,10 @@ column) is composed of selectable cells of a
 
 ## Main Options
 
-The most important option is called `items`:
-
 - **items**: an array of containing the ids of each choice table, or an
-array of configuration objects for a choice table.
+array of configuration objects for each choice table.
+- **shuffleItems**: TRUE, if items should be added in random order to
+    the page.
 
 The remaining options are the same as for
 [ChoiceTable](ChoiceTable-Widget-v3), and are inherited by each choice
