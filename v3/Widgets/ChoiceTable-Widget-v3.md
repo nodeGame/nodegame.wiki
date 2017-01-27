@@ -121,3 +121,8 @@ var ageForm = node.widgets.append('ChoiceTable', root, {
     requiredChoice: true
 });
 ```
+
+## Links
+
+- [ChoiceTableGroup](ChoiceTableGroup-Widget-v3)
+- [List of Widgets](Widgets-API-v3)

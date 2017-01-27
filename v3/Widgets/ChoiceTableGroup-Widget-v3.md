@@ -30,3 +30,8 @@ column) is composed of selectable cells.
 ```js
 
 ```
+
+## Links
+
+- [ChoiceTable](ChoiceTable-Widget-v3)
+- [List of Widgets](Widgets-API-v3)
