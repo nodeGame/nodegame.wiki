@@ -21,7 +21,7 @@ experiment.
   that reacts to user's clicks.
 - [Choice Table Group](ChoiceTableGroup-Widget-v3): groups together and
   manage multiple choice tables.
-- [Choice Manager](ChoiceTableGroup-Widget-v3): groups together and
+- [Choice Manager](ChoiceManager-Widget-v3): groups together and
   manage multiple choice-type widgets.
 - [Mood Gauge](MoodGauge-Widget-v3): displays an interface to measure
   mood.
