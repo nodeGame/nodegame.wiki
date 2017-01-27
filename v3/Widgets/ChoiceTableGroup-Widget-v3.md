@@ -8,8 +8,9 @@
   src="http://nodegame.org/images/wiki/choice-table-group-widget.jpeg"
   alt="Illustration of the ChoiceTableGroup widget"> <br>
   <figcaption>The ChoiceTableGroup widget groups together and manages
-  sets of [ChoiceTable](ChoiceTable-Widget-v3) widgets.</figcaption>
-  </figure>
+  sets of <a
+  href="https://github.com/nodeGame/nodegame/wiki/ChoiceTable-Widget-v3">ChoiceTable</a>
+  widgets.</figcaption> </figure>
 
 ## Introduction
 
