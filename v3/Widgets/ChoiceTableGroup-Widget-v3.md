@@ -28,7 +28,7 @@ The remaining options are the same as for
 [ChoiceTable](ChoiceTable-Widget-v3), and are inherited by each choice
 table, if not overwritten inside the `items` object.
 
-Important! The options can be different across choice tables, but some
+Important! Options may be different across choice tables, but some
 must be the same for all:
 
 - the `orientation` must be the same (vertical or horizontal).
