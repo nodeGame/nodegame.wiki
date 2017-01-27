@@ -1,0 +1,32 @@
+# ChoiceTableGroup Widget
+ - status : incomplete
+ - version : 3.x
+
+## Illustration
+
+<figure> <img
+  src="http://nodegame.org/images/wiki/choice-table-group-widget.jpeg"
+  alt="Illustration of the ChoiceTableGroup widget"> <br>
+  <figcaption>The ChoiceTableGroup widget groups together and manages
+  sets of [ChoiceTable](ChoiceTable-Widget-v3) widgets.</figcaption>
+  </figure>
+
+## Introduction
+
+ChoiceTableGroup creates a configurable table where each row (or
+column) is composed of selectable cells.
+
+## Main Options
+
+### Additional Options
+
+
+## Main methods
+
+              
+
+## Usecase
+
+```js
+
+```

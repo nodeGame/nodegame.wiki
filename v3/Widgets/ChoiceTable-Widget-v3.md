@@ -1,5 +1,5 @@
 # ChoiceTable Widget
- - status : incomplete
+ - status : complete
  - version : 3.x
 
 ## Illustration
