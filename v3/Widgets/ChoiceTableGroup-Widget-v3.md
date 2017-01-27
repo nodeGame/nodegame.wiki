@@ -38,8 +38,7 @@ must be the same for all:
 ## Main methods
     
 The main methods are the same as for
-[ChoiceTable](ChoiceTable-Widget-v3), and apply to the cells of each
-choice table individually.
+[ChoiceTable](ChoiceTable-Widget-v3).
 
 ## Usecase
 
