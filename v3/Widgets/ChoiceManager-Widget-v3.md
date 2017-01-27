@@ -16,7 +16,8 @@
 
 The ChoiceManager widget is similar to the
 [ChoiceTableGroup](ChoiceTableGroup-Widget-v3), but it is more
-flexible, because it can handle different type of selector elements.
+flexible, because it can handle different type of choice selector
+elements.
 
 ## Main Options
 

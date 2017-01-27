@@ -14,17 +14,25 @@
 ## Introduction
 
 ChoiceTableGroup creates a configurable table where each row (or
-column) is composed of selectable cells.
+column) is composed of selectable cells of a
+[ChoiceTable](ChoiceTable-Widget-v3) widget.
 
 ## Main Options
 
-The options are the same as for
-[ChoiceTable](ChoiceTable-Widget-v3). 
+The most important option is called `items`:
 
-Options can be different across choice tables, but:
+- **items**: an array of containing the ids of each choice table, or an
+array of configuration objects for a choice table.
 
-- the orientation must be the same (vertical or horizontal) for all.
-- the number of available choices must be the same for all.
+The remaining options are the same as for
+[ChoiceTable](ChoiceTable-Widget-v3), and are inherited by each choice
+table, if not overwritten inside the `items` object.
+
+Important! The options can be different across choice tables, but some
+must be the same for all:
+
+- the `orientation` must be the same (vertical or horizontal).
+- the number of available `choices`.
 
 
 ## Main methods
