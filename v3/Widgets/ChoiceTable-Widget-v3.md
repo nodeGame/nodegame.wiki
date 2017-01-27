@@ -70,6 +70,40 @@ selectable choice.
 
 ## Main methods
 
+- **verifyChoice(markAttempt)**: compares the current choice/s with
+    the correct one/s, or simply if a required choice was made. Each
+    call to this method is added to the `attempts` array, unless
+    parameter markAttempt is FALSE. Returns: TRUE/FALSE.
+
+- **setCurrentChoice(choice)**: programmatically sets current
+    choice/s.
+
+- **unsetCurrentChoice(choice)**: programmatically unsets current
+    choice/s.
+    
+- **getValues(opts)**: returns the values for current selection and
+    other paradata. Parameter `opts` optionally configures the return
+    value:
+       - markAttempt: if TRUE, getting the value counts as an attempt
+         to find the correct answer. Default: TRUE.
+       - highlight: If TRUE, if current value is not the correct
+         value, widget will be highlighted. Default: FALSE.
+       - reset: If TRUE and a correct choice is selected (or not
+         specified), then it resets the state of the widgets before
+         returning. If object, it is passed directly to the `reset`
+         method. Default: FALSE.
+
+- **setValues(opts)**: sets values in the choice table as specified by
+    the options:
+       - correct: If TRUE, it selects the correct answer. If FALSE or
+         undefined a random selection is made. Default: FALSE.    
+    
+- **reset(opts)**: resets current selection and collected
+    paradata. Parameter `opts` is an object that may contain:
+       - shuffleChoices: If TRUE, choices are shuffled. Default: FALSE.
+
+- **shuffle**: shuffles the order of the choices
+              
 
 ## Usecase
 
