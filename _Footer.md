@@ -2,7 +2,7 @@ Go back to the wiki [Home](Home).
 
 ## License
 
-Copyright (C) 2016 Stefano Balietti
+Copyright (C) 2017 Stefano Balietti
 
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
