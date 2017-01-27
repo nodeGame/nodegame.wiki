@@ -1,4 +1,3 @@
-# ChoiceTableGroup Widget
  - status : incomplete
  - version : 3.x
 

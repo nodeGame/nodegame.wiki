@@ -1,4 +1,3 @@
-# VisualRound Widget
  - status : complete
  - version : 3.x
 
