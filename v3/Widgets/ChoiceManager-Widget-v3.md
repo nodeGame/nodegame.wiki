@@ -1,0 +1,86 @@
+ - status : incomplete
+ - version : 3.x
+
+## Illustration
+
+<figure>
+  <img src="http://nodegame.org/images/wiki/choice-manager-widget.jpg" alt="Illustration of the ChoiceManager widget">
+  <br>
+  <figcaption>The ChoiceManager widget handles multiple forms elements
+  together, for example <a
+  href="https://github.com/nodeGame/nodegame/wiki/ChoiceTable-Widget-v3">ChoiceTable</a>
+  widgets.</figcaption>
+</figure>
+
+## Introduction
+
+The ChoiceManager widget is similar to the
+[ChoiceTableGroup](ChoiceTableGroup-Widget-v3), but it is more
+flexible, because it can handle different type of selector elements.
+
+## Main Options
+
+TODO
+
+## Main methods
+    
+
+## Usecase
+
+```js
+this.demo = w.get('ChoiceManager', {
+    id: 'demo',
+    title: false,
+    shuffleForms: true,
+    forms: [
+        w.get('ChoiceTable', {
+            id: 'age',
+            mainText: 'What is your age group?',
+            choices: [
+                '18-20', '21-30', '31-40', '41-50',
+                '51-60', '61-70', '71+', 'Do not want to say'
+            ],
+            title: false,
+            requiredChoice: true
+        }),
+        w.get('ChoiceTable', {
+            id: 'job',
+            mainText: 'Does your current occupation involve ' +
+                'regular use of artistic or creative skills? ' +
+                'If so, what is your level of experience' +
+                'in years?',
+            choices: [
+                'No', 'Yes, 1y', 'Yes, 1-2y',
+                'Yes, 3-5y','Yes, 5y+', 'Do not want to say'
+            ],
+            title: false,
+            requiredChoice: true
+        }),
+        w.get('ChoiceTable', {
+            id: 'gender',
+            mainText: 'What is your gender?',
+            choices: [
+                'Male', 'Female', 'Other', 'Do not want to say'
+            ],
+            shuffleChoices: true,
+            title: false,
+            requiredChoice: true
+        }),
+        w.get('ChoiceTable', {
+            id: 'location',
+            mainText: 'What is your location?',
+            choices: [
+                'US', 'India', 'Other', 'Do not want to say'
+            ],
+            shuffleChoices: true,
+            title: false,
+            requiredChoice: true
+        })
+    ]
+});
+```
+
+## Links
+
+- [ChoiceTable](ChoiceTableGroup-Widget-v3)
+- [List of Widgets](Widgets-API-v3)
