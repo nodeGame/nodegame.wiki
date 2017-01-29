@@ -44,7 +44,7 @@ The main methods are the same as for
 ## Return Value
 
 The return value is an object containing an entry for each of the
-form (see Usecase section). If a selection for one or more
+forms (see Usecase section). If a selection for one or more
 form is missing, and the form had the `requiredChoice` property set to
 TRUE, then the return object contains the property
 `missValues` equal to an array with the ids of the forms that do not

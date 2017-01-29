@@ -40,11 +40,20 @@ must be the same for all:
 The main methods are the same as for
 [ChoiceTable](ChoiceTable-Widget-v3).
 
+## Return Value
+
+The return value is an object containing an entry for each of the
+items (see Usecase section). If a selection for one or more
+item is missing, and the item had the `requiredChoice` property set to
+TRUE, then the return object contains the property
+`missValues` equal to TRUE
+
 ## Usecase
 
 ```js
 // Create a choice table group where all items have same settings.
 var commonOptions = {
+    id: 'score',
     mainText: 'Score the item above on a scale from 0 to 10',
     items: [
             'Overall Quality',
@@ -77,7 +86,31 @@ for ( ; ++i < len ; ) {
     }
 }
 commonOptions.items = items;
-var scoreTable2 = node.widgets.append('ChoiceTableGroup', root, commonOptions);
+var scoreTable2 = node.widgets.append('ChoiceTableGroup', root,
+commonOptions);
+
+// After user made his or her selection, get current values.
+scoreTable.getValues();
+// Object {
+//     id: "score"
+//     items: {
+//         Abstractness: {
+//             id: "Abstractness"
+//             group: "score"
+//             groupOrder: 1,
+//             attempts: [],
+//             choice: "0"            
+//             isCorrect: true,
+//             nClicks: 6,
+//             time: 58824
+//         },
+//         Creativity: Object,
+//         Design: Object,
+//         Overall Quality: Object,
+//         missValues: true,
+//         order: [ 3, 1, 2, 0 ]
+//     }
+// };
 
 ```
 
