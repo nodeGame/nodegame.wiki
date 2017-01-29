@@ -16,12 +16,12 @@ The DoneButton is a customizable button to call for the end of a step.
 
 ## Main Options
 
-**button**: A reference to an existing HTML button, or undefined to
+- **button**: A reference to an existing HTML button, or undefined to
   create a new one.
-**id**: The id of the button, or undefined to equal to 'donebutton'.
-**className**: The name of class for the button, or an array of class
+- **id**: The id of the button, or undefined to equal to 'donebutton'.
+- **className**: The name of class for the button, or an array of class
   names, or undefined for the bootstrap classes 'btn btn-lg btn-primary'.
-**text**: The text to display on the button, or undefined for 'I am
+- **text**: The text to display on the button, or undefined for 'I am
   done'.
   
 ## Main methods
