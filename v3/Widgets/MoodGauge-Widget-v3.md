@@ -1,4 +1,4 @@
- - status : incomplete
+ - status : complete
  - version : 3.x
 
 ## Illustration
@@ -20,30 +20,40 @@ target="_blank">Thompson (2007)</a>.
 ## Main Options
 
 
+As in [ChoiceTableGroup](ChoiceTableGroup-Widget-v3). However, options
+`title` and `items` cannot be changed. Optionally:
+
+- **emotions**: is an array that specifies the emotions to test
+    instead of the default ones.
 
 ## Main methods
+
+As in [ChoiceTableGroup](ChoiceTableGroup-Widget-v3).
     
 ## Return Value
 
-
+The return value is an object containing an entry for each of the
+emotions (see Usecase section). If a selection for one or more
+emotions is missing, then the return object contains the property
+`missValues` equal to TRUE.
 
 ## Usecase
 
 ```js
 // Create and append MoodGauge.
 var root = document.body;
-var mood = node.widgets.get('MoodGauge', root, { title: false });
+var mood = node.widgets.get('MoodGauge', root);
 
 // After user made his or her selection, get current values.
 mood.getValues();
 // Object {
-//     id: "mood"
+//     id: "ipnassf"
 //     items: {
 //         Active: {
 //             id: "Active",
-//             group: mood",
+//             group: "ipnassf",
 //             groupOrder: 10,
-//             attempts: Array[0],
+//             attempts: [],
 //             choice: "3",
 //             isCorrect: true,
 //             nClicks: 1,
