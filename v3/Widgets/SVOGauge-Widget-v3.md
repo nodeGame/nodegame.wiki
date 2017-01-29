@@ -35,9 +35,10 @@ As in [ChoiceTableGroup](ChoiceTableGroup-Widget-v3).
 ## Return Value
 
 The return value is an object containing an entry for each of the
-emotions (see Usecase section). If a selection for one or more
-emotions is missing, then the return object contains the property
+sliders (see Usecase section). If a selection for one or more
+slider is missing, then the return object contains the property
 `missValues` equal to TRUE.
+
 ## Usecase
 
 ```js

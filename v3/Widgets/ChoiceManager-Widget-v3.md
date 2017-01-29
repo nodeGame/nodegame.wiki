@@ -41,11 +41,21 @@ or an array of configuration objects for each selector element.
 The main methods are the same as for
 [ChoiceTable](ChoiceTable-Widget-v3).
 
+## Return Value
+
+The return value is an object containing an entry for each of the
+form (see Usecase section). If a selection for one or more
+form is missing, and the form had the `requiredChoice` property set to
+TRUE, then the return object contains the property
+`missValues` equal to an array with the ids of the forms that do not
+have a selection.
+
 ## Usecase
 
 ```js
-this.demo = w.get('ChoiceManager', {
-    id: 'demo',
+var root = document.body;
+var survey = node.widgets.append('ChoiceManager', root, {
+    id: survey',
     title: false,
     shuffleForms: true,
     forms: [
@@ -94,6 +104,28 @@ this.demo = w.get('ChoiceManager', {
         })
     ]
 });
+
+// After user made his or her selection, get current values.
+survey.getValues();
+// Object {
+//     id: "survey",
+//     forms: {
+//         age: {
+//             id: "age"      
+//             attempts: [],
+//             choice: "4"
+//             isCorrect: true
+//             nClicks: 2,
+//             time: 2555
+//         },
+//         gender: Object,
+//         job: Object,
+//         location: Object
+//     },
+//     missValues: [ "gender", "location" ],
+//     order: [ 1, 0, 3, 2 ]    
+// };
+
 ```
 
 ## Links
