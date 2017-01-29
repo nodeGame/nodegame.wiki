@@ -50,10 +50,10 @@ var moneyTalks = node.widgets.append('MoneyTalks', root, {
 });
 
 // Add 10 units to earnings.
-moneyTalks.update(10); // Current display equal to 20.00.
+moneyTalks.update(10); // Current display is equal to 20.00.
 
 // Sets the counter 5 units to earnings.
-moneyTalks.update(5); // Current display equal to 5.00.
+moneyTalks.update(5, true); // Current display is equal to 5.00.
 ```
 
 ## Links
