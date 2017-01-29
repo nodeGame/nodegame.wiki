@@ -10,7 +10,7 @@
 ## Introduction
 
 The MoneyTalks is a customizable button to display cumulative earnings
-of a participant in a game.q
+of a participant in a game.
 
 ## Main Options
 
