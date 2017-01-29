@@ -40,7 +40,7 @@ object it may contains the following properties:
 ## Usecase
 
 ```js
-// Creates and append a new SVOGauge widget.
+// Creates and append a new DoneButton widget.
 var root = document.body;
 var doneButton = node.widgets.append('DoneButton', root);
 
