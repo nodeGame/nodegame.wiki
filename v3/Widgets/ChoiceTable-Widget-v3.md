@@ -102,6 +102,21 @@ selectable choice.
        - shuffleChoices: If TRUE, choices are shuffled. Default: FALSE.
 
 - **shuffle**: shuffles the order of the choices
+
+## Return Value
+
+The return value is an object containing the following properties:
+
+- **id**: The id of the widget.
+- **attempts**: If a correct value is specified, all attempts to guess
+    it are saved in this array.
+- **choice**: The current choice, that is the position in the original
+    choices array.
+- **isCorrect**: if a correct choice is specified, or simply any choice
+    is required, this variable is TRUE if the requirement is satisfied.
+- **nClicks**: the total number of clicks across all choices
+- **time**: the time passed in milliseconds from the event specified
+    in property `timeFrom`.
               
 
 ## Usecase
@@ -121,6 +136,16 @@ var ageForm = node.widgets.append('ChoiceTable', root, {
 });
 ```
 
+// After user made his or her selection, get current values.
+ageForm.getValues();
+// Object {
+//     id: "age"      
+//     attempts: [],
+//     choice: "4"
+//     isCorrect: false
+//     nClicks: 2,
+//     time: 2555
+// };
 ## Links
 
 - [ChoiceTableGroup](ChoiceTableGroup-Widget-v3)
