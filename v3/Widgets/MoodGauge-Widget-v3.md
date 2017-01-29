@@ -12,8 +12,8 @@
 ## Introduction
 
 The MoodGauge measures the mood of a participant. The default
-measurement (gauge) is the International Positive And Negative
-Affection Schedule (Short Form), as found in <a
+measurement (gauge) is the _"International Positive And Negative
+Affection Schedule (Short Form),"_ as found in <a
 href="http://journals.sagepub.com/doi/abs/10.1177/0022022106297301"
 target="_blank">Thompson (2007)</a>.
 
