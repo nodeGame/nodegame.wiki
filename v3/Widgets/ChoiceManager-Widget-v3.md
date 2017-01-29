@@ -55,7 +55,7 @@ have a selection.
 ```js
 var root = document.body;
 var survey = node.widgets.append('ChoiceManager', root, {
-    id: survey',
+    id: 'survey',
     title: false,
     shuffleForms: true,
     forms: [
