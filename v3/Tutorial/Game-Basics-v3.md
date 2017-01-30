@@ -82,12 +82,13 @@ of the game. More details in the
 #### game.setup.js
 
 The `game.setup` file is optional and it can be used to load
-additional settings and to share them across all game rooms, such as a
-large array of file paths loaded from file system. Important! The
-return value of this file is _not_ sent automatically to all connected
-clients, but it is only available to logic client types (see next
-section). Moreover, it is copied by reference, so that any
-modification will be shared across all game rooms too.
+additional settings and to share them across all game rooms. For
+example, a large array of file paths loaded from file system should be
+imported here. Important! The return value of this file is _not_ sent
+automatically to all connected clients, but it is only available to
+logic client types (see next section). Moreover, it is copied by
+reference, so that any modification will be shared across all game
+rooms too.
 
 <a name="client_types"></a>
 #### The client_types/ folder
