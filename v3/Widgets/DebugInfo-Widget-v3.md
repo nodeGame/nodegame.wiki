@@ -1,4 +1,4 @@
- - status : incomplete
+ - status : complete
  - version : 3.x
 
 ## Illustration
@@ -25,7 +25,7 @@ the node instance.
 ## Usecase
 
 ```js
-// Creates and append a new Chat widget.
+// Creates and append a new DebugInfo widget.
 var root = document.body;
 var chat = node.widgets.append('DebugInfo', root);
 
