@@ -4,9 +4,9 @@
 
 Common operations are listed below.
 
-## Creating and destroying widgets
+## Loading Widgets
 
-Widgets are created accessing through the object `node.widgets`.
+Widgets are created and managed with the object `node.widgets`.
 
 ```js
 // Creating and appending a widget to the page.
@@ -24,6 +24,19 @@ node.widgets.append(customWidget, root);
 
 After a new widget is created a reference to is added inside the array
 `node.widgets.instances`.
+
+```js
+node.widgets.instances[0]; // VisualTimer.
+node.widgets.instances[1]; // MoodGauge.
+node.widgets.instances[2]; // CustomWidget.
+```
+
+To destroy a widget and removing it from the DOM, just invoke the
+`destroy` method.
+
+```js
+node.widgets.instances[0].destroy();
+```
 
 ## Default methods
 
