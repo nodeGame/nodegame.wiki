@@ -61,8 +61,8 @@ and their implementation in different client types. The following
 files are available:
 
 * game.settings.js
-* game.setup.js
 * game.stages.js
+* game.setup.js
 * client_types/
 
 #### game.settings.js
@@ -73,18 +73,20 @@ in an ultimatum game, or the exchange rate between experimental coins
 and some real world currency. More details in the
 [settings and treatments page](Settings-and-Treatments-v3).
 
-#### game.setup.js
-
-The `game.setup` file contains settings that are not directly related
-to the game, but rather to the nodeGame engine. For example, if the
-game should be executed in _debug_ mode or not, and the frequency of
-update messages to exchange with the server.
-
 #### game.stages.js
 
 The `game.stages.js` file defines the _sequence_ of stages and steps
 of the game. More details in the
 [game sequence page](Game-Sequence-v3).
+
+#### game.setup.js
+
+The `game.setup` file is optional and it can be used to load
+additional settings and to share them across all game rooms. Examples
+are: the _debug_, the level of _verbosity_, a large array of file
+paths loaded from file system, etc. Important! The return value of
+this file is copied by reference and any modification will be shared
+across all game rooms too.
 
 <a name="client_types"></a>
 #### The client_types/ folder
