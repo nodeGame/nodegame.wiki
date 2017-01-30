@@ -35,13 +35,16 @@ experiment.
   selector form.
 - [Debug Info](DebugInfo-Widget-v3): displays information about the
   state of the node instance.
+- [Visual Stage](VisualStage-Widget-v3): displays current, previous and
+  next stage of the game.
+  
+### Available, but description still missing
+  
 - [Chat](Chat-Widget-v3): builds a chat interface with different
   communication options.
 - [Chernoff Faces](ChernoffFaces-Widget-v3): builds a interface to create
   configurable Chernoff faces.
 - [Feedback](ChernoffFaces-Widget-v3): builds a configurable feedback form.
-- [Visual Stage](VisualStage-Widget-v3): displays current, previous and
-  next stage of the game.
 - [Wall](Wall-Widget-v3): displays a short log of all exchanged messages.
 - [D3](D3-Widget-v3): creates charts with the
   [D3 library](http://d3js.org/). Experimental!
