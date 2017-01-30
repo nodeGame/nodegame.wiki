@@ -49,7 +49,7 @@ following properties and objects:
   object of the API, and it controls and executes all the stages and
   steps of the [game](Game-API-v3).
 - `node.widgets`<br>
-  Creates and manages the [widgets](Widgets-API-v3).
+  Creates and manages the [widgets](Widgets-v3).
 - `node.window`<br>
   Manages the user interface. It is an alias to the [Window object](Window-API-v3).
 - `node.msg`<br>
@@ -265,5 +265,4 @@ privileges.  They allow to setup, and execute commands on remote
 - [Client API](Client-API-v3)
 - [Game API](Game-API-v3)
 - [Timer API](Timer-API-v3)
-- [Widgets API](Widgets-API-v3)
 - [Window API](Window-API-v3)

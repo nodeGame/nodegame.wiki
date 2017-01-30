@@ -34,6 +34,11 @@
   - [Miscellaneous](Miscellaneous-v3)
   - [Go Live](Go-Live-v3)
 
+ _Widgets_:
+  - [Widgets Intro](Widgets-v3)
+  - [Using the Widgets](Using-Widgets-v3)
+  - [Creating a New Widget](Create-New-Widget-v3)
+
 * **API Reference:**
 
   - [Stager API](Stager-API-v3)
@@ -41,7 +46,6 @@
     - [Game API](Game-API-v3)
     - [Timer API](Timer-API-v3)
     - [Matcher API](Matcher-API-v3)
-    - [Widgets API](Widgets-API-v3)
     - [Window API](Window-API-v3)
   - [Server API](Server-API-v3)
 

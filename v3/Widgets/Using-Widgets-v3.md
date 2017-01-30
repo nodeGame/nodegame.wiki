@@ -1,0 +1,77 @@
+- status: complete
+- version: 3.x
+- follows from: [Widgets](Widgets-v3)
+
+Common operations are listed below.
+
+## Creating and destroying widgets
+
+Widgets are created accessing through the object `node.widgets`.
+
+```js
+// Creating and appending a widget to the page.
+var root = W.getElementById('myRoot');
+var timer = node.widgets.append('VisualTimer', root);
+
+// Without generating HTML.
+var widget = node.widgets.get('MoodGauge');
+
+// Integrating a custom widget.
+var options = {};
+var customWidget = new MyCustomWidget(options);
+node.widgets.append(customWidget, root);
+```
+
+After a new widget is created a reference to is added inside the array
+`node.widgets.instances`.
+
+## Widgets methods and properties
+
+All widgets implement a set of standard methods:
+
+- **hide/show**: makes the widget visible or invisible.
+- **disable/enable**: the widget stays visible, but it is not
+  clickable.
+- **unhighlight/highlight**: highlights the widget in some way, or
+  restores its appearance to default.
+
+- **getValues/setValues**: gets/sets the current selection of the
+  widget (when available).
+- **destroy**: removes any listener defined by the widget, removes
+  HTML created by the widget from the DOM, and removes its reference
+  from \texttt{node.widgets.instances}.
+- **setTitle**: writes content to the HTML title of the widget.
+- **setFooter**: writes content to the HTML footer of the widget.
+- **setContext**: sets the Twitter-Bootstrap context, i.e. 'primary',
+  'info', 'success', 'warning', or 'danger.'
+
+
+After a widget has been appended to the DOM, the following references
+to the HTML elements of the interface are added as properties of the
+widget:
+
+- **panelDiv**: the main div containing all sub-elements.
+- **headingDiv**: the div containing the title of the widget.
+- **bodyDiv**: the div containing the main content of the widget.
+- **footerDiv**: the div containing the footer of the widget (hidden
+  by default).
+
+## Widget-steps
+
+Widgets-steps are a particular type of
+[steps](Step-Callback-Functions-v3) where a widget is loaded in the
+frame and waits for some user input. When `node.done` is called, the
+widget checks if the input is correct, and in case it is not, it will
+not let the player step forward. Correct and incorrect values are
+stored and sent to the server when the game advances.
+
+To create a widget-step, just add a `widget` property to an existing
+step:
+
+```javascript
+stager.extendStep("mood", { widget: "MoodGauge" });
+```
+
+## Next
+
+- [Learn how to create a new widget][Create-New-Widget-v3]
