@@ -50,4 +50,4 @@ experiment.
 
 ## Next
 
-- [Learn how to use the widgets][Using-Widgets-v3]
+- [Learn how to use the widgets](Using-Widgets-v3)

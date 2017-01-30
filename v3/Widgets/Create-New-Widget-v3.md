@@ -52,7 +52,7 @@ the widget is correctly added to the DOM.
 
 ## Next
 
-- [Go back to the widgets list][Widgets-v3]
+- [Go back to the widgets list](Widgets-v3)
 
 ## Additional Resources
 

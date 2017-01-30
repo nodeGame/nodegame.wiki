@@ -74,4 +74,4 @@ stager.extendStep("mood", { widget: "MoodGauge" });
 
 ## Next
 
-- [Learn how to create a new widget][Create-New-Widget-v3]
+- [Learn how to create a new widget](Create-New-Widget-v3)
