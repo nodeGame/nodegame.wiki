@@ -33,6 +33,8 @@ experiment.
   monetary earnings during a game.
 - [Language Selector](LanguageSelector-Widget-v3): builds a language
   selector form.
+- [Debug Info](DebugInfo-Widget-v3): displays information about the
+  state of the node instance.
 - [Chat](Chat-Widget-v3): builds a chat interface with different
   communication options.
 - [Chernoff Faces](ChernoffFaces-Widget-v3): builds a interface to create
