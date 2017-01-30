@@ -75,7 +75,7 @@ and some real world currency. More details in the
 
 #### game.stages.js
 
-The `game.stages.js` file defines the _sequence_ of stages and steps
+The `game.stages` file defines the _sequence_ of stages and steps
 of the game. More details in the
 [game sequence page](Game-Sequence-v3).
 
