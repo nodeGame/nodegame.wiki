@@ -25,7 +25,7 @@ node.widgets.append(customWidget, root);
 After a new widget is created a reference to is added inside the array
 `node.widgets.instances`.
 
-## Widgets methods and properties
+## Default methods
 
 All widgets implement a set of standard methods:
 
@@ -45,6 +45,7 @@ All widgets implement a set of standard methods:
 - **setContext**: sets the Twitter-Bootstrap context, i.e. 'primary',
   'info', 'success', 'warning', or 'danger.'
 
+## Default Properties
 
 After a widget has been appended to the DOM, the following references
 to the HTML elements of the interface are added as properties of the
