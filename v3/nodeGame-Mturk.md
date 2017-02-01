@@ -92,7 +92,7 @@ claimIdPostProcess: function(code, query, headers) {
 }
 ```
 
-## After the HIT is completed.
+## After the HIT is completed
 
 Make sure you are saving a _results file_ at the end of your
 experimental session. This results file must be saved manually in
