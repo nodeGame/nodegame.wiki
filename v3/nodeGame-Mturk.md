@@ -66,7 +66,7 @@ their HIT in time for any reason.
 
 Make sure that your nodeGame server is up and running and properly
 configured. That is, your `auth.settings.js` should have authorization
-enabled contain something the following settings:
+enabled and contain the following settings:
 
 ```javascript
 // Remote clients will be able to claim an id via GET request
