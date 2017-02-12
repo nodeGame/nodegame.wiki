@@ -192,3 +192,36 @@ try using the following code to fix the problem
 ```
 xcode-select --install
 ```
+
+5. **I have updated the default game template, how do I see if my
+changes are working?**
+
+If you are already eager to see if your changes to an experiment are
+working, you should run in your Terminal in the nodegame folder the
+following:
+
+```
+node launcher 
+```
+
+You should see something like 
+
+```
+Requirements room created: ultimatum
+Requirements room created: name of your experiment 
+```
+
+_Note_: there will be a room for each experiment in the
+`nodegame/games/` folder.
+
+Now, open two (or as many as necessary) browser windows and in each
+one of them put the following url:
+`http://localhost:8080/name-of-your-experiment/`
+
+_Important note_: If you want to see any further change to any of your
+.js files reflected in the game behavior, you should stop nodegame
+(press Ctrl+c on your Terminal) and run it again.
+
+_Note_: If you make changes in a htm page, you can see the changes by
+restart- ing the browser without restarting nodegame.
+
