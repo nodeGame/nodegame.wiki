@@ -11,7 +11,7 @@ nodeGame?](#q_language)
 weaknesses?](#q_strength_weak)
 3. [What is the learning curve for nodeGame?](#q_learning)
 4. [How much do I need to code for running a game/experiment?](#q_howmuch)
-5. [In a nutshell, how do I implement a game in nodeGame?](#q_howto_game)
+5. [In a nutshell, how do I implement a game in nodeGame?](#q_nutshellgame)
 
 **Installation**
 
