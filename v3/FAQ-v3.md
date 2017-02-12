@@ -6,16 +6,16 @@
 **General Questions**
 
 1. [Which languages do I need to know to create games in
-nodeGame?](https://github.com/nodeGame/nodegame/wiki/FAQ-v3#q_language)
+nodeGame?](#q_language)
 2. [What does nodeGame offer? What are its strengths and
-weaknesses?](https://github.com/nodeGame/nodegame/wiki/FAQ-v3#q_strength_weak)
-3. [What is the learning curve for nodeGame?](https://github.com/nodeGame/nodegame/wiki/FAQ-v3#q_learning)
-4. [How much do I need to code for running a game/experiment?](https://github.com/nodeGame/nodegame/wiki/FAQ-v3#q_howmuch)
-5. [Can you give me the flare how I implement a game?](https://github.com/nodeGame/nodegame/wiki/FAQ-v3#creategame-flare)
+weaknesses?](#q_strength_weak)
+3. [What is the learning curve for nodeGame?](#q_learning)
+4. [How much do I need to code for running a game/experiment?](#q_howmuch)
+5. [Can you give me the flare how I implement a game?](#q_creategame-flare)
 
 **Installation**
 
-1. [I tried to install nodeGame, but I got an xcrun error: `xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools), missing xcrun at: /Library/Developer/CommandLineTools/usr/bin/xcrun`. What can I do?](https://github.com/nodeGame/nodegame/wiki/FAQ#xcrun)
+1. [I tried to install nodeGame, but I got an xcrun error: `xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools), missing xcrun at: /Library/Developer/CommandLineTools/usr/bin/xcrun`. What can I do?](#q_xcrun)
 
 
 **Technical Questions**
@@ -25,6 +25,8 @@ between `node.say` and `node.emit`?](#q_emit)
 2. [Why do I get the message "_Error: EMFILE, too many open files_"?](#q_emfile)
 3. [How can I get the address of the page currently loaded in the
 iframe?](#q_iframe)
+4. [I have updated the default game template, how do I see if my
+changes are working?](#q_see_changes)
 
 
 ### General Questions
@@ -134,6 +136,36 @@ The following might be coded by the developer:
 - What actions to take when a disconnected player
   disconnects/reconnects
 
+### Installation
+
+
+<a name="q_xcrun"></a>
+1. **I tried to install nodeGame, but I got an xcrun error, what can I
+do?** 
+
+This error can occur if you are using Max OS X El Capitan or
+Sierra and git is not properly installed.
+
+First, check if you have [git](https://git-scm.com/) installed. Then,
+in a Terminal window, try running:
+
+```
+git --version 
+```
+
+If you get something like:
+
+```
+xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools),
+missing xcrun at: /Library/Developer/CommandLineTools/usr/bin/xcrun
+```
+
+try using the following code to fix the problem
+
+```
+xcode-select --install
+```
+
 
 ### Technical Questions
 
@@ -166,34 +198,8 @@ iframe?**
 
 Open the browser's javascript console and type: ``W.getFrameWindow().location.href``.
 
-<a name="xcrun"></a>
-4. **I tried to install nodeGame, but I got an xcrun error, what can I
-do?** 
-
-This error can occur if you are using Max OS X El Capitan or
-Sierra and git is not properly installed.
-
-First, check if you have [git](https://git-scm.com/) installed. Then,
-in a Terminal window, try running:
-
-```
-git --version 
-```
-
-If you get something like:
-
-```
-xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools),
-missing xcrun at: /Library/Developer/CommandLineTools/usr/bin/xcrun
-```
-
-try using the following code to fix the problem
-
-```
-xcode-select --install
-```
-
-5. **I have updated the default game template, how do I see if my
+<a name="q_see_changes"></a>
+4. **I have updated the default game template, how do I see if my
 changes are working?**
 
 If you are already eager to see if your changes to an experiment are
