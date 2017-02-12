@@ -6,7 +6,7 @@
 - Install version 4.x (or higher) of [node.js](http://nodejs.org) for
   your platform.
 - Optionally, install [git](https://git-scm.com/) for your platform
-  (necessary for nodeGame development version).
+  (necessary for nodeGame's latest version).
 - Check that _node_ and _git_ are installed. Open a <a
   href="https://en.wikipedia.org/wiki/Terminal_(macOS)"
   target="_blank">terminal</a> or a <a
