@@ -38,7 +38,7 @@
 
 ## Installation
 
-### Stable version
+### Stable version (latest version below)
 
 **Update: some users reported problems with the stable installer. If
   you experience such problems, please use instructions for the latest
@@ -88,7 +88,7 @@
     start install.stable.cmd
     ```
 
-### Latest features
+### Latest version
 
  1. Make sure you have a recent version of
  [git](http://www.git-scm.com) installed (see Preparation above).
