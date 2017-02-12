@@ -44,7 +44,7 @@ not a requirement.
 
 To create rich user interfaces, user-interface frameworks such as
 [jQuery](https://jquery.com/) or [Bootstrap](http://getbootstrap.com/)
-will help.
+can help.
 
 Finally, if you want to dynamically build the HTML you might look into
 the [Pug](https://pugjs.org/) templating language.
