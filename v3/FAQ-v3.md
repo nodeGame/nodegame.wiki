@@ -217,7 +217,8 @@ to see what parameter was passed to the load-frame method.
 changes are working?**
 
 If you are eager to see if your changes to an experiment are working,
-you should run in your Terminal in the nodegame folder the following:
+you should open a Terminal, go into the nodegame folder and type the
+following:
 
 ```
 node launcher 
