@@ -11,7 +11,7 @@ nodeGame?](#q_language)
 weaknesses?](#q_strength_weak)
 3. [What is the learning curve for nodeGame?](#q_learning)
 4. [How much do I need to code for running a game/experiment?](#q_howmuch)
-5. [How do I implement a game in nodeGame?](#q_howto_game)
+5. [In a nutshell, how do I implement a game in nodeGame?](#q_howto_game)
 
 **Installation**
 
@@ -137,6 +137,50 @@ The following might be coded by the developer:
 
 - What actions to take when a disconnected player
   disconnects/reconnects
+  
+
+<a name="q_nutshellgame"></a>
+5. **In a nutshell, how do I implement a new game?** 
+
+You can start off using the
+[generatore](https://github.com/nodeGame/nodegame-generator) module
+(Windows users read [here](Game-Basics-v3)). In your Terminal window
+go to the nodegame folder and type:
+
+```
+cd bin
+node nodegame create-game MYGAME
+```
+
+Follow the instructions on screen and enter the information required
+after prompted (folder path, default author name, default email). 
+
+_Note_: MYGAME is the name of the project, which can be customized. A
+folder named MYGAME will be created inside nodegame/games/ with all
+the subfolders that a nodegame experiment requires.
+
+Your experiment will run following the sequence of steps defined in
+file `game.stages.js` inside the folder `nodegame/games/MYGAME/game/`.
+
+The way in which the steps of your experiment are reflected in the
+code is as follows. The basic idea is that, in each step, all players
+(and the server as well) perform certain actions and respond to other
+player's actions. What these actions are and how to respond to them
+depends on the step the experiment is in. What a player (and the
+server) can do in each step is determined by the code inside:
+
+```
+stager.extendStep('name-of-step', { 
+ // CODE HERE
+)}; 
+```
+
+For browsers (clients), steps are defined in file _player.js_, inside
+the folder `nodegame/games/MYGAME/game/client_types/`.
+
+For logic (server), steps are defined in file `logic.js`, which is
+inside the same folder as before.
+
 
 ### Installation
 
