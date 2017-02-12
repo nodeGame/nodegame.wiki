@@ -242,8 +242,8 @@ _Important note_: If you want to see any further change to any of your
 .js files reflected in the game behavior, you should stop nodegame
 (press Ctrl+c on your Terminal) and run it again.
 
-_Note_: If you make changes in a htm page, you can see the changes by
-restart- ing the browser without restarting nodegame.
+_Note_: If you make changes inside an html page, you can see its
+effects by refreshing the browser without restarting nodegame.
 
 <a name="q_raphaeljs"></a>
 5. **Can I use Raphael.js with nodeGame?**
