@@ -102,8 +102,9 @@ a game/experiment.
 4. **How much do I need to code for running a game/experiment?**
 
 NodeGame is a programming framework, so programming is required. A
-command line utility is provided to generate a game template that
-can be modified and adapted to your needs.
+[command line utility](https://github.com/nodeGame/nodegame-generator)
+is provided to generate a game template that can be modified and
+adapted to your needs.
 
 The following resources are provided by the framework:
 
