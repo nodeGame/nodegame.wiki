@@ -6,12 +6,12 @@
 **General Questions**
 
 1. [Which languages do I need to know to create games in
-nodeGame?](https://github.com/nodeGame/nodegame/wiki/FAQ#q_language)
+nodeGame?](https://github.com/nodeGame/nodegame/wiki/FAQ-v3#q_language)
 2. [What does nodeGame offer? What are its strengths and
-weaknesses?](https://github.com/nodeGame/nodegame/wiki/FAQ#q_strength_weak)
-3. [What is the learning curve for nodeGame?](https://github.com/nodeGame/nodegame/wiki/FAQ#q_learning)
-4. [How much do I need to code for running a game/experiment?](https://github.com/nodeGame/nodegame/wiki/FAQ#q_howmuch)
-5. [Can you give me the flare how I implement a game?](https://github.com/nodeGame/nodegame/wiki/FAQ#creategame-flare)
+weaknesses?](https://github.com/nodeGame/nodegame/wiki/FAQ-v3#q_strength_weak)
+3. [What is the learning curve for nodeGame?](https://github.com/nodeGame/nodegame/wiki/FAQ-v3#q_learning)
+4. [How much do I need to code for running a game/experiment?](https://github.com/nodeGame/nodegame/wiki/FAQ-v3#q_howmuch)
+5. [Can you give me the flare how I implement a game?](https://github.com/nodeGame/nodegame/wiki/FAQ-v3#creategame-flare)
 
 **Installation**
 
