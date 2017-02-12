@@ -140,7 +140,7 @@ The following might be coded by the developer:
   
 
 <a name="q_nutshellgame"></a>
-5. **In a nutshell, how do I implement a new game?** 
+5. **In a nutshell, how do I implement a game in nodeGame?** 
 
 You can start off using the
 [generatore](https://github.com/nodeGame/nodegame-generator) module
