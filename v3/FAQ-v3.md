@@ -144,7 +144,7 @@ The following might be coded by the developer:
 
 You can start off using the
 [generator](https://github.com/nodeGame/nodegame-generator) module
-(Windows users read [here](Game-Basics-v3)). In your Terminal window
+(Windows users read [here](Game-Basics-v3)). In your Terminal window,
 go to the nodegame folder and type:
 
 ```
