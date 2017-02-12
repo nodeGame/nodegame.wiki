@@ -13,7 +13,7 @@ weaknesses?](https://github.com/nodeGame/nodegame/wiki/FAQ#q_strength_weak)
 4. [How much do I need to code for running a game/experiment?](https://github.com/nodeGame/nodegame/wiki/FAQ#q_howmuch)
 5. [Can you give me the flare how I implement a game?](https://github.com/nodeGame/nodegame/wiki/FAQ#creategame-flare)
 
-** Installation **
+**Installation**
 
 1. [I tried to install nodeGame, but I got an xcrun error: `xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools), missing xcrun at: /Library/Developer/CommandLineTools/usr/bin/xcrun`. What can I do?](https://github.com/nodeGame/nodegame/wiki/FAQ#xcrun)
 
