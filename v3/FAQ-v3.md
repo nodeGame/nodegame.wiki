@@ -35,8 +35,8 @@ iframe?](#q_iframe)
 nodeGame?**
 
 You need low/medium knowledge of the
-[JavaScript](http://javascript.info/) language,and you need to
-understand how to create HTML pages. 
+[JavaScript](http://javascript.info/) language, and you need to
+understand how to create HTML pages.
 
 Knowing [Node.JS](https://nodejs.org/en/) specific syntax will help
 you to extend the platform or to create more complex games, but it is
@@ -46,9 +46,8 @@ If you want to create rich user interfaces, knowledge of
 [jQuery](https://jquery.com/) and of the
 [Bootstrap](http://getbootstrap.com/) framework will help. 
 
-Finally, if you want to dynamically build the HTML pages of your game
-you should also have a basic understanding of the
-[Pug](https://pugjs.org/) templating language.
+Finally, if you want to dynamically build the HTML you might look into
+the [Pug](https://pugjs.org/) templating language.
 
 <a name="q_strength_weak"></a>
 2. **What does nodeGame offer? What are its strengths and
