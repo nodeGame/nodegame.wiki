@@ -42,9 +42,9 @@ Knowing [Node.JS](https://nodejs.org/en/) specific syntax will help
 you to extend the platform or to create more complex games, but it is
 not a requirement. 
 
-In order to create rich user interfaces, user-interface frameworks
-such as [jQuery](https://jquery.com/) or
-[Bootstrap](http://getbootstrap.com/) will help.
+To create rich user interfaces, user-interface frameworks such as
+[jQuery](https://jquery.com/) or [Bootstrap](http://getbootstrap.com/)
+will help.
 
 Finally, if you want to dynamically build the HTML you might look into
 the [Pug](https://pugjs.org/) templating language.
