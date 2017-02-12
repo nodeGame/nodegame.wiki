@@ -1,10 +1,7 @@
-# F.A.Q.
-
 - status: complete
-- version: 1.x
+- version: 3.x
 
 ## Frequently Asked Questions
-
 
 **General Questions**
 

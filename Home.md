@@ -4,6 +4,9 @@
   - [New Features](New-Features-v3)
   - [Migrating to version 3.x](Migrating-To-v3)
 
+* **FAQ**
+  - [Frequently Asked Questions (FAQ)](FAQ-v3)
+
 * **Tutorial:**
 
   _Basics_:
@@ -61,7 +64,6 @@
 ## Additional Resources
 
   - [Developer Guide](Developer-Guide)  
-  - [Frequently Asked Questions (FAQ)](FAQ)
   - [Report a bug in the software](https://github.com/nodeGame/nodegame/issues)
   - [Mailing List](https://groups.google.com/forum/?fromgroups#!forum/nodegame)
   - [Contact Developer](mailto:info@nodegame.org)
