@@ -41,8 +41,8 @@
 ### Stable version (for most users)
 
 **Update: some users reported problems with the stable installer. If
-  you experience such problems, please use instructions for
-  development version below.**
+  you experience such problems, please use instructions for the latest
+  version below.**
 
  1. Right click and 'save as' the installer for your operating system:
  [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.sh)
