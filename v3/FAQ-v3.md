@@ -231,3 +231,48 @@ _Important note_: If you want to see any further change to any of your
 _Note_: If you make changes in a htm page, you can see the changes by
 restart- ing the browser without restarting nodegame.
 
+5. **I want to use Raphael.js in my experiment, but I get ...**
+
+If you want to use
+[Raphael.js](http://dmitrybaranovskiy.github.io/raphael/) in your
+experiments, you should implement all the Raphael instructions in a
+script inside the html page, and then handle the communication between
+the `player.js` [client type](Client-Types-v3) and such html page. To
+this extent, inside the html page you should add something like:
+
+```javascript
+<script>
+window.onload = function() {
+    var node = parent.node;
+    node.on('mySettings', function(settings) {
+        // HERE YOUR JavaScript + Raphael.js CODE
+    });
+}
+</script>
+```
+Inside your player.js file you can send information to the HTML script
+using:
+
+```javascript
+node.emit('mySettings', MESSAGE);
+```
+
+_Comment_: You exchange _local_ information from the player.js to the
+script in the html page (and vice versa) using `node.emit`. You
+exchange _remote_ information from the logic to a player using:
+
+
+```javascript
+node.say('event', player_id, message);
+```
+
+and from the player to the logic using:
+
+```javascript
+node.say('event');
+// or
+node.say('event', 'SERVER', message);
+```
+
+
+
