@@ -156,7 +156,7 @@ Follow the instructions on screen and enter the information required
 after prompted (folder path, default author name, default email). 
 
 _Note_: MYGAME is the name of the project, which can be customized. A
-folder named MYGAME will be created inside nodegame/games/ with all
+folder named MYGAME will be created inside `nodegame/games/` with all
 the subfolders that a nodegame experiment requires.
 
 Your experiment will run following the sequence of steps defined in
