@@ -140,7 +140,7 @@
 ## Running Your First Game
 
 NodeGame has an <a href="https://en.wikipedia.org/wiki/Ultimatum_game"
-target="_blank">Ultimatum Game</a> included in default
+target="_blank">Ultimatum Game</a> included in the default
 installation. To start the server and play the game follow these
 steps:
 
