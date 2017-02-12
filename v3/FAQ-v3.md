@@ -228,7 +228,7 @@ You should see something like
 
 ```
 Requirements room created: ultimatum
-Requirements room created: name of your experiment 
+Requirements room created: name-of-your-experiment 
 ```
 
 _Note_: there will be a room for each experiment in the
