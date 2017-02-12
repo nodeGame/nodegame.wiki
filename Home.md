@@ -1,11 +1,11 @@
 ## nodeGame v. 3.x User Manual
 
+* **FAQ**
+  - [Frequently Asked Questions (FAQ)](FAQ-v3)
+  
 * **Welcome 3.x:**
   - [New Features](New-Features-v3)
   - [Migrating to version 3.x](Migrating-To-v3)
-
-* **FAQ**
-  - [Frequently Asked Questions (FAQ)](FAQ-v3)
 
 * **Tutorial:**
 
