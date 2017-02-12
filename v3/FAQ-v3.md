@@ -216,9 +216,8 @@ to see what parameter was passed to the load-frame method.
 4. **I have updated the default game template, how do I see if my
 changes are working?**
 
-If you are already eager to see if your changes to an experiment are
-working, you should run in your Terminal in the nodegame folder the
-following:
+If you are eager to see if your changes to an experiment are working,
+you should run in your Terminal in the nodegame folder the following:
 
 ```
 node launcher 
