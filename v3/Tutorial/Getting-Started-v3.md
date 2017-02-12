@@ -38,7 +38,7 @@
 
 ## Installation
 
-### Stable version (for most users)
+### Stable version
 
 **Update: some users reported problems with the stable installer. If
   you experience such problems, please use instructions for the latest
@@ -139,10 +139,10 @@
 
 ## Running Your First Game
 
-NodeGame has by default an <a
-href="https://en.wikipedia.org/wiki/Ultimatum_game"
-target="_blank">Ultimatum Game</a> included. To start the server and
-play the game follow these steps:
+NodeGame has an <a href="https://en.wikipedia.org/wiki/Ultimatum_game"
+target="_blank">Ultimatum Game</a> included in default
+installation. To start the server and play the game follow these
+steps:
 
 1. Open a terminal and navigate to the `nodegame` folder
 2. Start the server with the command: `node launcher.js`
