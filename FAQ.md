@@ -5,6 +5,7 @@
 
 ## Frequently Asked Questions
 
+
 **General Questions**
 
 1. [Which languages do I need to know to create games in
@@ -13,6 +14,12 @@ nodeGame?](https://github.com/nodeGame/nodegame/wiki/FAQ#q_language)
 weaknesses?](https://github.com/nodeGame/nodegame/wiki/FAQ#q_strength_weak)
 3. [What is the learning curve for nodeGame?](https://github.com/nodeGame/nodegame/wiki/FAQ#q_learning)
 4. [How much do I need to code for running a game/experiment?](https://github.com/nodeGame/nodegame/wiki/FAQ#q_howmuch)
+5. [Can you give me the flare how I implement a game?](https://github.com/nodeGame/nodegame/wiki/FAQ#creategame-flare)
+
+** Installation **
+
+1. [I tried to install nodeGame, but I got an xcrun error: `xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools), missing xcrun at: /Library/Developer/CommandLineTools/usr/bin/xcrun`](https://github.com/nodeGame/nodegame/wiki/FAQ#xcrun)
+
 
 **Technical Questions**
 
@@ -30,91 +37,102 @@ iframe?](#q_iframe)
 1. **Which languages do I need to know to create games in
 nodeGame?**
 
-   You need low/medium knowledge of the
-   [JavaScript](http://javascript.info/) language, and you need to
-   understand how to create HTML pages. Knowing
-   [Node.JS](https://nodejs.org/en/) specific syntax will help you to
-   extend the platform or to create more complex games, but it is not
-   a requirement. If you want to create rich user interfaces,
-   knowledge of [jQuery](https://jquery.com/) and of the
-   [Bootstrap](http://getbootstrap.com/) framework will help. Finally,
-   if you want to dynamically build the HTML pages of your game you
-   should also have a basic understanding of the
-   [Jade](http://jade-lang.com/) templating language.
+You need low/medium knowledge of the
+[JavaScript](http://javascript.info/) language, and you need to
+understand how to create HTML pages. Knowing
+[Node.JS](https://nodejs.org/en/) specific syntax will help you to
+extend the platform or to create more complex games, but it is not
+a requirement. If you want to create rich user interfaces,
+knowledge of [jQuery](https://jquery.com/) and of the
+[Bootstrap](http://getbootstrap.com/) framework will help. Finally,
+if you want to dynamically build the HTML pages of your game you
+should also have a basic understanding of the
+[Pug](https://pugjs.org/) templating language.
 
 <a name="q_strength_weak"></a>
 2. **What does nodeGame offer? What are its strengths and
 weaknesses?**
 
-   NodeGame is particularly suited for performing synchronous
-   interactive behavioral economics experiments online or in the
-   laboratory. 
-   
-   nodeGame is designed to scale up to hundreds of simultaneous
-   players, and each new release is carefully tested to meet the
-   standard.
-   
-   nodeGame can run multiple experiments at the same time in separate
-   channels, and the same game can have different entry points.  Each
-   game has an integrated waiting room which controls when and how a
-   new game session is dispatched, and a monitor interface showing the
-   current state of the game and allowing to interact with the
-   players.
-   
-   nodeGame offers easy authorization rules and allows to check
-   browsers technical requirements before they enter the waiting room.
-         
-   At the moment, nodeGame does not offer support for 2D or 3D
-   graphics.
-   
-   nodeGame does not provide the recruitment of participants of
-   games/experiments, and does not handle the payments to third party
-   online labor markets. However, a specific module has been developed
-   to provide integration with the
-   [DeSciL](http://www.descil.ethz.ch/) Mturk platform of ETH Zurich,
-   which can handle recruitment and payment of participants for a
-   fee. If interested please contact the administrative staff of
-   DeSciL.
+NodeGame is particularly suited for performing synchronous
+interactive behavioral economics experiments online or in the
+laboratory. 
+
+nodeGame is designed to scale up to hundreds of simultaneous
+players, and each new release is carefully tested to meet the
+standard.
+
+nodeGame can run multiple experiments at the same time in separate
+channels, and the same game can have different entry points. Each game
+has an integrated waiting room which controls when and how a new game
+session is dispatched, and a monitor interface showing the current
+state of the game and allowing the experimenter to interact with the
+participants.
+
+nodeGame offers easy authorization rules and browser's technical
+requirement checks, which are performed _before_ letting a new client
+entering the experiment.
+
+At the moment, nodeGame does not offer support for 2D or 3D graphics.
+
+nodeGame does not provide recruitment of participants for your
+games/experiments. However, if you recruit participants from
+[Amazon Mechanical Turk](http://mturk.com), you can use the
+[nodegame-mturk](https://github.com/nodeGame/nodegame-mturk) module to
+handle payments, qualifications, bonuses, etc.
+
+Furthermore, if you are working at
+[ETH Zurich](https://www.ethz.ch/en.html), you can also try the
+[descil-mturk](https://github.com/nodeGame/descil-mturk) module to
+integrate your game with the [ETH DeSciL](http://www.descil.ethz.ch/)
+Mturk platform, which can handle recruitment and payment of
+participants for a fee. If interested please contact the
+administrative staff of DeSciL.
 
 <a name="q_learning"></a>
 3. **What is the learning curve?**
 
-   It really depends on your knowledge of JavaScript. For a developer
-   familiar with other languages, but with little knowledge of
-   JavaScript, it might take 4-5 days to understand the
-   framework. Once a developer is familiar with the framework, it
-   usually takes a couple of days to come with a testable prototype of
-   a game/experiment.
+It really depends on your knowledge of JavaScript. For a developer
+familiar with other languages, but with little knowledge of
+JavaScript, it might take 2-3 days to understand the
+framework. Once a developer is familiar with the framework, it
+usually takes a couple of days to come with a testable prototype of
+a game/experiment.
    
 <a name="q_howmuch"></a>
 4. **How much do I need to code for running a game/experiment?**
 
-   NodeGame is a programming framework, so programming is required. A
-   command line utility is provided to generate a game template that
-   can be modified and adapted to your needs.
-   
-   The following resources are provided by the framework:
-   
-   - Waiting room
-   - JavaScript database
-   - Synchronization rules
-   - Timers
-   - Pausing / Resuming game
-   - Page customization (e.g. disable right click, prompt on leave
-     messages, waiting screens, etc.)
-   - Widgets (visualize timers, rounds number, language selector,
-     debug information, chat, etc.)
-   - Several event handlers (on disconnect, on entering a new step,
-     etc.)
-   - Authorization rules
-   - Requirements rules
-   
-   The following resources must be coded by the developer:
-   
-   - The HTML pages
-   - What actions to take when a disconnected player reconnects
-   - The game sequence
-   - The interaction among players
+NodeGame is a programming framework, so programming is required. A
+command line utility is provided to generate a game template that
+can be modified and adapted to your needs.
+
+The following resources are provided by the framework:
+
+- Waiting rooms
+- Internal database
+- Synchronization rules
+- Timers
+- Pausing / Resuming game
+- Page customization (e.g. disable right click, prompt on leave
+messages, waiting screens, etc.)
+- Widgets (visualize timers, rounds number, language selector,
+debug information, chat, etc.)
+- Several event handlers (on disconnect, on entering a new step,
+etc.)
+- Authorization rules
+- Requirements rules
+- Game levels
+
+The following resources must be coded by the developer:
+
+- The HTML pages
+- The game sequence
+- The interaction among players
+
+The following might be coded by the developer:
+
+- What actions to take when a disconnected player
+  disconnects/reconnects
+
 
 ### Technical Questions
 
@@ -145,4 +163,31 @@ between `node.say` and `node.emit` ?**
 3. **How can I get the address of the page currently loaded in the
 iframe?**
 
-  Open the browser's javascript console and type: ``W.getFrameWindow().location.href``.
+Open the browser's javascript console and type: ``W.getFrameWindow().location.href``.
+
+<a name="xcrun"></a>
+4. **I tried to install nodeGame, but I got an xcrun error, what can I
+do?** 
+
+This error can occur if you are using Max OS X El Capitan or
+Sierra and git is not properly installed.
+
+First, check if you have [git](https://git-scm.com/) installed. Then,
+in a Terminal window, try running:
+
+```
+git --version 
+```
+
+If you get something like:
+
+```
+xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools),
+missing xcrun at: /Library/Developer/CommandLineTools/usr/bin/xcrun
+```
+
+try using the following code to fix the problem
+
+```
+xcode-select --install
+```

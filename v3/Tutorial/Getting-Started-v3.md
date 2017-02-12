@@ -88,7 +88,7 @@
     start install.stable.cmd
     ```
 
-### Development version (latest features)
+### Latest features
 
  1. Make sure you have a recent version of
  [git](http://www.git-scm.com) installed (see Preparation above).
