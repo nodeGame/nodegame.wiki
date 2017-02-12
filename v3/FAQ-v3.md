@@ -27,6 +27,7 @@ between `node.say` and `node.emit`?](#q_emit)
 iframe?](#q_iframe)
 4. [I have updated the default game template, how do I see if my
 changes are working?](#q_see_changes)
+4. [Can I use Raphael.js with nodeGame?](#q_raphaeljs)
 
 
 ### General Questions
@@ -231,7 +232,8 @@ _Important note_: If you want to see any further change to any of your
 _Note_: If you make changes in a htm page, you can see the changes by
 restart- ing the browser without restarting nodegame.
 
-5. **I want to use Raphael.js in my experiment, but I get ...**
+<a name="q_raphaeljs"></a>
+5. **Can I use Raphael.js with nodeGame?**
 
 If you want to use
 [Raphael.js](http://dmitrybaranovskiy.github.io/raphael/) in your
@@ -250,17 +252,17 @@ window.onload = function() {
 }
 </script>
 ```
-Inside your player.js file you can send information to the HTML script
+
+Inside your `player.js` file you can send information to Raphael
 using:
 
 ```javascript
 node.emit('mySettings', MESSAGE);
 ```
 
-_Comment_: You exchange _local_ information from the player.js to the
-script in the html page (and vice versa) using `node.emit`. You
+_Comment_: You exchange _local_ information from the `player.js` to
+the script in the html page (and vice versa) using `node.emit`. You
 exchange _remote_ information from the logic to a player using:
-
 
 ```javascript
 node.say('event', player_id, message);
