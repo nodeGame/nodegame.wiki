@@ -198,7 +198,19 @@ between `node.say` and `node.emit` ?**
 3. **How can I get the address of the page currently loaded in the
 iframe?**
 
-Open the browser's javascript console and type: ``W.getFrameWindow().location.href``.
+Open the browser's javascript console and type: 
+
+```
+W.getFrameWindow().location.href
+```
+
+to see the full path, or simply:
+
+```
+W.unprocessedUri
+```
+
+to see what parameter was passed to the load-frame method.
 
 <a name="q_see_changes"></a>
 4. **I have updated the default game template, how do I see if my
