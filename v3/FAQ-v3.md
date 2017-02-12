@@ -11,7 +11,7 @@ nodeGame?](#q_language)
 weaknesses?](#q_strength_weak)
 3. [What is the learning curve for nodeGame?](#q_learning)
 4. [How much do I need to code for running a game/experiment?](#q_howmuch)
-5. [Can you give me the flare how I implement a game?](#q_creategame-flare)
+5. [How do I implement a game in nodeGame?](#q_howto_game)
 
 **Installation**
 
@@ -27,7 +27,8 @@ between `node.say` and `node.emit`?](#q_emit)
 iframe?](#q_iframe)
 4. [I have updated the default game template, how do I see if my
 changes are working?](#q_see_changes)
-4. [Can I use Raphael.js with nodeGame?](#q_raphaeljs)
+5. [Can I use Raphael.js with nodeGame?](#q_raphaeljs)
+6. [How do I define a global variable?](#q_globalvariables)
 
 
 ### General Questions
@@ -275,6 +276,20 @@ node.say('event');
 // or
 node.say('event', 'SERVER', message);
 ```
+
+<a name="q_globalvariables"></a>
+6. **How do I define a global variable?**
+
+If you want to create global variables, you can include them in the
+[game.settings.js](Game-Basics-v3) file. 
+
+_Note_: If you want to access the content of a global variable defined
+in game.settings.js, say `myGlobalVariable`, you co do the following:
+inside `logic.js`, you refer to the variable as
+`settings.myGlobalVariable`; inside `player.js`, you can access it via
+`node.game.settings.myGlobalVariable`.
+
+
 
 
 
