@@ -225,7 +225,7 @@ xcode-select --install
 var info = { foo: 'bar' };
 
 // Pass the information locally
-(same client, different parts of application).
+// (same client, different parts of application).
 node.emit('local_event', info);
 
 // Pass the information remotely
@@ -233,7 +233,7 @@ node.emit('local_event', info);
 node.say('event', 'CLIENT_ID', info);
 ```
 
-Event listeners `node.on` (for local event) and `node.on.data` (for
+Event listeners `node.on` (for local events) and `node.on.data` (for
 incoming messages) must be registered before the event is
 fired/sent.
 
