@@ -363,11 +363,16 @@ node.say('event', 'SERVER', message);
 If you want to create global variables, you can include them in the
 [game.settings.js](Game-Basics-v3) file. 
 
-_Note_: If you want to access the content of a global variable defined
-in game.settings.js, say `myGlobalVariable`, you co do the following:
-inside `logic.js`, you refer to the variable as
-`settings.myGlobalVariable`; inside `player.js`, you can access it via
+To access the content of a global variable defined in
+game.settings.js, say `myGlobalVariable`, you can do the following:
+
+- inside `logic.js`, you refer to the variable as
+`settings.myGlobalVariable`;
+- inside `player.js`, you can access it via
 `node.game.settings.myGlobalVariable`.
+
+_Important_: modifications to global variables (both in player and in
+logic) are not propagated and remain local.
 
 
 
