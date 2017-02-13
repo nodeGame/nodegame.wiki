@@ -225,24 +225,27 @@ xcode-select --install
 var info = { foo: 'bar' };
 
 // Pass the information locally
-// (same client, different parts of application).
-node.on('local_event', function(info) {
-   console.log(info.foo); // 'bar';
-});
+(same client, different parts of application).
 node.emit('local_event', info);
 
 // Pass the information remotely
 // (different clients, encapsulate info into a game msg).
+node.say('event', 'CLIENT_ID', info);
+```
+
+Event listeners `node.on` (for local event) and `node.on.data` (for
+incoming messages) must be registered before the event is
+fired/sent.
+
+```javascript
+node.on('local_event', function(info) {
+   console.log(info.foo); // 'bar';
+});
 node.on.data('event', function(msg) {
    console.log('Received msg from', msg.from); // '1234...';
    console.log('Msg contains data', msg.data.foo); // 'bar';
 });
-node.say('event', 'CLIENT_ID', info);
 ```
-
-Event listeners (`node.on` and `node.on.data`) must be registered
-before the event is fired/sent. In both cases, if there no event
-listener listening on that event, simply nothing will happen.
 
 <a name="q_emfile"></a>
 2. **Why do I get the message "_Error: EMFILE, too many open files_" ?**
