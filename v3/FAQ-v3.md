@@ -20,8 +20,7 @@ weaknesses?](#q_strength_weak)
 
 **Technical Questions**
 
-1. [I used `node.emit`, but no message was sent. What is the difference
-between `node.say` and `node.emit`?](#q_emit)
+1. [What is the difference between `node.say` and `node.emit`?](#q_emit)
 2. [Why do I get the message "_Error: EMFILE, too many open files_"?](#q_emfile)
 3. [How can I get the address of the page currently loaded in the
 iframe?](#q_iframe)
@@ -216,12 +215,34 @@ xcode-select --install
 ### Technical Questions
 
 <a name="q_emit"></a>
-1. **I used `node.emit`, but no message was sent. What is the difference
-between `node.say` and `node.emit` ?**
+1. **What is the difference between `node.say` and `node.emit` ?**
 
-   `node.say` sends a message to a recipient, while `node.emit` emits an
-   event locally. If there no event listener listening on that event,
-   simply nothing will happen.
+`node.say` sends a _message_ to a _remote_ recipient, while
+`node.emit` emits a _local event_.
+
+```javascript
+// Information we want to send along.
+var info = { foo: 'bar' };
+
+// Pass the information locally
+// (same client, different parts of application).
+node.on('local_event', function(info) {
+   console.log(info.foo); // 'bar';
+});
+node.emit('local_event', info);
+
+// Pass the information remotely
+// (different clients, encapsulate info into a game msg).
+node.on.data('event', function(msg) {
+   console.log('Received msg from', msg.from); // '1234...';
+   console.log('Msg contains data', msg.data.foo); // 'bar';
+});
+node.say('event', 'CLIENT_ID', info);
+```
+
+Event listeners (`node.on` and `node.on.data`) must be registered
+before the event is fired/sent. In both cases, if there no event
+listener listening on that event, simply nothing will happen.
 
 <a name="q_emfile"></a>
 2. **Why do I get the message "_Error: EMFILE, too many open files_" ?**
