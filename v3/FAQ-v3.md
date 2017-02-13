@@ -230,7 +230,7 @@ node.emit('local_event', info);
 
 // Pass the information remotely
 // (different clients, encapsulate info into a game msg).
-node.say('event', 'CLIENT_ID', info);
+node.say('remote_event', 'CLIENT_ID', info);
 ```
 
 Event listeners `node.on` (for local events) and `node.on.data` (for
@@ -241,7 +241,7 @@ fired/sent.
 node.on('local_event', function(info) {
    console.log(info.foo); // 'bar';
 });
-node.on.data('event', function(msg) {
+node.on.data('remote_event', function(msg) {
    console.log('Received msg from', msg.from); // '1234...';
    console.log('Msg contains data', msg.data.foo); // 'bar';
 });
