@@ -214,4 +214,4 @@ one when the stager gets finalized, i.e. by calling
 
 ## Next Topics
 
-* [Matches players and assign them roles](Matching-v3) 
+* [Matches players and assign them roles](Matching-Roles-Partners-v3) 

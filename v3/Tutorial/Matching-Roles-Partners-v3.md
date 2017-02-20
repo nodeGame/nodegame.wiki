@@ -2,8 +2,6 @@
 - version: 3.5+
 - follows from: [Step Callback Functions](Step-Callback-Functions-v3)
 
-## Matching: Roles and Partners
-
 Sometimes, the same [client type](Client-Types-v3) in the same step
 should behave differently depending on the _role_ that each player
 assumes in that particular game step.
@@ -77,7 +75,7 @@ stager.extendStep('step1_bidder', {
 ### Player code
 
 By default, the role and the partner are automatically sent to each
-client, which stores them under the following location:
+client, and stored under the following locations:
 
 ```javascript
 node.game.role = 'ROLE1';
