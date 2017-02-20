@@ -389,11 +389,11 @@ To debug _client-side_ errors:
   [production](Going-Live-v3)). Set debug = TRUE in `player.js` or
   `game.setup.js`.
 - Open the Javascript console in your browser and looks for errors.
-- The last error (if any) is always available at `node.errorManager.lastError`
+- The last error (if any) is available at `node.errorManager.lastError`
 - Check server log file `messages.log`. Errors happened on the clients
-  might be recorded here as well (depending on they type of error and
-  the circumstances under which it happens, i.e. if it still possible
-  to send messages).
+  might be recorded here (depending on they type of error and the
+  circumstances under which it happens, i.e. if it still possible to
+  send messages).
 - Check the monitor interface. Check if all the clients in the game
   room are at the game/step they should be.
 
@@ -404,9 +404,9 @@ To debug _server-side_ errors:
   [production](Going-Live-v3)). Start nodegame with debug flag: ``node
   launcher -d``
 - Then you can check the server logs:
-    - `messages.log`: contains all messages exchanges to and from the
-      server (might include remote errors too);
+    - `messages.log`: all messages exchanged to and from the server
+      (might include remote errors too);
     - `channels.log` and `servernode.log`: high level errors, usually
       empty errors on your game, or if a file is missing, etc;
-    - `clients.log`: contains the console.log output of any
-      bot/phantom.js client used on the server.
+    - `clients.log`: the console.log output of any bot/phantom.js
+      client used on the server.
