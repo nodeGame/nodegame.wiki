@@ -2,6 +2,8 @@
 - version: 3.5+
 - follows from: [Step Callback Functions](Step-Callback-Functions-v3)
 
+## Overview
+
 Sometimes, the same [client type](Client-Types-v3) in the same step
 should behave differently depending on the _role_ that each player
 assumes in that particular game step.
