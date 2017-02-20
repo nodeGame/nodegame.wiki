@@ -28,7 +28,7 @@ iframe?](#q_iframe)
 changes are working?](#q_see_changes)
 5. [Can I use Raphael.js with nodeGame?](#q_raphaeljs)
 6. [How do I define a global variable?](#q_globalvariables)
-7. [How do I debug nodeGame?](#_debug)
+7. [How do I debug nodeGame?](#q_debug)
 
 
 ### General Questions
