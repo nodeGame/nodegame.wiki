@@ -398,7 +398,7 @@ starting the new step.
 
 To avoid this problem, you can register the event listener on a higher
 level. Instead of `node.on(...)` you use `node.events.stage.on(...)`,
-and it will stay alive for all the steps of the same stage. Now you
+and it will stay active for all the steps of the same stage. Now you
 just need to pay attention that, in case the page is reloaded in some
 browser, the script is not executed twice, and so the listener is also
 added twice. See the code snippet below:
@@ -425,9 +425,9 @@ window.onload = function() {
 
 **Solution 2**
 
-If the functions you need to access are defined on window object of
-the IFRAME (as in the code snippet at the end of Solution 1), you can
-invoke them directly from `player.js`.
+If the functions you need to access are defined as properties of the
+window object of the IFRAME (as in the code snippet at the end of
+Solution 1), you can invoke them directly from `player.js`.
 
 ```javascript
 var frameWindow = W.getFrameWindow(); 
