@@ -371,7 +371,8 @@ node.emit('mySettings', MESSAGE);
 
 _Comment_: You exchange _local_ information from the `player.js` to
 the script in the html page (and vice versa) using `node.emit`. You
-exchange _remote_ information from the logic to a player using:
+exchange _remote_ information from the logic to a player using
+`node.say`:
 
 ```javascript
 node.say('event', player_id, message);
@@ -385,8 +386,10 @@ node.say('event');
 node.say('event', 'SERVER', message);
 ```
 
-_Important!_ `node.on` creates an event listener that is bound to the
-**step** in which it is created (for details see here:
+_Multi-steps stages_
+
+`node.on` creates an event listener that is bound to the **step** in
+which it is created (for details see here:
 https://github.com/nodeGame/nodegame/wiki/Event-Listeners-v3). So
 after the step is finished, it is destroyed. If the HTTP server (or
 the browser) caches the HTML page, the script inside the page will not
