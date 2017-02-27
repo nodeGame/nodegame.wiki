@@ -26,7 +26,7 @@ weaknesses?](#q_strength_weak)
 iframe?](#q_iframe)
 4. [I have updated the default game template, how do I see if my
 changes are working?](#q_see_changes)
-5. [Can I use Raphael.js with nodeGame?](#q_raphaeljs)
+5. [How do I use libraries such as JQuery or Raphael.js with nodeGame?](#q_raphaeljs)
 6. [How do I define a global variable?](#q_globalvariables)
 7. [How do I debug nodeGame?](#q_debug)
 
@@ -315,14 +315,21 @@ _Note_: If you make changes inside an html page, you can see its
 effects by refreshing the browser without restarting nodegame.
 
 <a name="q_raphaeljs"></a>
-5. **Can I use Raphael.js with nodeGame?**
+5. **How do I use libraries such as JQuery and Raphael.js with nodeGame?**
 
-If you want to use
-[Raphael.js](http://dmitrybaranovskiy.github.io/raphael/) in your
-experiments, you should implement all the Raphael instructions in a
-script inside the html page, and then handle the communication between
-the `player.js` [client type](Client-Types-v3) and such html page. To
-this extent, inside the html page you should add something like:
+Sometimes you need to load a special library in a particular step of
+your game, for example
+[Raphael.js](http://dmitrybaranovskiy.github.io/raphael/) or
+[JQuery](https://jquery.com/). Frame loading in nodeGame makes use of
+[iframes](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe),
+therefore such libraries are normally not immediately accessible from
+the `player.js` [client type](Client-Types-v3). Two solutions are available.
+
+** Solution 1**
+
+You could implement communication between the IFRAME and player.js
+emitting events in nodeGame. So, inside the html iframe you should add
+something like:
 
 ```javascript
 <script>
@@ -358,6 +365,52 @@ node.say('event');
 node.say('event', 'SERVER', message);
 ```
 
+_Important!_ `node.on` creates an event listener that is bound to the
+**step** in which it is created (for details see here:
+https://github.com/nodeGame/nodegame/wiki/Event-Listeners-v3). So
+after the step is finished, it is destroyed. If the HTTP server (or
+the browser) caches the HTML page, the script inside the page will not
+be reloaded at each new step, and therefore the event listener is not
+readded upon starting the new step.
+
+To avoid this problem, you can register the event listener on a higher
+level. Instead of `node.on(...)` you use `node.events.stage.on(...)`,
+and it will stay alive for all the steps of the same stage. Now you
+just need to pay attention that, in case the page is reloaded in some
+browser, the script is not executed twice, and so the listener is also
+added twice. See the code snippet below:
+
+```javascript
+<script>
+window.onload = function() {
+    var node = parent.node;
+    
+    // If the page is not cached, we exit 
+    // to not add the event-listener twice.
+    if ('undefined' !== typeof window.mySettingsCb) return;
+
+    window.mySettingsCb = function(settings) {
+        // HERE YOUR JavaScript + Raphael.js CODE
+    };
+
+    // This event listener is register on a higher level,
+    // and will stay active for all the steps in the same stage.
+    node.events.stage.on('mySettings', window.mySettingsCb);
+}
+</script>
+```
+
+** Solution 2**
+
+If the functions you need to access are defined on window object of
+the IFRAME (as in the code snippet at the end of Solution 1), you can
+invoke them directly from `player.js`.
+
+```javascript
+var frameWindow = W.getFrameWindow(); 
+frameWindow.mySettingsCb(...);
+```
+
 <a name="q_globalvariables"></a>
 6. **How do I define a global variable?**
 
@@ -372,8 +425,9 @@ game.settings.js, say `myGlobalVariable`, you can do the following:
 - inside `player.js`, you can access it via
 `node.game.settings.myGlobalVariable`.
 
-_Important_: modifications to global variables (both in player and in
-logic) are not propagated and remain local.
+_Important_: once the settings are sent to the clients, modifications
+to global variables (both in player and in logic) are not propagated
+and remain local.
 
 
 <a name="q_debug"></a>
