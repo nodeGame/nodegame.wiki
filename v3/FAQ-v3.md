@@ -5,13 +5,13 @@
 
 **General Questions**
 
-1. [Which languages do I need to know to create games in
+1. [What is nodeGame?](#q_whatis)
+2. [What are nodeGame's strengths and weaknesses?](#q_strength_weak)
+3. [Which languages do I need to know to create games in
 nodeGame?](#q_language)
-2. [What does nodeGame offer? What are its strengths and
-weaknesses?](#q_strength_weak)
-3. [What is the learning curve for nodeGame?](#q_learning)
-4. [How much do I need to code for running a game/experiment?](#q_howmuch)
-5. [In a nutshell, how do I implement a game in nodeGame?](#q_nutshellgame)
+4. [What is the learning curve for nodeGame?](#q_learning)
+5. [How much do I need to code for running a game/experiment?](#q_howmuch)
+6. [In a nutshell, how do I implement a game in nodeGame?](#q_nutshellgame)
 
 **Installation**
 
@@ -34,28 +34,29 @@ changes are working?](#q_see_changes)
 ### General Questions
 
 
-<a name="q_language"></a>
-1. **Which languages do I need to know to create games in
-nodeGame?**
+<a name="q_whatis"></a>
+1. **What is nodeGame?**
 
-You need low/medium knowledge of the
-[JavaScript](http://javascript.info/) language, and you need to
-understand how to create HTML pages.
+NodeGame is a free, open source JavaScript/HTML5 framework for
+conducting synchronous experiments online and in the lab directly in
+the browser window. 
 
-Knowing [Node.JS](https://nodejs.org/en/) specific syntax will help
-you to extend the platform or to create more complex games, but it is
-not a requirement. 
+It is specifically designed to support behavioral research along three
+dimensions:
 
-To create rich user interfaces, user-interface frameworks such as
-[jQuery](https://jquery.com/) or [Bootstrap](http://getbootstrap.com/)
-can help.
+ - larger group sizes,
+ - real-time (but also discrete time) experiments,
+ - batches of simultaneous experiments. 
+ 
+nodeGame has a modular source code, and defines an API (Application
+Programming Interface) through which experimenters can create new
+strategic environments and configure the platform. 
 
-Finally, if you want to dynamically build the HTML you might look into
-the [Pug](https://pugjs.org/) templating language.
+With zero-install, nodeGame can run on a great variety of devices,
+from desktop computers to laptops, smartphones, and tablets.
 
 <a name="q_strength_weak"></a>
-2. **What does nodeGame offer? What are its strengths and
-weaknesses?**
+2. **What are nodeGame's strengths and weaknesses?**
 
 NodeGame is particularly suited for performing synchronous
 interactive behavioral economics experiments online or in the
@@ -91,6 +92,25 @@ integrate your game with the [ETH DeSciL](http://www.descil.ethz.ch/)
 Mturk platform, which can handle recruitment and payment of
 participants for a fee. If interested please contact the
 administrative staff of DeSciL.
+
+<a name="q_language"></a>
+1. **Which languages do I need to know to create games in
+nodeGame?**
+
+You need low/medium knowledge of the
+[JavaScript](http://javascript.info/) language, and you need to
+understand how to create HTML pages.
+
+Knowing [Node.JS](https://nodejs.org/en/) specific syntax will help
+you to extend the platform or to create more complex games, but it is
+not a requirement. 
+
+To create rich user interfaces, user-interface frameworks such as
+[jQuery](https://jquery.com/) or [Bootstrap](http://getbootstrap.com/)
+can help.
+
+Finally, if you want to dynamically build the HTML you might look into
+the [Pug](https://pugjs.org/) templating language.
 
 <a name="q_learning"></a>
 3. **What is the learning curve?**
