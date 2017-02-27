@@ -95,7 +95,7 @@ participants for a fee. If interested please contact the
 administrative staff of DeSciL.
 
 <a name="q_language"></a>
-1. **Which languages do I need to know to create games in
+3. **Which languages do I need to know to create games in
 nodeGame?**
 
 You need low/medium knowledge of the
