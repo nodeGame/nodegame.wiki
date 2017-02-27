@@ -52,9 +52,6 @@ nodeGame has a modular source code, and defines an API (Application
 Programming Interface) through which experimenters can create new
 strategic environments and configure the platform. 
 
-With zero-install, nodeGame can run on a great variety of devices,
-from desktop computers to laptops, smartphones, and tablets.
-
 <a name="q_strength_weak"></a>
 2. **What are nodeGame's strengths and weaknesses?**
 
@@ -65,6 +62,10 @@ laboratory.
 nodeGame is designed to scale up to hundreds of simultaneous
 players, and each new release is carefully tested to meet the
 standard.
+
+nodeGame can run on a great variety of devices, from desktop computers
+to laptops, smartphones, and tablets, and no installation is needed on
+any client.
 
 nodeGame can run multiple experiments at the same time in separate
 channels, and the same game can have different entry points. Each game
