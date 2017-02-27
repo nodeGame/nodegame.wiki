@@ -345,7 +345,7 @@ your game, for example
 therefore such libraries are normally not immediately accessible from
 the `player.js` [client type](Client-Types-v3). Two solutions are available.
 
-** Solution 1**
+**Solution 1**
 
 You could implement communication between the IFRAME and player.js
 emitting events in nodeGame. So, inside the html iframe you should add
@@ -420,7 +420,7 @@ window.onload = function() {
 </script>
 ```
 
-** Solution 2**
+**Solution 2**
 
 If the functions you need to access are defined on window object of
 the IFRAME (as in the code snippet at the end of Solution 1), you can
