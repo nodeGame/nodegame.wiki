@@ -390,7 +390,7 @@ _Multi-steps stages_
 
 `node.on` creates an event listener that is bound to the **step** in
 which it is created (for details see the
-[Event Listeners page](Event-Listeners-v3). So after the step is
+[Event Listeners page](Event-Listeners-v3)). So after the step is
 finished, it is destroyed. If the HTTP server (or the browser) caches
 the HTML page, the script inside the page will not be reloaded at each
 new step, and therefore the event listener is not readded upon
