@@ -389,12 +389,12 @@ node.say('event', 'SERVER', message);
 _Multi-steps stages_
 
 `node.on` creates an event listener that is bound to the **step** in
-which it is created (for details see here:
-https://github.com/nodeGame/nodegame/wiki/Event-Listeners-v3). So
-after the step is finished, it is destroyed. If the HTTP server (or
-the browser) caches the HTML page, the script inside the page will not
-be reloaded at each new step, and therefore the event listener is not
-readded upon starting the new step.
+which it is created (for details see the
+[Event Listeners page](Event-Listeners-v3). So after the step is
+finished, it is destroyed. If the HTTP server (or the browser) caches
+the HTML page, the script inside the page will not be reloaded at each
+new step, and therefore the event listener is not readded upon
+starting the new step.
 
 To avoid this problem, you can register the event listener on a higher
 level. Instead of `node.on(...)` you use `node.events.stage.on(...)`,
