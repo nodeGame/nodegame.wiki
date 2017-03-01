@@ -48,7 +48,7 @@ collection `node.widgets`. See the example below.
         this.bodyDiv.appendChild(this.button);
     };
     
-    // Implements the Widget.listeners method.
+    // Implements the Widget.listeners method (optional).
     NewWidget.prototype.listeners = function() {
         // Listeners added here using `node.on` 
         // are automatically removed when the widget
