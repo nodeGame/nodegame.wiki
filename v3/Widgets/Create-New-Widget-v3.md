@@ -3,19 +3,13 @@
 - follows from: [Using the Widgets](Using-Widgets-v3)
 
 New widgets are created by registering a class to the widgets
-collection `node.widgets`. 
-
-
-default widgets methods and
-properties will be added to the every new instance. 
-
-The method `append` needs to be implemented in order to make sure that
-the widget is correctly added to the DOM. 
+collection `node.widgets`. See the example below.
 
 ```javascript
 (function(node) {  // Self-executing function for encapsulation.
     
-    // Register the widget in the widgets collection.
+    // Register the widget in the widgets collection
+    // (will be stored at node.widgets.widgets).
     node.widgets.register('NewWidget', NewWidget);
 
     // Add Meta-data.
@@ -69,6 +63,12 @@ the widget is correctly added to the DOM.
     
 })(node);
 ```
+
+Upon instantiating a new widget with `node.widgets.get` or
+`node.widgets.append`, all default methods which have not been
+implemented are added the instance. See the
+[Widget](https://github.com/nodeGame/nodegame-widgets/blob/master/lib/Widget.js)
+class for a complete reference.
 
 ## Next
 
