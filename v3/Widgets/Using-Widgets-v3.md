@@ -80,11 +80,32 @@ not let the player step forward. Correct and incorrect values are
 stored and sent to the server when the game advances.
 
 To create a widget-step, just add a `widget` property to an existing
-step:
+step with the name of the desired widget,
+e.g. [MoodGauge](MoodGauge-Widget-v3):
 
 ```javascript
 stager.extendStep("mood", { widget: "MoodGauge" });
 ```
+
+It is possible to specify custom options to pass to the widget, or to
+the step in the following way:
+
+```javascript
+stager.extendStep("mood", { 
+    widget: {
+        // Widget-step options.
+        name: 'MoodGauge',
+        id: 'my_widget_id', // Default: 'ng_step_widget_' + name
+        // Widget-specific options.
+        choices: [ 1, 2, 3 ],
+        emotions: [ 'Upset', 'Active' ]
+    },
+    // Additional step options.
+    frame: 'my/custom/frame.html', // Default: a blank page.
+    done: function() { ... } // Default: none.
+});
+```
+
 
 ## Next
 
