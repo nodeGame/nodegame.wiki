@@ -100,7 +100,7 @@ stager.extendStep("mood", {
         choices: [ 1, 2, 3 ],
         emotions: [ 'Upset', 'Active' ]
     },
-    // Additional step options.
+    // Optional step options.
     frame: 'my/custom/frame.html', // Default: a blank page.
     done: function() { ... } // Default: none.
 });

@@ -3,48 +3,68 @@
 - follows from: [Using the Widgets](Using-Widgets-v3)
 
 New widgets are created by registering a class to the widgets
-collection `node.widgets`. All the default widgets methods and
+collection `node.widgets`. 
+
+
+default widgets methods and
 properties will be added to the every new instance. 
 
 The method `append` needs to be implemented in order to make sure that
 the widget is correctly added to the DOM. 
 
 ```javascript
-(function(node) {  // self-executing function for encapsulation
+(function(node) {  // Self-executing function for encapsulation.
     
     // Register the widget in the widgets collection.
-    node.widgets.register('DoneButton', DoneButton);
+    node.widgets.register('NewWidget', NewWidget);
 
-    // Add Meta-data
+    // Add Meta-data.
 
-    DoneButton.version = '0.2.0';
-    DoneButton.description = 'Creates a button that if ' +
+    NewWidget.version = '0.2.0';
+    NewWidget.description = 'Creates a button that if ' +
         'pressed emits node.done().';
 
     // Title is displayed in the header.
-    DoneButton.title = 'Done Button';
+    NewWidget.title = 'Done Button';
     // Classname is added to the widgets.
-    DoneButton.className = 'donebutton';
+    NewWidget.className = 'donebutton';
 
     // Dependencies are checked when the widget is created.
-    DoneButton.dependencies = { JSUS: {} };
+    NewWidget.dependencies = { JSUS: {} };
     
     // Constructor taking a configuration parameter.
-    // The options object is always existing even if no
-    // 
-    function DoneButton(options) {
+    // The options object is always existing.
+    function NewWidget(options) {
         // ...
     }
     
     // Implements the Widget.append method.
-    DoneButton.prototype.append = function() {
+    NewWidget.prototype.append = function() {
+        // Widgets are Bootstrap panels. The following HTML 
+        // elements are available at the time when 
+        // the `append` method is called:
+        //
+        //   - panelDiv:   the outer container
+        //   - headingDiv: the title container
+        //   - bodyDiv:    the main container
+        //   - footerDiv:  the footer container
+        //
+        this.button = document.createElement('button');
+        this.button.onclick = function() { ... };
         this.bodyDiv.appendChild(this.button);
     };
     
     // Implements the Widget.listeners method.
-    DoneButton.prototype.listeners = function() {
-        // Listeners added here are automatically removed
-        // when the widget is destroyed.
+    NewWidget.prototype.listeners = function() {
+        // Listeners added here using `node.on` 
+        // are automatically removed when the widget
+        // is destroyed.
+        node.on.data('MyEvent', function() { ... });
+    };
+    
+    // Implements the Widget.destroy method (optional).
+    NewWidget.prototype.destroy = function() {
+        alert('I am being destroyeeed.');
     };
     
 })(node);
