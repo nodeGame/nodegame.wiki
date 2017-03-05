@@ -14,14 +14,13 @@ collection `node.widgets`. See the example below.
 
     // Add Meta-data.
 
-    NewWidget.version = '0.2.0';
-    NewWidget.description = 'Creates a button that if ' +
-        'pressed emits node.done().';
+    NewWidget.version = '0.0.1';
+    NewWidget.description = 'This widget does this';
 
     // Title is displayed in the header.
-    NewWidget.title = 'Done Button';
+    NewWidget.title = 'New Widget';
     // Classname is added to the widgets.
-    NewWidget.className = 'donebutton';
+    NewWidget.className = 'newwidget';
 
     // Dependencies are checked when the widget is created.
     NewWidget.dependencies = { JSUS: {} };
@@ -66,7 +65,7 @@ collection `node.widgets`. See the example below.
 
 Upon instantiating a new widget with `node.widgets.get` or
 `node.widgets.append`, all default methods which have not been
-implemented are added the instance. See the
+implemented by the developer are added the instance. See the
 [Widget](https://github.com/nodeGame/nodegame-widgets/blob/master/lib/Widget.js)
 class for a complete reference.
 
