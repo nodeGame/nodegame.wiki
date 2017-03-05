@@ -24,6 +24,7 @@ following way:
 
 ```javascript
 stager.extendStep("mood", {
+
     widget: {
         // Name of the widget to load.
         name: 'MoodGauge',
@@ -35,7 +36,7 @@ stager.extendStep("mood", {
         root: 'append-to-this-root', // Default: an element with id
                                      // 'widget-container', or the
                                      // document.body element of the IFRAME, or
-                                     // the document.body element of the  page.
+                                     // the document.body element of the page.
 
         // Do not append the widget,
         // just make it available in node.widgets.instances
