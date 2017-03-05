@@ -70,43 +70,6 @@ widget:
 - **footerDiv**: the div containing the footer of the widget (hidden
   by default).
 
-## Widget-steps
-
-Widgets-steps are a particular type of
-[steps](Step-Callback-Functions-v3) where a widget is loaded in the
-frame and waits for some user input. When `node.done` is called, the
-widget checks if the input is correct, and in case it is not, it will
-not let the player step forward. Correct and incorrect values are
-stored and sent to the server when the game advances.
-
-To create a widget-step, just add a `widget` property to an existing
-step with the name of the desired widget,
-e.g. [MoodGauge](MoodGauge-Widget-v3):
-
-```javascript
-stager.extendStep("mood", { widget: "MoodGauge" });
-```
-
-It is possible to specify custom options to pass to the widget, or to
-the step in the following way:
-
-```javascript
-stager.extendStep("mood", { 
-    widget: {
-        // Widget-step options.
-        name: 'MoodGauge',
-        id: 'my_widget_id', // Default: 'ng_step_widget_' + name
-        // Widget-specific options.
-        choices: [ 1, 2, 3 ],
-        emotions: [ 'Upset', 'Active' ]
-    },
-    // Optional step options.
-    frame: 'my/custom/frame.html', // Default: a blank page.
-    done: function() { ... } // Default: none.
-});
-```
-
-
 ## Next
 
-- [Learn how to create a new widget](Create-New-Widget-v3)
+- [Make a widget-step](Widget-Steps-v3)
