@@ -36,7 +36,7 @@ differ. In the lab, ideally you should try to run the browser in
 is independent of nodeGame, and must be configured separately. If
 kiosk mode is not available in your university lab, you edit
 _game/game.setup.js_ with the following settings:
-    ```
+    ```javascript
     // Assuming `setup` is the name of the returning variable.
     setup.window = {
         // Block right-clicking.
