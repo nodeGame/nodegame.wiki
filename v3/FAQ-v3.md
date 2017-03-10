@@ -502,4 +502,5 @@ authorization tokens when a new client connect. These files are not
 supplied by default for security reasons, as every new game needs to
 personalize them. However, the channel directory normally includes two
 `.sample` files that you can simply edit and rename. For more
-information, refer to the [Channel-Configuration-v3] page.
+information, refer to the
+[channel configuration](Channel-Configuration-v3) page.
