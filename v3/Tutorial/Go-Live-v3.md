@@ -31,11 +31,12 @@ variable is `setup`).
 
 3. **Setup the User Interface (UI) of the browser.** Depending if you
 are running the game in the lab or online the recommended settings
-differ. In the lab, ideally you should try to run the browser in
+differ. Generally, it is not recommended to restrict the browser's features for
+online games. In the lab, ideally you should try to run the browser in
 [kiosk mode](https://en.wikipedia.org/wiki/Kiosk_software). Kiosk mode
 is independent of nodeGame, and must be configured separately. If
-kiosk mode is not available in your university lab, you edit
-_game/game.setup.js_ with the following settings:
+kiosk mode is not available in your university lab, you can restrict
+some of the UI functionlities by editing _game/game.setup.js_:
     ```javascript
     // Assuming `setup` is the name of the returning variable.
     setup.window = {
@@ -47,8 +48,6 @@ _game/game.setup.js_ with the following settings:
         disableBackButton: true
     };
     ```
-However, it is never recommended to disable right click for
-online games.
 
 4. **Enable reconnection.** When reconnection is on, clients
 refreshing the page (accidentally or on purpose) are put back into the
