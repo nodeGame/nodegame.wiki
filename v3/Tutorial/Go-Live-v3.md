@@ -29,16 +29,25 @@ log errors and warnings only edit file _game/game.setup.js_ and set:
 `setup.verbosity = 0` (assuming that the name of the returning
 variable is `setup`).
 
-3. **Setup the UI of the browser.** Depending if you are running the
-game in the lab or online the recommended settings differ. In the lab,
-ideally you should try to run the browser in
+3. **Setup the User Interface (UI) of the browser.** Depending if you
+are running the game in the lab or online the recommended settings
+differ. In the lab, ideally you should try to run the browser in
 [kiosk mode](https://en.wikipedia.org/wiki/Kiosk_software). Kiosk mode
 is independent of nodeGame, and must be configured separately. If
-kiosk mode is not available in your university lab, you should at
-least block right-clicking _game/game.setup.js_
-`game.window.disableRightClick = true` and display a message if a user
-tries to close the browser `game.window.promptOnleave =
-true`. However, it is never recommended to disable right click for
+kiosk mode is not available in your university lab, you edit
+_game/game.setup.js_ with the following settings:
+```
+// Assuming `setup` is the name of the returning variable.
+setup.window = {
+    // Block right-clicking.
+    disableRightClick: true,
+    // Display a message if a user tries to close the browser.
+    promptOnleave: true,
+    // Disable the back button.    
+    disableBackButton: true
+};
+```
+However, it is never recommended to disable right click for
 online games.
 
 4. **Enable reconnection.** When reconnection is on, clients
