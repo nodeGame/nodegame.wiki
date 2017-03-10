@@ -29,6 +29,8 @@ changes are working?](#q_see_changes)
 5. [How do I integrate libraries such as JQuery or Raphael.js with nodeGame?](#q_raphaeljs)
 6. [How do I define a global variable?](#q_globalvariables)
 7. [How do I debug nodeGame?](#q_debug)
+8. [I enabled authorization and I got this error: `GameLoader.loadAuthDir: channel "XXX": auth is enabled, but file "channel.credentials.js"/"channel.secret.js" not found. Check the channel/ directory.` What can I do?](#q_secret)
+
 
 
 ### General Questions
@@ -489,3 +491,15 @@ To debug _server-side_ errors:
       empty errors on your game, or if a file is missing, etc;
     - `clients.log`: the console.log output of any bot/phantom.js
       client used on the server.
+      
+<a name="q_secret"></a>
+8. **I enabled authorization and I got this error: `GameLoader.loadAuthDir: channel "XXX": auth is enabled, but file "channel.credentials.js"/"channel.secret.js" not found. Check the channel/ directory.` What can I do?**
+
+If you get this error you need to make sure you have the
+`channel.secret.js` and file `channel.credentials.js` in the
+_channel/_ directory of the game. These files are used to encrypt the
+authorization tokens when a new client connect. These files are not
+supplied by default for security reasons, as every new game needs to
+personalize them. However, the channel directory normally includes two
+`.sample` files that you can simply edit and rename. For more
+information, refer to the [Channel-Configuration-v3] page.
