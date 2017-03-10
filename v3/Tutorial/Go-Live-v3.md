@@ -36,17 +36,17 @@ differ. In the lab, ideally you should try to run the browser in
 is independent of nodeGame, and must be configured separately. If
 kiosk mode is not available in your university lab, you edit
 _game/game.setup.js_ with the following settings:
-```
-// Assuming `setup` is the name of the returning variable.
-setup.window = {
-    // Block right-clicking.
-    disableRightClick: true,
-    // Display a message if a user tries to close the browser.
-    promptOnleave: true,
-    // Disable the back button.    
-    disableBackButton: true
-};
-```
+    ```
+    // Assuming `setup` is the name of the returning variable.
+    setup.window = {
+        // Block right-clicking.
+        disableRightClick: true,
+        // Display a message if a user tries to close the browser.
+        promptOnleave: true,
+        // Disable the back button.    
+        disableBackButton: true
+    };
+    ```
 However, it is never recommended to disable right click for
 online games.
 
