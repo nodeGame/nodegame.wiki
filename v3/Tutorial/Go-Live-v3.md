@@ -18,7 +18,7 @@ and exception will cause the server to stop. This is useful when
 developing and debugging the application, but undesirable in
 production mode. To disable debug mode edit file _game/game.setup.js_
 and set `setup.debug = false` (assuming that the name of the returning
-variable is called `setup`).
+variable is `setup`).
 
 2. **Set verbosity level of the clients.** Clients log a lot of useful
 information while running a game. It is usually a good idea to hide
@@ -27,7 +27,7 @@ malicious usage of such information, and also because excessive
 console printing can lower the game performance in older browser. To
 log errors and warnings only edit file _game/game.setup.js_ and set:
 `setup.verbosity = 0` (assuming that the name of the returning
-variable is called `setup`).
+variable is `setup`).
 
 3. **Setup the UI of the browser.** Depending if you are running the
 game in the lab or online the recommended settings differ. In the lab,
