@@ -13,23 +13,29 @@ settings is provided.
 
 ### Go-Live checklist
 
-1. **Disable `debug` mode.** When debug mode is enabled runtime errors
-and exception will cause the server to stop. This is useful when
-developing and debugging the application, but undesirable in
-production mode. To disable debug mode edit file _game/game.setup.js_
-and set `game.debug = false`.
+1. **Disable `debug` mode.** 
 
-2. **Set verbosity level of the clients.** Clients log a lot of useful
-information while running a game. It is usually a good idea to hide
-away this information from end-users for two reasons: to prevent
-malicious usage of such information, and also because excessive
-console printing can lower the game performance in older browser. To
-control the level of output edit file _game/game.setup.js_ and set
-`game.verbosity = 0` (only errors and warnings will be printed).
+When debug mode is enabled runtime errors and exception will cause the
+server to stop. This is useful when developing and debugging the
+application, but undesirable in production mode. To disable debug mode
+edit file _game/game.setup.js_ and set `setup.debug = false` (assuming
+that the name of the returning variable is called `setup`).
 
-3. **Setup the UI of the browser.** Depending if you are running the
-game in the lab or online the recommended settings differ. In the lab,
-ideally you should try to run the browser in
+2. **Set verbosity level of the clients.** 
+
+Clients log a lot of useful information while running a game. It is
+usually a good idea to hide away this information from end-users for
+two reasons: to prevent malicious usage of such information, and also
+because excessive console printing can lower the game performance in
+older browser. To log errors and warnings only edit file
+_game/game.setup.js_ and set: `setup.verbosity = 0` (assuming that the
+name of the returning variable is called `setup`).
+
+3. **Setup the UI of the browser.**
+
+Depending if you are running the game in the lab or online the
+recommended settings differ. In the lab, ideally you should try to run
+the browser in
 [kiosk mode](https://en.wikipedia.org/wiki/Kiosk_software). Kiosk mode
 is independent of nodeGame, and must be configured separately. If
 kiosk mode is not available in your university lab, you should at
