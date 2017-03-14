@@ -25,15 +25,14 @@ elements (i.e. forms).
     forms. Each element of the array for forms cab be:
     - an instantiated widget
     - a "widget-like" element (`append` and `getValues` methods must exist)
-    - an object with the `name` of the widget and optional settings, e.g.:     
-           
-           ```
-           {
-               name: 'ChoiceTable',
-               mainText: 'Did you commit the crime?',
-               choices: [ 'Yes', 'No' ],
-           }
-           ```
+    - an object with the `name` of the widget and optional settings, e.g.:           
+    ```javascript
+    {
+        name: 'ChoiceTable',
+        mainText: 'Did you commit the crime?',
+        choices: [ 'Yes', 'No' ],
+    }
+    ```
 - **shuffleForms**: TRUE, if forms should be added in random order to
     the page.    
 - **mainText**: a text to be displayed above the list
