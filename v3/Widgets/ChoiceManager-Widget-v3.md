@@ -23,10 +23,10 @@ elements (i.e. forms).
 
 - **forms**: an array of forms or a function returning the array of
     forms. Each element of the array for forms cab be:
-    - an instantiated widget
-    - a "widget-like" element (`append` and `getValues` methods must exist)
+    - an instantiated widget,
+    - a "widget-like" element (`append` and `getValues` methods must exist),
     - an object with the `name` of the widget and optional settings, e.g.:           
-    ```javascript
+    ```js
     {
         name: 'ChoiceTable',
         mainText: 'Did you commit the crime?',
