@@ -4,7 +4,7 @@
   restarting will not happen earlier. You should take this account in
   the development of your game, or use another provider what is
   _[always
-  on](https://www.quora.com/What-are-some-cheap-alternatives-to-Heroku-that-are-always-on).
+  on](https://www.quora.com/What-are-some-cheap-alternatives-to-Heroku-that-are-always-on)_.
 
 ## Instructions
 
