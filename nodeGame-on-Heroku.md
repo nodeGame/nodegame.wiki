@@ -2,7 +2,7 @@
   instance alive for about 24hours, after which it will be killed and
   restarted on another host. However, there is no guarantee that the
   restarting will not happen earlier. You should take this account in
-  the development of your game, or use another provider what is
+  the development of your game, or use another provider that is
   _[always
   on](https://www.quora.com/What-are-some-cheap-alternatives-to-Heroku-that-are-always-on)_.
 
