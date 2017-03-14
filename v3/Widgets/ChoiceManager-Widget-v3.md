@@ -21,8 +21,18 @@ elements (i.e. forms).
 
 ## Main Options
 
-- **forms**: an array of containing the ids of each selector element,
-or an array of configuration objects for each selector element.
+- **forms**: an array of forms or a function returning the array of
+    forms. Each element of the array for forms cab be:
+         - an instantiated widget
+         - a "widget-like" element (`append` and `getValues` methods must exist)
+         - an object with the `name` of the widget and optional settings, e.g.:     
+           ```
+           {
+               name: 'ChoiceTable',
+               mainText: 'Did you commit the crime?',
+               choices: [ 'Yes', 'No' ],
+           }
+           ```
 - **shuffleForms**: TRUE, if forms should be added in random order to
     the page.    
 - **mainText**: a text to be displayed above the list
