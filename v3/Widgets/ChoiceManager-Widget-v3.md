@@ -22,7 +22,7 @@ elements (i.e. forms).
 ## Main Options
 
 - **forms**: an array of forms or a function returning the array of
-    forms. Each element of the array for forms cab be:
+    forms. Each element in the array for forms may be:
     - an instantiated widget,
     - a "widget-like" element (`append` and `getValues` methods must exist),
     - an object with the `name` of the widget and optional settings, e.g.:           
