@@ -1,4 +1,13 @@
+**Important!** Heroku's infrastructure is designed to keep your
+  instance alive for about 24hours, after which it will be killed and
+  restarted on another host. However, there is no guarantee that the
+  restarting will not happen earlier. When the app is restarted, both
+  the file system and the memory are cleared, and cannot be
+  recovered. You should take this account in the development of your
+  game, or use another provider that is _[always
+  on](https://www.quora.com/What-are-some-cheap-alternatives-to-Heroku-that-are-always-on)_.
 
+## Instructions
 
 1. First, install the heroku CLI tools & create an
 [account](https://www.heroku.com/).

@@ -1,10 +1,10 @@
 - status: complete
 - version: 3.x
 
-[Amazon Mechanical Turk (AMT)](http://mturk.com) is one of the major
-online platforms for recruiting experimental participants. nodeGame
-currently offers partial integration with AMT via the
-[nodeGame-mturk package](https://github.com/nodeGame/nodegame-mturk).
+[Amazon Mechanical Turk (AMT)](http://mturk.com) is a major online
+platforms for recruiting experimental participants. nodeGame currently
+offers partial integration with AMT via the [nodeGame-mturk
+package](https://github.com/nodeGame/nodegame-mturk).
 
 
 ## Preparation
