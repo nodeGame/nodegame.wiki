@@ -119,4 +119,4 @@ scoreTable.getValues();
 - [ChoiceTable](ChoiceTable-Widget-v3)
 - [MoodGauge](MoodGauge-Widget-v3)
 - [SVOGauge](SVOGauge-Widget-v3)
-- [List of Widgets](Widgets-API-v3)
+- [List of Widgets](Widgets-v3)

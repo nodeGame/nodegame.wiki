@@ -141,4 +141,4 @@ survey.getValues();
 ## Links
 
 - [ChoiceTable](ChoiceTableGroup-Widget-v3)
-- [List of Widgets](Widgets-API-v3)
+- [List of Widgets](Widgets-v3)

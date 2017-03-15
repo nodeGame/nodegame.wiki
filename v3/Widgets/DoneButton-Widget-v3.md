@@ -48,4 +48,4 @@ var doneButton = node.widgets.append('DoneButton', root);
 
 ## Links
 
-- [List of Widgets](Widgets-API-v3)
+- [List of Widgets](Widgets-v3)
