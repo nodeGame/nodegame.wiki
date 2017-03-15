@@ -92,3 +92,7 @@ The options object can have the following attributes:
 - `classNameTitle`: Class name of the title div.
 - `classNameBody`: Class name of the body div.
 - `timeLeft`: Time left initially.
+
+## Links
+
+- [List of Widgets](Widgets-v3)

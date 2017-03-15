@@ -81,3 +81,7 @@ var visualRounds = node.widgets.append('VisualRound', root, {
 visualRounds.setDisplayMode(['COUNT_UP_STAGES_TO_TOTAL',
                              'COUNT_UP_ROUNDS_TO_TOTAL']);
 ```
+
+## Links
+
+- [List of Widgets](Widgets-v3)
