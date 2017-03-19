@@ -35,9 +35,12 @@ node.setup('verbosity', 100);
 #### Custom logging
 
 To create custom logging for your game, you can make use of the
-function `node.log(txt, level, prefix)`. The default log message
-includes the name of the node instance, `node.nodename` (default:
-`ng`) and the current game stage.
+function:
+
+``node.log(txt, level, prefix)``.
+
+The default log message includes the name of the node instance,
+`node.nodename` (default: `ng`) and the current game stage.
 
 ```js
 node.log('Player did something strange.');
