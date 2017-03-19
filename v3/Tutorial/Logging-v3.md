@@ -44,8 +44,8 @@ node.log('Player did something strange.');
 // ng@1.2.1 - 18:50:53:452 > Player did something strange. 
 ```
 
-Four shortcuts are available that log the text only if
-`node.verbosity` is greater or equal to the corresponding level:
+Shortcuts are available to log text only if `node.verbosity` is
+greater or equal to the corresponding level:
 
 - **node.err(txt)** 
 - **node.warn(txt)** 
