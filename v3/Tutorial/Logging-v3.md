@@ -21,10 +21,12 @@ The following log levels have been pre-defined:
 - **debug**: 100,
 - **NEVER**: Number.MAX_VALUE
 
-The actual value of `node.verbosity` can be set directly or through
-the setup function (which accepts also strings).
+By default, `node.verbosity` is set to 0, and only warnings and errors
+are logged. The actual value of `node.verbosity` can be set directly
+or through the setup function (which accepts also strings).
 
 ```js
+node.verbosity; // 0
 node.verbosity = 100; // "debug"
 node.setup('verbosity', 'debug');
 node.setup('verbosity', 100);
@@ -63,7 +65,6 @@ for remote verbosity, and by default only errors are sent to the
 server.
 
 ```js
-node.remoteVerbosity; // ;
 node.remoteVerbosity; // -1;
 node.warn('Player did something strange AGAIN.'); // Log locally only.
 node.err('Player is cheating.'); // Log locally and remotely.
