@@ -21,9 +21,9 @@ The following log levels have been pre-defined:
 - **debug**: 100,
 - **NEVER**: Number.MAX_VALUE
 
-By default, `node.verbosity` is set to 0, and only warnings and errors
-are logged. The actual value of `node.verbosity` can be set directly
-or through the setup function (which accepts also strings).
+By default, `node.verbosity` is set to , and only warnings and errors
+are logged. Its value can be set directly or through the setup
+function (which accepts also strings).
 
 ```js
 node.verbosity; // 0
