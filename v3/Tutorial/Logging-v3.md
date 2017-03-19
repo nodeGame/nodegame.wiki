@@ -86,8 +86,8 @@ as follows:
 }
 ```
 
-If you want to visualize client errors on the server console, you can
-define an event listener on 'in.say.LOG':
+To visualize client errors on the server console, you can define an
+event listener on 'in.say.LOG':
 
 ```js
 // Log errors from remote clients to server's console,
