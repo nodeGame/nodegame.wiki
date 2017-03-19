@@ -58,9 +58,9 @@ node.warn('Player did something strange AGAIN.');
 #### Remote logging
 
 The variable `node.remoteVerbosity` controls what log messages are
-also sent to server to be stored permanently. The same verbosity
-levels for local logging apply for remote verbosity, and by default
-only errors are sent to the server.
+also sent to server. The same verbosity levels for local logging apply
+for remote verbosity, and by default only errors are sent to the
+server.
 
 ```js
 node.remoteVerbosity; // ;
