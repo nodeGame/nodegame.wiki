@@ -72,12 +72,12 @@ Some applications can take care of automatically restarting your
 server in case of failure and monitoring the overall health of your
 application.
 
-- **PM2**
+### PM2
 
 - https://github.com/Unitech/pm2
 - http://pm2.keymetrics.io/docs/usage/quick-start/
 
-- **Node Forever**
+### Node Forever
 
 - https://github.com/Unitech/pm2
 - http://blog.nodejitsu.com/keep-a-nodejs-server-up-with-forever
