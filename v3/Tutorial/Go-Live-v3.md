@@ -67,8 +67,8 @@ some of the UI functionlities by editing `_game/game.setup.js_`:
     };
     ```
 
-It is a good idea also to know if a player is switching between tabs.
-In the init function of the game you can add something like:
+    It is a good idea also to know if a player is switching between tabs.
+    In the init function of the game you can add something like:
 
     ```javascript
     // This is called when a new tab is open (but not on a new window).
