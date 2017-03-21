@@ -66,8 +66,19 @@ See the default
 configuration file for a working example.
 
 
-## node forever
+## Keep Your Server Up and Running
 
-If you want to make sure that your server stays always up you can read this great tutorial:
+Some applications can take care of automatically restarting your
+server in case of failure and monitoring the overall health of your
+application.
 
+- **PM2**
+
+- https://github.com/Unitech/pm2
+- http://pm2.keymetrics.io/docs/usage/quick-start/
+
+- **Node Forever**
+
+- https://github.com/Unitech/pm2
 - http://blog.nodejitsu.com/keep-a-nodejs-server-up-with-forever
+
