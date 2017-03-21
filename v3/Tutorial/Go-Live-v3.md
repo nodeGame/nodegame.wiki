@@ -29,6 +29,41 @@ log errors and warnings only edit file _game/game.setup.js_ and set:
 `setup.verbosity = 0` (assuming that the name of the returning
 variable is `setup`).
 
+3. **Add/remove aliases or set as default channel.** If the address
+bar of the browser is visible (as it is usually the case), the name of
+the game will be readable there. It might be that the name is already
+indicative of the research question at stake. For example, if the name
+of the game contains the word "sharing," this might prime participants
+towards more cooperative behavior. To avoid this, you can setup a
+neutral alias, such as "game" or "experiment" that will be displayed
+instead of the actual game name. Alternatively, you can set the
+channel of the game as the "default" channel, and in such a case no
+name will appear at all (when you specify a default channel, other
+games might no longer be reachable). Notice that the name of the pages
+and treatments are never displayed in the address bar, so you don't
+have to worry about those. To add one or more aliases edit the file
+`channel/channel.settings.js` and type the name of the aliases inside
+the `alias` field. To set the game as the "default" channel, add
+`defaultChannel: true`.
+
+4. **Make sure to have removed all `debugger` statements.** If you made
+use of the Node.js debugger there is a good chance that you forgot a
+debugger statement. To check for forgotten debugger statements you can
+run the _grep_ program in your `game/` folder: `grep debugger ./
+-R`. In Windows you must download an equivalent grep program, for
+example [wingrep](http://www.wingrep.com/).
+
+5. **Run jshint on your sources.** [JSHint](http://jshint.com/) is a
+tool that helps to detect errors and potential problems in your
+JavaScript code. No matter how good a programmer you (think) you are,
+you will always benefit from using jshint. Install jshint globally
+with the command `npm install -g jshint` (might need admin rights),
+and then run jshint inside your `game/` folder: `jshint
+--show-non-errors *`.
+
+#### Lab
+
+
 3. **Setup the User Interface (UI) of the browser.** Depending if you
 are running the game in the lab or online the recommended settings
 differ. Generally, it is not recommended to restrict the browser's features for
@@ -73,23 +108,6 @@ do so edit `channel.settings.js` and specify a new endpoint for
 `adminServer`. See the [Game Advanced](Game-Advanced-v3) page for
 details.
 
-6. **Add/remove aliases or set as default channel.** If the address
-bar of the browser is visible (as it is usually the case), the name of
-the game will be readable there. It might be that the name is already
-indicative of the research question at stake. For example, if the name
-of the game contains the word "sharing," this might prime participants
-towards more cooperative behavior. To avoid this, you can setup a
-neutral alias, such as "game" or "experiment" that will be displayed
-instead of the actual game name. Alternatively, you can set the
-channel of the game as the "default" channel, and in such a case no
-name will appear at all (when you specify a default channel, other
-games might no longer be reachable). Notice that the name of the pages
-and treatments are never displayed in the address bar, so you don't
-have to worry about those. To add one or more aliases edit the file
-`channel/channel.settings.js` and type the name of the aliases inside
-the `alias` field. To set the game as the "default" channel, add
-`defaultChannel: true`.
-
 7. **Disable Channel Query Parameters.** Channel query parameters
 (also called socket-io query parameters) are passed as extra
 parameters along the url of the nodeGame server. They instruct the
@@ -110,21 +128,6 @@ are forced to disconnect. To enable, add `pushClients: true` to all
 the steps and/or stages of the game sequence where you would like the
 logic to execute this feature. Read about
 [custom pushClients settings](PushClients-v3).
-
-9. **Make sure to have removed all `debugger` statements.** If you made
-use of the Node.js debugger there is a good chance that you forgot a
-debugger statement. To check for forgotten debugger statements you can
-run the _grep_ program in your `game/` folder: `grep debugger ./
--R`. In Windows you must download an equivalent grep program, for
-example [wingrep](http://www.wingrep.com/).
-
-10. **Run jshint on your sources.** [JSHint](http://jshint.com/) is a
-tool that helps to detect errors and potential problems in your
-JavaScript code. No matter how good a programmer you (think) you are,
-you will always benefit from using jshint. Install jshint globally
-with the command `npm install -g jshint` (might need admin rights),
-and then run jshint inside your `game/` folder: `jshint
---show-non-errors *`.
 
 ### And then...
 

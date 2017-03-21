@@ -129,7 +129,7 @@ and allows to select one from a list.
   
 ## Next Topics
 
-Next: [Miscellaneous](Miscellaneous-v3)
+Next: [Logging](Logging-v3)
 
 ## See Also
 
