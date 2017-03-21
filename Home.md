@@ -35,7 +35,6 @@
   - [Push Manager](Push-Clients-v3)
   - [Views](Views-v3)
   - [Logging](Logging-v3)
-  - [Miscellaneous](Miscellaneous-v3)
   - [Go Live](Go-Live-v3)
 
  _Widgets_:
