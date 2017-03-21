@@ -106,9 +106,24 @@ node.on('in.say.LOG', function(msg) {
 
 ### Server-Side Logging
 
-TODO.
+Server side logging is based on
+[Winston.js](https://github.com/winstonjs/winston/blob/master/README.md),
+and can be controlled through the configuration file: `loggers.js`. 
 
+By default, there are 4 configuration files:
 
+- **servernode.log**: contains info about loading the nodegame-server
+    and its games, and all errors that are not caught elsewhere at run-time.
+
+- **channel.log**: contains info and errors about loading channels,
+    players moved within a channel, messages that failed delivery.
+
+- **messages.log**: contains all messages that have been exchanged
+    with the server, including those sent by bots and logics
+
+- **clients.log**: contains all console output of bots and phantoms
+    executed on the server.
+    
 ## Next
 
 * [XX](XX)
