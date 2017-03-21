@@ -70,12 +70,12 @@ setup.window = {
 It is a good idea also to know if a player is switching between tabs.
 In the init function of the game you can add something like:
 
-```js
+```javascript
 // This is called when a new tab is open (but not on a new window).
 W.onFocusOut(function() {
     // For example, if this is a Lab experimenter:
-    alert('Go back to the experiment's tab. ' +
-          'If unsure how to do it contact the experimenter.');
+    alert("Go back to the experiment's tab. " +
+          "If unsure how to do it contact the experimenter.");
     // Or just log it (logic must listen to the message).
     node.say('tabswitch');
     // Or count them and log them at the end.
