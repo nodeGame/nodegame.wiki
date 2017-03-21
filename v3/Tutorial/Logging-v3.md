@@ -21,8 +21,8 @@ The following log levels have been pre-defined:
 - **debug**: 100,
 - **NEVER**: Number.MAX_VALUE
 
-By default, `node.verbosity` is set to , and only warnings and errors
-are logged. Its value can be set directly or through the setup
+By default, `node.verbosity` is set to 0, so that only warnings and
+errors are logged. Its value can be set directly, or through the setup
 function (which accepts also strings).
 
 ```js
@@ -38,8 +38,11 @@ To create custom logging for your game, you can make use of the
 function:
 
 ```js
-node.log(txt, level, prefix)
+node.log(text, level, prefix)
 ```
+
+where `level` is one of the pre-defined levels (default 'info'), and
+`prefix` is an optional text to display before the log message.
 
 The default log message includes the name of the node instance,
 `node.nodename` (default: `ng`) and the current game stage.
