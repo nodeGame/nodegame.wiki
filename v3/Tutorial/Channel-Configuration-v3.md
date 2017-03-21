@@ -138,6 +138,28 @@ module.exports = {
 };
 ```
 
+#### Channel query parameters: sioQuery
+
+The `sioQuery` (SocketIo Query) is particularly important. It controls
+"channel query parameters", which are extra parameters passed along
+the url of the nodeGame server. For example, if the url to join an
+experiment is:
+
+`http://myserver.com/mygame/`
+
+then query parameters would be attached to the end as follows:
+
+`http://myserver.com/mygame/?clientType=autoplay&startingRoom=Room1`
+
+There are two channel parameters that can be set:
+
+* clientType: sets the [client type](Client-Types-v3) that will be
+  assigned the connecting client.
+* startingRoom: sets the initial room where the client will be
+  placed. If not specified, clients are placed first in the
+  requirement room, and then moved into a waiting room.
+
+
 ### File: channel.secret.js
 
 Contains a secret string with whom all json web tokens are

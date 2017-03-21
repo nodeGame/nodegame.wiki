@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Miscellaneous](Miscellaneous-v3)
+- follows from: [Logging](Logging-v3)
 
 ## Overview
 

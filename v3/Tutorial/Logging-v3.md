@@ -135,7 +135,7 @@ You can know more about Server-side configuration
 
 ## Next
 
-Next: [Miscellaneous](Miscellaneous-v3)
+Next: [Configure nodeGame for live experiments](Go-Live-v3)
 
 ## Go Back to 
 
