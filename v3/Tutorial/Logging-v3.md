@@ -11,7 +11,7 @@ In general, the higher its value, the more information will be printed
 to the JavaScript console of the browser -- or to the standard output,
 if the client is executed as a bot or as logic on the server.
 
-The following log levels have been pre-defined:
+The following log levels are pre-defined:
 
 - **ALWAYS**: -Number.MAX_VALUE,
 - **error**: -1,
