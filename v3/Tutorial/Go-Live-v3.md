@@ -88,11 +88,11 @@ some of the UI functionlities by editing `_game/game.setup.js_`:
     });
     ```
 
-Alternatively, if you are running a Lab experiment on Chrome browser,
-you can make use of the
-[Kiosk extension](https://chrome.google.com/webstore/detail/kiosk/afhcomalholahplbjhnmahkoekoijban?hl=en). Notice
-that the extension will prevent most unwanted user actions, but not
-all (e.g. alt+Tab will switch between applications, etc.).
+    Alternatively, if you are running a Lab experiment on Chrome browser,
+    you can make use of the
+    [Kiosk extension](https://chrome.google.com/webstore/detail/kiosk/afhcomalholahplbjhnmahkoekoijban?hl=en). Notice
+    that the extension will prevent most unwanted user actions, but not
+    all (e.g. alt+Tab will switch between applications, etc.).
 
 5. **Enable reconnection.** When reconnection is on, clients
 refreshing the page (accidentally or on purpose) are put back into the
