@@ -124,6 +124,9 @@ By default, there are 4 configuration files:
 - **clients.log**: contains all console output of bots and phantoms
     executed on the server.
     
+You can know more about Server-side configuration
+[here](Server-Configuration-v3).
+    
 ## Next
 
 * [XX](XX)
