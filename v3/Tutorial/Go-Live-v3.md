@@ -55,38 +55,38 @@ is independent of nodeGame, and must be configured separately. If
 kiosk mode is not available in your university lab, you can restrict
 some of the UI functionlities by editing `_game/game.setup.js_`:
     
-```javascript
-// Assuming `setup` is the name of the returning variable.
-setup.window = {
-    // Block right-clicking.
-    disableRightClick: true,
-    // Display a message if a user tries to close the browser.
-    promptOnleave: true,
-    // Disable the back button.    
-    disableBackButton: true
-};
-```
+    ```javascript
+    // Assuming `setup` is the name of the returning variable.
+    setup.window = {
+        // Block right-clicking.
+        disableRightClick: true,
+        // Display a message if a user tries to close the browser.
+        promptOnleave: true,
+        // Disable the back button.    
+        disableBackButton: true
+    };
+    ```
 
 It is a good idea also to know if a player is switching between tabs.
 In the init function of the game you can add something like:
 
-```javascript
-// This is called when a new tab is open (but not on a new window).
-W.onFocusOut(function() {
-    // For example, if this is a Lab experimenter:
-    alert("Go back to the experiment's tab. " +
-          "If unsure how to do it contact the experimenter.");
-    // Or just log it (logic must listen to the message).
-    node.say('tabswitch');
-    // Or count them and log them at the end.
-    node.game.tabswitches++; // (must be initialized before)
-});
-
-// This is called when the focus returns on the experiment's tab.
-W.onFocusIn(function() {
-    // Log it, or do nothing.
-});
-```
+    ```javascript
+    // This is called when a new tab is open (but not on a new window).
+    W.onFocusOut(function() {
+        // For example, if this is a Lab experimenter:
+        alert("Go back to the experiment's tab. " +
+              "If unsure how to do it contact the experimenter.");
+        // Or just log it (logic must listen to the message).
+        node.say('tabswitch');
+        // Or count them and log them at the end.
+        node.game.tabswitches++; // (must be initialized before)
+    });
+    
+    // This is called when the focus returns on the experiment's tab.
+    W.onFocusIn(function() {
+        // Log it, or do nothing.
+    });
+    ```
 
 Alternatively, if you are running a Lab experiment on Chrome browser,
 you can make use of the
