@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Views](Views-v3)
+- follows from: [Logging](Logging-v3)
 
 ## Overview
 
@@ -35,7 +35,10 @@ interface). To do so edit the file `channel/channel.settings.js` and
 add a `sioQuery = false` field.
 
 
-## Next Topics
+## Next
 
 Next: [Configure nodeGame for live experiments](Go-Live-v3)
 
+## Go Back to 
+
+* [Home](Home)

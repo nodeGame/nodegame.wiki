@@ -1,6 +1,6 @@
-- status: **in progress**
+- status: complete
 - version: 3.x
-- follows from: [XX](XX)
+- follows from: [Views](Views-v3)
     
 
 ### Client-Side Logging
@@ -125,17 +125,17 @@ By default, there are 4 configuration files:
     executed on the server.
     
 You can know more about Server-side configuration
-[here](Server-Configuration-v3).
-    
-## Next
-
-* [XX](XX)
+[here](Server-Configuration-v3).    
 
 ## Sources
 
 - [Log Module for Client](https://github.com/nodeGame/nodegame-client/blob/master/lib/modules/log.js)
 - [Log Configuration File for Server](https://github.com/nodeGame/nodegame-server/blob/master/conf/loggers.js)
 - [Winston Logging README](https://github.com/winstonjs/winston/blob/master/README.md)
+
+## Next
+
+Next: [Miscellaneous](Miscellaneous-v3)
 
 ## Go Back to 
 
