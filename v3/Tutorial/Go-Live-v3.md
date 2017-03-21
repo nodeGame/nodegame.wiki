@@ -20,14 +20,14 @@ production mode. To disable debug mode edit file _game/game.setup.js_
 and set `setup.debug = false` (assuming that the name of the returning
 variable is `setup`).
 
-2. **Set verbosity level of the clients.** Clients log a lot of useful
-information while running a game. It is usually a good idea to hide
-away this information from end-users for two reasons: to prevent
-malicious usage of such information, and also because excessive
-console printing can lower the game performance in older browser. To
-log errors and warnings only edit file _game/game.setup.js_ and set:
-`setup.verbosity = 0` (assuming that the name of the returning
-variable is `setup`).
+2. **Set verbosity level of the clients.** Clients [log](Logging-v3) a
+lot of useful information while running a game. It is usually a good
+idea to hide away this information from end-users for two reasons: to
+prevent malicious usage of such information, and also because
+excessive console printing can lower the game performance in older
+browser. To log errors and warnings only edit file
+_game/game.setup.js_ and set: `setup.verbosity = 0` (assuming that the
+name of the returning variable is `setup`).
 
 3. **Add/remove aliases or set as default channel.** If the address
 bar of the browser is visible (as it is usually the case), the name of
@@ -46,45 +46,55 @@ have to worry about those. To add one or more aliases edit the file
 the `alias` field. To set the game as the "default" channel, add
 `defaultChannel: true`.
 
-4. **Make sure to have removed all `debugger` statements.** If you made
-use of the Node.js debugger there is a good chance that you forgot a
-debugger statement. To check for forgotten debugger statements you can
-run the _grep_ program in your `game/` folder: `grep debugger ./
--R`. In Windows you must download an equivalent grep program, for
-example [wingrep](http://www.wingrep.com/).
-
-5. **Run jshint on your sources.** [JSHint](http://jshint.com/) is a
-tool that helps to detect errors and potential problems in your
-JavaScript code. No matter how good a programmer you (think) you are,
-you will always benefit from using jshint. Install jshint globally
-with the command `npm install -g jshint` (might need admin rights),
-and then run jshint inside your `game/` folder: `jshint
---show-non-errors *`.
-
-#### Lab
-
-
-3. **Setup the User Interface (UI) of the browser.** Depending if you
+4. **Setup the User Interface (UI) of the browser.** Depending if you
 are running the game in the lab or online the recommended settings
 differ. Generally, it is not recommended to restrict the browser's features for
 online games. In the lab, ideally you should try to run the browser in
 [kiosk mode](https://en.wikipedia.org/wiki/Kiosk_software). Kiosk mode
 is independent of nodeGame, and must be configured separately. If
 kiosk mode is not available in your university lab, you can restrict
-some of the UI functionlities by editing _game/game.setup.js_:
-    ```javascript
-    // Assuming `setup` is the name of the returning variable.
-    setup.window = {
-        // Block right-clicking.
-        disableRightClick: true,
-        // Display a message if a user tries to close the browser.
-        promptOnleave: true,
-        // Disable the back button.    
-        disableBackButton: true
-    };
-    ```
+some of the UI functionlities by editing `_game/game.setup.js_`:
+    
+```javascript
+// Assuming `setup` is the name of the returning variable.
+setup.window = {
+    // Block right-clicking.
+    disableRightClick: true,
+    // Display a message if a user tries to close the browser.
+    promptOnleave: true,
+    // Disable the back button.    
+    disableBackButton: true
+};
+```
 
-4. **Enable reconnection.** When reconnection is on, clients
+It is a good idea also to know if a player is switching between tabs.
+In the init function of the game you can add something like:
+
+```js
+// This is called when a new tab is open (but not on a new window).
+W.onFocusOut(function() {
+    // For example, if this is a Lab experimenter:
+    alert('Go back to the experiment's tab. ' +
+          'If unsure how to do it contact the experimenter.');
+    // Or just log it (logic must listen to the message).
+    node.say('tabswitch');
+    // Or count them and log them at the end.
+    node.game.tabswitches++; // (must be initialized before)
+});
+
+// This is called when the focus returns on the experiment's tab.
+W.onFocusIn(function() {
+    // Log it, or do nothing.
+});
+```
+
+Alternatively, if you are running a Lab experiment on Chrome browser,
+you can make use of the
+[Kiosk extension](https://chrome.google.com/webstore/detail/kiosk/afhcomalholahplbjhnmahkoekoijban?hl=en). Notice
+that the extension will prevent most unwanted user actions, but not
+all (e.g. alt+Tab will switch between applications, etc.).
+
+5. **Enable reconnection.** When reconnection is on, clients
 refreshing the page (accidentally or on purpose) are put back into the
 game room (instead of the waiting room). Reconnection requires
 authorization to be correctly set to work, it is not necessary for lab
@@ -93,7 +103,7 @@ _channel/channel.settings.js_ and set `enableReconnections` equal to
 true. Depending on the design of your game, you might have to write a
 custom reconnection handler.
 
-5. **Add authorization rules.** When authorization is on, only one tab
+6. **Add authorization rules.** When authorization is on, only one tab
 per browser is allowed to connect to the game. Connecting a second tab
 will disconnect the previous one. To enable authorization make sure
 you have valid `channel.credentials.js` and `channel.secret.js` files
@@ -106,7 +116,14 @@ are as you specified in your codes list. It is also a good idea to
 change the administrative endpoint from `/admin` to something else; to
 do so edit `channel.settings.js` and specify a new endpoint for
 `adminServer`. See the [Game Advanced](Game-Advanced-v3) page for
-details.
+details. Authorization are not required for a Lab experiment, but they
+have some advantages. In the unlikely event of technical failure of a
+computer, a disconnection will be detected. If you are playing without
+authorization mode there is no way to recover this participant. If
+authorization is on, you can open a new tab on any computer to the
+address `localhost:8080/MYGAME/auth/PLAYER_ID` and then the player is
+back where he/she left. However, you might need to write a small
+[reconnection handler](Handling-Disconnections-v3).
 
 7. **Disable Channel Query Parameters.** Channel query parameters
 (also called socket-io query parameters) are passed as extra
@@ -128,6 +145,22 @@ are forced to disconnect. To enable, add `pushClients: true` to all
 the steps and/or stages of the game sequence where you would like the
 logic to execute this feature. Read about
 [custom pushClients settings](PushClients-v3).
+
+
+9. **Make sure to have removed all `debugger` statements.** If you made
+use of the Node.js debugger there is a good chance that you forgot a
+debugger statement. To check for forgotten debugger statements you can
+run the _grep_ program in your `game/` folder: `grep debugger ./
+-R`. In Windows you must download an equivalent grep program, for
+example [wingrep](http://www.wingrep.com/).
+
+10. **Run jshint on your sources.** [JSHint](http://jshint.com/) is a
+tool that helps to detect errors and potential problems in your
+JavaScript code. No matter how good a programmer you (think) you are,
+you will always benefit from using jshint. Install jshint globally
+with the command `npm install -g jshint` (might need admin rights),
+and then run jshint inside your `game/` folder: `jshint
+--show-non-errors *`.
 
 ### And then...
 
