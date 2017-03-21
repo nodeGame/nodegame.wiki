@@ -138,6 +138,7 @@ module.exports = {
 };
 ```
 
+<a name="sioquery"></a>
 #### Channel query parameters: sioQuery
 
 The `sioQuery` (SocketIo Query) is particularly important. It controls

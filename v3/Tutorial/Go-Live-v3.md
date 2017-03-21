@@ -136,7 +136,7 @@ page for details.
 parameters along the url of the nodeGame server. They instruct a
 nodeGame channel to setup the incoming connection in a given way, for
 example defining
-[the client type and connecting room](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v3#client_types).
+[the client type and connecting room](Channel-Configuration-v3#sioquery).
 Channel query parameters should be disabled when running experiments
 online (remember you can still add computer-controlled players from
 the monitor interface), while they might be kept on in the lab as long
