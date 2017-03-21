@@ -125,11 +125,11 @@ on any other computer to the address
 where he/she left.
 
 
-7. **Change admin endpoint.** If you are running an online game, you
-should change the administrative endpoint from `/admin` to something
-else; to do so edit `channel.settings.js` and specify a new endpoint
-for `adminServer`. See the [Game Advanced](Game-Advanced-v3) page for
-details. 
+7. **Change the admin endpoint.** If you are running an online game,
+you should change the administrative endpoint from `/admin` to
+something else; to do so edit `channel.settings.js` and specify a new
+endpoint for `adminServer`. See the [Game Advanced](Game-Advanced-v3)
+page for details.
 
 8. **Disable Channel Query Parameters.** Channel query parameters
 (also called socket-io query parameters) are passed as extra
