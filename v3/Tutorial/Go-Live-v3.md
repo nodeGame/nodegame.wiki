@@ -153,7 +153,7 @@ logic to execute this feature. Read about
 [custom pushClients settings](PushClients-v3).
 
 
-10. **Clean up your code** Make sure to remove all `debugger`
+10. **Clean up your code.** Make sure to remove all `debugger`
 statements. If you made use of the Node.js debugger there is a good
 chance that you forgot a debugger statement. To check for forgotten
 debugger statements you can run the _grep_ program in your `game/`
