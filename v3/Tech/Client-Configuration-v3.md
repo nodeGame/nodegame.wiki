@@ -120,13 +120,17 @@ node.setup('plist', plist, updateRule);
 
 - **"lang"**:
 ```javascript
-// Sets the default language
+// Sets the default language.
 node.setup('lang', {
     name: 'English',
     shortName: 'en',
     nativeName: 'English',
     path: 'en/'
 });
+// Or:
+node.setup('lang', 'English'); // Uses the first two letters to make shortName.
+// Or:
+node.setup('lang', [ 'English', true ]); // Sets en/ prefix for loading frames.
 ```
 
 - **"host"**:
