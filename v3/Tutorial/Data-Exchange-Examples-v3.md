@@ -4,18 +4,21 @@
 
 
 Here we show a few full examples about how to exchange data between
-players and server. The use case is the following:
+players and server. As explained in the
+[client types page](Client-Types-v3), the client-side code should go
+in file `player.js`, and the server-side code should go in file
+`logic.js`.
+
+
+The use case is the following:
 
 - a player makes a decision by typing a numeric value into an input
 form 
 - the value is validated, and sent to the server
-- the server manipulates the value and stores it to compute the final
-  payoff of the player.
+- the server manipulates the value, and stores it to compute the final
+  payoff of the player
 - the server sends the final payoffs to all players
 
-As explained in the [client types page](Client-Types-v3), the
-client-side code should go in file `player.js`, and the server-side
-code should go in file `logic.js`.
 
 ### Example 1: General exchange of data between player and server
 
