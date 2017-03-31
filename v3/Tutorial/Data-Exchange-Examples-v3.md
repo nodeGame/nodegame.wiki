@@ -137,4 +137,4 @@ node.set({ USER_INPUT: value});
 
 ## Next Topics
 
-* [Matches players and assign them roles](Matching-Roles-Partners-v3) 
+* [Match players together and assign them roles](Matching-Roles-Partners-v3) 
