@@ -3,8 +3,14 @@
 - follows from: [Settings and Treatments](Settings-and-Treatments-v3)
 
 
-The _Game Sequence_ is the sequence of the stages and steps of the
-game. An example of game sequence could be the following. First, the
+The _Game Sequence_ is the sequence of the stages and steps of a game:
+
+- step: the basic unit of execution of action, include an HTML page,
+  and some code to handle user interaction with the page and with the
+  server;
+- stage: a collection of steps
+
+An example of game sequence could be the following. First, the
 _instructions_ are shown to the participants; second, a _verification
 quiz_ is performed; third, a _game_ is repeated for 3 rounds where the
 participants take a _decision_ simultaneously, and then the _results_
