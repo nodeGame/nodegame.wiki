@@ -23,8 +23,10 @@ above would be implemented:
 ```javascript
 // First stage (contains one default step).
 stager.stage('instructions');
+
 // Second stage (contains one default step).
 stager.stage('verification_quiz');
+
 // Third stage repeats its steps 3 times in the order they are added.
 stager.repeatStage('game', 3);
 stager.step('decision');
