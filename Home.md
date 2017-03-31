@@ -17,6 +17,7 @@
   - [Game Sequence](Game-Sequence-v3)
   - [Client Types](Client-Types-v3)
   - [Step Callback Functions](Step-Callback-Functions-v3)
+  - [Data Exchange Examples](Data-Exchange-Examples-v3)
   - [Matching: Roles and Partners](Matching-Roles-Partners-v3) (**NEW! v.3.5**)
   - [Player List](PlayerList-v3) 
   - [Memory Database](Memory-Database-v3)
