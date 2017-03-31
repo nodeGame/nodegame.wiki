@@ -8,9 +8,9 @@ player and the server. As we have already seen in the [client types
 page](Client-Types-v3), the client-side code should go in file
 `player.js`, and the server-side code should go in file `logic.js`.
 
-### Example 1: general exchange between a player and the server.
+### Example 1: general exchange between player and server.
 
-**Client-Side (player.callbacks.js or player.js).**
+**Client-Side (player.js).**
 
 1. Get the input from user and validate it.
 
@@ -33,7 +33,7 @@ if (false === parsedValue) {
 node.say('USER_INPUT', 'SERVER', parsedValue);
 ```
 
-**Server-Side (logic.callbacks.js or logic.js).**
+**Server-Side (logic.js).**
 
 3. Declare an event-listener on incoming data: USER_INPUT. 
 Save the data to registry.
@@ -78,8 +78,8 @@ node.on.data('WIN', function(msg) {
 
 ### Example 2: submit data at the end of a step
 
-// Only one value per step, and step ends here (no more actions in the same step).
-If you want to save the payoff of the user at the end of each
+f you want to submit one value per step (no more actions in the same
+step).  If you want to save the payoff of the user at the end of each
 step. This solution has the advantage of storing the data in the
 memory database with timestamps and durations (see point 6).
 
