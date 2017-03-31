@@ -1,10 +1,12 @@
 - status: **In Progress** 
 - version: 3.x
-- follows from: [Client Types](Client-Types-v3)
+- follows from: [Step Callbacks](Step-Callbacks-Functions-v3)
 
 
-Here we show a full example about how to exchange data between a
-player and the server.
+Here we show a few full examples about how to exchange data between a
+player and the server. Remember that as we have seen in the [client
+types page](Client-Types-v3), the client-side code should go in file
+`player.js`, and the server-side code should go in file `logic.js`.
 
 ### Example 1: general exchange between a player and the server.
 
