@@ -34,7 +34,7 @@ node.say('USER_INPUT', 'SERVER', parsedValue);
 
 **Server-Side (logic.js).**
 
-3. Declare an event-listener on incoming data: USER_INPUT, and save
+3. Declare an event-listener on incoming data "USER_INPUT", and save
 the data into the channel's registry.
 
 ```javascript
