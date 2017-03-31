@@ -15,7 +15,7 @@ page](Client-Types-v3), the client-side code should go in file
 1. Get the input from user and validate it.
 
 ```javascript
-// Assuming user typed a numeric value in an input form.
+// Assuming a user typed a numeric value into an input form.
 var value = W.getElementById('myFormId').value;
 // Parse the input and validate its range, say 0-10.
 var parsedValue = JSUS.isInt(value, 0, 10); // See also JSUS.isNumber.
