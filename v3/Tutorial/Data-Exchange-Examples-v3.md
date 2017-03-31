@@ -50,17 +50,20 @@ node.say('USER_INPUT', 'SERVER', parsedValue);
 the data into the channel's registry.
 
 ```javascript
-node.on.data('USER_INPUT', function(msg) {
-      var parsedValue = msg.data;
-      // Important! Re-validate the incoming data if sensitive (for example,
-      // it is used to compute payoffs).
-      // Manipulate the input (e.g. exchange from input to a monetary value).
-      parsedValue *= 1.5;
-      // Store the value in the registry under the ID of the player (msg.from).
-      var userData = channel.registry.getClient(msg.from);
-      // Update/create the win variable.
-      userData.win = userData.win ? (userData.win + parsedValue) : parsedValue;
-});
+
+function storeData(msg) {
+    var parsedValue = msg.data;
+    // Important! Re-validate the incoming data if sensitive (for example,
+    // it is used to compute payoffs).
+    // Manipulate the input (e.g. exchange from input to a monetary value).
+    parsedValue *= 1.5;
+    // Store the value in the registry under the ID of the player (msg.from).
+    var userData = channel.registry.getClient(msg.from);
+    // Update/create the win variable.
+    userData.win = userData.win ? (userData.win + parsedValue) : parsedValue;
+}
+
+node.on.data('USER_INPUT', storeData);
 ```
 
 4. At the end of the game, you want to notify all connected players of
@@ -89,13 +92,13 @@ node.on.data('WIN', function(msg) {
 
 ### Example 2: Submit data at the end of a step
 
-Let us assume, that after the user typed the numeric value in the
-input form, the step ends.
-
-If you want to submit one value per step (no more actions in the same
-step).  If you want to save the payoff of the user at the end of each
-step. This solution has the advantage of storing the data in the
-memory database with timestamps and durations (see point 6).
+Let us assume now that after the user typed the numeric value in the
+input form, the step ends (no more actions in the same step). You can
+then submit the user's value together with the end-of-step command
+(`node.done`). As compared to example 1., this solution has the
+advantage of storing the data in the memory database with timestamps
+and durations, and makes it easier to save all results at the end of
+the game (see point 6).
 
 Replace step 2. of Example 1. with:
 
@@ -108,7 +111,8 @@ Replace step 3. of Example 1. with:
 ```javascript
 node.game.memory.on('insert', function(item) {
     if ('string' === typeof item.USER_INPUT) {
-        // Save data to registry, the same as in Example 1.        
+        // Save data to registry, the same as in Example 1. 
+        storeData({ data: item.USER_INPUT });
     }
 });
 ```
