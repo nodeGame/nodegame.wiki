@@ -1,0 +1,106 @@
+- status: **In Progress**
+- version: 3.x
+- follows from: [Client Types](Client-Types-v3)
+
+
+
+### Example 1: general exchange between a player and the server.
+
+**Client-Side (player.callbacks.js or player.js).**
+
+1. Get the input from user and validate it.
+
+```javascript
+// Assuming user used an input form.
+var value = W.getElementById('myFormId').value;
+// Assuming you want a numeric value, 
+// you need to parse it and check its range, say 0-10.
+var parsedValue = JSUS.isInt(value, 0, 10); // See also JSUS.isNumber.
+if (false === parsedValue) {
+    alert('Invalid value: ' + value);
+    return;
+}
+```
+
+2. Send the input to the server.
+
+```javascript
+// Now you need to send the value to the server.
+node.say('USER_INPUT', 'SERVER', parsedValue);
+```
+
+**Server-Side (logic.callbacks.js or logic.js).**
+
+3. Declare an event-listener on incoming data: USER_INPUT. 
+Save the data to registry.
+
+```javascript
+node.on.data('USER_INPUT', function(msg) {
+      var parsedValue = msg.data;
+      // Important! Re-validate the incoming data if sensitive (for example,
+      // it is used to compute payoffs).
+      // Manipulate  the input (e.g. multiply by 1.5).
+      parsedValue *= 1.5;
+      // Store the value in the registry under the ID of the player (msg.from).
+      var userData = channel.registry.getClient(msg.from);
+      // Update/create the win variable.
+      userData.win = userData.win ? (userData.win + parsedValue) : parsedValue;
+});
+
+4. At the end of the game, you want to notify all **connected**
+players of their total win.
+
+```javascript
+// Loop through all connected players.
+node.game.pl.each(function(player) {
+    // Get the value saved in the registry, and send it.
+    var cumulativeWin = channel.registry.getClient(msg.from).win;
+    node.say('WIN', p.id, cumulativeWin);
+});
+```
+
+**Client-Side (player.callbacks.js or player.js).**
+
+5. Display total wins to the user.
+
+```javascript
+// Listen to the WIN message.
+node.on.data('WIN', function(msg) {
+    // Write inside the element with ID 'win' the amount of money won.
+    W.setInnerHTML('win', 'You won: ' + msg.data);
+});
+```
+
+### Example 2: submit data at the end of a step
+
+// Only one value per step, and step ends here (no more actions in the same step).
+If you want to save the payoff of the user at the end of each
+step. This solution has the advantage of storing the data in the
+memory database with timestamps and durations (see point 6).
+
+Replace step 2. with:
+
+```javascript.
+node.done({ USER_INPUT: value});
+```
+
+Replace step 3. with:
+
+```javascript
+node.game.memory.on('insert', function(item) {
+    if ('string' === typeof item.USER_INPUT) {
+        // Save data to registry, the same as in Solution 1.        
+    }
+});
+
+6. Save all results
+
+// Saves all results in the data/ folder.
+
+```javascript
+node.game.memory.save('myresults.json');
+```
+
+## Next Topics
+
+* [Matches players and assign them roles](Matching-Roles-Partners-v3) 

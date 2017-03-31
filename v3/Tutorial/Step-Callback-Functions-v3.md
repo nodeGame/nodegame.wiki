@@ -214,4 +214,4 @@ one when the stager gets finalized, i.e. by calling
 
 ## Next Topics
 
-* [Matches players and assign them roles](Matching-Roles-Partners-v3) 
+* [Look at an example of how to exchange data between a player the server](Data-Exchange-Example-v3) 
