@@ -92,10 +92,10 @@ node.on.data('WIN', function(msg) {
 
 ### Example 2: Submit data at the end of a step
 
-Let us assume now that after the user typed its decision into the input
-form, the step ends (no more actions in the same step). You can then
-submit the user's value together with the end-of-step command
-(`node.done`). As compared to example 1., this solution has the
+Let us assume now that after the user typed its decision into the
+input form, the step ends (no more actions in the same step). You can
+then submit the user's value together with the end-of-step command:
+`node.done`. As compared to example 1., this solution has the
 advantage of storing the data in the memory database with timestamps
 and durations, and makes it easier to save all results at the end of
 the game (see point 6).
