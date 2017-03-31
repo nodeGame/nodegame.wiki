@@ -1,4 +1,4 @@
-- status: **In Progress**
+- status: **In Progress** 
 - version: 3.x
 - follows from: [Client Types](Client-Types-v3)
 
@@ -46,6 +46,7 @@ node.on.data('USER_INPUT', function(msg) {
       // Update/create the win variable.
       userData.win = userData.win ? (userData.win + parsedValue) : parsedValue;
 });
+```
 
 4. At the end of the game, you want to notify all **connected**
 players of their total win.
@@ -92,6 +93,7 @@ node.game.memory.on('insert', function(item) {
         // Save data to registry, the same as in Solution 1.        
     }
 });
+```
 
 6. Save all results
 
