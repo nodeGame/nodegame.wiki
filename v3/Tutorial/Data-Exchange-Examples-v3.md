@@ -97,8 +97,8 @@ input form, the step ends (no more actions in the same step). You can
 then submit the user's value together with the end-of-step command:
 `node.done`. As compared to Example 1., this solution has the
 advantage of storing the data in the memory database with timestamps
-and durations, and makes it easier to save all results at the end of
-the game (see point 6).
+and durations, and, moreover, it makes it easier to save all results
+at the end of the game (see point 6).
 
 Replace step 2. of Example 1. with:
 
