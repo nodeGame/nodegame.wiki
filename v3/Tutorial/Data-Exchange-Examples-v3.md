@@ -77,7 +77,7 @@ node.game.pl.each(function(player) {
 
 **Client-Side (player.js).**
 
-5. Display total money won to the user.
+5. Display the total amount won by the user.
 
 ```javascript
 // Listen to the WIN message.
