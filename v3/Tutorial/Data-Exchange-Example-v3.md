@@ -3,6 +3,8 @@
 - follows from: [Client Types](Client-Types-v3)
 
 
+Here we show a full example about how to exchange data between a
+player and the server.
 
 ### Example 1: general exchange between a player and the server.
 
