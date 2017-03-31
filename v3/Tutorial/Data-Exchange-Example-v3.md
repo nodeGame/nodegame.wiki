@@ -4,7 +4,7 @@
 
 
 Here we show a few full examples about how to exchange data between a
-player and the server. As we have seen already in the [client types
+player and the server. As we have already seen in the [client types
 page](Client-Types-v3), the client-side code should go in file
 `player.js`, and the server-side code should go in file `logic.js`.
 
