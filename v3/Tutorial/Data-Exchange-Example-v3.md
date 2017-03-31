@@ -15,10 +15,9 @@ page](Client-Types-v3), the client-side code should go in file
 1. Get the input from user and validate it.
 
 ```javascript
-// Assuming user used an input form.
+// Assuming user typed a numeric value in an input form.
 var value = W.getElementById('myFormId').value;
-// Assuming you want a numeric value, 
-// you need to parse it and check its range, say 0-10.
+// Parse the input and validate its range, say 0-10.
 var parsedValue = JSUS.isInt(value, 0, 10); // See also JSUS.isNumber.
 if (false === parsedValue) {
     alert('Invalid value: ' + value);
@@ -29,14 +28,14 @@ if (false === parsedValue) {
 2. Send the input to the server.
 
 ```javascript
-// Now you need to send the value to the server.
+// Send the value to the server.
 node.say('USER_INPUT', 'SERVER', parsedValue);
 ```
 
 **Server-Side (logic.js).**
 
-3. Declare an event-listener on incoming data: USER_INPUT. 
-Save the data to registry.
+3. Declare an event-listener on incoming data: USER_INPUT, and save
+the data into the channel's registry.
 
 ```javascript
 node.on.data('USER_INPUT', function(msg) {
