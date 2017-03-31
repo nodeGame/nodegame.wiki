@@ -65,7 +65,7 @@ node.game.pl.each(function(player) {
 
 **Client-Side (player.js).**
 
-5. Display total money win to the user.
+5. Display total money won to the user.
 
 ```javascript
 // Listen to the WIN message.
@@ -76,6 +76,9 @@ node.on.data('WIN', function(msg) {
 ```
 
 ### Example 2: Submit data at the end of a step
+
+Let us assume, that after the user typed the numeric value in the
+input form, the step ends.
 
 If you want to submit one value per step (no more actions in the same
 step).  If you want to save the payoff of the user at the end of each
