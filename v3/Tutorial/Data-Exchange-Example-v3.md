@@ -42,7 +42,7 @@ node.on.data('USER_INPUT', function(msg) {
       var parsedValue = msg.data;
       // Important! Re-validate the incoming data if sensitive (for example,
       // it is used to compute payoffs).
-      // Manipulate  the input (e.g. multiply by 1.5).
+      // Manipulate the input (e.g. exchange from input to a monetary value).
       parsedValue *= 1.5;
       // Store the value in the registry under the ID of the player (msg.from).
       var userData = channel.registry.getClient(msg.from);
@@ -51,8 +51,8 @@ node.on.data('USER_INPUT', function(msg) {
 });
 ```
 
-4. At the end of the game, you want to notify all **connected**
-players of their total win.
+4. At the end of the game, you want to notify all connected players of
+their total win.
 
 ```javascript
 // Loop through all connected players.
@@ -63,7 +63,7 @@ node.game.pl.each(function(player) {
 });
 ```
 
-**Client-Side (player.callbacks.js or player.js).**
+**Client-Side (player.js).**
 
 5. Display total wins to the user.
 
@@ -75,32 +75,30 @@ node.on.data('WIN', function(msg) {
 });
 ```
 
-### Example 2: submit data at the end of a step
+### Example 2: Submit data at the end of a step
 
-f you want to submit one value per step (no more actions in the same
+If you want to submit one value per step (no more actions in the same
 step).  If you want to save the payoff of the user at the end of each
 step. This solution has the advantage of storing the data in the
 memory database with timestamps and durations (see point 6).
 
-Replace step 2. with:
+Replace step 2. of Example 1. with:
 
 ```javascript.
 node.done({ USER_INPUT: value});
 ```
 
-Replace step 3. with:
+Replace step 3. of Example 1. with:
 
 ```javascript
 node.game.memory.on('insert', function(item) {
     if ('string' === typeof item.USER_INPUT) {
-        // Save data to registry, the same as in Solution 1.        
+        // Save data to registry, the same as in Example 1.        
     }
 });
 ```
 
-6. Save all results
-
-// Saves all results in the data/ folder.
+6. Saves all results in the `data/` folder of the game.
 
 ```javascript
 node.game.memory.save('myresults.json');
