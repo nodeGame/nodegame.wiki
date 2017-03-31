@@ -27,7 +27,7 @@ to test the correct functioning of the experiment.
 ## Implementation
 
 Each client type is defined in a separate file inside the
-`game/client_types/` directory. So, for example,
+`game/client_types/` directory. So, for example:
 
 - the _player_ client type is defined in: `game/client_types/player.js`,
 - the _logic_ client type is defined in: `game/client_types/logic.js`.
