@@ -123,6 +123,18 @@ node.game.memory.on('insert', function(item) {
 node.game.memory.save('myresults.json');
 ```
 
+### Example 3: Multiple submit of data
+
+In case a user makes decision multiples times in a step, and all
+decision must be recorded and saved into the results, `node.set`
+should be used, instead of `node.done`.
+
+Replace step 2. of Example 2. with:
+
+```javascript.
+node.set({ USER_INPUT: value});
+```
+
 ## Next Topics
 
 * [Matches players and assign them roles](Matching-Roles-Partners-v3) 
