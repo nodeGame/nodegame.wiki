@@ -26,7 +26,7 @@ nodeGame?](#q_language)
 iframe?](#q_iframe)
 4. [I have updated the default game template, how do I see if my
 changes are working?](#q_see_changes)
-5. [How do I integrate libraries such as JQuery or Raphael.js with nodeGame?](#q_raphaeljs)
+5. [How do I integrate libraries such as JQuery or Raphael.js in nodeGame?](#q_raphaeljs)
 6. [How do I define a global variable?](#q_globalvariables)
 7. [How do I debug nodeGame?](#q_debug)
 8. [I enabled authorization and I got this error: `GameLoader.loadAuthDir: channel "XXX": auth is enabled, but file "channel.credentials.js"/"channel.secret.js" not found. Check the channel/ directory.` What can I do?](#q_secret)
@@ -338,7 +338,7 @@ _Note_: If you make changes inside an html page, you can see its
 effects by refreshing the browser without restarting nodegame.
 
 <a name="q_raphaeljs"></a>
-5. **How do I integrate libraries such as JQuery and Raphael.js with
+5. **How do I integrate libraries such as JQuery and Raphael.js in
 nodeGame?**
 
 Sometimes you need to load a special library in a particular step of
