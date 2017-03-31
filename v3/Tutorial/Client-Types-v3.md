@@ -27,9 +27,10 @@ to test the correct functioning of the experiment.
 ## Implementation
 
 Each client type is defined in a separate file inside the
-`game/client_types/` directory. So, for example, the _player_ client
-type is defined in file `game/client_types/player.js`, and the _logic_
-client type is defined in `game/client_types/logic.js`
+`game/client_types/` directory. So, for example,
+
+- _player_ client type: `game/client_types/player.js`,
+- _logic_ client type: `game/client_types/logic.js`.
 
 Client types are constructed by adding properties to the "empty"
 stages and steps created in the game sequence, and available through
