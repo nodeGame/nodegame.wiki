@@ -101,7 +101,7 @@ their still responsive.
      before a dispatch and non-responding clients are
      disconnected. This option is particularly useful if 
      `POOL_SIZE` is large. Notice: pinging is skipped if 
-     mode is 'WAIT_FOR_N_PLAYERS' and `POOL_SIZE` is 1. (Default: TRUE)
+     mode is `WAIT_FOR_N_PLAYERS` and `POOL_SIZE` is 1. (Default: TRUE)
 
 * **PING\_MAX\_REPLY\_TIME**: (number > 0) The number of milliseconds
     to wait for a reply from a PING. (Default: 3000)
@@ -136,7 +136,7 @@ their still responsive.
 * **PLAYER\_GROUPING**: (function) Creates groups of players to be
      assigned to treatments. This method is alternative to "sorting"
      and will be invoked only if the number of connected players >
-     GROUP\_SIZE. E.g:
+     `GROUP_SIZE`. For example:
      ```javascript
      function(playerList, groupsRequired) {
          return [ [ pl1, pl2 ] [ pl3, pl4 ] ];
