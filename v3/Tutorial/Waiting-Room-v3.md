@@ -18,7 +18,7 @@ same option in a different way. Available modes:
         waiting room still checks whether enough players are connected
         to start the game).
 
-* **POOL\_SIZE**: (integer|undefined) number of players that must be 
+* **POOL\_SIZE**: (integer|undefined) number of players that must be
   connected to start a new dispatch. If undefined, it is equal
   to `GROUP_SIZE`.
 
@@ -53,7 +53,7 @@ same option in a different way. Available modes:
 * **ON\_TIMEOUT\_SERVER**: (function) If set, this function will be
   executed on the server the the MAX\_WAIT\_TIME timer expires. The
   context of execution is `WaitingRoom`.
-    
+
 * **START\_DATE**: (string|object) Overrides `MAX_WAIT_TIME`. Accepted
 values are any valid argument to `Date` constructor, for example:
 `December 24, 2016 23:59:59`, or `new Date().getTime() + 30000`,
@@ -63,7 +63,55 @@ values are any valid argument to `Date` constructor, for example:
   FALSE. Notice the game must support adding players while it is
   running.
 
-### Advanced Options
+* **DISCONNECT\_IF\_NOT\_SELECTED**: (boolean) If TRUE, it disconnects
+  all clients not selected for a dispatch. (Default: FALSE)
+
+
+
+### Events Options
+
+All callbacks receive as first parameter the waiting room object itself.
+
+* **ON\_OPEN**: (function) Callback executed when the waiting room
+    becomes "open". Receives as first parameter the waiting room object itself.
+
+* **ON\_CLOSE**: (function) Callback executed when the waiting room
+    becomes "close".
+
+* **ON\_CONNECT**: (function) Callback executed when a client connects.
+
+* **ON\_DISCONNECT**: (function) Callback executed when a client disconnects.
+
+* **ON\_INIT**: (function) Callback executed after the settings have been parsed
+
+* **ON\_DISPATCH**: (function) Callback executed just _before_ starting a
+    new dispatch. Receives the options of the dispatch call as second parameter.
+
+* **ON\_DISPATCHED**: (function) Callback executed at the end of a dispatch
+    call. Receives the options of the dispatch call as second parameter.
+
+* **ON\_FAILED\_DISPATCH (function) Callback executed if a dispatch
+    attempt fails. Receives the options of the dispatch call as
+    second parameter, and optionally the error message as third parameter.
+
+### Ping options
+
+By default, before every dispatch, all connected clients are pinged
+to make sure their still responsive.
+
+* **PING_BEFORE\_DISPATCH**: (boolean) If TRUE, all players are pinged
+     before a dispatch and non-responding clients are
+     disconnected. This option is particularly useful if the
+     POOL\_SIZE is large. Notice: if only one player is needed and
+     mode is 'WAIT\_FOR\_N\_PLAYERS' pinging is skipped. Default TRUE
+
+* **PING\_MAX\_REPLY\_TIME**: (number > 0) The number of milliseconds
+    to wait for a reply from a PING. (Default: 3000)
+
+* **PING\_DISPATCH\_ANYWAY (boolean): If TRUE, dispatch continues even
+   if disconnections occur during the PING procedure. (Default: FALSE)
+
+### Grouping and Sorting Options
 
 * **PLAYER\_SORTING**: (function) Sorts the order of players before
    dispatching them. Sorting takes place only if the number of
@@ -96,16 +144,9 @@ values are any valid argument to `Date` constructor, for example:
          return [ [ pl1, pl2 ] [ pl3, pl4 ] ];
      }
      ```
-* **PING_BEFORE\_DISPATCH**: (boolean) If TRUE, all players are pinged
-     before a dispatch and non-responding clients are
-     disconnected. This option is particularly useful if the
-     POOL\_SIZE is large. Notice: if only one player is needed and
-     mode is 'WAIT\_FOR\_N\_PLAYERS' pinging is skipped. Default TRUE
 
-* **DISCONNECT\_IF\_NOT\_SELECTED**: (boolean) Forces the
-     disconnections of clients that have not been selected for a game
-     when dispatching. (Default: FALSE)
-     
+### Advanced Options
+
 * **logicPath**: (string) The path to a custom implementation of the
   wait room logic.
 
@@ -119,6 +160,6 @@ values are any valid argument to `Date` constructor, for example:
  * [Waiting Room Logic](https://github.com/nodeGame/nodegame-game-template/blob/master/waitroom/waitroom.js)
  * [Waiting Room Server](https://github.com/nodeGame/nodegame-server/blob/master/lib/rooms/WaitingRoom.js)
 
-## Go Back to 
+## Go Back to
 
 * [Home](Home)
