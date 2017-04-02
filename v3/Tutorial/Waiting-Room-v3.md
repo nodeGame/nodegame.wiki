@@ -108,7 +108,7 @@ to make sure their still responsive.
 * **PING\_MAX\_REPLY\_TIME**: (number > 0) The number of milliseconds
     to wait for a reply from a PING. (Default: 3000)
 
-* **PING\_DISPATCH\_ANYWAY (boolean): If TRUE, dispatch continues even
+* **PING\_DISPATCH\_ANYWAY** (boolean): If TRUE, dispatch continues even
    if disconnections occur during the PING procedure. (Default: FALSE)
 
 ### Grouping and Sorting Options
