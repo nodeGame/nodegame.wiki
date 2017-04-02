@@ -96,14 +96,14 @@ All callbacks receive as first parameter the waiting room object itself.
 
 ### Ping options
 
-By default, before every dispatch, all connected clients are pinged
-to make sure their still responsive.
+Before every dispatch, all connected clients are pinged to make sure
+their still responsive.
 
 * **PING_BEFORE\_DISPATCH**: (boolean) If TRUE, all players are pinged
      before a dispatch and non-responding clients are
-     disconnected. This option is particularly useful if the
-     POOL\_SIZE is large. Notice: if only one player is needed and
-     mode is 'WAIT\_FOR\_N\_PLAYERS' pinging is skipped. Default TRUE
+     disconnected. This option is particularly useful if 
+     `POOL_SIZE` is large. Notice: pinging is skipped if 
+     mode is 'WAIT_FOR_N_PLAYERS' and `POOL_SIZE` is 1. (Default: TRUE)
 
 * **PING\_MAX\_REPLY\_TIME**: (number > 0) The number of milliseconds
     to wait for a reply from a PING. (Default: 3000)
