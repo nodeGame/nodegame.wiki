@@ -22,8 +22,8 @@ same option in a different way. Available modes:
   to start a new dispatch.
 
 * **GROUP\_SIZE**: (integer) When `POOL_SIZE` players are connected,
-  groups of size `GROUP_SIZE` are formed and assigned to a new game
-  room. `GROUP_SIZE` must be smaller or equal to `POOL_SIZE`.
+  then groups of size `GROUP_SIZE` are formed and assigned to a new
+  game room. `GROUP_SIZE` must be smaller or equal to `POOL_SIZE`.
   Multiple game rooms will be created at the same time if `POOL_SIZE`
   is a multiple of `GROUP_SIZE`. If `POOL_SIZE` is larger than
   `GROUP_SIZE`, but not its exact multiple, then the players that will
