@@ -18,8 +18,8 @@ same option in a different way. Available modes:
         waiting room still checks whether enough players are connected
         to start the game).
 
-* **POOL\_SIZE**: (integer) POOL_SIZE players must be connected to start a
-  new dispatch.
+* **POOL\_SIZE**: (integer) number of players that must be connected
+  to start a new dispatch.
 
 * **GROUP\_SIZE**: (integer) When POOL\_SIZE players are connected,
   groups of size GROUP\_SIZE are formed and assigned to a new game
