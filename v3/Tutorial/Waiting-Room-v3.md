@@ -82,7 +82,7 @@ All callbacks receive as first parameter the waiting room object itself.
 
 * **ON\_DISCONNECT**: (function) Callback executed when a client disconnects.
 
-* **ON\_INIT**: (function) Callback executed after the settings have been parsed
+* **ON\_INIT**: (function) Callback executed after settings have been parsed.
 
 * **ON\_DISPATCH**: (function) Callback executed just _before_ starting a
     new dispatch. Receives the options of the dispatch call as second parameter.
