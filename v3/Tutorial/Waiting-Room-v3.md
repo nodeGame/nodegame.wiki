@@ -18,8 +18,9 @@ same option in a different way. Available modes:
         waiting room still checks whether enough players are connected
         to start the game).
 
-* **POOL\_SIZE**: (integer) number of players that must be connected
-  to start a new dispatch. If undefined, it is equal to `GROUP_SIZE`.
+* **POOL\_SIZE**: (integer|undefined) number of players that must be 
+  connected to start a new dispatch. If undefined, it is equal
+  to `GROUP_SIZE`.
 
 * **GROUP\_SIZE**: (integer) When `POOL_SIZE` players are connected,
   then a group of `GROUP_SIZE` players is formed and moved into a new
@@ -30,10 +31,17 @@ same option in a different way. Available modes:
   game room/s are randomly selected; those left out continue waiting
   until conditions for creating new game room are met again.
 
-* **CHOSEN\_TREATMENT**: (string|undefined) The name of the treatment that
-  will be chosen for the game rooms. If undefined, a random treatment
-  will be chosen. If equal to `treatment_rotate`, treatments will be
-  assigned sequentially to new game rooms.
+* **CHOSEN\_TREATMENT**: (string|function|undefined) The name of the
+  treatment that will be chosen for the game rooms. If undefined, a
+  random treatment is chosen. If equal to `treatment_rotate`,
+  treatments are sequentially assigned to new game rooms. If function,
+  it must return the name of the chosen treatment. For example:
+
+  ```javascript
+  function(treatments, roomCounter) {
+      return treatments[roomCounter % treatments.length];
+  }
+  ```
 
 * **MAX\_WAIT\_TIME**: (integer|undefined) The maximum number of
   milliseconds a player is allowed to wait in the waiting room. If
