@@ -23,13 +23,13 @@ same option in a different way. Available modes:
 
 * **GROUP\_SIZE**: (integer) When `POOL_SIZE` players are connected,
   groups of size `GROUP_SIZE` are formed and assigned to a new game
-  room. `GROUP_SIZE` must be smaller or equal to `POOL_SIZE`.  Multiple
-  game rooms will be created at the same time if `POOL_SIZE` is a
-  multiple of GROUP\_SIZE. If POOL\_SIZE is larger than `GROUP_SIZE`,
-  but not its exact multiple, then the players that will be moved
-  inside the game room randomly selected; the remaining ones will
-  continue waiting until conditions for creating new game rooms are
-  met again.
+  room. `GROUP_SIZE` must be smaller or equal to `POOL_SIZE`.
+  Multiple game rooms will be created at the same time if `POOL_SIZE`
+  is a multiple of `GROUP_SIZE`. If `POOL_SIZE` is larger than
+  `GROUP_SIZE`, but not its exact multiple, then the players that will
+  be moved inside the game room randomly selected; the remaining ones
+  will continue waiting until conditions for creating new game rooms
+  are met again.
 
 * **CHOSEN\_TREATMENT**: (string|undefined) The name of the treatment that
   will be chosen for the game rooms. If undefined, a random treatment
