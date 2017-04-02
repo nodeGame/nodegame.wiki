@@ -66,8 +66,6 @@ values are any valid argument to `Date` constructor, for example:
 * **DISCONNECT\_IF\_NOT\_SELECTED**: (boolean) If TRUE, it disconnects
   all clients not selected for a dispatch. (Default: FALSE)
 
-
-
 ### Events Options
 
 All callbacks receive as first parameter the waiting room object itself.
@@ -94,7 +92,7 @@ All callbacks receive as first parameter the waiting room object itself.
     attempt fails. Receives the options of the dispatch call as
     second parameter, and an error message as third parameter -- if available.
 
-### Ping options
+### Ping Options
 
 Before every dispatch, all connected clients are pinged to make sure
 their still responsive.
