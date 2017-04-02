@@ -113,7 +113,7 @@ their still responsive.
 
 * **PLAYER\_SORTING**: (function) Sorts the order of players before
    dispatching them. Sorting takes place only if the number of
-   connected players > GROUP\_SIZE and option PLAYER\_GROUPING is
+   connected players > `GROUP_SIZE` and option `PLAYER_GROUPING` is
    undefined. Accepted values:
    - "timesNotSelected": (default) gives priority to players that
         have not been selected in previous dispatch calls
