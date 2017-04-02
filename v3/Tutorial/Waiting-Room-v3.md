@@ -12,17 +12,17 @@ its settings are stored in file `waitroom/waitroom.js`.
 room. Each mode requires different settings, and might interpret the
 same option in a different way. Available modes:
 
-   - ´WAIT_FOR_N_PLAYERS´: the game starts as soon as the desired
+   - `WAIT_FOR_N_PLAYERS`: the game starts as soon as the desired
         number of players is connected.
-   - ´TIMEOUT´: a date and a time in the future is scheduled (the
+   - `TIMEOUT`: a date and a time in the future is scheduled (the
         waiting room still checks whether enough players are connected
         to start the game).
 
 * **POOL\_SIZE**: (integer) POOL_SIZE players must be connected to start a
   new dispatch.
 
-* **GROUP\_SIZE**: (integer) When POOL\_SIZE players are connected, groups
-  of size GROUP\_SIZE will be formed and assigned to a new game
+* **GROUP\_SIZE**: (integer) When POOL\_SIZE players are connected,
+  groups of size GROUP\_SIZE are formed and assigned to a new game
   room. GROUP\_SIZE must be smaller or equal to POOL\_SIZE, and
   multiple game rooms will be created at the same time if POOL\_SIZE
   is a multiple of GROUP\_SIZE. If POOL\_SIZE is larger than
