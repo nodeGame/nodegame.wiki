@@ -92,7 +92,7 @@ All callbacks receive as first parameter the waiting room object itself.
 
 * **ON\_FAILED\_DISPATCH**: (function) Callback executed if a dispatch
     attempt fails. Receives the options of the dispatch call as
-    second parameter, and optionally the error message as third parameter.
+    second parameter, and an error message as third parameter -- if available.
 
 ### Ping options
 
