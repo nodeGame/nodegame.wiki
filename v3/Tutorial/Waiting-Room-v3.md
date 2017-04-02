@@ -90,7 +90,7 @@ All callbacks receive as first parameter the waiting room object itself.
 * **ON\_DISPATCHED**: (function) Callback executed at the end of a dispatch
     call. Receives the options of the dispatch call as second parameter.
 
-* **ON\_FAILED\_DISPATCH (function) Callback executed if a dispatch
+* **ON\_FAILED\_DISPATCH**: (function) Callback executed if a dispatch
     attempt fails. Receives the options of the dispatch call as
     second parameter, and optionally the error message as third parameter.
 
