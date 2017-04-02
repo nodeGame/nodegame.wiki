@@ -12,7 +12,7 @@ its settings are stored in file `waitroom/waitroom.js`.
 room. Each mode requires different settings, and might interpret the
 same option in a different way. Available modes:
 
-   - `WAIT_FOR_N_PLAYERS`: the game starts as soon as the desired
+   - `WAIT_FOR_N_PLAYERS`: a new game starts as soon as the desired
         number of players is connected.
    - `TIMEOUT`: a date and a time in the future is scheduled (the
         waiting room still checks whether enough players are connected
@@ -22,14 +22,13 @@ same option in a different way. Available modes:
   to start a new dispatch.
 
 * **GROUP\_SIZE**: (integer) When `POOL_SIZE` players are connected,
-  then groups of size `GROUP_SIZE` are formed and assigned to a new
-  game room. `GROUP_SIZE` must be smaller or equal to `POOL_SIZE`.
-  Multiple game rooms will be created at the same time if `POOL_SIZE`
-  is a multiple of `GROUP_SIZE`. If `POOL_SIZE` is larger than
-  `GROUP_SIZE`, but not its exact multiple, then the players that will
-  be moved inside the game room randomly selected; the remaining ones
-  will continue waiting until conditions for creating new game rooms
-  are met again.
+  then a group of `GROUP_SIZE` is formed and moved into a new game
+  room. `GROUP_SIZE` must be smaller or equal to `POOL_SIZE`. If
+  `POOL_SIZE` is larger than `GROUP_SIZE`, then multiple game rooms
+  are be created at the same time. If `POOL_SIZE` is not an exact
+  multiple of `GROUP_SIZE`, then the players to move inside the new
+  game room/s are randomly selected; those left out continue waiting
+  until conditions for creating new game room are met again.
 
 * **CHOSEN\_TREATMENT**: (string|undefined) The name of the treatment that
   will be chosen for the game rooms. If undefined, a random treatment
