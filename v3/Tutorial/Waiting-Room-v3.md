@@ -19,7 +19,7 @@ same option in a different way. Available modes:
         to start the game).
 
 * **POOL\_SIZE**: (integer) number of players that must be connected
-  to start a new dispatch.
+  to start a new dispatch. If undefined, it is equal to `GROUP_SIZE`.
 
 * **GROUP\_SIZE**: (integer) When `POOL_SIZE` players are connected,
   then a group of `GROUP_SIZE` is formed and moved into a new game
