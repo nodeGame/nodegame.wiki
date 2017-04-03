@@ -76,9 +76,11 @@ All callbacks receive as first parameter the waiting room object itself.
 * **ON\_CLOSE**: (function) Callback executed when the waiting room
     becomes "close".
 
-* **ON\_CONNECT**: (function) Callback executed when a client connects.
+* **ON\_CONNECT**: (function) Callback executed when a client connects. Receives
+    a player object as second parameter.
 
 * **ON\_DISCONNECT**: (function) Callback executed when a client disconnects.
+    Receives a player object as second parameter.
 
 * **ON\_INIT**: (function) Callback executed after settings have been parsed.
 
