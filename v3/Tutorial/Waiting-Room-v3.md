@@ -52,7 +52,8 @@ same option in a different way. Available modes:
 
 * **ON\_TIMEOUT\_SERVER**: (function) If set, this function will be
   executed on the server the the MAX\_WAIT\_TIME timer expires. The
-  context of execution is `WaitingRoom`.
+  context of execution is `WaitingRoom`, and takes as parameter a
+  player object.
 
 * **START\_DATE**: (string|object) Overrides `MAX_WAIT_TIME`. Accepted
 values are any valid argument to `Date` constructor, for example:
