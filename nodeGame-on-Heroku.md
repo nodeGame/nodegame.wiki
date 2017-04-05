@@ -65,3 +65,8 @@
     ```
     heroku open 
     ```
+10. If somethings goes wrong, you can look at the logs:
+
+    ```
+    heroku logs
+    ```
