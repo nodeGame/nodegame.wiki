@@ -118,8 +118,7 @@ Important! Make sure to assign the qualification also to dropouts.
 
 ## Next
 
-* [Literature and Other Readings on AMT]
-  (https://github.com/nodeGame/nodegame/wiki/AMT)
+* [Other Readings on AMT](https://github.com/nodeGame/nodegame/wiki/AMT)
 
 ## Source
 
