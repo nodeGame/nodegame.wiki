@@ -1,3 +1,18 @@
+## 10/26/2017 Update!
+
+NodeGame v.4 special preview in occasion of the [Code@MIT
+2017](http://ide.mit.edu/events/2017-conference-digital-experimentation-code)
+conference.
+
+- Install [node.js](http://nodejs.org).
+- Install [git](https://git-scm.com/).
+- Download [nodeGame installer](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/nodegame-installer).
+- Install nodeGame v.4 with the command: `node nodegame-installer.js @dev --branch v4`.
+- Follow instructions on screen.
+
+- To install nodeGame v.3.5 use: `node nodegame-installer.js @3.5.1`.
+
+
 ## nodeGame v. 3.x User Manual
 
 * **FAQ**
