@@ -6,7 +6,7 @@ conference.
 
 - Install [node.js](http://nodejs.org).
 - Install [git](https://git-scm.com/).
-- Download [nodeGame installer](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/nodegame-installer).
+- Download [nodeGame installer](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/nodegame-installer/js).
 - Install nodeGame v.4 with the command: `node nodegame-installer.js @dev --branch v4`.
 - Follow instructions on screen.
 
