@@ -10,7 +10,9 @@ conference:
 - Install nodeGame v.4 with the command: `node nodegame-installer.js @dev --branch v4`
 - Follow instructions on screen
 
-- To install nodeGame v.3.5 use: `node nodegame-installer.js @3.5.1`
+nodeGame v4 is still in beta, so feedback is highly appreciated.
+
+To install nodeGame v.3.5 use: `node nodegame-installer.js @3.5.1`
 
 
 ## nodeGame v. 3.x User Manual
