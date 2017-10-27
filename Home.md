@@ -2,7 +2,7 @@
 
 NodeGame v.4 special preview in occasion of the [Code@MIT
 2017](http://ide.mit.edu/events/2017-conference-digital-experimentation-code)
-conference.
+conference:
 
 - Install [node.js](http://nodejs.org)
 - Install [git](https://git-scm.com/)
