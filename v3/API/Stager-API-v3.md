@@ -84,6 +84,41 @@ adds a new stage with id `mystage` containing steps `step1`, `step2`,
 is not found in the stager is automatically create with a default
 callback.
 
+#### Aliases
+
+The following commands are aliases, and can be used interchangeably:
+
+- .stage: .next
+- .repeatStage: .repeat
+- .loopStage: .loop
+- .doLoopStage: .doLoop
+
+
+#### Chaining
+
+The stager commands return the stager itself, so it is possible to chain methods
+together for a more compact script. The following snippets are equivalent:
+
+```javascript
+stager.next('stage1').next('stage2').repeat('stage3', 2);
+
+// is equivalent to:
+
+stager.next('stage1');
+stager.next('stage2');
+stager.repeat('stage3', 2);
+
+// is equivalent to:
+
+stager.stage('stage1').stage('stage2').repeatStage('stage3', 2)
+
+// is equivalent to:
+
+stager.stage('stage1');
+stager.stage('stage2');
+stager.repeatStage('stage3', 2);
+```
+
 ### Step Properties
 
 When a step is executed it exposes a set of set properties to its
