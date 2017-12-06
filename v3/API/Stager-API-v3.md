@@ -72,7 +72,7 @@ is added automatically.
 #### Looping a stage
 
 When you want to repeat stage, but you do not know in advance how many times,
-you can specify a loop 
+you can specify a loop or a doLoop:
 
 ```javascript
 
