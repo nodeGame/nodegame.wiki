@@ -67,7 +67,35 @@ Notice that no step was added to `stage 1` and `stage 3`. In this
 case, a default step named with the same name of the containing stage
 is added automatically.
 
+
+
 #### Looping a stage
+
+When you want to repeat stage, but you do not know in advance how many times,
+you can specify a loop 
+
+```javascript
+
+// Evaluates condition **before** entering the stage,
+// the whole stage can be skipped if the condition is already false.
+stager.loopStage('stage 2', function() {
+   // Returns true for executing one more iteration of the loop.
+   if (PLAYER_NOT_AGREEMENT) return true;
+   else return false;
+});
+
+
+// doLoop executes the stage at least once, then it behaves like loop.
+stager.doLoopStage('stage 2', function() {
+   // Returns true for executing one more iteration of the loop.
+   if (PLAYER_NOT_AGREEMENT) return true;
+   else return false;
+});
+
+```
+
+
+#### Specifying a stage object directly
 
 Finally, it is possible to specify the stage and its steps in one
 command. For example:
@@ -83,6 +111,7 @@ adds a new stage with id `mystage` containing steps `step1`, `step2`,
 `step3` into the sequence. The stage id must be unique. Any step that
 is not found in the stager is automatically create with a default
 callback.
+
 
 #### Aliases
 
