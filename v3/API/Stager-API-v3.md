@@ -97,8 +97,7 @@ stager.doLoopStage('stage 2', function() {
 
 #### Specifying a stage object directly
 
-Finally, it is possible to specify the stage and its steps in one
-command. For example:
+It is possible to specify the stage and its steps in one command. For example:
 
 ```javascript
 stager.stage({
