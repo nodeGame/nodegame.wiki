@@ -7,7 +7,6 @@
 
 The stager defines the game sequence using blocks, stages, and steps.
 
-
 ### Quick Start
 
 Assuming you have access to a Stager object named `stager`, you can
@@ -63,10 +62,26 @@ stager.stage('stage 3');
 leads to the following game sequence: `stage 1`, `step 2.1`, `step
 2.2`, `step 2.1`, `step 2.2`, `step 2.1`, `step 2.2`, and `stage 3`.
 
-Notice that no step was added to `stage 1` and `stage 3`. In this
-case, a default step named with the same name of the containing stage
-is added automatically.
+Notice that no step was explicitely added to `stage 1` and `stage 3`. In this
+case, a default step named with the same name of the containing stage is added
+automatically.
 
+
+#### Specifying a stage object directly
+
+It is possible to specify the stage and its steps in one command. For example:
+
+```javascript
+stager.stage({
+    id: 'mystage',
+    steps: [ 'step1', 'step2', 'step3' ]
+});
+```
+
+adds a new stage with id `mystage` containing steps `step1`, `step2`,
+`step3` into the sequence. The stage id must be unique. Any step that
+is not found in the stager is automatically create with a default
+callback.
 
 
 #### Looping a stage
@@ -93,23 +108,44 @@ stager.doLoopStage('stage 2', function() {
 });
 
 ```
+#### Game Over
 
+Optionally, a game over command can be set at the end of the sequence. For
+example:
 
-#### Specifying a stage object directly
-
-It is possible to specify the stage and its steps in one command. For example:
 
 ```javascript
-stager.stage({
-    id: 'mystage',
-    steps: [ 'step1', 'step2', 'step3' ]
-});
+stager.stage('stage 1')
+
+stager.repeatStage('stage 2', 3);
+
+stager.step('step 2.1');
+stager.step('step 2.2');
+
+stager.stage('stage 3');
+
+stager.gameover();
+
 ```
 
-adds a new stage with id `mystage` containing steps `step1`, `step2`,
-`step3` into the sequence. The stage id must be unique. Any step that
-is not found in the stager is automatically create with a default
-callback.
+After the last stage is done, the gameover call will set the stage of the game
+to GAME_OVER, and it won't be possible to step back or forth into the game,
+unless re-initialized.
+
+The call to game over triggers the `onGameOver` callback, if one has been
+defined by the user.
+
+
+```javascript
+stager.onGameOver(function() {
+   // Possible actions:
+   // - Store results
+   // - Move clients to another room
+   // - Destroy room
+});
+
+
+```
 
 
 #### Aliases
@@ -149,12 +185,8 @@ stager.repeatStage('stage3', 2);
 
 ### Step Properties
 
-When a step is executed it exposes a set of set properties to its
-callback function and to other nodeGame's components. 
-
-Step property can be defined in three ways: `before`, `after`, or `at
-the time of` insertion of the step into the sequence, as shown in the
-example below.
+When a step is executed it exposes a set of properties to its callback function
+and to other nodeGame's components.
 
 All step properties are optional, but one: the step callback function
 is (`cb`).
@@ -162,8 +194,9 @@ is (`cb`).
 
 #### Step callback functions
 
-Each step must be associated to a callback function. This can be
-specified in different ways.
+Each step must be associated to a callback function. This can be specified in
+three ways: _before_, _after_, or at the time of _insertion_ into the games
+sequence, as shown in the examples below.
 
 * Extending the step _after_ it was inserted:
 
@@ -205,6 +238,7 @@ stager.createStep({
     cb: function() { console.log('Hi! I am step 2.2'); }
 });
 
+// Must follow something like:
 // stager.stage('stage 2').step('step 2.2');
 ```
 
@@ -222,11 +256,6 @@ Here is the list of standard nodeGame properties and their explanation:
    Performs a final checking before stepping. The function will be
    executed when `node.done()` is called, and if it returns `TRUE`,
    the step-rule will be invoked, otherwise the stepping process is halted.
-
-* `stepRule`: function|string <br>
-   Defines the condition for the client to enter into the next step / stage.
-   If the function returns `TRUE`, the next stage in the game-sequence will
-   be executed.
 
 * `init`: function <br>
    Defines an initialization function executed before each stage /
@@ -261,6 +290,11 @@ Here is the list of standard nodeGame properties and their explanation:
    frame. Available only if nodeGame client is executed in the
    browser. See the `loadFrame` method of the
    [Window API](Window-API-v3).
+
+* `stepRule`: function|string <br>
+   Defines the condition for the client to enter into the next step / stage.
+   If the function returns `TRUE`, the next stage in the game-sequence will
+   be executed.
 
 #### Step properties inheritance
 
