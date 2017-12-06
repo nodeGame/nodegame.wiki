@@ -188,8 +188,7 @@ stager.repeatStage('stage3', 2);
 When a step is executed it exposes a set of properties to its callback function
 and to other nodeGame's components.
 
-All step properties are optional, but one: the step callback function
-is (`cb`).
+All step properties are optional, but one: the step callback function (`cb`).
 
 
 #### Step callback functions
