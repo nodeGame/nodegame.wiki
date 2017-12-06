@@ -133,7 +133,7 @@ to GAME_OVER, and it won't be possible to step back or forth into the game,
 unless re-initialized.
 
 The call to game over triggers the `onGameOver` callback, if one has been
-defined by the user.
+defined by the user (see Section "Init and GameOver").
 
 
 ```javascript
