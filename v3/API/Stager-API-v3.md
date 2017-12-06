@@ -88,10 +88,10 @@ callback.
 
 The following commands are aliases, and can be used interchangeably:
 
-- .stage: .next
-- .repeatStage: .repeat
-- .loopStage: .loop
-- .doLoopStage: .doLoop
+- `.stage` -> .next
+- `.repeatStage` -> .repeat
+- `.loopStage` -> .loop
+- `.doLoopStage`-> .doLoop
 
 
 #### Chaining
