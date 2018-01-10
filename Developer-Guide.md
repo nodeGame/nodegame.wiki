@@ -79,7 +79,7 @@ For convenience, create an alias in your Git configuration file
 
 ## NodeGame Events
 
-See the list of all nodeGame [events](Events).
+See the list of all nodeGame [events](Events-v3).
 
 ## Writing Code
 
