@@ -1,6 +1,6 @@
 
 - [AMT web site](https://www.mturk.com/)
-- [Official Mechanical Turk blog] (https://blog.mturk.com/)
+- [Official Mechanical Turk blog](https://blog.mturk.com/)
 
 ### Social experiments using AMT
 
