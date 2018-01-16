@@ -1,34 +1,70 @@
 # nodeGame Developer Guide
 
-## Installation
+## Installation and Overview
 
-1. Download the version 4.x of [Node.js](http://nodejs.org) for your
-   platform.
-2. Download the latest version of [Git](http://www.git-scm.com) for your
-   platform.
-3. Get the latest sources from GitHub via the [Mac/Linux]
-(https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.sh)
-   or [Windows]
-(https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.cmd)
-   installer script.
+Install the latest version of nodeGame v.4 using the command:
 
-There is a separate developer's [install script]
-(https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.dev.sh)
-available for nodeGame contributors.
-It automatically places Git-hooks in all sub-modules which enables some
-automatic code-style enforcement and automatic doc-building on committing.
+`node nodegame-installer.js @dev --branch v4` (for details see [Home](Home)).
 
-## Compiling the Code
+Inside the `node_modules` folder you will find several
+dependencies. Specifically, nodeGame is composed by following submodules:
 
-### Building nodeGame
+ - **JSUS**: Functional programming helper library shared across all submodules
+ - **NDDB**: Javascript database shared by client, window, widgets and server
+ - **nodegame-server**: Handles all connections and game rooms
+ - **nodegame-client**: Core library for all connecting clients (remotely), but also bots and logics
+ - **nodegame-window**: Handles the manipulation of the page
+ - **nodegame-widgets**: Collection of reusable components
+ - **nodegame-requirements**: Contains collection of functions for handling testing of requirements.
+ - **nodegame-game-template**: Collection of default files used if a game does not implement them.
+ - **nodegame-monitor**: Handles the monitor interface
+ - **nodegame-generator**: Generates new games from a boiler plate.
 
-If you make changes in the code, you will have to run the build
-scripts to update the files necessary for running nodeGame:
+The following modules are experimental, or outdated:
 
-1. Do your changes in the module of your choice.
-2. In that module: `node bin/make.js build -a`
-3. Go to the server module (`nodegame/node_modules/nodegame-server`) and type:
-   `node bin/make.js build-client -a -o nodegame-full`
+ - **shelf.js**: handles settings of cookies and access to local storage
+ - **nodegame-db**: generic interface to a database
+ - **nodegame-mongodb**: interface to MongoDb
+ - **descil-mturk**: interface to the ETH Zurich Decision Science Laboratory API.
+
+## Preparation
+
+Git-hooks enable some automatic code-style enforcement and automatic
+doc-building on committing.
+
+Copy the file `git-hooks/pre-commit` in every submodule git folder, for example
+for nodegame-server it would be:
+
+``cp git-hooks/pre-commit node_modules/nodegame-server/.git/hooks/``
+
+## Making Changes and Building nodeGame
+
+NodeGame server caches a copy of the file that is sent to the clients upon
+connection under `nodegame-server/public/javascripts/nodegame-full.js`. So, if
+you make changes to any of the following modules:
+
+   - JSUS
+   - NDDB
+   - nodegame-server
+   - nodegame-client
+   - nodegame-window
+   - nodegame-widgets
+
+you will need to rebuild the copy sent to the clients. To do so, start the
+server with the `-b` (build) option, followed by the name of the modules you
+have changed. Examples:
+
+If you made a change to a widget you need to run:
+
+``node launcher -b widgets``
+
+If you made a change to a widget and the window:
+
+``node launcher -b widgets,window``
+
+If you just made a change to the client:
+
+``node launcher -b``
 
 ### Debugging
 
