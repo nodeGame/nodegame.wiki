@@ -62,7 +62,7 @@ If you made a change to a widget and the window:
 
 ``node launcher -b widgets,window``
 
-If you just made a change to the client:
+If you just made a change to the client, you do not need to pass extra params:
 
 ``node launcher -b``
 
@@ -77,41 +77,6 @@ for further information.
 Furthermore, nodeGame can be executed in debug-mode if the flag
 `node.debug` is set to TRUE. In debug-mode all errors will be
 thrown. Otherwise, nodeGame will try to catch them.
-
-### Building documentation
-
-After changing code and especially documentation comments for a module, it is
-recommended to re-build the HTML documentation with `node bin/make.js doc`.
-
-This is done automatically with every `git commit` if the developer's install
-script was used or the [pre-commit]
-(https://raw.githubusercontent.com/nodeGame/nodegame/master/git-hooks/pre-commit)
-Git-hook was copied over from `nodegame/git-hooks/`.
-
-To get the updated documentation onto a module's GitHub page (e.g.
-http://nodegame.github.io/nodegame-server/docs/index.js.html), execute the
-following command in the master branch:
-
-`git checkout gh-pages && git merge master && git pull && git push &&
-git checkout master`
-
-For convenience, create an alias in your Git configuration file
-(`~/.gitconfig` on Linux):
-
-```
-...
-[alias]
-    pushpages = !git checkout gh-pages && git merge master && \
-      git pull && git push && git checkout master
-...
-```
-
-## Browse Sources
-
-- [Client](http://nodegame.github.io/nodegame-client/docs/index.js.html)
-- [Widgets](http://nodegame.github.io/nodegame-widgets/docs/index.js.html)
-- [Window](http://nodegame.github.io/nodegame-window/docs/index.js.html)
-- [Server](http://nodegame.github.io/nodegame-server/docs/index.js.html)
 
 ## NodeGame Events
 
@@ -358,4 +323,32 @@ Example:
  *   - success (boolean): Whether the drawing was successful
  */
 Circle.prototype.draw = function(options) { ... }
+```
+
+
+## Building documentation
+
+After changing code and especially documentation comments for a module, it is
+recommended to re-build the HTML documentation with `node bin/make.js doc`.
+
+This is done automatically with every `git commit` if the developer's the
+[pre-commit](https://raw.githubusercontent.com/nodeGame/nodegame/master/git-hooks/pre-commit)
+Git-hook was copied over from `nodegame/git-hooks/`.
+
+To get the updated documentation onto a module's GitHub page (e.g.
+http://nodegame.github.io/nodegame-server/docs/index.js.html), execute the
+following command in the master branch:
+
+`git checkout gh-pages && git merge master && git pull && git push &&
+git checkout master`
+
+For convenience, create an alias in your Git configuration file
+(`~/.gitconfig` on Linux):
+
+```
+...
+[alias]
+    pushpages = !git checkout gh-pages && git merge master && \
+      git pull && git push && git checkout master
+...
 ```
