@@ -57,8 +57,8 @@ purpose. In particular:
 9. It is recommended to also create another project called _Trouble
 Ticket_ with 0 dollars reward for submitting a HIT. In this project
 participant can report problems with your experimental HIT, and you
-will be able to assign them a bonus, in case they deserve it. In fact,
-there is no other way to pay them if for example they fail to submit
+will be able to assign them a bonus, if needed. In fact,
+there is no other way to pay them if, for example, they fail to submit
 their HIT in time for any reason.
 
 
