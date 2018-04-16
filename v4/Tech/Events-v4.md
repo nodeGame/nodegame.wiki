@@ -236,9 +236,10 @@ executed, a new stage has been loaded, the game has been paused, etc.
 - **RESUMED**: the client was resumed. Normal message-handler is in
     place again. See `node.game.resume`. 
 
-- **STEPPING**: the client is about to step into the next stage. What
-    follows next is: stage is updated, old event-handlers are cleared,
-    and the new step will be executed. See `node.game.step`.
+- **STEPPING**: the client is about to step into the next stage. Callback
+    handler receives the old and new game stages as input paramters. What
+    follows next is: stage is updated, old event-handlers are cleared, and the
+    new step will be executed. See `node.game.step`.
 
 - **STEP_CALLBACK_EXECUTED**: the step callback has been
     executed. _After_ this event handler, the `LOADED` event might be
