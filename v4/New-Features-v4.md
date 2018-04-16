@@ -15,13 +15,13 @@ occupying less space.
 3. **InfoPanel**: customizable drop-down panel to easily display and hide
 information under the header. [TODO add link, created page]
 
-4. **New Widgets and New Widgets Features**: [TODO add link, created page]
+4. **New Widgets and New Widgets Features**:
 
   _New Widgets_:
 
-  - `EndScreen`: widget displays information such earnings, exit code, feedback and email forms.
-  - `Feedback`: widget (compatible as Choice-Like widget).
-  - `EmailForm`: widget (compatible as Choice-Like widget).
+  - [EndScreen](EndScreen-Widget-v4): displays information such as earnings, exit code, feedback and email forms.
+  - [Feedback](Feedback-Widget-v4): collect feedback (compatible as Choice-Like widget).
+  - [EmailForm](EmailForm-Widget-v4)`: widget (compatible as Choice-Like widget).
 
   _New Widget features_:
 
@@ -37,7 +37,9 @@ information under the header. [TODO add link, created page]
       - `TEXTS.blinkTitle` and `SOUNDS.dispatch` sound can be disabled passing `false`.
 
 
-5. **Wait Screen Countdown**: a countdown is displayed in the gray wait screen after a player is done with current step. This way, he or she knows exactly what is the maximum waiting time.
+5. **Wait Screen Countdown**: a countdown is displayed in the gray wait screen
+after a player is done with current step. This way, he or she knows exactly what
+is the maximum waiting time.
 
 6. **Compute User Bonus**: `#GameRoom.computeBonus()` can be used to create save
 a bonus file and send bonus to each player. It integrates with widget
@@ -84,6 +86,7 @@ option noAuthCookie in the channel configuration.
 
 - Stefano Balietti <ste@nodegame.org>
 - Ewen Wang <wang.yuxu@husky.neu.edu>
+- Michael Yang <yangmichael@nyu.edu>
 - Don Morrison <dfm2@cmu.edu>
 
 ## Next Topics

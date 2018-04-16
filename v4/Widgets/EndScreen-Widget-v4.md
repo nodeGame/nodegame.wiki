@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="endscreen.png" alt="Illustration of the EndScreen widget">
+  <img src="end-screen-widget.jpeg" alt="Illustration of the EndScreen widget">
 </figure>
 
 ## Introduction
@@ -16,16 +16,21 @@ The email form and feedback form have client side data validation built in.
 
 ## Main Options
 
-- **headerMessage**: A string to display as the heading of the end screen. Default: `'Thank You for Participating!'`
-- **message**: A string for the body of the end screen. Default: `'You have now completed this task and your data has been saved. Please go back to the Amazon Mechanical Turk web site and submit the HIT.'`
-
-### Additional Options
-
 - **showEmailForm**: A boolean that, when set to true, enables the email form. Default: `true`
 - **showFeedbackForm**: A boolean that, when set to true, enables the feedback form. Default: `true`
 - **showTotalWin**: A boolean that, when set to true, displays the total money won during the game. Default: `true`
 - **showExitCode**: A boolean that, when set to true, displays the exit code received from the game. Default: `true`
-- **maxFeedbackLength**: An integer that denotes the max character length the client should submit for feedback. This is used in the feedback input validation, to prevent excessive submissions, but should also be checked in the logic. Default: `800`
+- **totalWinCurrency**: The currency of the earnings. Default: 'USD'.
+- **totalWinCb**: A callback that receives an object with information such as total earnings, and returns the value to display as total win.
+- **email**: Options to be passed to the Email widget
+- **feedback**: Options to be passed to the Feedback widget 
+
+### Main texts options
+
+- **headerMessage**: A string to display as the heading of the end screen. Default: `'Thank You for Participating!'`
+- **message**: A string for the body of the end screen. Default: `'You have now completed this task and your data has been saved. Please go back to the Amazon Mechanical Turk web site and submit the HIT.'`
+
+### Additional Options
 
 ## Main methods
 
@@ -37,16 +42,14 @@ No public methods to call.
 
 ## Events
 
-When this widget is used and the email forms and feedback forms are enabled (on by default), the logic is expected to handle the corresponding events to save the input.
-
-- **feedback**: Sends the user feedback as a string.
-- **email**: Sends the user email as a string.
+None.
 
 ## Usecase
 
 Example adapted from the StopGo game.
 
 *Inside player.js:*
+
 ```js
 // this uses the EndScreen in a Widget Step at the end of the game
 stager.extendStep('end', {
@@ -64,9 +67,9 @@ stager.extendStep('end', {
                 texts: {
                     label: 'Enter your email (optional):',
                     errString: 'Please enter a valid email and retry'
-                },
-            feedback: { minLength: 50 }
-             
+                }
+            },
+            feedback: { minLength: 50 }             
         }
     }
 });
