@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Using the Widgets](Using-Widgets-v3)
+- follows from: [Using the Widgets](Using-Widgets-v4)
 
 New widgets are created by registering a class to the widgets
 collection `node.widgets`. See the example below.
@@ -71,7 +71,7 @@ class for a complete reference.
 
 ## Next
 
-- [Go back to the widgets list](Widgets-v3)
+- [Go back to the widgets list](Widgets-v4)
 
 ## Additional Resources
 

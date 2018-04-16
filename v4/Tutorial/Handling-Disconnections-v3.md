@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Synchronization](Synchronization-v3)
+- follows from: [Synchronization](Synchronization-v4)
 
 ## Available Methods for Handling Disconnections
 
@@ -33,9 +33,9 @@ Reconnections can be enabled/disabled in file
 ### Size-Handlers
 
 A more precise way to handle dropouts is to setup a size-handler as a
-[step property](https://github.com/nodeGame/nodegame/wiki/Client-Types-v3#step-properties). Size-handlers
+[step property](https://github.com/nodeGame/nodegame/wiki/Client-Types-v4#step-properties). Size-handlers
 are fired when a change in the size of the
-[player-list](PlayerList-v3) takes place. There are three types of
+[player-list](PlayerList-v4) takes place. There are three types of
 size-handlers:
 
 * **minPlayers**: checked whenever a player disconnects.
@@ -99,7 +99,7 @@ disconnected, and also to execute a custom function before their game
 is resumed.
 
 The _reconnect_ callback must be specified as a
-[step property](https://github.com/nodeGame/nodegame/wiki/Client-Types-v3#step-properties),
+[step property](https://github.com/nodeGame/nodegame/wiki/Client-Types-v4#step-properties),
 and it is executed in the logic whenever a client reconnects. The
 function receives two parameters:
 
@@ -176,7 +176,7 @@ paused.
 
 ## Next
 
-* [Push Manager](Push-Clients-v3)
+* [Push Manager](Push-Clients-v4)
 
 ## Go Back to 
 

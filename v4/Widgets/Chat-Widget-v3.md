@@ -28,4 +28,4 @@ var chat = node.widgets.append('Chat', root);
 
 ## Links
 
-- [List of Widgets](Widgets-v3)
+- [List of Widgets](Widgets-v4)

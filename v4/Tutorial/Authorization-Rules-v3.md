@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Requirements Checkings](Requirements-Checkings-v3)
+- follows from: [Requirements Checkings](Requirements-Checkings-v4)
 
 Authorization rules are optional, but highly recommended in online
 experiments. They are specified in the folder `auth/` of the game. The
@@ -176,7 +176,7 @@ only the callback is provided, then it is applied to both 'player' and
 
 ## Next
 
-* [Synchronization](Synchronization-v3)
+* [Synchronization](Synchronization-v4)
 
 ## Go Back to 
 

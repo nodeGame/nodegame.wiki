@@ -20,7 +20,7 @@ target="_blank">Thompson (2007)</a>.
 ## Main Options
 
 
-As in [ChoiceTableGroup](ChoiceTableGroup-Widget-v3). However, options
+As in [ChoiceTableGroup](ChoiceTableGroup-Widget-v4). However, options
 `title` and `items` cannot be changed. Optionally:
 
 - **emotions**: is an array that specifies the emotions to test
@@ -28,7 +28,7 @@ As in [ChoiceTableGroup](ChoiceTableGroup-Widget-v3). However, options
 
 ## Main methods
 
-As in [ChoiceTableGroup](ChoiceTableGroup-Widget-v3).
+As in [ChoiceTableGroup](ChoiceTableGroup-Widget-v4).
     
 ## Return Value
 
@@ -77,5 +77,5 @@ mood.getValues();
 
 ## Links
 
-- [ChoiceTableGroup](ChoiceTableGroup-Widget-v3)
-- [List of Widgets](Widgets-v3)
+- [ChoiceTableGroup](ChoiceTableGroup-Widget-v4)
+- [List of Widgets](Widgets-v4)

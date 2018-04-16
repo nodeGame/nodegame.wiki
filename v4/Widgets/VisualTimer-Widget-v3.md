@@ -95,4 +95,4 @@ The options object can have the following attributes:
 
 ## Links
 
-- [List of Widgets](Widgets-v3)
+- [List of Widgets](Widgets-v4)

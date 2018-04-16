@@ -21,7 +21,7 @@ et Al. (2011)</a>.
 
 ## Main Options
 
-As in [ChoiceTableGroup](ChoiceTableGroup-Widget-v3). However, options
+As in [ChoiceTableGroup](ChoiceTableGroup-Widget-v4). However, options
 `title` and `items` cannot be changed. Optionally:
 
 - **sliders**: is an array of arrays, where each nested element
@@ -30,7 +30,7 @@ As in [ChoiceTableGroup](ChoiceTableGroup-Widget-v3). However, options
 
 ## Main methods
     
-As in [ChoiceTableGroup](ChoiceTableGroup-Widget-v3).
+As in [ChoiceTableGroup](ChoiceTableGroup-Widget-v4).
 
 ## Return Value
 
@@ -74,5 +74,5 @@ svo.getValues();
 
 ## Links
 
-- [ChoiceTableGroup](ChoiceTableGroup-Widget-v3)
-- [List of Widgets](Widgets-v3)
+- [ChoiceTableGroup](ChoiceTableGroup-Widget-v4)
+- [List of Widgets](Widgets-v4)

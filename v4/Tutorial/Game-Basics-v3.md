@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Getting Started](Getting-Started-v3)
+- follows from: [Getting Started](Getting-Started-v4)
 
 ## Create a New Game Directory
 
@@ -51,7 +51,7 @@ Advanced:
 
 In this basic guide we focus only on the items in bold. They are
 enough to get you started. For information about the other folders and
-files refers to the [Game Advanced](Game-Advanced-v3) page.
+files refers to the [Game Advanced](Game-Advanced-v4) page.
 
 ### game/ folder
 
@@ -71,13 +71,13 @@ The `game.settings` file contains all the game variables. Examples of
 game variables are: the number of coins that two players would divide
 in an ultimatum game, or the exchange rate between experimental coins
 and some real world currency. More details in the
-[settings and treatments page](Settings-and-Treatments-v3).
+[settings and treatments page](Settings-and-Treatments-v4).
 
 #### game.stages.js
 
 The `game.stages` file defines the _sequence_ of stages and steps
 of the game. More details in the
-[game sequence page](Game-Sequence-v3).
+[game sequence page](Game-Sequence-v4).
 
 #### game.setup.js
 
@@ -110,7 +110,7 @@ Each client type must be saved in its own file that determines also
 the name of the client type, that is the `player` client type is saved
 in the `player.js` file.
 
-For more details, refer to the [client types page](Client-Types-v3).
+For more details, refer to the [client types page](Client-Types-v4).
 
 ### The public/ folder
 
@@ -119,7 +119,7 @@ by the game. A file `index.htm` must be found here.
 
 If you wish to create HTML pages dynamically, for example customizing
 the language of each page, you should use the `views/` folder. Views
-are explained in the [views page](Views-v3) of the advanced guide.
+are explained in the [views page](Views-v4) of the advanced guide.
 
 ### The waitroom/ folder
 
@@ -128,9 +128,9 @@ settings.
 
 The `waitingroom.settings.js` file controls the behavior of the
 waiting room. The full list of options is described in the
-[Waiting Room](Waiting-Room-v3) page.
+[Waiting Room](Waiting-Room-v4) page.
 
     
 ## Next
 
-* [Learn how to define game variables and treatments](Settings-and-Treatments-v3)
+* [Learn how to define game variables and treatments](Settings-and-Treatments-v4)

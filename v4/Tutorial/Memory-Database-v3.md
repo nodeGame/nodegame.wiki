@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [PlayerList](PlayerList-v3)
+- follows from: [PlayerList](PlayerList-v4)
 
 The memory database is available as a property if the `node.game`
 object.
@@ -11,7 +11,7 @@ node.game.memory;
 
 By default, all `node.set` messages and all the parameters passed to
 `node.done` at the end of a step are saved in the memory database of
-the logic [client type](Client-Types-v3) of the room.
+the logic [client type](Client-Types-v4) of the room.
 
 
 ```javascript
@@ -80,7 +80,7 @@ its methods.
     
 ## Next
 
-* [Learn when and how to define event listeners](Event-Listeners-v3)
+* [Learn when and how to define event listeners](Event-Listeners-v4)
 
 ## Sources
 

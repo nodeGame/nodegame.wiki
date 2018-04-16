@@ -28,7 +28,7 @@ backward-incompatible:
        property is not found (before was gameStage). Replace with
        `node.game.plot.getProperty(gameStage, property, notFound)`.
        
-- If you make use of the [Matcher API](Matching-Roles-Partners-v3),
+- If you make use of the [Matcher API](Matching-Roles-Partners-v4),
   and you had an autoplay player, it might need to be adapted. See the
   [ultimatum autoplay](https://github.com/nodeGame/ultimatum/blob/master/game/client_types/autoplay.js)
   for a template.
@@ -36,4 +36,4 @@ backward-incompatible:
 
 ## Next Topics
 
-Next: [Start the Tutorial v.3](Getting-Started-v3)
+Next: [Start the Tutorial v.3](Getting-Started-v4)

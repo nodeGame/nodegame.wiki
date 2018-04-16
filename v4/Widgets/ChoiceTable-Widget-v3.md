@@ -48,7 +48,7 @@ selectable choice.
     if 'string', the text will be added inside the textarea
     
 - **timeFrom**: The timestamp as recorded by
-    [`node.timer.setTimestamp`](Timer-API-v3) or FALSE, to measure
+    [`node.timer.setTimestamp`](Timer-API-v4) or FALSE, to measure
     absolute time for current choice. Default: from the beginning of
     current step.
     
@@ -148,5 +148,5 @@ ageForm.getValues();
 // };
 ## Links
 
-- [ChoiceTableGroup](ChoiceTableGroup-Widget-v3)
-- [List of Widgets](Widgets-v3)
+- [ChoiceTableGroup](ChoiceTableGroup-Widget-v4)
+- [List of Widgets](Widgets-v4)

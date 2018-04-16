@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Game Basics](Game-Basics-v3)
+- follows from: [Game Basics](Game-Basics-v4)
 
 All game settings and treatments are contained in file
 `game/game.settings`. Examples of the variables contained in this file
@@ -70,12 +70,12 @@ some names are reserved for special purposes. For example,
 
 ### Assigning a treatment to a game room
 
-When a new game starts, the [waiting room](Waiting-Room-v3) selects
+When a new game starts, the [waiting room](Waiting-Room-v4) selects
 and assigns a treatment among those available. All the game variables
 of the selected treatment are automatically sent to every connected
 client and stored as `node.game.settings`. Moreover, all treatment's
 settings are also available during the definition of client types (see
-Section [Client Types](Client-Types-v3)).
+Section [Client Types](Client-Types-v4)).
 
 #### game.setup.js
 
@@ -87,4 +87,4 @@ update messages to exchange with the server.
     
 ## Next Topics
 
-* Next: [How to create the game sequence](Game-Sequence-v3)
+* Next: [How to create the game sequence](Game-Sequence-v4)

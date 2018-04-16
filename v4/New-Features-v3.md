@@ -42,8 +42,8 @@ components.
 Version 3.5 introduces **automatic matching** of players in pairs, and
 automatic assignments of roles to matches. Roles can then trigger
 different step properties on each client. For more info refer to the
-[Matching page](Matching-Roles-Partners-v3).
+[Matching page](Matching-Roles-Partners-v4).
 
 ## Next Topics
 
-Next: [Migrating to v.3](Migrating-To-v3)
+Next: [Migrating to v.3](Migrating-To-v4)

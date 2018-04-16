@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Step Callback Functions](Step-Callback-Functions-v3)
+- follows from: [Step Callback Functions](Step-Callback-Functions-v4)
 
 
 The player-list is a special object containing the list of clients
@@ -66,14 +66,14 @@ node.game.pl.each(function(player) {
 ```
 
 _Important_: for security reason, normally only the logic
-[client types](Client-Types-v3) receive player-list updates. So, the
+[client types](Client-Types-v4) receive player-list updates. So, the
 player-list object in player client types is usually empty. To change
 this behavior edit the
-[channel configuration file](Channel-Configuration-v3).
+[channel configuration file](Channel-Configuration-v4).
 
 ## Next
 
-* [Memory Database](Memory-Database-v3)
+* [Memory Database](Memory-Database-v4)
 
 ## Sources
 

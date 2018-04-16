@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Logging](Logging-v3)
+- follows from: [Logging](Logging-v4)
 
 ## Overview
 
@@ -21,7 +21,7 @@ and set `setup.debug = false` (assuming that the name of your
 returning variable is `setup`).
 
 2. **Set the verbosity level of the clients.** Clients
-[log](Logging-v3) a lot of information while running a game. It is
+[log](Logging-v4) a lot of information while running a game. It is
 usually a good idea to hide away this information from end-users for
 two reasons: to prevent malicious usage of such information, and also
 because excessive console printing can lower the game performance in
@@ -101,7 +101,7 @@ disconnects and then reconnects are put back into their old game room
 _channel/channel.settings.js_ and set `enableReconnections` equal to
 true. Depending on the design of your game, you might have to write a
 custom
-[reconnection handler](Handling-Disconnections-v3). Reconnection also
+[reconnection handler](Handling-Disconnections-v4). Reconnection also
 requires authorization to be enabled and properly configured (see next
 point).
 
@@ -111,7 +111,7 @@ tab will disconnect the previous one. To enable authorization make
 sure you have valid `channel.credentials.js` and `channel.secret.js`
 files (not the sample ones) inside the `channel/` folder.  Then in
 file `auth/auth.settings.js` set `enabled` equal to true and specify
-an [authorization mode](Authorization-Rules-v3). When authorization is
+an [authorization mode](Authorization-Rules-v4). When authorization is
 enabled, all players must connect through the address
 `http://yourserver/yourgame/auth/id/password`, where id and password
 are as you specified in your codes list. Notice that authorization
@@ -128,7 +128,7 @@ where he/she left.
 7. **Change the admin endpoint.** If you are running an online game,
 you should change the administrative endpoint from `/admin` to
 something else; to do so edit `channel.settings.js` and specify a new
-endpoint for `adminServer`. See the [Game Advanced](Game-Advanced-v3)
+endpoint for `adminServer`. See the [Game Advanced](Game-Advanced-v4)
 page for details.
 
 8. **Disable Channel Query Parameters.** Channel query parameters
@@ -136,7 +136,7 @@ page for details.
 parameters along the url of the nodeGame server. They instruct a
 nodeGame channel to setup the incoming connection in a given way, for
 example defining
-[the client type and connecting room](Channel-Configuration-v3#sioquery).
+[the client type and connecting room](Channel-Configuration-v4#sioquery).
 Channel query parameters should be disabled when running experiments
 online (remember you can still add computer-controlled players from
 the monitor interface), while they might be kept on in the lab as long
@@ -150,7 +150,7 @@ and asked to advance to the next step. If still unresponsive, clients
 are forced to disconnect. To enable, add `pushClients: true` to all
 the steps and/or stages of the game sequence where you would like the
 logic to execute this feature. Read about
-[custom pushClients settings](PushClients-v3).
+[custom pushClients settings](PushClients-v4).
 
 
 10. **Clean up your code.** Make sure to remove all `debugger`

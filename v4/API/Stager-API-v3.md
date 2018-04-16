@@ -288,7 +288,7 @@ Here is the list of standard nodeGame properties and their explanation:
 * `frame`: string|object <br> An HTML resource to load in the
    frame. Available only if nodeGame client is executed in the
    browser. See the `loadFrame` method of the
-   [Window API](Window-API-v3).
+   [Window API](Window-API-v4).
 
 * `stepRule`: function|string <br>
    Defines the condition for the client to enter into the next step / stage.

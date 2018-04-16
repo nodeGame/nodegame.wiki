@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from:  [Authorization Rules](Authorization-Rules-v3)
+- follows from:  [Authorization Rules](Authorization-Rules-v4)
 
 ## Overview
 
@@ -95,7 +95,7 @@ are `DONE`.
   
 ## Next
 
-* [Automated Players](Automated-Players-v3)
+* [Automated Players](Automated-Players-v4)
 
 
 ## Sources

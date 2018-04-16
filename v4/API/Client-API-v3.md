@@ -47,17 +47,17 @@ following properties and objects:
 - `node.game`<br> 
   The game being played. It is the most important
   object of the API, and it controls and executes all the stages and
-  steps of the [game](Game-API-v3).
+  steps of the [game](Game-API-v4).
 - `node.widgets`<br>
-  Creates and manages the [widgets](Widgets-v3).
+  Creates and manages the [widgets](Widgets-v4).
 - `node.window`<br>
-  Manages the user interface. It is an alias to the [Window object](Window-API-v3).
+  Manages the user interface. It is an alias to the [Window object](Window-API-v4).
 - `node.msg`<br>
   The msg generator object.
-  Can create custom [game messages](Game-Messages-v3).
+  Can create custom [game messages](Game-Messages-v4).
 - `node.events`<br>
   The event manager.
-  Registers a executes [event listeners](Event-Listeners-v3).
+  Registers a executes [event listeners](Event-Listeners-v4).
 - `node.socket`<br>
   The connection socket with the server.
 - `node.player`<br>
@@ -66,7 +66,7 @@ following properties and objects:
   The configuration values used by setup functions.
 - `node.timer`<br>
   The timer object to create new timers and handle
-  [timing events](Timer-API-v3).
+  [timing events](Timer-API-v4).
 - `node.JSUS` <br>
    Collection of helper functions for diverse purpose, from
    randomization and sorting, to creation of a Latin square.
@@ -187,7 +187,7 @@ node.get('myData', 'receiver', function(response) {
 
 
 For the all configuration options accepted by `node.setup` refer to
- the [configuration guide](Client-Configuration-v3).
+ the [configuration guide](Client-Configuration-v4).
 
 After invoking `node.setup`, all settings are stored in the
 `node.conf` object.
@@ -260,9 +260,9 @@ privileges.  They allow to setup, and execute commands on remote
 
 ## Additional Client API pages
 
-- [Stager API](Stager-API-v3)
-- [Matcher API](Matcher-API-v3)
-- [Client API](Client-API-v3)
-- [Game API](Game-API-v3)
-- [Timer API](Timer-API-v3)
-- [Window API](Window-API-v3)
+- [Stager API](Stager-API-v4)
+- [Matcher API](Matcher-API-v4)
+- [Client API](Client-API-v4)
+- [Game API](Game-API-v4)
+- [Timer API](Timer-API-v4)
+- [Window API](Window-API-v4)

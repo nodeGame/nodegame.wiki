@@ -150,4 +150,4 @@ function appendToCSVFile(email, code, fileName) {
 
 ## Links
 
-- [List of Widgets](Widgets-API-v3)
+- [List of Widgets](Widgets-API-v4)

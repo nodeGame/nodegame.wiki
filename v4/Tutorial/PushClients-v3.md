@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Handling Disconnections](Handling-Disconnections-v3)
+- follows from: [Handling Disconnections](Handling-Disconnections-v4)
 
 ## How to Enable the Push Manager
 
@@ -25,7 +25,7 @@ stager.extendStep('step_with_custom_push', {
 ```
 
 Also make sure that those steps have a timer property (either in the
-[TIMER](Game-Basics-v3) object in `game.settings.js` or directly in
+[TIMER](Game-Basics-v4) object in `game.settings.js` or directly in
 the steps).
 
 ### How does it work
@@ -51,7 +51,7 @@ disconnected.
 
 ## Next
 
-* [Learn about how to dynamically create pages and views](Views-v3)
+* [Learn about how to dynamically create pages and views](Views-v4)
 
 ## Sources
 
@@ -61,5 +61,5 @@ disconnected.
   
 ## Go Back to 
 
-* [Go Live](Go-Live-v3)
+* [Go Live](Go-Live-v4)
 * [Home](Home)

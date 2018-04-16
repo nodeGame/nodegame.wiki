@@ -33,4 +33,4 @@ var chat = node.widgets.append('DebugInfo', root);
 
 ## Links
 
-- [List of Widgets](Widgets-v3)
+- [List of Widgets](Widgets-v4)

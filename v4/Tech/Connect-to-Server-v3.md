@@ -44,7 +44,7 @@ node.connect();
 The method `node.connect` accepts an optional second parameter that
 contains options to instruct the server how to handle the new
 connection. For example, it is possible to specify the
-[client type](Client-Types-v3) and the starting room for the
+[client type](Client-Types-v4) and the starting room for the
 connection.
 
 ```javascript
@@ -64,4 +64,4 @@ node.connect(null, directOptions);
 
 In production, it is recommended to disable connect parameters for
 SocketIo connection. To do so, modify the `sioQuery` option in the
-[channel configuration file](Channel-Configuration-v3).
+[channel configuration file](Channel-Configuration-v4).

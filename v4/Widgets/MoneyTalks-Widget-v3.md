@@ -58,4 +58,4 @@ moneyTalks.update(5, true); // Current display is equal to 5.00.
 
 ## Links
 
-- [List of Widgets](Widgets-v3)
+- [List of Widgets](Widgets-v4)

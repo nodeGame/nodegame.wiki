@@ -1,6 +1,6 @@
 - status: complete
 - version: 3.x
-- follows from: [Client Types](Client-Types-v3)
+- follows from: [Client Types](Client-Types-v4)
 
 ## Overview
 
@@ -18,7 +18,7 @@ Step callbacks have two purposes:
 ## Implementation
 
 As any other step property, the step callback is defined by extending
-a step of the game sequence using the [Stager API](Stager-API-v3).
+a step of the game sequence using the [Stager API](Stager-API-v4).
 
 ```javascript
 stager.extendStep('instructions', {
@@ -38,8 +38,8 @@ stager.extendStep('instructions', {
 ### Handling user interaction
 
 In a step callback the game developer usually makes use of the
-[Window API](Window-API-v3) to handle the interaction of the user with
-the page, and of other methods of the [Client API](Client-API-v3) to
+[Window API](Window-API-v4) to handle the interaction of the user with
+the page, and of other methods of the [Client API](Client-API-v4) to
 exchange game messages and perform other game-related tasks.
 
 The API is available through the following objects:
@@ -150,7 +150,7 @@ the input parameters of `node.done()`.
 4. The state of the client then marked as `DONE`, and no other action
 is possible in this step.
 
-5. Depending on the [synchronization rule](Synchronization-v3) of the
+5. Depending on the [synchronization rule](Synchronization-v4) of the
 step, the game will enter into the next step or wait for all the
 players to be done (default).
 
@@ -158,7 +158,7 @@ players to be done (default).
 #### Timeup events
 
 If a timer is defined as a step property (or in the
-[settings](Settings-and-Treatments-v3)) when it expires it will invoke
+[settings](Settings-and-Treatments-v4)) when it expires it will invoke
 the `timeup` function. The default `timeup` function invokes
 `node.done()` and triggers the procedure above.
 
@@ -214,4 +214,4 @@ one when the stager gets finalized, i.e. by calling
 
 ## Next Topics
 
-* [Look at concrete examples of how to exchange data between players and server](Data-Exchange-Examples-v3) 
+* [Look at concrete examples of how to exchange data between players and server](Data-Exchange-Examples-v4) 
