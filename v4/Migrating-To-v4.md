@@ -3,21 +3,32 @@
 
 ## Migrating to nodeGame 4.0
 
-- Removed W.getScreenInfo(). Just use window.screen!
-- `#W.getEventButton()` and `#W.addEventButton()` changed input parameters (following changes W.get).
+### Potentially breaking backward compatibility:
 
+- Window object has updated to the latest version of `JSUS`, meaning that some commands to manipulate and create DOM elements have changed. In general, all new elements should be created using the syntax:
+```
+var mydiv = W.get('div', {
+   id: 'myid',
+   foo: 'bar'
+});
+```
+Commands such as `@W.getDiv('myid', { foo: 'nar' }` or `#W.addDiv('myid', { foo: 'bar' })` (insted of div could be any other DOM element) are longer valid and will throw an error.
 
-- Removed `init()` method from all widget's contructor (it is called automatically by API).
+- `#W.getScreenInfo()` has been removed, use `window.screen` instead.
 
+- `#W.getEventButton()` and `#W.addEventButton()` changed input parameters (following changes in W.get).
 
-- Removed widgets css/ folder, now in nodegame-server.
+- Widgets do not need to call the `init` function explicitly (it is called automatically by the Widget API), therefore it should not be included in the constructor.
 
+- Widgets `css/` folder has been moved inside `nodegame-server/public/stylesheets/`.
 
-15. node.emit('STEPPING', curStep, nextStep); old and new stage
+- `LanguageSelector` widget sets Window URI prefix and notify server of language selections upon selection.
 
-- `LanguageSelector` sets Window URI prefix and notify server of language selections, according to options.
+### Non-breaking changes:
+
+- `node.emit('STEPPING', curStep, nextStep)` also pass old and new step as parameters.
 
 
 ## Next Topics
 
-Next: [Start the Tutorial v.3](Getting-Started-v4)
+Next: [Start the Tutorial v.4](Getting-Started-v4)

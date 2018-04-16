@@ -65,7 +65,15 @@ information under the header. [TODO add link, created page]
 - Step property `frame` option can now be also a callback function.
 - Improved logging stream.
 - Updated monitor interface: kick player and connect bots buttons.
+- Using SASS for nodegame.css.
 - Bug fixes.
+
+
+## Contributors
+
+- Stefano Balietti <ste@nodegame.org>
+- Ewen Wang <wang.yuxu@husky.neu.edu>
+- Don Morrison <dfm2@cmu.edu>
 
 ## Next Topics
 
