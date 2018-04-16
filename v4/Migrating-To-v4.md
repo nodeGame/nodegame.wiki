@@ -15,6 +15,8 @@
 
 15. node.emit('STEPPING', curStep, nextStep); old and new stage
 
+- `LanguageSelector` sets Window URI prefix and notify server of language selections, according to options.
+
 ## Next Topics
 
 Next: [Start the Tutorial v.3](Getting-Started-v4)
