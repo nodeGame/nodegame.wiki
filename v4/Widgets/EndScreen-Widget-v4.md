@@ -1,15 +1,16 @@
- - status : in progress
+ - status : complete
  - version : 4.x
 
 ## Illustration
 
 <figure>
-  <img src="" alt="Illustration of the EndScreen widget">
+  <img src="endscreen.png" alt="Illustration of the EndScreen widget">
 </figure>
 
 ## Introduction
 
-EndScreen is a widget that displays standard information for the end of a game, as well as several user forms, generally to be used in a *Widget Step*.
+EndScreen is a widget that displays standard information for the end of a game,
+as well as several user forms. It is generally used as a *Widget Step*.
 
 The email form and feedback form have client side data validation built in. 
 
@@ -55,77 +56,85 @@ stager.extendStep('end', {
         name: 'EndScreen',
         root: "body",
         options: {
-            title: false, // disable title for seamless Widget Step
+            title: false, // Disable title for seamless Widget Step.
+            panel: false, // No border around.
+            showEmailForm: true,
+            showFeedbackForm: true,
+            email: {
+                texts: {
+                    label: 'Enter your email (optional):',
+                    errString: 'Please enter a valid email and retry'
+                },
+            feedback: { minLength: 50 }
+             
         }
     }
 });
 ```
 
 *Inside logic.js:*
+
 ```js
 stager.extendStep('end', {
     cb: function() {
-        var code;
-        var allMatchesInRound;
-        var roles;
-        var i;
 
-        // this code uses the Matcher API
-        allMatchesInRound = node.game.matcher.getMatches('ARRAY_ROLES_ID');
+        // Send message to each player that will be caught
+        // by EndScren widget, formatted and  displayed.
+        gameRoom.computeBonus({
 
-        // allMatchesInRound = node.game.matcher.getMatches();
+            // The names of the columns in the dump file.
+            // Default: [ 'id' 'access', 'exit', 'bonus' ]
+            header: [ 'id', 'type', 'workerid', 'hitid',
+                       'assignmentid', 'exit', 'bonus' ],
 
-        for (i = 0; i < allMatchesInRound.length; i++) {
-            roles = allMatchesInRound[i];
-            code = channel.registry.getClient(roles.RED);
+            // The name of the keys in the registry object from which
+            // the values for the dump file are taken. If a custom
+            // header is provided, then it is equal to header.
+            // Default: [ 'id' 'AccessCode', 'ExitCode', winProperty ] || header
+            headerKeys: [ 'id', 'clientType', 'WorkerId',
+                          'HITId', 'AssignmentId', 'ExitCode', 'win' ],
 
-            // send the WIN event to update the total wins and exit codes on the clients
-            node.say('WIN', roles.RED, {
-                total: node.game.totals[roles.RED],
-                exit: code.ExitCode
-            });
+            // If different from 1, the bonus is multiplied by the exchange
+            // rate, and a new property named (winProperty+'Raw') is added.
+            // Default: (settings.EXCHANGE_RATE || 1)
+            exchangeRate: 1,
+            
+            // The name of the property holding the bonus.            
+            // Default: 'win'
+            winProperty: 'win',
 
-            code = channel.registry.getClient(roles.BLUE);
+            // The decimals included in the bonus (-1 = no rounding)
+            // Default: 2
+            winDecimals: 2,
 
-            node.say('WIN', roles.BLUE, {
-                total: node.game.totals[roles.BLUE],
-                exit: code.ExitCode
-            });
-        }
+            // If a property is missing, this value is used instead.
+            // Default: 'NA'
+            missing: 'NA'
 
-        // expecting email
-        node.on.data('email', function(msg) {
-            var id, code;
-            id = msg.from;
+            // If set, this callback can manipulate the bonus object
+            // before sending it.
+            // Default: undefined
+            cb: function(o) { o.win = o.win + 1 },
+            
+            // If TRUE, sends the computed bonus to each client
+            // Default: true
+            say: true,
+            
+            // If TRUE, writes a 'bonus.csv' file.
+            // Default: true
+            dump: true,
 
-            code = channel.registry.getClient(id);
-            if (!code) {
-                console.log('ERROR: no codewen in endgame:', id);
-                return;
-            }
-
-            // Write email to CSV -- this function is not included in nodeGame
-            appendToCSVFile(msg.data, code, 'email');
+            // If TRUE, console.log each bonus object
+            // Default: false
+            print: true
         });
 
-        // expecting feedback
+        // Do something with eventual incoming data from EndScreen.
+        node.on.data('email', function(msg) {           
+           // Store msg to file.           
+        });
         node.on.data('feedback', function(msg) {
-            var id, code;
-            id = msg.from;
-
-            code = channel.registry.getClient(id);
-            if (!code) {
-                console.log('ERROR: no codewen in endgame:', id);
-                return;
-            }
-
-            // Write feedback to CSV -- this function is not included in nodeGame
-            appendToCSVFile(msg.data, code, 'feedback');
-        });
-
-        // this is not included in the example; in the StopGo game, this saves the standard data.
-        node.on.data('done', function(msg) {
-            saveAll();
+           // Store msg to file.
         });
     }
 });
