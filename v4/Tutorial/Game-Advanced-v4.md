@@ -131,6 +131,9 @@ https://www.npmjs.com/) for packaging the game as a publishable module.
 }
 ```
 
+<a name="package_json_card"></a>
+#### Card
+
 A special section of the package.json file is `card`. If you specify a card
 property, it will modify how the game is visualized in the home page of
 nodeGame. All card settings are optional:

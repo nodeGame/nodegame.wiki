@@ -4,11 +4,13 @@
 ## Top 10 New features in nodeGame 4.x 
 
 1. **Home Page**: all available games are displayed in a grid of responsive
-cards in the home page. Customize display of games specifying a `card` property
-in the package.json file inside the game folder. [TODO link to card]
+cards in the home page. Customize display of games specifying the `card`
+property in the
+[package.json](https://github.com/nodeGame/nodegame/wiki/Game-Advanced-v4#package_json_card)
+file inside the game folder.
 
-2. **Overhauled User Interface**: New game interface occupying with header
-occupying less space. [TODO add image?]
+2. **Overhauled User Interface**: New game interface occupying with slim header
+occupying less space.
 
 3. **InfoPanel**: customizable drop-down panel to easily display and hide
 information under the header. [TODO add link, created page]
@@ -37,7 +39,9 @@ information under the header. [TODO add link, created page]
 
 5. **Wait Screen Countdown**: a countdown is displayed in the gray wait screen after a player is done with current step. This way, he or she knows exactly what is the maximum waiting time.
 
-6. **Compute User Bonus**: `#GameRoom.computeBonus()` can be used to create save a bonus file and send bonus to each player. It integrates with widget `EndScreen` for easy visualization for end of game parameters.  [TODO ADD LINK]
+6. **Compute User Bonus**: `#GameRoom.computeBonus()` can be used to create save
+a bonus file and send bonus to each player. It integrates with widget
+`EndScreen` for easy visualization for end of game parameters.  [TODO ADD LINK]
 
 7. **New Channel Settings**:
 
@@ -49,14 +53,20 @@ information under the header. [TODO add link, created page]
 
   _noAuth Token_:
 
-  - `noAuthToken`: even when authorization is disabled it is possible to set an authorization cookie to avoid multiple connections from same browser, making also reconnections possible.
+  - `noAuthToken`: even when authorization is disabled it is possible to set an
+    authorization cookie to avoid multiple connections from same browser, making
+    also reconnections possible.
 
 
-9. **Streamlined Client Types**: Declaration of client types is a bit easier. No need to return a client type object, it is now automatically assembled from the stager and and the setup object.
+8. **Streamlined Client Types**: Declaration of client types is a bit easier. No
+need to return a client type object, it is now automatically assembled from the
+stager and and the setup object.
 
-9. **Treatment Settings in Views**: Views receive the correct settings object depending on treatment
+9. **Treatment Settings in Views**: Views receive the correct settings object
+depending on treatment
 
-10. **New Matcher Features**: two additional options: `canMatchSameRole`, `fixedRoles`.
+10. **New Matcher Features**: two additional options: `canMatchSameRole`,
+`fixedRoles`.
 
 
 ### Other improvements...

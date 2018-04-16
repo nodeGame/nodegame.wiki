@@ -28,6 +28,8 @@ Commands such as `@W.getDiv('myid', { foo: 'nar' }` or `#W.addDiv('myid', { foo:
 
 - `node.emit('STEPPING', curStep, nextStep)` also pass old and new step as parameters.
 
+- If you had a `VisualRound` widget in the top header, you probably want to
+  disable its title, by specifying `title = false` when you append it.
 
 ## Next Topics
 
