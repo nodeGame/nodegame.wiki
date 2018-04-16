@@ -4,7 +4,7 @@
 
 Install the latest version of nodeGame v.4 using the command:
 
-`node nodegame-installer.js @dev --branch v4` (for details see [Home](Home)).
+`node nodegame-installer.js @dev --branch v4` (for details see [Getting Started](Getting-Started-v4)).
 
 Inside the `node_modules` folder you will find several
 dependencies. Specifically, nodeGame is composed by following submodules:
@@ -80,7 +80,7 @@ thrown. Otherwise, nodeGame will try to catch them.
 
 ## NodeGame Events
 
-See the list of all nodeGame [events](Events-v3).
+See the list of all nodeGame [events](Events-v4).
 
 ## Writing Code
 
