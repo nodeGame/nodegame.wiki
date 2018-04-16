@@ -131,6 +131,16 @@ https://www.npmjs.com/) for packaging the game as a publishable module.
 }
 ```
 
+A special section of the package.json file is `card`. If you specify a card
+property, it will modify how the game is visualized in the home page of
+nodeGame. All card settings are optional:
+
+- `name`: another name instead of the game name,
+- `description: anothe text instead of the package description,
+- `icon`: the name of the icon as found in the [Materialize website](http://materializecss.com/icons.html)
+- `wiki`: a url to a wikipedia entry
+- `publication`: a url to publication
+
 ## Next
 
 * [Channel Configuration](Channel-Configuration-v4)

@@ -71,7 +71,7 @@ Game developers can define their as many properties as needed to steps
 and stages, but some names are already reserved by the nodeGame engine
 for special purposes. The most important reserved properties are:
 
- * **frame**: the url of the page to load, or an object containing options.
+ * **frame**: the url of the page to load, or an object containing options, or a callback returning an object or an url.
  * **cb**: the callback (cb) function to be executed after the frame
  is loaded, but before the player can interact with it.
  * **done**: the callback function that is executed when `node.done`
@@ -80,6 +80,12 @@ for special purposes. The most important reserved properties are:
  * **timeup**: the callback function execute when the timer of step
  expires.
  * **init**, **exit**: see below.
+
+#### Frame property validity.
+
+By default, a frame is reloaded only between consecutive stages, or consecutive
+rounds. This means that within the same stage, subsequent steps will continue
+using the same frame loaded at step 1 of the stage.
 
 #### Init and Exit Functions
 

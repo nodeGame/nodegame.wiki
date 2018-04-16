@@ -208,9 +208,8 @@ stager.setDefaultCallback(function() {
 });
 ```
 
-The default callback is inserted into all steps that did not define
-one when the stager gets finalized, i.e. by calling
-`stager.getState()`.
+The default callback is inserted into all steps that did not define one when the
+stager gets finalized (when the game runs or by calling `stager.getState()`)
 
 ## Next Topics
 

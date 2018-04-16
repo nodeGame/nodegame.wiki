@@ -66,6 +66,14 @@ stager.extendStep('step1_bidder', {
         // of the partner. Default: false.
         sayPartner: false,
 
+        // If TRUE, a player keeps the same role for all the matches.
+        // Default: false
+        fixedRoles: true,
+
+        // If TRUE, a player can be matched with others of the same role.
+        // Default: false
+        canMatchSameRole: false 
+
         // Overwrites the number of requested matches. Default:
         // one for every possible combination, but no more
         // than the total number of rounds in the game stage.
@@ -120,10 +128,12 @@ stager.extendStep('step1_bidder', {
 });
 ```
 
-By default, the `role` and `partner` properties are valid only within
-the same step. To re-use them across steps they either need to be sent
-again by the server, or being "copied over" the next step explicitly,
-like in the example below:
+#### Validity of role and partner
+
+By default, the `role` and `partner` properties are valid only within the same
+step. To re-use them across steps they either need to be sent again by the
+server, or being "copied over" to the next step explicitly, like in the example
+below:
 
 ```javascript
 stager.extendStep('step2_respondent', {
@@ -247,3 +257,7 @@ Other useful API methods include:
 ## Next Topics
 
 * [Have a closer look at how the player list works](PlayerList-v4) 
+
+## See Also
+
+* [Matcher API](Matcher-API-v4)

@@ -98,6 +98,11 @@ query parameter in the uri in the address bar of the browser, e.g:
 http://localhost:8080/?clientType=autoplay
 ```
 
+## Sources
+
+* Writing an autoplay player when roles are defined, see the [Ultimatum Game](https://github.com/nodeGame/ultimatum/blob/roles/game/client_types/autoplay.js)
+
+
 ## Next
 
 * Next: [Handling Disconnections](Handling-Disconnections-v4)

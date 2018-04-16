@@ -132,6 +132,10 @@ following properties have a special meaning:
     "set" message is sent to the server (supposedly, the client
     disconnected while being DONE in current step and this information
     has already been sent to the server).
+
+* **beDone**: this option is preset by the server, and should not be
+    modified. If TRUE, it makes game done immediately when entering a step (no
+    frame loaded, no callback executed like in `willBeDone`).
     
 Finally, if the _reconnect_ callback returns FALSE, then the
 reconnection procedure is ended immediately and the client disposed.
