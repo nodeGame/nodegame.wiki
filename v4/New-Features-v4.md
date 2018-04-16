@@ -13,13 +13,15 @@ occupying less space. [TODO add image?]
 3. **InfoPanel**: customizable drop-down panel to easily display and hide
 information under the header. [TODO add link, created page]
 
-3. **New Widgets**: [TODO add link, created page]
+4. **New Widgets and New Widgets Features**: [TODO add link, created page]
+
+  _New Widgets_:
 
   - `EndScreen`: widget displays information such earnings, exit code, feedback and email forms.
   - `Feedback`: widget (compatible as Choice-Like widget).
   - `EmailForm`: widget (compatible as Choice-Like widget).
 
-4. **New Widget features**:  [TODO ADD LINK]
+  _New Widget features_:  
 
   - `#Widget.addFrame()` and `#Widget.removeFrame()` display/remove the border and    
     margins around the bodyDiv element of the widget. This way it is easier to
@@ -37,27 +39,33 @@ information under the header. [TODO add link, created page]
 
 6. **Compute User Bonus**: `#GameRoom.computeBonus()` can be used to create save a bonus file and send bonus to each player. It integrates with widget `EndScreen` for easy visualization for end of game parameters.  [TODO ADD LINK]
 
-7. **Data Directory**: Data directory parameters can be configured in file
-`channel.settings.js`: `roomOwnDataDir`, `roomCounter`, `roomCounterChars`. [TODO ADD LINK]
+7. **New Channel Settings**:
 
-8. **Treatment Settings in Views**: Views receive the correct settings object depending on treatment
+   _Data Directory_:
 
-9. **noAuth Token**: noToken auth
+   - `roomOwnDataDir`: controls if every new room gets a nested data dir,
+   - `roomCounter`: sets the initial room counter,
+   - `roomCounterChars`: adds a padding in front of the room counter.
 
-10. **New Matcher features**: canMatchSameRole, fixedRoles
+  _noAuth Token_:
+
+  - `noAuthToken`: even when authorization is disabled it is possible to set an authorization cookie to avoid multiple connections from same browser, making also reconnections possible.
 
 
+9. **Streamlined Client Types**: Declaration of client types is a bit easier. No need to return a client type object, it is now automatically assembled from the stager and and the setup object.
+
+9. **Treatment Settings in Views**: Views receive the correct settings object depending on treatment
+
+10. **New Matcher Features**: two additional options: `canMatchSameRole`, `fixedRoles`.
 
 
-- Other improvements...
+### Other improvements...
 
-- `LanguageSelector` sets Window URI prefix and notify server of language selections, according to options.
-
-  frame option can be a function
-- Updated Connect Bots method
-  reconnect beDone
-- Uniform Logging
-- Updated Monitor Interface: Kick Player
+- Updated `connectBot` method with more options.
+- Step property `frame` option can now be also a callback function.
+- Improved logging stream.
+- Updated monitor interface: kick player and connect bots buttons.
+- Bug fixes.
 
 ## Next Topics
 
