@@ -1,5 +1,5 @@
 - status: complete
-- version: 3.x
+- version: 4.x
 
 
 Usually, there is no need to manually configure a node instance, as

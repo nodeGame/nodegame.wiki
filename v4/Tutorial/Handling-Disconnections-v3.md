@@ -1,5 +1,5 @@
 - status: complete
-- version: 3.x
+- version: 4.x
 - follows from: [Synchronization](Synchronization-v4)
 
 ## Available Methods for Handling Disconnections

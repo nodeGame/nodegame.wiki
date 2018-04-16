@@ -1,5 +1,5 @@
 - status: complete
-- version: 3.x
+- version: 4.x
 - follows from: [Event Listeners](Event-Listeners-v4)
 
 The waiting room is the component responsible for dispatching new

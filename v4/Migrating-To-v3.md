@@ -1,5 +1,5 @@
 - status: complete
-- version: 3.x
+- version: 4.x
 
 ## Migrating to nodeGame 3.0 and 3.2
 

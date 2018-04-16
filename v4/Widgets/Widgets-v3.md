@@ -1,5 +1,5 @@
 - status: incomplete (missing some of the widget description pages)
-- version: 3.x
+- version: 4.x
 
 Widgets are reusable user interface components that can be loaded
 dynamically in a nodeGame game. They serve multiple purposes. For

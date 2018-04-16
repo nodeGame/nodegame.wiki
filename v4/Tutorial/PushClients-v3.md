@@ -1,5 +1,5 @@
 - status: complete
-- version: 3.x
+- version: 4.x
 - follows from: [Handling Disconnections](Handling-Disconnections-v4)
 
 ## How to Enable the Push Manager

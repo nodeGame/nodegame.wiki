@@ -1,5 +1,5 @@
 - status: complete
-- version: 3.x
+- version: 4.x
 - follows from: [Using the Widgets](Using-Widgets-v4)
 
 New widgets are created by registering a class to the widgets

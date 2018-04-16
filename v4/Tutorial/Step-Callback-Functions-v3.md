@@ -1,5 +1,5 @@
 - status: complete
-- version: 3.x
+- version: 4.x
 - follows from: [Client Types](Client-Types-v4)
 
 ## Overview

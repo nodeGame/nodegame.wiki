@@ -1,5 +1,5 @@
 - status: complete
-- version: 3.x
+- version: 4.x
 - follows from: [Push Manager](Push-Clients-v4)
 
 ## Overview

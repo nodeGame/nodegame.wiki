@@ -1,7 +1,7 @@
 - status: complete
-- version: 3.x
+- version: 4.x
 
-## Top New features in nodeGame 3.x 
+## Top New features in nodeGame 4.x 
 
 1. **Enhanced security**: fixed security issue that allowed clients to
 connect by-passing authorization rules.
