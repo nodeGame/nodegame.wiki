@@ -3,47 +3,60 @@
 
 ## Top New features in nodeGame 4.x 
 
-1. **Enhanced security**: fixed security issue that allowed clients to
-connect by-passing authorization rules.
+1. **Home Page**: all available games are displayed in a grid of responsive
+cards in the home page. Customize display of games specifying a `card` property
+in the package.json file inside the game folder. [TODO link to card]
 
-2. **Amazon Mechanical Turk integration**: command line interactive
-utility for: (i) controlling the state of a HIT, and (ii) for handling
-the approval/rejection of a task, granting bonuses, and assigning
-qualifications.
+2. **Overhauled User Interface**: New game interface occupying with header
+occupying less space. [TODO add image?]
 
-3. **Improved resource caching**: caching enabled by default on all
-files in `public/`.
+3. **InfoPanel**: customizable drop-down panel to easily display and hide
+information under the header. [TODO add link, created page]
 
-4. **Improved Monitor**: improved support for dispatching games from
-the interface. Results saved in the `data/` folder are automatically
-available for download. Server logs are also available for download.
+3. New Widgets: [TODO add link, created page]
 
-5. **Improved waiting room**: new options and methods to dispatch
-games (e.g. player grouping and sorting).
+  - `EndScreen`: widget displays information such earnings, exit code, feedback and email forms.
+  - `Feedback`: widget (compatible as Choice-Like widget).
+  - `EmailForm`: widget (compatible as Choice-Like widget).
 
-6. **Improved requirements checkings**: new options and methods to
-check requirements of incoming connections (e.g. browser detect,
-resolution checkings).
+4. New Widget features:
+  - `#Widget.addFrame()` and `#Widget.removeFrame()` display/remove the border and margins around the bodyDiv element of the widget. This way it is easier to compose nested widgets.
+  - All texts and sounds `#Widget.setTexts() `#Widget.setSounds()` 
+  - WaitRoom widget can set page Title, no Text and no blink.  `frame` can be passed as an option to the `#node.widgets.append()` method and if FALSE it behaves like `#Widget.removeFrame()`.
 
-6. **Improved authorization settings**: new options and methods to
-authorize players (e.g. claiming id).
 
-7. **Default channel**: a game can now be set to be the "default
-game," and it will be served directly from the main server url.
+5. Countdown displayed in WaitScreen for new step.
 
-8. **Improved disconnection/reconnection cycle**: proper cleanup of
-previous game upon reconnection; avoiding infinite reconnection loops.
+6. GameRoom compute bonus
 
-9. **Several minor bug-fixes and improvements**: in all nodeGame's
-components.
+7. Updated data directory saving
 
-## Update: v.3.5
+8. Views receive the correct settings object depending on treatment
 
-Version 3.5 introduces **automatic matching** of players in pairs, and
-automatic assignments of roles to matches. Roles can then trigger
-different step properties on each client. For more info refer to the
-[Matching page](Matching-Roles-Partners-v4).
+9. noToken auth
+
+10. frame reload not between steps roles=true keeps roles and no checking
+
+13. Improved matcher: canMatchSameRole, fixedRoles
+
+14. frame option can be a function
+
+
+
+16. reconnect beDone
+
+
+
+
+
+- `LanguageSelector` sets Window URI prefix and notify server of language selections, according to options.
+
+- Other improvements...
+
+- Updated Connect Bots method
+- Uniform Logging
+- Updated Monitor Interface: Kick Player
 
 ## Next Topics
 
-Next: [Migrating to v.3](Migrating-To-v4)
+Next: [Migrating to v.4](Migrating-To-v4)

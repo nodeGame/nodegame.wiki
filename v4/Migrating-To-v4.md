@@ -1,38 +1,19 @@
 - status: complete
 - version: 4.x
 
-## Migrating to nodeGame 3.0 and 3.2
+## Migrating to nodeGame 4.0
 
-nodeGame version 3.0 and 3.2 are fully backward-compatible with
-version
-2.x. For information about migrating from earlier versions refer to
-the [Migrate to v.2](Migrating-To-v2) page.
+- Removed W.getScreenInfo(). Just use window.screen!
+- `#W.getEventButton()` and `#W.addEventButton()` changed input parameters (following changes W.get).
 
-### Update! Version 3.5
 
-Version 3.5 introduced new features that could potentially be
-backward-incompatible:
+- Removed `init()` method from all widget's contructor (it is called automatically by API).
 
-- New properties of the game object (rename accordingly)
-     - `node.game.matcher`
-     - `node.game.role`
-     - `node.game.partner`
-  
-- New step properties (rename accordingly):
-     - `matcher`
-     - `roles`
-  
-- API changes:
-     - `node.game.getProperty(property, notFound)`. The second
-       parameter is now a value that should be returned in case the
-       property is not found (before was gameStage). Replace with
-       `node.game.plot.getProperty(gameStage, property, notFound)`.
-       
-- If you make use of the [Matcher API](Matching-Roles-Partners-v4),
-  and you had an autoplay player, it might need to be adapted. See the
-  [ultimatum autoplay](https://github.com/nodeGame/ultimatum/blob/master/game/client_types/autoplay.js)
-  for a template.
 
+- Removed widgets css/ folder, now in nodegame-server.
+
+
+15. node.emit('STEPPING', curStep, nextStep); old and new stage
 
 ## Next Topics
 
