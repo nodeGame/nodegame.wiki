@@ -23,7 +23,7 @@ information under the header. [TODO add link, created page]
   - `Feedback`: widget (compatible as Choice-Like widget).
   - `EmailForm`: widget (compatible as Choice-Like widget).
 
-  _New Widget features_:  
+  _New Widget features_:
 
   - `#Widget.addFrame()` and `#Widget.removeFrame()` display/remove the border and    
     margins around the bodyDiv element of the widget. This way it is easier to
@@ -63,7 +63,8 @@ need to return a client type object, it is now automatically assembled from the
 stager and and the setup object.
 
 9. **Treatment Settings in Views**: Views receive the correct settings object
-depending on treatment
+depending on treatment. However, if authorization is off, it requires enabling
+option noAuthCookie in the channel configuration.
 
 10. **New Matcher Features**: two additional options: `canMatchSameRole`,
 `fixedRoles`.
