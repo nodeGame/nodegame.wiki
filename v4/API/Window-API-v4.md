@@ -46,6 +46,7 @@ easily manipulated via API.
 
 - **[W.generateFrame()](http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html#gamewindow.generateframe)**: generates the frame.
 - **W.generateHeader()**: generates the header.
+- **W.generateInfoPanel()**: generates the [Info Panel](InfoPanel-API-v4).
 - **W.setHeaderPosition(position)**: Moves the header in one
   of the four cardinal positions: 'top', 'bottom', 'left', 'right.'
 - **W.loadFrame(uri, cb, options)**: loads a page from the given uri,
@@ -66,6 +67,13 @@ easily manipulated via API.
     all the changes done while the frame was open.
 - **W.setUriPrefix(prefix)**: adds a prefix to the uris loaded with
   `W.loadFrame`.
+- **W.adjustFrameHeight(minHeight, delay)**: Resets the min-height style
+    of the iframe to fit its content properly. Normally, this method
+    does not need to be called by the user, unless the length of the
+    iframe is changed significantly after it has been loaded.
+- **W.adjustHeaderOffset(force)**: Slides frame and/or infoPanel so that
+    the header does not overlap. Normally, this method does not need to
+    be called by the user.
   
 <a name="dom"></a>
 ### Searching and Manipulating the DOM
