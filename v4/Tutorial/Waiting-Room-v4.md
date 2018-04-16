@@ -66,6 +66,13 @@ values are any valid argument to `Date` constructor, for example:
 
 * **DISCONNECT\_IF\_NOT\_SELECTED**: (boolean) If TRUE, it disconnects
   all clients not selected for a dispatch. (Default: FALSE)
+  
+* **PAGE\_TITLE**: (object) Sets the page title, and optionally adds it at the
+    top of page as well as an H1 element. (Default: `{ title: 'Welcome!', addToBody: true }`)
+
+* **ALLOW\_PLAY\_WITH\_BOTS**: (boolean) Allows a player to request to start the
+     *game immediately with bots. A button is added to the interface. (Default: FALSE)
+
 
 ### Events Options
 
@@ -145,6 +152,37 @@ their still responsive.
          return [ [ pl1, pl2 ] [ pl3, pl4 ] ];
      }
      ```
+
+### Texts
+
+* **blinkTitle**: Shown in the browser tab to signal the beginning of the
+    game. False will not blink.
+
+* **disconnect**: Shown when a player is disconnected.
+
+* **waitedTooLong**: Shown when the countdown (if defined) expired.
+
+* **notEnoughPlayers**: Shown when there are not enough players to start a game.
+
+* **roomClosed**: Shown when a player tries to connect, but the waiting room has
+    been already closed
+    
+* **tooManyPlayers**: Shown temporarily if there are more players than needed by
+    the game.
+
+* **notSelectedClosed**: Shown when a game has just stated and a player has not
+    been selected, and he or she cannot participate in other games.
+
+* **notSelectedOpen**: Shown when a game has just stated and a player has not
+    been selected, but he or she can still participate in other games.
+
+* **exitCode**: Shown when a player has been disconnected, and an exit code
+    might have been provided.
+
+### Sounds
+
+- **dispatch**: Notifies players that a game is about to be dispatched
+
 
 ### Advanced Options
 

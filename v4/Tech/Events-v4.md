@@ -39,19 +39,19 @@ received, and contain the game message as input parameter `msg`.
     other messages will be discarded.
 
 - **in.say.GAMECOMMAND**: a game command was received. If the command
-    is valid, it will be emitted as `NODEGAME_GAMECOMMAND` and
+    is valid, it will be emitted as `NODEGAME\_GAMECOMMAND` and
 
 - **in.set.LANG**: a game command setting the language of the client
-    was received. `LANGUAGE_SET` will be emitted. 
+    was received. `LANGUAGE\_SET` will be emitted. 
 
 - **in.say.MCONNECT**: an admin (monitor) connected to the same game
     room. The client data is contained in `msg.data`. This message is
-    sent only to other administrators. Will emit `UPDATE_MLIST`.
+    sent only to other administrators. Will emit `UPDATE\_MLIST`.
 
 - **in.say.MDISCONNECT**: an admin (monitor) disconnected from the
     same game room. The client data is contained in `msg.data`. This
     message is sent only to other administrators. Will emit
-    `UPDATE_MLIST`.
+    `UPDATE\_MLIST`.
 
 - **in.say.MLIST**: a game command containing a new list of currently
     connected admins (monitors) is received. The list is contained in
@@ -64,20 +64,20 @@ received, and contain the game message as input parameter `msg`.
 
 - **in.say.PCONNECT**: a client (player) connected to the same game
     room. The client data is contained in `msg.data`. Will emit
-    `UPDATE_PLIST`.
+    `UPDATE\_PLIST`.
 
 - **in.say.PDISCONNECT**: a client (player) disconnected from the same
     game room. The client data is contained in `msg.data`. Will emit
-    `UPDATE_PLIST`.
+    `UPDATE\_PLIST`.
 
-- **in.say.PLAYER_UPDATE**: a player update is received from a client
+- **in.say.PLAYER\_UPDATE**: a player update is received from a client
     connected to the same game room. The update data is contained in
     `msg.data`, and the client-id of the client to update is contained
-    in `msg.from`. Will emit `UPDATE_PLIST`.
+    in `msg.from`. Will emit `UPDATE\_PLIST`.
 
 - **in.say.PLIST**: a game command containing a new list of currently
     connected clients (players) is received. The list is contained in
-    `msg.data`. Will emit `UPDATE_PLIST`.
+    `msg.data`. Will emit `UPDATE\_PLIST`.
 
 - **in.say.PRECONNECT**: a previously disconnected client (player)
     reconnected. There is no default handler at the moment, and if one
@@ -125,51 +125,51 @@ The following events are emitted when something happens internally (no
 trigger from the server). Examples are: a callback function has been
 executed, a new stage has been loaded, the game has been paused, etc.
 
-- **BEFORE_PLAYING**: the client is about to emit `PLAYING`. The
+- **BEFORE\_PLAYING**: the client is about to emit `PLAYING`. The
     control has not yet been yielded to the player / bot and the
     buffer has not yet been cleared. See `PLAYING`.
 
-- **BEFORE_GAMECOMMAND**: a game command was received, and it will
+- **BEFORE\_GAMECOMMAND**: a game command was received, and it will
     executed next. The name of the game command is passed as input
     parameter to the handler, possibly with additional options. Game
-    commands described in `NODEGAME_GAMECOMMAND_XXX`.
+    commands described in `NODEGAME\_GAMECOMMAND\_XXX`.
     
-- **DONE**: the current step / stage is done, and the game _should_
+- **DONE**: the current step / stage is done, and the game \_should\_
     continue to the next one. If a `done` handler is registered in the
     stager, the function will be executed. If the `done` handler
-    returns TRUE, the `STAGE_LEVEL` will be set to 100 (DONE), and the
-    `REALLY_DONE` event will be emitted. See `REALLY_DONE`.
+    returns TRUE, the `STAGE\_LEVEL` will be set to 100 (DONE), and the
+    `REALLY\_DONE` event will be emitted. See `REALLY\_DONE`.
 
 - **INIT**: the initialization function is about to be executed. See
     `game.start()`.
 
-- **GAME_ALMOST_OVER**: the `GAME_OVER` event is about to be
+- **GAME\_ALMOST\_OVER**: the `GAME\_OVER` event is about to be
     fired. This event handler is fired _before_ the game-over handler
     is executed. See `node.game.gameover`.
 
-- **GAME_OVER**: the game has reached the end of the sequence. The
+- **GAME\_OVER**: the game has reached the end of the sequence. The
     game-over handler has been exeucted. It will not be possible to
     step forward. See `node.game.gameover`.
 
-- **LANGUAGE_SET**: the language of the client has been set. See
+- **LANGUAGE\_SET**: the language of the client has been set. See
     `node.setLanguage`.
 
 - **LOADED**: the game-window has finished loaded a frame. If this
-    happens _after_ the `STEP_CALLBACK_EXECUTED` event has been fired
+    happens _after_ the `STEP\_CALLBACK\_EXECUTED` event has been fired
     already, the `PLAYING` event will be fired subsequentely. See
     `node.window.loadFrame`.
 
-- **NODEGAME_GAMECOMMAND_XXX**: where XXX is one of the options below:
+- **NODEGAME\_GAMECOMMAND\_XXX**: where XXX is one of the options below:
     
-    - **clear_buffer**: the client received the game
+    - **clear\_buffer**: the client received the game
         command to clear the buffer of previously received messages. All
         buffered messages will be emitted. `node.socket.clearBuffer`.
     
-    - **erase_buffer**: the client received the game
+    - **erase\_buffer**: the client received the game
         command to erase the buffer of previously received messages,
         without emitting them. See `node.game.eraseBuffer`.
         
-    - **goto_step**: the client received the game
+    - **goto\_step**: the client received the game
         command to go to a specific step. If the game is not steppable, or
         the step is not-existing in the client, an error message will be
         logged. See `node.game.gotoStep`.
@@ -198,7 +198,7 @@ executed, a new stage has been loaded, the game has been paused, etc.
         to stop the game. If the game cannot be started, an error message
         will be logged. See `node.game.stop`.    
 
-- **NODEGAME_READY**: the client has received a `HI` message from the
+- **NODEGAME\_READY**: the client has received a `HI` message from the
     server, and it is ready to create the session. This handler is
     executed _before_ the session and the player are actually created
     (unless diversely initialized).
@@ -211,7 +211,7 @@ executed, a new stage has been loaded, the game has been paused, etc.
     set, and only messages with high priority will be emitted directly
     and the others will be buffered. See `node.socket.onMessageFull`.
 
-- **PLAYER_CREATED**: the player was created in `node.player`. From
+- **PLAYER\_CREATED**: the player was created in `node.player`. From
     now on, messages can be sent to server. See `node.createPlayer`
     and `node.startSession`.
 
@@ -221,15 +221,15 @@ executed, a new stage has been loaded, the game has been paused, etc.
     frames (if executed in the browser at all). _After_ this event is
     fired, it is possible again to send and received messages
     normally; before this event, messages received will be buffered.
-    See `LOADED`, and `STEP_CALLBACK_EXECUTED`.
+    See `LOADED`, and `STEP\_CALLBACK\_EXECUTED`.
 
-- **REALLY_DONE**: the stage / step was terminated, and the `done`
+- **REALLY\_DONE**: the stage / step was terminated, and the `done`
     handler returned TRUE. The game will now determine if it _should_
     continue immediately with the next step, or wait for other clients
     to be done as well.
 
 - **RESUMING**: the client is being resumed, after being paused. This
-    handler is executed while the game is still paused, and _before_
+    handler is executed while the game is still paused, and \_before\_
     restoring the default message handler. See `node.game.resume`, and
     `RESUMING`.
 
@@ -241,7 +241,7 @@ executed, a new stage has been loaded, the game has been paused, etc.
     follows next is: stage is updated, old event-handlers are cleared, and the
     new step will be executed. See `node.game.step`.
 
-- **STEP_CALLBACK_EXECUTED**: the step callback has been
+- **STEP\_CALLBACK\_EXECUTED**: the step callback has been
     executed. _After_ this event handler, the `LOADED` event might be
     invoked. See `LOADED`.
 
@@ -250,15 +250,15 @@ executed, a new stage has been loaded, the game has been paused, etc.
     created, therefore it is usually not possible to send game
     messages immediately after catching this event. See `node.socket.connet.`.
 
-- **SOCKET_DISCONNECT**: a previously established connection is
+- **SOCKET\_DISCONNECT**: a previously established connection is
     terminated. It will not be possible to send game or receive game
-    messages until a new `SOCKET_CONNECT` is emitted.
+    messages until a new `SOCKET\_CONNECT` is emitted.
 
-- **UPDATED_PLIST**: one client communicated a change in his state,
+- **UPDATED\_PLIST**: one client communicated a change in his state,
     and the change was applied to the player list in
     `node.game.pl`. Updates includes: connections, disconnection,
     change of stage-level, change of state-level, or if the player
-    list is replaced completely. After an `UPDATED_PLIST` event, it is
+    list is replaced completely. After an `UPDATED\_PLIST` event, it is
     always checked if the game should step, or if the `PLAYING` event
     should be emitted. See `node.game.pl`, and `PLAYING`.
 
