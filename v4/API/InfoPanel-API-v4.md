@@ -4,7 +4,7 @@
 ## Introduction
 
 The _InfoPanel API_ is a subset of the [Window](Window-API-v4) API. The Info
-Panel is configurable extra panel at the top of the screen, normally placed
+Panel is a configurable extra panel at the top of the screen, normally placed
 between header and main frame.
 
 TODO IN PROGRESS!!
@@ -15,34 +15,43 @@ TODO IN PROGRESS!!
 
 #### API methods
 
-- **InfoPanel.clear()**
+- **InfoPanel.clear()**: Clears the content of the Info Panel
 
-- **InfoPanel.destroy()
+- **InfoPanel.destroy()**: Removes the Info Panel from the DOM and the internal
+    references to it
 
-- **InfoPanel.toggle()
-  
+- **InfoPanel.toggle()**: Toggles the visibility of the Info Panel
+
+- **InfoPanel.getPanel()**: Returns the HTML element of the panel (div)
+
+- **InfoPanel.open()**: Opens the Info Panel
+
+- **InfoPanel.close()**: Closes the Info Panel
+
+- **InfoPanel.createToggleButton(buttonLabel)**: Creates an HTML button with a
+    listener to toggle the InfoPanel
+
 #### Examples:
 
 ```javascript
-// Pre-load some pages.
-W.preCache(['page1.html', 'page2.html'], function() {
-    startMyGame();
-});
+   // In this example, the InfoPanel is used to contain the history
+   // of the game. A toggle button is added to the header to open
+   // and close the InfoPanel.
 
-// Add a new page to the cache.
-W.loadFrame('page3.html', undefined, {
-    storeMode: 'onLoad'
-});
+   var infoPanel = W.generateInfoPanel();
+   this.historyButton = infoPanel.createToggleButton('History');
+   this.historyButton.disabled = true;
+   
+   this.historyDiv = document.createElement('div'); 
+   this.historyDiv.innerHTML = '<h3>Game history</h3>';
+   
+   infoPanel.infoPanelDiv.appendChild(this.historyDiv);
 
-// Force the download of a cached page from the server.
-W.loadFrame('page1.html', undefined, {
-    loadMode: 'reload'
-});
+   document.body.appendChild(this.historyButton);
 ```  
 
 
 ## Sources
 
-- [Full source and documentation](http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html)
-- [Ultimatum Game Example](https://github.com/nodeGame/ultimatum/blob/master/game/client_types/includes/player.callbacks.js
-)
+- [Full source and documentation](http://nodegame.github.io/nodegame-window/docs/lib/InfoPanel.js.html)
+
