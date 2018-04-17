@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="email-widget.jpeg" alt="Illustration of the EmailForm widget">
+  <img src="http://nodegame.org/images/wiki/email-widget.jpeg" alt="Illustration of the EmailForm widget">
 </figure>
 
 ## Introduction

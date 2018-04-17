@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="feedback-widget.jpeg" alt="Illustration of the Feedback widget">
+  <img src="http://nodegame.org/images/wiki/feedback-widget.jpeg" alt="Illustration of the Feedback widget">
 </figure>
 
 ## Introduction

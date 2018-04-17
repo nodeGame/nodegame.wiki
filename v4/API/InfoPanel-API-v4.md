@@ -1,4 +1,4 @@
-- status: in progress
+- status: complete
 - version: 4.x
 
 ## Introduction
@@ -7,7 +7,16 @@ The _InfoPanel API_ is a subset of the [Window](Window-API-v4) API. The Info
 Panel is a configurable extra panel at the top of the screen, normally placed
 between header and main frame.
 
-TODO IN PROGRESS!!
+## Illustration
+
+<figure>
+  <img src="http://nodegame.org/images/wiki/infopanel.jpeg" alt="Illustration of the InfoPanel widget">
+  <br>
+  <figcaption>In the figure above, the InfoPanel is the area of between the
+header and the main frame, here displayng the "Round Results." In the header,
+you can see the InfoPanel toggle button labeled "History," which opens and
+closes the InfoPanel.</figcaption>
+</figure>
 
 ### Generate the Info Panel
 
