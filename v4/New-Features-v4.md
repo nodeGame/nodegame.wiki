@@ -9,7 +9,7 @@ property in the
 [package.json](https://github.com/nodeGame/nodegame/wiki/Game-Advanced-v4#package_json_card)
 file inside the game folder.
 
-2. **Overhauled User Interface**: New game interface occupying with slim header
+2. **Overhauled User Interface**: New game interface with slim header
 occupying less space.
 
 3. **InfoPanel**: customizable [drop-down panel](InfoPanel-v4) to easily display and hide
