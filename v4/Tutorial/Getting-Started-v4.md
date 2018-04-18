@@ -5,8 +5,8 @@
 ## Preparation
 
 - Install version 6.x (or higher) of [node.js](http://nodejs.org) for
-  your platform.
-- Install [git](https://git-scm.com/) for your platform.
+  your operating system (Win/Mac/Linux).
+- Install [git](https://git-scm.com/) for your operating system (Win/Mac/Linux).
 - Check that _node_ and _git_ are installed. Open a <a
   href="https://en.wikipedia.org/wiki/Terminal_(macOS)"
   target="_blank">terminal</a> or a <a

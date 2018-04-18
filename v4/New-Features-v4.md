@@ -12,8 +12,8 @@ file inside the game folder.
 2. **Overhauled User Interface**: New game interface occupying with slim header
 occupying less space.
 
-3. **InfoPanel**: customizable drop-down panel to easily display and hide
-information under the header. [TODO add link, created page]
+3. **InfoPanel**: customizable [drop-down panel](InfoPanel-v4) to easily display and hide
+information under the header. 
 
 4. **New Widgets and New Widgets Features**:
 
@@ -41,9 +41,9 @@ information under the header. [TODO add link, created page]
 after a player is done with current step. This way, he or she knows exactly what
 is the maximum waiting time.
 
-6. **Compute User Bonus**: `#GameRoom.computeBonus()` can be used to create save
-a bonus file and send bonus to each player. It integrates with widget
-`EndScreen` for easy visualization for end of game parameters.  [TODO ADD LINK]
+6. **Compute User Bonus**: `#GameRoom.computeBonus()` can be used to save a
+bonus file and send earned bonus to each player. It integrates with widget
+`EndScreen` for easy visualization for end of game parameters.
 
 7. **New Channel Settings**:
 
