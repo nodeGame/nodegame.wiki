@@ -45,7 +45,6 @@ experiment.
   communication options.
 - [Chernoff Faces](ChernoffFaces-Widget-v4): builds a interface to create
   configurable Chernoff faces.
-- [Feedback](ChernoffFaces-Widget-v4): builds a configurable feedback form.
 - [Wall](Wall-Widget-v4): displays a short log of all exchanged messages.
 - [D3](D3-Widget-v4): creates charts with the
   [D3 library](http://d3js.org/). Experimental!
