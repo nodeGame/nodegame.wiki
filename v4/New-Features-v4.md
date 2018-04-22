@@ -17,24 +17,24 @@ information under the header.
 
 4. **New Widgets and New Widgets Features**:
 
-  _New Widgets_:
+   _New Widgets_:
 
-  - [EndScreen](EndScreen-Widget-v4): displays information such as earnings, exit code, feedback and email forms.
-  - [Feedback](Feedback-Widget-v4): collect feedback (compatible as Choice-Like widget).
-  - [EmailForm](EmailForm-Widget-v4)`: widget (compatible as Choice-Like widget).
+   - [EndScreen](EndScreen-Widget-v4): displays information such as earnings, exit code, feedback and email forms.
+   - [Feedback](Feedback-Widget-v4): collect feedback (compatible as Choice-Like widget).
+   - [EmailForm](EmailForm-Widget-v4)`: widget (compatible as Choice-Like widget).
 
-  _New Widget features_:
+   _New Widget features_:
 
-  - `#Widget.addFrame()` and `#Widget.removeFrame()` display/remove the border and    
-    margins around the bodyDiv element of the widget. This way it is easier to
-    compose nested widgets. `frame` can be passed as an option to the 
-    `#node.widgets.append()` method and if FALSE it behaves like
-    `#Widget.removeFrame()`.
-  - All texts and sounds used by widgets can be easily modified via `#Widget.setTexts() `#Widget.setSounds()` 
-  - New WaitingRoom widget options:
-      - `PAGE_TITLE` sets page title,
-      - `ALLOW_PLAY_WITH_BOTS` adds a button to the waiting room to fill empty slots with bot players and start the game
-      - `TEXTS.blinkTitle` and `SOUNDS.dispatch` sound can be disabled passing `false`.
+   - `#Widget.addFrame()` and `#Widget.removeFrame()` display/remove the border and    
+     margins around the bodyDiv element of the widget. This way it is easier to
+     compose nested widgets. `frame` can be passed as an option to the 
+     `#node.widgets.append()` method and if FALSE it behaves like
+     `#Widget.removeFrame()`.
+   - All texts and sounds used by widgets can be easily modified via `#Widget.setTexts() `#Widget.setSounds()` 
+   - New WaitingRoom widget options:
+       - `PAGE_TITLE` sets page title,
+       - `ALLOW_PLAY_WITH_BOTS` adds a button to the waiting room to fill empty slots with bot players and start the game
+       - `TEXTS.blinkTitle` and `SOUNDS.dispatch` sound can be disabled passing `false`.
 
 
 5. **Wait Screen Countdown**: a countdown is displayed in the gray wait screen
@@ -53,11 +53,11 @@ bonus file and send earned bonus to each player. It integrates with widget
    - `roomCounter`: sets the initial room counter,
    - `roomCounterChars`: adds a padding in front of the room counter.
 
-  _noAuth Token_:
+   _noAuth Token_:
 
-  - `noAuthToken`: even when authorization is disabled it is possible to set an
-    authorization cookie to avoid multiple connections from same browser, making
-    also reconnections possible.
+   - `noAuthToken`: even when authorization is disabled it is possible to set an
+     authorization cookie to avoid multiple connections from same browser, making
+     also reconnections possible.
 
 
 8. **Streamlined Client Types**: Declaration of client types is a bit easier. No
