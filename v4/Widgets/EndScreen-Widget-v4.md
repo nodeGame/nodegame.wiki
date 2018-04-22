@@ -145,4 +145,4 @@ stager.extendStep('end', {
 
 ## Links
 
-- [List of Widgets](Widgets-API-v4)
+- [List of Widgets](Widgets-v4)
