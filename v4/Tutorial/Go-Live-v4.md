@@ -13,7 +13,7 @@ provided.
 
 ### Go-Live checklist
 
-#### Channel Options**
+#### Channel Options
 
 In file `channel/channel.settings.js`:
 
