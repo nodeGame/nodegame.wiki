@@ -141,23 +141,6 @@ stager.extendStep('end', {
         });
     }
 });
-
-// suggested function to save the data
-function appendToCSVFile(email, code, fileName) {
-    var row, gameDir;
-
-    gameDir = channel.getGameDir();
-    row  = '"' + (code.id || code.AccessCode || 'NA') + '", "' +
-        (code.workerId || 'NA') + '", "' + email + '"\n';
-
-    fs.appendFile(gameDir + 'data/' + fileName + '.csv', row,
-                  function(err) {
-        if (err) {
-            console.log(err);
-            console.log(row);
-        }
-    });
-}
 ```
 
 ## Links
