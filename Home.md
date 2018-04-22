@@ -1,5 +1,3 @@
-## 10/26/2017 Update!
-
 ## nodeGame v. 4.x User Manual
 
 * **FAQ**
