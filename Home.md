@@ -1,4 +1,4 @@
-## nodeGame v. 4.x User Manual
+## nodeGame v4.x User Manual
 
 * **FAQ**
   - [Frequently Asked Questions (FAQ)](FAQ-v4)
