@@ -30,8 +30,8 @@ that the name of the pages and treatments are never displayed in the address
 bar, so you don't have to worry about those. To add one or more aliases edit the
 file and type the name of the aliases inside the `alias` field. To set the game
 as the "default" channel, add `defaultChannel: true` (remember to update the
-entry points, and that other games will not be available. See full implications
-(here)[Channel-Configuration-v4].
+entry points, and that other games will not be available. See full
+[implications](Channel-Configuration-v4).
 
 - **Enable reconnection.** When reconnection is on, clients that disconnects and
 then reconnects are put back into their old game room (instead of the waiting
