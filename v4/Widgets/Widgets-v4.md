@@ -35,6 +35,9 @@ experiment.
   state of the node instance.
 - [Visual Stage](VisualStage-Widget-v4): displays current, previous and
   next stage of the game.
+- [End Screen](EndScreen-Widget-v4): displays end of game information.
+- [Email Form](EmailForm-Widget-v4): input form for email with validation.
+- [Feedback](Feedback-Widget-v4): textarea form with character counting and other features. 
   
 ### Available Widgets, but description still missing
   
