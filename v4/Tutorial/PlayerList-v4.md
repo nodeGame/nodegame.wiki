@@ -68,7 +68,7 @@ node.game.pl.each(function(player) {
 _Important_: for security reason, normally only the logic
 [client types](Client-Types-v4) receive player-list updates. So, the
 player-list object in player client types is usually empty. To change
-this behavior edit the
+this behavior edit the `notify` property inside the
 [channel configuration file](Channel-Configuration-v4).
 
 ## Next
