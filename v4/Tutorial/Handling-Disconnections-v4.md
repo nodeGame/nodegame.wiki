@@ -177,9 +177,9 @@ logic's step, whichever is more ahead in the game sequence.
 players is still not correct, the reconnecting client is immediately
 paused.
 
-## Replacing disconnected player with a bot.
+## Replacing Disconnected Players with Bots.
 
-To replace the disconnected player with a bot refer to the [Server
+To replace a disconnected player with a bot refer to the [Server
 API](Server-API-v4).
 
 ## Next
