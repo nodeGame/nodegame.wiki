@@ -38,41 +38,45 @@ To connect a custom bot and place it in any given room, with special
 ```javascript
 channel.connectBot({
 
+
     // Room and Client Type:
 
     room:       'roomId', // Room id Or room object itself.
     clientType: 'bot2',   // Client type name, if different from 'bot'.
 
+
     // Id of the Bot:
     
-    id:        'newId', //  The id of the bot, must be unique. Cannot be set 
-                        //  if replaceId is also set.
-    replaceId: 'oldId'  //  The id of a previously disconneceted
-                            client to be replaced. The bot will automatically:
- 
-       // - receive the role and the partner of the replaced client (the
-       //     partner is not notified about the replaced id), its id
-       // will be inserted in all remaining matches,
-       // - be set to DONE, if the disconnected client was DONE,
-       // - update the step timer, with remaining time left in the step.
- 
-       // These options can be changed with the `gotoStepOptions` option.
+    id:        'newId', // The id of the bot, must be unique. Cannot be set 
+                        // if replaceId is also set.
+    replaceId: 'oldId'  // The id of a previously disconneceted
+                        // client to be replaced. The bot will automatically:
+                        //
+                        // - receive the role and the partner of  replaced
+                        //   client (the partner is _not_ notified),
+                        // - updae all all remaining matches (if any),
+                        // - be set to DONE, if disconnected client was DONE,
+                        // - have step timer set with remaining time left.
+                        // 
+                        // These options can be changed by `gotoStepOptions`.
 
-    // Additional configuration options for the bot:
+
+    // Custom Logger:
 
     logger: myLogger, // A custom logging function. Default: 'clients'
                       // logger of the channel.
-    
+
+
     // Init/start of the game:
 
     init: true,            // If FALSE, the client will not be inited,
-                            // and will not start/step. Default: TRUE.
+                           // and will not start/step. Default: TRUE.
     start: true,           // If FASLE, the game will not start after
-                            // being inited. Cannot be set if `gotoStep` is set.
+                           // being inited. Cannot be set if `gotoStep` is set.
     gotoStep: myGameStage, // If set, after inited, the game will start from
-                            // this step. Cannot be set if `start` is  set.
+                           // this step. Cannot be set if `start` is  set.
     gotoStepOptions: obj,  // If set, it will be mixed-in with
-                            // default options
+                           // default options
 
 
     // Events:
