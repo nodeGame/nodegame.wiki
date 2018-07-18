@@ -32,8 +32,7 @@ the [waiting room](Waiting-Room-v4):
 channel.connectBot();
 ```
 
-To connect a custom bot and place it in any given room, with special
-[setup](Client-Configuration-v4) configuration:
+To connect a bot with custom configuration, and place it in any given room:
 
 ```javascript
 channel.connectBot({
@@ -75,8 +74,7 @@ channel.connectBot({
                            // being inited. Cannot be set if `gotoStep` is set.
     gotoStep: myGameStage, // If set, after inited, the game will start from
                            // this step. Cannot be set if `start` is  set.
-    gotoStepOptions: obj,  // If set, it will be mixed-in with
-                           // default options
+    gotoStepOptions: obj,  // If set, it will be mixed-in with default options.
 
 
     // Events:
@@ -86,9 +84,10 @@ channel.connectBot({
                     // the init function has been called.
 
     // Setup:
-   
+
+    // This object is passed to [node.setup](Client-Configuration-v4):
     setup: {
-       // Add extra setup options here.
+       // This also updates settings object passed in client type function.
        settings: { foo: 'bar' } // node.game.settings.foo = 'bar'.
     }
 });
