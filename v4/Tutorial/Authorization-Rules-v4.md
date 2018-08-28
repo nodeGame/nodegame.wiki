@@ -58,15 +58,14 @@ Players connect via:
     http://localhost:8080/myexperiment/auth/id/password 
 
 
-Each id and password combination is loaded/created by the `mode` parameter (see
-above). Password can actually be omitted, if not specified in the code format
+For the players, each id and password is loaded/created by the `mode` parameter
+(see above). Password can actually be omitted, if not specified in a code object
 (see below).
 
 
 #### Codes format
 
-A code object contains an id field and optionally a pwd field. For
-example:
+A code object contains an id field and optionally a pwd field. For example:
 
 ```javascript
 { 
