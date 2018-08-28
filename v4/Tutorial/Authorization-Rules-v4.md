@@ -40,8 +40,12 @@ authorization `mode`:
                  are: the settings object itself, and a callback for
                  asynchronously returning the codes.
 
+
+### Authorization address
+
 If authorization is enabled, players and monitor must connect through a modified
-address. The monitor is available via:
+address. Assuming you are running your experiment on your local machine and that
+experiment is called _myexperiment_, the monitor is available via:
 
     http://localhost:8080/myexperiment/monitor/auth/id/password
 
@@ -53,14 +57,13 @@ Players connect via:
 
     http://localhost:8080/myexperiment/auth/id/password 
 
-(assuming you are running your experiment in your local machine, and
-that experiment is called _myexperiment_).
 
-Notice that the password parameter can be omitted if it not specified
-in the codes (see below).
+Each id and password combination is loaded/created by the `mode` parameter (see
+above). Password can actually be omitted, if not specified in the code format
+(see below).
 
 
-### Codes format
+#### Codes format
 
 A code object contains an id field and optionally a pwd field. For
 example:
@@ -68,7 +71,7 @@ example:
 ```javascript
 { 
     id: 'foo', 
-    pwd: 'optional_password',
+    pwd: 'optional_password' // Can be omitted.
 } 
 ```
 
