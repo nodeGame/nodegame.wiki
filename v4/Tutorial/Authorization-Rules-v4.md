@@ -40,7 +40,16 @@ authorization `mode`:
                  are: the settings object itself, and a callback for
                  asynchronously returning the codes.
 
-If authorization is enabled, players must connect through the address:
+If authorization is enabled, players and monitor must connect through a modified
+address. The monitor is available via:
+
+    http://localhost:8080/myexperiment/monitor/auth/id/password
+
+where id and password are as specified in file
+[channel.credentials.js](https://github.com/nodeGame/nodegame/wiki/Channel-Configuration-v4#file-channelcredentialsjs).
+
+
+Players connect via:
 
     http://localhost:8080/myexperiment/auth/id/password 
 
@@ -49,6 +58,7 @@ that experiment is called _myexperiment_).
 
 Notice that the password parameter can be omitted if it not specified
 in the codes (see below).
+
 
 ### Codes format
 
@@ -128,9 +138,12 @@ Other useful options in the process are:
     
 ## File: auth.js
 
-This file allows the game developer to define a number of callbacks to
-fine-tune the authorization mechanisms of your channel. The file must
-export a function that accept a configuration object as input
+This file allows the game developer to define a number of callbacks to fine-tune
+the authorization mechanisms of your channel. Under normal conditions, there is
+no need to modify (or create) this file.
+
+
+The file must export a function that accept a configuration object as input
 parameter.
 
 The configuration object exposes three methods: `authorization`,
