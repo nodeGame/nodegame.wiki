@@ -38,7 +38,7 @@
 
 ## Installation
 
-- Download the [nodeGame installer](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/nodegame-installer.js) (right-click, save as)
+- Download the <a href="https://nodegame.org/nodegame-installer.js" download>nodeGame installer</a>
 - Install nodeGame v4 with the command: `node nodegame-installer.js`
 - Follow instructions on screen
 
