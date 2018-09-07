@@ -38,7 +38,7 @@
 
 ## Installation
 
-- Download the <a href="https://nodegame.org/nodegame-installer.js" download>nodeGame installer</a>
+- Download the [nodeGame installer](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/nodegame-installer.js) (right-click, save as)
 - Install nodeGame v4 with the command: `node nodegame-installer.js`
 - Follow instructions on screen
 
@@ -54,8 +54,9 @@ steps:
 
 1. Open a terminal and navigate to the `nodegame` folder
 2. Start the server with the command: `node launcher.js`
-3. Open one browser tab pointing to: `localhost:8080/ultimatum`
-4. Launch a bot connecting to: `localhost:8080/ultimatum/?clientType=autoplay`
+3. Open one browser tab pointing to: `localhost:8080`
+4. Open more tabs, click "Play with Bots", or manually launch a bot connecting
+   to: `localhost:8080/ultimatum/?clientType=autoplay`
 5. Check the monitor interface: `localhost:8080/ultimatum/monitor`
 
 
