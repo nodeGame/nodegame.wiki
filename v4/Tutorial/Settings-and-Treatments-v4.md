@@ -40,6 +40,9 @@ below, "rich_treatment" overwrites the value of variable "COINS":
       // Name of the treatment.
       'rich_treatment': {
 
+          // One-sentence description (mandatory).
+          description: 'Many more coins!',
+
           // Overwrites the default variable COINS,
           // but still inherits EXCHANGE_RATE.
           COINS: 1000,
