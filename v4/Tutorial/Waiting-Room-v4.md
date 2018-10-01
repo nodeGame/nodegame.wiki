@@ -31,11 +31,11 @@ same option in a different way. Available modes:
   game room/s are randomly selected; those left out continue waiting
   until conditions for creating new game room are met again.
 
-* **CHOSEN\_TREATMENT**: (string|function|undefined) The name of the
-  treatment that will be chosen for the game rooms. If undefined, a
-  random treatment is chosen. If equal to `treatment_rotate`,
-  treatments are sequentially assigned to new game rooms. If function,
-  it must return the name of the chosen treatment. For example:
+* **CHOSEN\_TREATMENT**: (string|function|undefined) The name of the treatment
+  that will be chosen for the game rooms. If undefined or equal to
+  `treatment_random` a random treatment is chosen. If equal to
+  `treatment_rotate` treatments are sequentially assigned to new game rooms. If
+  function, it must return the name of the chosen treatment. For example:
 
   ```javascript
   function(treatments, roomCounter) {
@@ -71,7 +71,11 @@ values are any valid argument to `Date` constructor, for example:
     top of page as well as an H1 element. (Default: `{ title: 'Welcome!', addToBody: true }`)
 
 * **ALLOW\_PLAY\_WITH\_BOTS**: (boolean) Allows a player to request to start the
-     *game immediately with bots. A button is added to the interface. (Default: FALSE)
+     game immediately with bots. A button is added to the interface. (Default: FALSE)
+
+* **ALLOW\_SELECT\_TREATMENT**: (boolean) Allows a player to select a treatment
+     to start the game. Requires 'ALLOW\_PLAY\_WITH\_BOTS' to be true. A
+     dropdown menu is added to the interface. (Default: FALSE)
 
 
 ### Events Options
@@ -178,7 +182,23 @@ their still responsive.
 
 * **exitCode**: Shown when a player has been disconnected, and an exit code
     might have been provided.
+    
+* **playBot**: Shown on the button to start the game when option
+        `ALLOW_PLAY_WITH_BOT` is true.
+       
+* **connectingBots**: Shown immediately after the button to start a game is
+  pressed, and stays visible until a new game starts or the wait timeout
+  expires.
 
+* **selectTreatment**: Shown as default text of the dropdown menu to select a
+  treatment to begin a new game when option `ALLOW_SELECT_TREATMENT` is true.
+        
+* **gameTreatments**: Shown inside the dropdown menu for treatments that are
+  user-defined.
+        
+* **defaultTreatments**: Shown inside the dropdown menu for treatments that are
+  common for all games (e.g. 'treatment\_rotate').
+        
 ### Sounds
 
 - **dispatch**: Notifies players that a game is about to be dispatched

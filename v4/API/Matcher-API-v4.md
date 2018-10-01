@@ -32,8 +32,8 @@ The Matcher is available under `node.game.matcher`, or it can be created as a
 new object in the logic:
 
 ```
-var Matcher = require('nodegame-client').Matcher; var
-matcher = new Matcher();
+var Matcher = require('nodegame-client').Matcher;
+var matcher = new Matcher();
 ```
 
 The matcher can be re-initialized calling the _init_ method any time.
