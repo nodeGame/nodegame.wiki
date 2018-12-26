@@ -95,7 +95,7 @@ you can specify a loop or a doLoop:
 // the whole stage can be skipped if the condition is already false.
 stager.loopStage('stage 2', function() {
    // Returns true for executing one more iteration of the loop.
-   if (PLAYER_NOT_AGREEMENT) return true;
+   if (this.LOOP_ENDED) return true;
    else return false;
 });
 
@@ -103,11 +103,16 @@ stager.loopStage('stage 2', function() {
 // doLoop executes the stage at least once, then it behaves like loop.
 stager.doLoopStage('stage 2', function() {
    // Returns true for executing one more iteration of the loop.
-   if (PLAYER_NOT_AGREEMENT) return true;
+   if (this.LOOP_ENDED) return true;
    else return false;
 });
 
 ```
+
+The loop callback is executed with `node.game` as context. In the above example
+the variale `LOOP_ENDED` must be created and set it to true in the logic file to
+end the loop.
+
 #### Game Over
 
 Optionally, a game over command can be set at the end of the sequence. For
