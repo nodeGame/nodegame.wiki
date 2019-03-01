@@ -104,7 +104,7 @@ stager.extendStep('instructions', {
         console.log('I am executed before the step callback');
     },
     exit: function() {
-        console.log('I come after the step is done, before new ones begins.');
+        console.log('I come after the step is done, before the next one begins.');
     }
 });
 ```
@@ -115,7 +115,7 @@ stage object as well.
 Important! Event listeners registered inside the init function of a
 stage / step are valid only for the duration of the stage / step. To
 register an event listener valid throughout the game, set an
-initialization function of the game.
+initialization function for the game.
 
 
 ```javascript
