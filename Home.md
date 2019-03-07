@@ -79,9 +79,6 @@
   
 ## Previous Versions of nodeGame
 
-  - [4.0](Home-v4)
-  - [3.0](Home-v3)
-  - [2.0](Home-v2)
-  - [1.0](Home-v1)
-
-
+  - [v4](Home-v4)
+  - [v3](Home-v3)
+  - [Older versions](http://github.com/nodeGame/nodegame.wiki-older-versions)
