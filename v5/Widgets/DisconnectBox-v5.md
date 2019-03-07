@@ -1,0 +1,28 @@
+ - status : complete
+ - version : 5.x
+
+## Illustration
+<figure>
+  <img src="http://nodegame.org/images/wiki/DisconnectBox.png" alt="Illustration of the
+  DisconnectBox widget.">
+
+  <br>
+  <figcaption>Appearance of the DisconnectBox widget.</figcaption>
+</figure>
+
+## Introduction
+
+Displays a button users can click to disconnect.
+ 
+## Usecase
+
+```js
+// Creates and appends a new DisconnectBox widget.
+var root = document.body;
+var chat = node.widgets.append('DisconnectBox', root);
+
+```
+
+## Links
+
+- [List of Widgets](Widgets-v5)
