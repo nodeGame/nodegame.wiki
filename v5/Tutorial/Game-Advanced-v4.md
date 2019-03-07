@@ -1,5 +1,5 @@
 - status: complete
-- version: 4.x
+- version: 5.x
 - follows from: [Game Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v5#directory_structure)
 
 ## Directory Structure

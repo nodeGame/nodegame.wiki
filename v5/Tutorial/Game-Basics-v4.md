@@ -1,5 +1,5 @@
 - status: complete
-- version: 4.x
+- version: 5.x
 - follows from: [Getting Started](Getting-Started-v5)
 
 ## Create a New Game Directory

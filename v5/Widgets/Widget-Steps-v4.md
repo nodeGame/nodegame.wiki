@@ -1,5 +1,5 @@
 - status: complete
-- version: 4.x
+- version: 5.x
 - follows from: [Using Widgets](Using-Widgets-v5)
 
 Widgets-steps are a particular type of

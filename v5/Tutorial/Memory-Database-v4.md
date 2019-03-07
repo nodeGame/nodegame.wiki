@@ -1,5 +1,5 @@
 - status: complete
-- version: 4.x
+- version: 5.x
 - follows from: [PlayerList](PlayerList-v5)
 
 The memory database is available as a property if the `node.game`

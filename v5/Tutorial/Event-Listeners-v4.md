@@ -1,5 +1,5 @@
 - status: complete
-- version: 4.x
+- version: 5.x
 - follows from: [Memory Database](Memory-Database-v5)
 
 Event listeners are functions that are executed when a specific event

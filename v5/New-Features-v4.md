@@ -1,7 +1,7 @@
 - status: complete
-- version: 4.x
+- version: 5.x
 
-## Top 10 New features in nodeGame 4.x 
+## Top 10 New features in nodeGame 5.x 
 
 1. **Home Page**: all available games are displayed in a grid of responsive
 cards in the home page. Customize display of games specifying the `card`

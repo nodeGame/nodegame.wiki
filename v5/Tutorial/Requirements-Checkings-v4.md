@@ -1,5 +1,5 @@
 - status: complete
-- version: 4.x
+- version: 5.x
 - follows from: [Waiting Room](Waiting-Room-v5)
     
 The requirements room is the component responsible for checking the

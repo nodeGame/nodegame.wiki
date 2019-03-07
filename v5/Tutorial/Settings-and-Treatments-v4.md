@@ -1,5 +1,5 @@
 - status: complete
-- version: 4.x
+- version: 5.x
 - follows from: [Game Basics](Game-Basics-v5)
 
 All game settings and treatments are contained in file
