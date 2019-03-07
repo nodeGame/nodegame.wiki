@@ -36,14 +36,18 @@
   _nodejs_, and it might cause the installation to break. If this is the
   case, make a symbolic link from _nodejs_ to _node_.
 
-## Installation
+## Install nodeGame stable
 
 - Download the [nodeGame installer](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/nodegame-installer.js) (right-click, save as)
 - Install nodeGame v5 with the command: `node nodegame-installer.js`
 - Follow instructions on screen
 
-Note: If you wish to install the older version of nodeGame v.3.5 use: `node
-nodegame-installer.js @3.5.1`
+### Installing alternative nodeGame versions
+
+- Install the development version with the latest features: `node
+  nodegame-installer.js @dev`
+- Install an older version of nodeGame (e.g., v.3.5): `node nodegame-installer.js
+@3.5.1`
 
 ## Running Your First Game
 
