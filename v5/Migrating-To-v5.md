@@ -14,7 +14,8 @@
   `widget.on('destroyed')` should be used instead. 
 - Classes specified with the className option in `Widgets.append` or
 `Widgets.get` are not added to the default class instead of replacing it.
-- Widget `Wall` removed, use `DebugWall`
+- Widget `Wall` removed, use `DebugWall`.
+- `DoneButton.setText()` removed. Use `DoneButton.button.value`.
 
 ### Non-breaking changes:
 

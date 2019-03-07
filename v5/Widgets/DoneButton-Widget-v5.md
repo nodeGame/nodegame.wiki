@@ -24,10 +24,6 @@ The DoneButton is a customizable button to call for the end of a step.
 - **text**: The text to display on the button, or undefined for 'I am
   done'.
   
-## Main methods
-
-**setText**: Sets the text of the button.
-
 ## Step properties
 
 Whenever a new step is played the `donebutton` property of the new
@@ -35,7 +31,10 @@ step is evaluated. If FALSE, the button is disabled. If it is an
 object it may contains the following properties:
 
 - **text**: sets the text on the button.
-- **enableOnPlaying**: forces disabling the button.
+- **enableOnPlaying**: if FALSE a previously disabled button won't be re-enabled
+  with a new step. Default: TRUE.
+  
+If the property is of type string, it is considered the text of the button.
 
 ## Usecase
 

@@ -60,7 +60,7 @@ experiment.
     state of the node instance.
 - [Debug Wall](BoxSelector-Widget-v5): displays all incoming and outgoing
     messages and nodegame logs in a configurable div
-  
+
 ### Available Widgets, but description still missing
   
 - [Chernoff Faces](ChernoffFaces-Widget-v5): builds a interface to create
