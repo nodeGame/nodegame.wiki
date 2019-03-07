@@ -6,14 +6,13 @@ This page is for nodeGame wiki's administrators.
 
 Assuming we are migrating from v3 to v4.
 
-- Copy folder v3 to v4. Inside v4 executes the following commands.
+- Copy folder v3 to v4. 
+- Commit now, and after each command below.
+- Inside v4 executes the following commands:
 
 ```bash
 # Replace all instances of vx with vy inside files.
 find . -type f -not -path "./images/*" -exec sed -i 's/v3/v4/g' {} +
-
-## Replace all instances of vx with vy inside files.
-find . -type f -not -path "./images/*" -exec sed -i 's/3.x/4.x/g' {} +
 
 ## Double checks images are fine.
 
