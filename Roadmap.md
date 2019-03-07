@@ -17,7 +17,7 @@ learning about nodeGame's coding conventions.
 
 - Autopush/disconnect unresponsive clients **DONE**
 - Better Requirement Testing **DONE**
-- Fix Travis Testing node v 5.x
+- Fix Travis Testing node v 5.x **DONE for master**
 
 #### Stager
 
@@ -27,28 +27,28 @@ learning about nodeGame's coding conventions.
 
 - Defining standard game frames, one-line load
 - Window: auto-substitute settings variables into HTML **DONE**
-- Views: pass only current treatment variables to context files
+- Views: pass only current treatment variables to context files **DONE**
 - Add out-of-focus detection **DONE**
 
 #### Widgets
 
 - Rethink Widgets architecture _(In progress)_
-- Rewrite widgets documentation
+- Rewrite widgets documentation _(In pregress)_
 - Planned widgets: SVO measure widget **DONE**, Real-Effort widget
 
 #### Monitor interface
 
-- Kick-out players
+- Kick-out players **DONE**
 - Show feedback from correctly executed commands
-- Easier chat window
-- Show logic stage in Room list
-- Show more ServerNode information
-- Improve the display of treatments
+- Easier chat window **DONE**
+- Show logic stage in Room list **DONE**
+- Show more ServerNode information **DONE**
+- Improve the display of treatments **DONE**
 - Add API to create real-time visualization of game runs
 
 #### Server-Side
 
-- Rewrite installer script in JavaScript
+- Rewrite installer script in JavaScript **DONE**
 - Integrate VORPAL http://vorpal.js.org/ to create nodegame cli
   application
 - Support auto-build when server is launched **DONE**

@@ -1,36 +1,25 @@
 - status: complete
 - version: 5.x
 
-## Migrating to nodeGame 4.0
+## Migrating to nodeGame 5.0
 
 ### Potentially breaking backward compatibility:
 
-- Window object has updated to the latest version of `JSUS`, meaning that some commands to manipulate and create DOM elements have changed. In general, all new elements should be created using the syntax:
-```
-var mydiv = W.get('div', {
-   id: 'myid',
-   foo: 'bar'
-});
-```
-Commands such as `@W.getDiv('myid', { foo: 'nar' }` or `#W.addDiv('myid', { foo: 'bar' })` (insted of div could be any other DOM element) are longer valid and will throw an error.
+- The [Chat](Chat-Widget-v5) widget has been completely rewritten. Previous
+    versions are not compatible.
+- `#node.game.getProperty(property, notFound)` has been simplified and does not
+  distinguish if a property is non-existing or undefined. Use the `notFound`
+  parameter to set the return value for non-existing properties.
+- Widgets cannot specify the `#destroy()` in the prototype;
+  `widget.on('destroyed')` should be used instead. 
+- Classes specified with the className option in `Widgets.append` or
+`Widgets.get` are not added to the default class instead of replacing it.
 
-- `#W.getScreenInfo()` has been removed, use `window.screen` instead.
-
-- `#W.getEventButton()` and `#W.addEventButton()` changed input parameters (following changes in W.get).
-
-- Widgets do not need to call the `init` function explicitly (it is called automatically by the Widget API), therefore it should not be included in the constructor.
-
-- Widgets `css/` folder has been moved inside `nodegame-server/public/stylesheets/`.
-
-- `LanguageSelector` widget sets Window URI prefix and notify server of language selections upon selection.
 
 ### Non-breaking changes:
 
-- `node.emit('STEPPING', curStep, nextStep)` also pass old and new step as parameters.
-
-- If you had a `VisualRound` widget in the top header, you probably want to
-  disable its title, by specifying `title = false` when you append it.
+- `Window.HTMLRenderer` has been updated to display functions correctly.
 
 ## Next Topics
 
-Next: [Start the Tutorial v.4](Getting-Started-v5)
+Next: [Start the Tutorial v5](Getting-Started-v5)
