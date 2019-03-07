@@ -1,11 +1,11 @@
 - status: complete
 - version: 4.x
-- follows from: [Step Callbacks](Step-Callbacks-Functions-v4)
+- follows from: [Step Callbacks](Step-Callbacks-Functions-v5)
 
 
 Here we show a few full examples about how to exchange data between
 players and server. As explained in the
-[client types page](Client-Types-v4), the client-side code should go
+[client types page](Client-Types-v5), the client-side code should go
 in file `player.js`, and the server-side code should go in file
 `logic.js`.
 
@@ -137,4 +137,4 @@ node.set({ USER_INPUT: value});
 
 ## Next Topics
 
-* [Match players together and assign them roles](Matching-Roles-Partners-v4) 
+* [Match players together and assign them roles](Matching-Roles-Partners-v5) 

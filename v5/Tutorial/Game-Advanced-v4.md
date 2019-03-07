@@ -1,6 +1,6 @@
 - status: complete
 - version: 4.x
-- follows from: [Game Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v4#directory_structure)
+- follows from: [Game Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v5#directory_structure)
 
 ## Directory Structure
 
@@ -24,7 +24,7 @@ Advanced:
 * **package.json**
 
 In this advanced guide we focus on the items in bold. The other items
-were covered in the [Game Basics](Game-Basics-v4) page.
+were covered in the [Game Basics](Game-Basics-v5) page.
 
 ### channel/ folder
 
@@ -38,13 +38,13 @@ experiment:
     http://localhost:8080/myexperiment/        
     
 For further details and configuration options read the
-[channel configuration](Channel-Configuration-v4) page.
+[channel configuration](Channel-Configuration-v5) page.
     
 ### auth/ folder
 
 This folder contains the authorization rules for the channel. The
 authorization is cookie-based and details and configuration are
-explained [here](Authorization-Rules-v4).
+explained [here](Authorization-Rules-v5).
 
 
 ### requirements/ folder
@@ -53,7 +53,7 @@ The files in this folder specify the technical requirements for
 accessing the channel. Some basic features of the browser are checked,
 as well as the connection speed. It is possible to specify custom
 requirements as well. Details and configuration are explained
-[here](Requirements-Checkings-v4).
+[here](Requirements-Checkings-v5).
 
 
 ### data/ folder
@@ -73,7 +73,7 @@ Templates are [jade](http://jade-lang.com/) files which define the
 structure of the page. Contexts contain the variables used to fill in
 the content of the templates.
 
-For a full guide about how to create views see the [Views](Views-v4)
+For a full guide about how to create views see the [Views](Views-v5)
 page.
 
 ### levels/ folder
@@ -96,7 +96,7 @@ folders with the same name at the top-level of the directory.
 
 Moving clients between levels must be done manually. For example, the
 client finishing a level could send a message to the logic. Upon
-receiving it, the logic would then use the [Server API](Server-API-v4)
+receiving it, the logic would then use the [Server API](Server-API-v5)
 to move the client to next room (usually the waiting room of the next
 level).
 
@@ -146,9 +146,9 @@ nodeGame. All card settings are optional:
 
 ## Next
 
-* [Channel Configuration](Channel-Configuration-v4)
+* [Channel Configuration](Channel-Configuration-v5)
 
 ## Go Back to 
 
 * [Home](Home)
-- [Game Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v4#directory_structure)
+- [Game Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v5#directory_structure)

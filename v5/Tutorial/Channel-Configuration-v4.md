@@ -1,6 +1,6 @@
 - status: complete
 - version: 4.x
-- follows from: [Game Advanced](Game-Advanced-v4)
+- follows from: [Game Advanced](Game-Advanced-v5)
 
 NodeGame supports multiple games at the same time. Each game is
 executed in a separate _channel_. The channel has the same name of the
@@ -285,7 +285,7 @@ then query parameters would be attached to the end as follows:
 
 There are two channel parameters that can be set:
 
-* clientType: sets the [client type](Client-Types-v4) that will be
+* clientType: sets the [client type](Client-Types-v5) that will be
   assigned the connecting client.
 * startingRoom: sets the initial room where the client will be
   placed. If not specified, clients are placed first in the
@@ -322,7 +322,7 @@ This file is used only if authorization is enabled.
 
 ## Next
 
-* [Requirements Checkings](Requirements-Checkings-v4)
+* [Requirements Checkings](Requirements-Checkings-v5)
 
 ## Go Back to 
 

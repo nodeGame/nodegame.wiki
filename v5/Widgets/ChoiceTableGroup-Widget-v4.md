@@ -8,14 +8,14 @@
   alt="Illustration of the ChoiceTableGroup widget"> <br>
   <figcaption>The ChoiceTableGroup widget groups together and manages
   sets of <a
-  href="https://github.com/nodeGame/nodegame/wiki/ChoiceTable-Widget-v4">ChoiceTable</a>
+  href="https://github.com/nodeGame/nodegame/wiki/ChoiceTable-Widget-v5">ChoiceTable</a>
   widgets.</figcaption> </figure>
 
 ## Introduction
 
 ChoiceTableGroup creates a configurable table where each row (or
 column) is composed of selectable cells of a
-[ChoiceTable](ChoiceTable-Widget-v4) widget.
+[ChoiceTable](ChoiceTable-Widget-v5) widget.
 
 ## Main Options
 
@@ -25,7 +25,7 @@ array of configuration objects for each choice table.
     the page.
 
 The remaining options are the same as for
-[ChoiceTable](ChoiceTable-Widget-v4), and are inherited by each choice
+[ChoiceTable](ChoiceTable-Widget-v5), and are inherited by each choice
 table, if not overwritten inside the `items` object.
 
 Important! Options may be different across choice tables, but some
@@ -38,7 +38,7 @@ must be the same for all:
 ## Main methods
     
 The main methods are the same as for
-[ChoiceTable](ChoiceTable-Widget-v4).
+[ChoiceTable](ChoiceTable-Widget-v5).
 
 ## Return Value
 
@@ -116,7 +116,7 @@ scoreTable.getValues();
 
 ## Links
 
-- [ChoiceTable](ChoiceTable-Widget-v4)
-- [MoodGauge](MoodGauge-Widget-v4)
-- [SVOGauge](SVOGauge-Widget-v4)
-- [List of Widgets](Widgets-v4)
+- [ChoiceTable](ChoiceTable-Widget-v5)
+- [MoodGauge](MoodGauge-Widget-v5)
+- [SVOGauge](SVOGauge-Widget-v5)
+- [List of Widgets](Widgets-v5)

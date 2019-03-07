@@ -53,4 +53,4 @@ var feedback = node.widgets.append('Feedback', root);
 
 ## Links
 
-- [List of Widgets](Widgets-API-v4)
+- [List of Widgets](Widgets-API-v5)

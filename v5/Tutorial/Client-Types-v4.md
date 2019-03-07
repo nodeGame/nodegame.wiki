@@ -1,6 +1,6 @@
 - status: complete
 - version: 4.x
-- follows from: [Game-Sequence](Game-Sequence-v4)
+- follows from: [Game-Sequence](Game-Sequence-v5)
 
 ## Overview
 
@@ -34,7 +34,7 @@ Each client type is defined in a separate file inside the
 
 Client types are constructed by adding properties to the "empty"
 stages and steps created in the game sequence, and available through
-the [stager object](Stager-API-v4).
+the [stager object](Stager-API-v5).
 
 ### Defining a client type
 
@@ -149,8 +149,8 @@ Important! Properties `init` and `exit` are not inherited.
 
 ## Next
 
-[Step Callback Functions](Step-Callback-Functions-v4)
+[Step Callback Functions](Step-Callback-Functions-v5)
 
 ## See Also
 
-- The full [Stager API](Stager-API-v4)
+- The full [Stager API](Stager-API-v5)

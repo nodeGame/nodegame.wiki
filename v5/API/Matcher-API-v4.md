@@ -11,7 +11,7 @@ be plugged into the api easily.
 
 ### Round Robin API
 
-Additional options not described in the [tutorial](Matching-Roles-Partners-v4)
+Additional options not described in the [tutorial](Matching-Roles-Partners-v5)
 
   - `bye`: _number_ (Default: -1) sets the number assigned to dummy
        players in tournament tables with odd number of participants.

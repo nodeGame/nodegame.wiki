@@ -1,6 +1,6 @@
 - status: complete
 - version: 4.x
-- follows from: [Widgets](Widgets-v4)
+- follows from: [Widgets](Widgets-v5)
 
 Common operations are listed below.
 
@@ -72,4 +72,4 @@ widget:
 
 ## Next
 
-- [Make a widget-step](Widget-Steps-v4)
+- [Make a widget-step](Widget-Steps-v5)

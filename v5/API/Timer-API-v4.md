@@ -3,7 +3,7 @@
 
 ## Overview
 
-The _Timer API_ is a subset of the [Client API](Client-API-v4) and it
+The _Timer API_ is a subset of the [Client API](Client-API-v5) and it
 is used to create new game timers, register a timed event, measure the
 time passed between two events, etc.
 

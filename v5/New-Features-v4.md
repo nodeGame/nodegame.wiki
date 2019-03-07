@@ -6,22 +6,22 @@
 1. **Home Page**: all available games are displayed in a grid of responsive
 cards in the home page. Customize display of games specifying the `card`
 property in the
-[package.json](https://github.com/nodeGame/nodegame/wiki/Game-Advanced-v4#package_json_card)
+[package.json](https://github.com/nodeGame/nodegame/wiki/Game-Advanced-v5#package_json_card)
 file inside the game folder.
 
 2. **Overhauled User Interface**: New game interface with slim header
 occupying less space.
 
-3. **InfoPanel**: customizable [drop-down panel](InfoPanel-v4) to easily display and hide
+3. **InfoPanel**: customizable [drop-down panel](InfoPanel-v5) to easily display and hide
 information under the header. 
 
 4. **New Widgets and New Widgets Features**:
 
    _New Widgets_:
 
-   - [EndScreen](EndScreen-Widget-v4): displays information such as earnings, exit code, feedback and email forms.
-   - [Feedback](Feedback-Widget-v4): collect feedback (compatible as Choice-Like widget).
-   - [EmailForm](EmailForm-Widget-v4)`: widget (compatible as Choice-Like widget).
+   - [EndScreen](EndScreen-Widget-v5): displays information such as earnings, exit code, feedback and email forms.
+   - [Feedback](Feedback-Widget-v5): collect feedback (compatible as Choice-Like widget).
+   - [EmailForm](EmailForm-Widget-v5)`: widget (compatible as Choice-Like widget).
 
    _New Widget features_:
 
@@ -91,4 +91,4 @@ option noAuthCookie in the channel configuration.
 
 ## Next Topics
 
-Next: [Migrating to v.4](Migrating-To-v4)
+Next: [Migrating to v.4](Migrating-To-v5)

@@ -1,6 +1,6 @@
 - status: complete
 - version: 4.x
-- follows from: [Views](Views-v4)
+- follows from: [Views](Views-v5)
     
 
 ### Client-Side Logging
@@ -125,7 +125,7 @@ By default, there are 4 configuration files:
     executed on the server.
     
 You can know more about Server-side configuration
-[here](Server-Configuration-v4).    
+[here](Server-Configuration-v5).    
 
 ## Sources
 
@@ -135,7 +135,7 @@ You can know more about Server-side configuration
 
 ## Next
 
-Next: [Configure nodeGame for live experiments](Go-Live-v4)
+Next: [Configure nodeGame for live experiments](Go-Live-v5)
 
 ## Go Back to 
 

@@ -30,4 +30,4 @@ var chat = node.widgets.append('VisualStage', root);
 
 ## Links
 
-- [List of Widgets](Widgets-v4)
+- [List of Widgets](Widgets-v5)

@@ -39,7 +39,7 @@
 ## Installation
 
 - Download the [nodeGame installer](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/nodegame-installer.js) (right-click, save as)
-- Install nodeGame v4 with the command: `node nodegame-installer.js`
+- Install nodeGame v5 with the command: `node nodegame-installer.js`
 - Follow instructions on screen
 
 Note: If you wish to install the older version of nodeGame v.3.5 use: `node
@@ -63,4 +63,4 @@ steps:
 ## Next Topics
 
 Next:
-[Learn about how to create new games in nodeGame](Game-basics-v4)
+[Learn about how to create new games in nodeGame](Game-basics-v5)

@@ -1,6 +1,6 @@
 - status: complete
 - version: 4.x
-- follows from: [Requirements Checkings](Requirements-Checkings-v4)
+- follows from: [Requirements Checkings](Requirements-Checkings-v5)
 
 Authorization rules are optional, but highly recommended in online
 experiments. They are specified in the folder `auth/` of the game. The
@@ -50,7 +50,7 @@ experiment is called _myexperiment_, the monitor is available via:
     http://localhost:8080/myexperiment/monitor/auth/id/password
 
 where id and password are as specified in file
-[channel.credentials.js](https://github.com/nodeGame/nodegame/wiki/Channel-Configuration-v4#file-channelcredentialsjs).
+[channel.credentials.js](https://github.com/nodeGame/nodegame/wiki/Channel-Configuration-v5#file-channelcredentialsjs).
 
 
 Players connect via:
@@ -191,7 +191,7 @@ only the callback is provided, then it is applied to both 'player' and
 
 ## Next
 
-* [Synchronization](Synchronization-v4)
+* [Synchronization](Synchronization-v5)
 
 ## Go Back to 
 

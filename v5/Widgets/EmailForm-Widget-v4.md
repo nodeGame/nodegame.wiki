@@ -46,4 +46,4 @@ var emailForm = node.widgets.append('EmailForm', root);
 
 ## Links
 
-- [List of Widgets](Widgets-API-v4)
+- [List of Widgets](Widgets-API-v5)

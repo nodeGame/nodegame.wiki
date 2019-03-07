@@ -1,6 +1,6 @@
 - status: complete
 - version: 4.x
-- follows from: [Settings and Treatments](Settings-and-Treatments-v4)
+- follows from: [Settings and Treatments](Settings-and-Treatments-v5)
 
 
 The _Game Sequence_ is the sequence of the stages and steps of a game:
@@ -17,7 +17,7 @@ participants take a _decision_ simultaneously, and then the _results_
 are displayed.
 
 The game sequence is defined in file `game/game.stages.js` using the
-[Stager-API](Stager-API-v4). Here is how the game sequence described
+[Stager-API](Stager-API-v5). Here is how the game sequence described
 above would be implemented:
 
 ```javascript
@@ -35,9 +35,9 @@ stager.step('results');
 
 
 At this point, The game sequence is still empty, and it must be
-implemented in a [client type](Client-Types-v4).
+implemented in a [client type](Client-Types-v5).
 
     
 ## Next Topics
 
-* Next: [Learn how to implement client types](Client-Types-v4)
+* Next: [Learn how to implement client types](Client-Types-v5)

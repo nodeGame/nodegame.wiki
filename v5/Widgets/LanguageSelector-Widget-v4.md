@@ -48,4 +48,4 @@ var moneyTalks = node.widgets.append('LanguageSelector', root);
 
 ## Links
 
-- [List of Widgets](Widgets-v4)
+- [List of Widgets](Widgets-v5)

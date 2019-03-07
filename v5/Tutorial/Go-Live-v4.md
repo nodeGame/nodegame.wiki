@@ -1,6 +1,6 @@
 - status: complete
 - version: 4.x
-- follows from: [Logging](Logging-v4)
+- follows from: [Logging](Logging-v5)
 
 ## Overview
 
@@ -31,20 +31,20 @@ bar, so you don't have to worry about those. To add one or more aliases edit the
 file and type the name of the aliases inside the `alias` field. To set the game
 as the "default" channel, add `defaultChannel: true` (remember to update the
 entry points, and that other games will not be available, see all
-[implications](Channel-Configuration-v4)).
+[implications](Channel-Configuration-v5)).
 
 - **Enable reconnection.** When reconnection is on, clients that disconnects and
 then reconnects are put back into their old game room (instead of the waiting
 room). To enable reconnection set `enableReconnections` equal to true. Depending
 on the design of your game, you might have to write a custom [reconnection
-handler](Handling-Disconnections-v4). Reconnection also requires authorization
+handler](Handling-Disconnections-v5). Reconnection also requires authorization
 to be enabled and properly configured (see below).
 
 - **Disable Channel Query Parameters.** Channel query parameters (also called
 socket-io query parameters) are passed as extra parameters along the url of the
 nodeGame server. They instruct a nodeGame channel to setup the incoming
 connection in a given way, for example defining [the client type and connecting
-room](Channel-Configuration-v4#sioquery).  Channel query parameters should be
+room](Channel-Configuration-v5#sioquery).  Channel query parameters should be
 disabled when running experiments online (remember you can still add
 computer-controlled players from the monitor interface), while they might be
 kept on in the lab as long the browser runs in kiosk mode (see point 3. of this
@@ -52,7 +52,7 @@ list). To disable channel query parameters set `sioQuery = false`.
 
 - **Change the default admin endpoint.** If you are running an online game, you
 should change the administrative endpoint from `/admin` to something else; to do
-so set `adminServer = '/myendpoint'`. See the [Game Advanced](Game-Advanced-v4)
+so set `adminServer = '/myendpoint'`. See the [Game Advanced](Game-Advanced-v5)
 page for details.
 
 
@@ -66,7 +66,7 @@ debugging the application, but undesirable in production mode. To disable debug
 mode set `setup.debug = false` (assuming that the name of your returning
 variable is `setup`).
 
-- **Set the verbosity level of the clients.** Clients [log](Logging-v4) a lot
+- **Set the verbosity level of the clients.** Clients [log](Logging-v5) a lot
 of information while running a game. It is usually a good idea to hide away this
 information from end-users for two reasons: to prevent malicious usage of such
 information, and also because excessive console printing can lower the game
@@ -130,7 +130,7 @@ In file `auth/auth.settings.js`:
 - **Specify authorization rules.** When authorization is on, only one tab per
 browser is allowed to connect to the game. Connecting a second tab will
 disconnect the previous one. To enable authorization set `enabled` equal to true
-and specify an [authorization mode](Authorization-Rules-v4). When authorization
+and specify an [authorization mode](Authorization-Rules-v5). When authorization
 is enabled, all players must connect through the address
 `http://yourserver/yourgame/auth/id/password`, where id and password are as you
 specified in your codes list. Notice that authorization rules are not required
@@ -152,7 +152,7 @@ and asked to advance to the next step. If still unresponsive, clients
 are forced to disconnect. To enable, add `pushClients: true` to all
 the steps and/or stages of the game sequence where you would like the
 logic to execute this feature. Read about
-[custom pushClients settings](PushClients-v4).
+[custom pushClients settings](PushClients-v5).
 
 
 - **Clean up your code.** Make sure to remove all `debugger`

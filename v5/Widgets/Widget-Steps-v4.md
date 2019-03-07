@@ -1,9 +1,9 @@
 - status: complete
 - version: 4.x
-- follows from: [Using Widgets](Using-Widgets-v4)
+- follows from: [Using Widgets](Using-Widgets-v5)
 
 Widgets-steps are a particular type of
-[steps](Step-Callback-Functions-v4) where a widget is loaded in the
+[steps](Step-Callback-Functions-v5) where a widget is loaded in the
 frame and waits for some input from the user. When `node.done` is
 called, the widget checks if the input is correct, and in case it is
 not, it will not let the player step forward. Correct and incorrect
@@ -11,7 +11,7 @@ values are stored and sent to the server when the game advances.
 
 To create a widget-step, just extend an existing step with a `widget`
 property containing the name of the desired widget,
-e.g. [MoodGauge](MoodGauge-Widget-v4):
+e.g. [MoodGauge](MoodGauge-Widget-v5):
 
 ```javascript
 stager.extendStep("mood", { widget: "MoodGauge" });
@@ -70,4 +70,4 @@ stager.extendStep("mood", {
 
 ## Next
 
-- [Learn how to create a new widget](Create-New-Widget-v4)
+- [Learn how to create a new widget](Create-New-Widget-v5)

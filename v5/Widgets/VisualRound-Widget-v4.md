@@ -84,4 +84,4 @@ visualRounds.setDisplayMode(['COUNT_UP_STAGES_TO_TOTAL',
 
 ## Links
 
-- [List of Widgets](Widgets-v4)
+- [List of Widgets](Widgets-v5)
