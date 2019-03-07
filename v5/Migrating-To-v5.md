@@ -14,11 +14,12 @@
   `widget.on('destroyed')` should be used instead. 
 - Classes specified with the className option in `Widgets.append` or
 `Widgets.get` are not added to the default class instead of replacing it.
-
+- Widget `Wall` removed, use `DebugWall`
 
 ### Non-breaking changes:
 
 - `Window.HTMLRenderer` has been updated to display functions correctly.
+- `#node.say()` handles an array for multiple recipients
 
 ## Next Topics
 
