@@ -56,6 +56,17 @@ var chat = node.widgets.append('Chat', root, {
 
 ```
 
+## Texts
+
+ - `outgoing`: Formats outgoing messages.
+ - `incoming`: Formats incoming messsages. 
+ - `quit`: Communicates that a participant has left the chat.
+ - `noMoreParticipants`: Communicates that there are no participants left.
+ - `collapse`: Communicates that a participant has collapsed or uncollapsed the
+   chat.
+ - `textareaPlaceholder`: The placeholder on the textarea
+ - `submitButton`: The text on the submit button.
+
 ## Links
 
 - [List of Widgets](Widgets-v5)
