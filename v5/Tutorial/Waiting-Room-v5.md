@@ -17,10 +17,11 @@ same option in a different way. Available modes:
    - `TIMEOUT`: a date and a time in the future is scheduled (the
         waiting room still checks whether enough players are connected
         to start the game).
+   - `WAIT_FOR_DISPATCH`: simply waits indefinitely for a dispatch command from
+     the monitor interfance (ideal for Lab experiments).
 
-* **POOL\_SIZE**: (integer|undefined) number of players that must be
-  connected to start a new dispatch. If undefined, it is equal
-  to `GROUP_SIZE`.
+* **POOL\_SIZE**: (integer|undefined) number of players that must be connected
+  to start a new dispatch. If undefined, it is equal to `GROUP_SIZE`.
 
 * **GROUP\_SIZE**: (integer) When `POOL_SIZE` players are connected,
   then a group of `GROUP_SIZE` players is formed and moved into a new
@@ -161,6 +162,12 @@ their still responsive.
 
 * **blinkTitle**: Shown in the browser tab to signal the beginning of the
     game. False will not blink.
+
+* **waitingForConf**: Text displayed while waiting to receive configuration data
+  from server (usually users cannot see this text).
+  
+* **executionMode**: Shows a text explaining what is going on, depending on the
+  execution mode of the widget.
 
 * **disconnect**: Shown when a player is disconnected.
 
