@@ -113,7 +113,7 @@ the following options are available to control:
 
   - `docked`: if TRUE, the widget will be docked at the bottom of the page
 
-  - `storeRef:` if FALSE, the widget is - not added to `node.widgets.instances`
+  - `storeRef:` if FALSE, the widget is not added to `node.widgets.instances`
     and `node.widgets.lastAppended`. Default: TRUE. Note: cannot be FALSE if
     `docked is TRUE.
 
