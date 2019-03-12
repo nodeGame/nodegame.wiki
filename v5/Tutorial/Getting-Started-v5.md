@@ -43,10 +43,10 @@
 - Install nodeGame v5 with the command: `node nodegame-installer.js`
 - Follow instructions on screen
 
-### >Wait, what is a terminal?
+### Wait, what is a terminal?
 
-A terminal is a command-line interpreter, that is you type a command and it gets
-         executed. See how a terminal looks like in <a
+A terminal is a command-line interpreter, which means that you directly type
+         which commands you want to execute. See how a terminal looks like in <a
          href="https://en.wikipedia.org/wiki/Terminal_(macOS)"
          target="_blank">MacOs<a/> and in <a
          href="https://en.wikipedia.org/wiki/Cmd.exe"
