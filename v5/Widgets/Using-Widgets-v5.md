@@ -59,7 +59,7 @@ part of the widget interface:
 
 ## Widget options
 
-When creating a new widget instance via `get` or `append`, e.g.:
+When creating a new widget instance via `get` or `append`
 
 ```js
 node.widgets.get('VisualTimer', options);
