@@ -44,11 +44,11 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
     mood.
 - [SVO Gauge](SVOGauge-Widget-v5): displays an interface to measure
     Social Value Orientation (S.V.O.).
-- [Chat](Chat-Widget-v5): builds a chat interface with different
-    communication options.
 
 ### General utilities
 
+- [Chat](Chat-Widget-v5): builds a chat interface with different
+    communication options.
 - [Box Selector](BoxSelector-Widget-v5): builds a button that, if clicked,
     displays different options to chose from.
 
@@ -56,8 +56,8 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
 
 - [Debug Info](DebugInfo-Widget-v5): displays information about the
     state of the node instance.
-- [Debug Wall](BoxSelector-Widget-v5): displays all incoming and outgoing
-    messages and nodegame logs in a configurable div
+- [Debug Wall](DebugWall-Widget-v5): displays all incoming and outgoing
+    messages and nodegame logs.
 
 ### Available Widgets, but description still missing
   
