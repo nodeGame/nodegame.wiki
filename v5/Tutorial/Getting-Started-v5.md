@@ -39,8 +39,19 @@
 ## Install nodeGame stable
 
 - Download the [nodeGame installer](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/nodegame-installer.js) (right-click, save as)
+- Open a terminal and navigate to the folder where you downloaded the installer.
 - Install nodeGame v5 with the command: `node nodegame-installer.js`
 - Follow instructions on screen
+
+### >Wait, what is a terminal?
+
+A terminal is a command-line interpreter, that is you type a command and it gets
+         executed. See how a terminal looks like in <a
+         href="https://en.wikipedia.org/wiki/Terminal_(macOS)"
+         target="_blank">MacOs<a/> and in <a
+         href="https://en.wikipedia.org/wiki/Cmd.exe"
+         target="_blank">Windows</a>. For Windows, Git-Bash (installed with git)
+         is the recommended terminal.
 
 ### Installing alternative nodeGame versions
 
