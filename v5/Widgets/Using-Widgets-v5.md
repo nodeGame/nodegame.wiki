@@ -115,7 +115,7 @@ the following options are available to control:
 
   - `storeRef:` if FALSE, the widget is not added to `node.widgets.instances`
     and `node.widgets.lastAppended`. Default: TRUE. Note: cannot be FALSE if
-    `docked is TRUE.
+    `docked` is TRUE.
 
   - `id`: user-defined id (added as `.id`).
 
