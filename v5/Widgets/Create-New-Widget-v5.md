@@ -90,12 +90,6 @@ collection `node.widgets`. See the example below.
 })(node);
 ```
 
-Upon instantiating a new widget with `node.widgets.get` or
-`node.widgets.append`, all default methods which have not been
-implemented by the developer are added the instance. See the
-[Widget](https://github.com/nodeGame/nodegame-widgets/blob/master/lib/Widget.js)
-class for a complete reference.
-
 ## Next
 
 - [Go back to the widgets list](Widgets-v5)
