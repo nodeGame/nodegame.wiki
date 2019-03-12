@@ -3,7 +3,7 @@
 
 ## Illustration
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/DebugWall.jpeg" alt="Illustration of the
+  <img src="http://nodegame.org/images/wiki/v5/debug-wall-widget.jpeg" alt="Illustration of the
   DebugWall widget.">
 
   <br>
