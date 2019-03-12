@@ -46,8 +46,8 @@
 
 - Install the development version with the latest features: `node
   nodegame-installer.js @dev`
-- Install an older version of nodeGame (e.g., v.3.5): `node nodegame-installer.js
-@3.5.1`
+- Install nodeGame v4: `node nodegame-installer.js @v4` 
+- Install nodeGame v3: `node nodegame-installer.js @v3` 
 
 ## Running Your First Game
 
