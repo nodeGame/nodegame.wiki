@@ -12,7 +12,7 @@ All widgets implement a set of standard methods:
 - **setValues**: gets/sets the current selection of the widget (when available).
 - **reset**: resets the internal state of the widget and its appereance.
 
-### Alter Appearance
+### Alter appearance
 
 - **highlight**: highlights the widget in some way, usually indicating an error;
   emits `highlighted`.
