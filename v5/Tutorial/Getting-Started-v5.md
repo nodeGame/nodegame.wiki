@@ -45,8 +45,8 @@
 
 ### Wait, what is a terminal?
 
-A terminal is a command-line interpreter, which means that you directly type
-         which commands you want to execute. See how a terminal looks like in <a
+A terminal is a command-line interpreter, which means that you directly type the
+         commands you want to execute. See how a terminal looks like in <a
          href="https://en.wikipedia.org/wiki/Terminal_(macOS)"
          target="_blank">MacOs<a/> and in <a
          href="https://en.wikipedia.org/wiki/Cmd.exe"
