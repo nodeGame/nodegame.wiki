@@ -1,8 +1,7 @@
 ## nodeGame v5 User Manual
 
-** Important! If you are seeing this message, the wiki is currently being
-   updated to version 5 right now. Please hang tight, it should be resolved
-   soon. **
+**Important! If you are seeing this message, the wiki is currently being updated
+   to version 5 right now. Please hang tight, it should be resolved soon.**
 
 * **FAQ**
   - [Frequently Asked Questions (FAQ)](FAQ-v5)
@@ -85,4 +84,4 @@
 
   - [v4](Home-v4)
   - [v3](Home-v3)
-  - [Older versions](http://github.com/nodeGame/nodegame.wiki-older-versions)
+  - [Older versions](http://github.com/nodeGame/nodegame.wiki-old-versions)
