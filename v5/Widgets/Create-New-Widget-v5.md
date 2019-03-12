@@ -28,7 +28,19 @@ collection `node.widgets`. See the example below.
     // Constructor taking a configuration parameter.
     // The options object is always existing.
     function NewWidget(options) {
-        // ...
+        // You can define widget properties here,
+        // but they should get assigned a value in init.
+    }
+
+    NewWidget.prototype.init = function(options) {
+       // Init widget variables, but do not create
+       // HTML elements, they should be created in append.
+
+       // Furthermore, you can add internal listeners here
+       // or in the listeners method.
+       this.on('destroyed', function() {
+           // Do something. For example, notify another player.
+       });
     }
     
     // Implements the Widget.append method.
@@ -54,12 +66,27 @@ collection `node.widgets`. See the example below.
         // is destroyed.
         node.on.data('MyEvent', function() { ... });
     };
-    
-    // Implements the Widget.destroy method (optional).
-    NewWidget.prototype.destroy = function() {
-        alert('I am being destroyeeed.');
+
+    // Overwrites some default methods, for example
+    // the highlight method (optional).
+    NewWidget.prototype.highlight = function() {
+        if (!this.panelDiv) return;
+        this.panelDiv.style.background = 'red';
+        this.highlighted = true;
+        // Do not forget to emit the event.
+        this.emit('highlighted');
     };
     
+    // Overwrites some default methods, for example
+    // the unhighlight method (optional).
+    NewWidget.prototype.unhighlight = function() {
+        if (!this.panelDiv) return;
+        this.panelDiv.style.background = 'white';
+        this.highlighted = false;
+        // Do not forget to emit the event.
+        this.emit('unhighlighted');
+    };
+
 })(node);
 ```
 
