@@ -32,26 +32,21 @@
   You should see something like: git version 2.16.2
 
 
-- **Important**: some Linux distributions install an executable named
-  _nodejs_, and it might cause the installation to break. If this is the
-  case, make a symbolic link from _nodejs_ to _node_.
+- **Important**: some Linux distributions install an executable named _nodejs_,
+  and it might cause the installation to break. If this is the case, make a
+  symbolic link from _nodejs_ to _node_.
+
+- **Important**: for Windows, Git-Bash (installed with git) is the recommended
+  command-prompt, which can be opened as a normal program form the start menu.
+
 
 ## Install nodeGame stable
 
 - Download the [nodeGame installer](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/nodegame-installer.js) (right-click, save as)
-- Open a terminal and navigate to the folder where you downloaded the installer.
+- Open a terminal and navigate to the folder where you downloaded the installer
 - Install nodeGame v5 with the command: `node nodegame-installer.js`
 - Follow instructions on screen
 
-### Wait, what is a terminal?
-
-A terminal is a command-line interpreter, which means that you directly type the
-         commands you want to execute. See how a terminal looks like in <a
-         href="https://en.wikipedia.org/wiki/Terminal_(macOS)"
-         target="_blank">MacOs<a/> and in <a
-         href="https://en.wikipedia.org/wiki/Cmd.exe"
-         target="_blank">Windows</a>. For Windows, Git-Bash (installed with git)
-         is the recommended terminal.
 
 ### Installing alternative nodeGame versions
 
