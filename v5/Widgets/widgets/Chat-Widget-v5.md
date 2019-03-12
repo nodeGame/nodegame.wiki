@@ -3,10 +3,8 @@
 
 ## Illustration
 <figure>
-  <img src="http://nodegame.org/images/wiki/chat-widget-monitor.jpeg" alt="Illustration of the
-  Chat widget in the monitor interface.">
-  <img src="http://nodegame.org/images/wiki/chat-widget-client.jpeg" alt="Illustration of the
-  Chat widget from a player's perspective.">
+  <img src="http://nodegame.org/images/wiki/chat-widget-monitor.jpeg" alt="Illustration of the Chat widget in the monitor interface.">
+  <img src="http://nodegame.org/images/wiki/chat-widget-client.jpeg" alt="Illustration of the Chat widget from a player's perspective.">
 
   <br>
   <figcaption>Appearance of the Chat widget.</figcaption>
