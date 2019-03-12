@@ -50,7 +50,7 @@
 - Stefano Balietti <ste@nodegame.org>
 - Ewen Wang <wang.yuxu@husky.neu.edu>
 
-Special thanks to Edgar Andrade for bug reporting.
+Special thanks to Edgar Andrade and Forough Poursabzi-Sangdeh for bug reporting.
 
 ## Next Topics
 
