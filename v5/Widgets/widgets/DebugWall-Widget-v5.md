@@ -3,11 +3,11 @@
 
 ## Illustration
 <figure>
-  <img src="http://nodegame.org/images/wiki/DebugWall.png" alt="Illustration of the
-  DebugWall widget XXX.">
+  <img src="http://nodegame.org/images/wiki/v5/DebugWall.png" alt="Illustration of the
+  DebugWall widget.">
 
   <br>
-  <figcaption>Appearance of the DebugWall widget XXX.</figcaption>
+  <figcaption>Appearance of the DebugWall widget in the Monitor interface.</figcaption>
 </figure>
 
 ## Introduction
@@ -19,7 +19,6 @@ Warning! Modifies some core functions, therefore its usage in production is not
 recommended.
 
 ## Main Options
-
 
   - `msgIn`: If FALSE, incoming messages are ignored.
   - `msgOut`: If FALSE, outgoing  messages are ignored.

@@ -3,7 +3,7 @@
 
 ## Illustration
 <figure>
-  <img src="http://nodegame.org/images/wiki/BoxSelector.png" alt="Illustration of the
+  <img src="http://nodegame.org/images/wiki/v5/BoxSelector.png" alt="Illustration of the
   BoxSelector widget.">
 
   <br>

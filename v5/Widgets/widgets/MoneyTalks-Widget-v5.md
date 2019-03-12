@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/money-talks-widget.jpeg" alt="Illustration of the MoneyTalks widget">
+  <img src="http://nodegame.org/images/wiki/v5/money-talks-widget.jpeg" alt="Illustration of the MoneyTalks widget">
 </figure>
 
 ## Introduction

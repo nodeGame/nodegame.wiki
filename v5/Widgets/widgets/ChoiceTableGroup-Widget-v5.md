@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure> <img
-  src="http://nodegame.org/images/wiki/choice-table-group-widget.jpeg"
+  src="http://nodegame.org/images/wiki/v5/choice-table-group-widget.jpeg"
   alt="Illustration of the ChoiceTableGroup widget"> <br>
   <figcaption>The ChoiceTableGroup widget groups together and manages
   sets of <a

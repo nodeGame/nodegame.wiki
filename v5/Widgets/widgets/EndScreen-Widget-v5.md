@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/end-screen-widget.jpeg" alt="Illustration of the EndScreen widget">
+  <img src="http://nodegame.org/images/wiki/v5/end-screen-widget.jpeg" alt="Illustration of the EndScreen widget">
 </figure>
 
 ## Introduction

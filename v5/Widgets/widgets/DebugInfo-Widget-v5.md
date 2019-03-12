@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/debug-info-widget.jpeg" alt="Illustration of the DebugInfo widget">
+  <img src="http://nodegame.org/images/wiki/v5/debug-info-widget.jpeg" alt="Illustration of the DebugInfo widget">
 </figure>
 
 ## Introduction

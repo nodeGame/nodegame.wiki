@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/back-button-widget.jpeg" alt="Illustration of the BackButton widget">
+  <img src="http://nodegame.org/images/wiki/v5/back-button-widget.jpeg" alt="Illustration of the BackButton widget">
   <br>
   <figcaption>The BackButton is a customizable button to step back in the game.</figcaption>
 </figure>

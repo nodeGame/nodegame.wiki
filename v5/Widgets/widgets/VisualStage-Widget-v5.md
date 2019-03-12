@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/visual-stage-widget.jpeg" alt="Illustration of the VisualStage widget">
+  <img src="http://nodegame.org/images/wiki/v5/visual-stage-widget.jpeg" alt="Illustration of the VisualStage widget">
 </figure>
 
 ## Introduction

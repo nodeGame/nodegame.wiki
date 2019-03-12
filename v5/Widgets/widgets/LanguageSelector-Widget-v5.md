@@ -3,7 +3,7 @@
 
 ## Illustration
 <figure>
-  <img src="http://nodegame.org/images/wiki/LanguageSelector.png" alt="Illustration of the LanguageSelector widget.">
+  <img src="http://nodegame.org/images/wiki/v5/LanguageSelector.png" alt="Illustration of the LanguageSelector widget.">
   <br>
   <figcaption>Appearance of the LanguageSelector widget when two
   languages are available.</figcaption>
