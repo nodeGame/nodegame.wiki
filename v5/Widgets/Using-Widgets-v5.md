@@ -127,4 +127,4 @@ Additionally, each widget is assigned a random unique id stored under the
 
 ## Next
 
-- [Full reference of widget methods](Widget-Methods-v5)
+- [Full reference of widget methods](Widgets-Methods-v5)
