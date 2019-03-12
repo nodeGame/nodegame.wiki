@@ -3,8 +3,8 @@
 
 ## Illustration
 <figure>
-  <img src="http://nodegame.org/images/wiki/VisualTimer.png" alt="Illustration of the VisualTimer widget when timing.">
-  <img src="http://nodegame.org/images/wiki/VisualTimerWaiting.png" alt="Illustration of the VisualTimer widget when waiting.">
+  <img src="http://nodegame.org/images/wiki/v5/VisualTimer.png" alt="Illustration of the VisualTimer widget when timing.">
+  <img src="http://nodegame.org/images/wiki/v5/VisualTimerWaiting.png" alt="Illustration of the VisualTimer widget when waiting.">
 
   <br>
   <figcaption>Appearance of the VisualTimer widget before and after waiting has started.</figcaption>
