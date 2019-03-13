@@ -85,7 +85,7 @@ channel.connectBot({
 
     // Setup:
 
-    // This object is passed to [node.setup](Client-Configuration-v5):
+    // This object is passed to `node.setup`, see Client-Configuration-v5.
     setup: {
        // This also updates settings object passed in client type function.
        settings: { foo: 'bar' } // node.game.settings.foo = 'bar'.
