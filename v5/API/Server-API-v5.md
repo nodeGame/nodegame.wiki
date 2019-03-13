@@ -1,8 +1,6 @@
 - status: incomplete
 - version: 5.x
 
-**Ehm...sorry, this wiki page is under construction!**
-
 ## Overview
 
 All logic [client types](Client-Types-v5) have access to the _Game
