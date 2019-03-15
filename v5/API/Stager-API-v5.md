@@ -95,23 +95,31 @@ you can specify a loop or a doLoop:
 // the whole stage can be skipped if the condition is already false.
 stager.loopStage('stage 2', function() {
    // Returns true for executing one more iteration of the loop.
-   if (this.LOOP_ENDED) return true;
-   else return false;
+   return !this.LOOP_ENDED;
 });
 
 
 // doLoop executes the stage at least once, then it behaves like loop.
 stager.doLoopStage('stage 2', function() {
    // Returns true for executing one more iteration of the loop.
-   if (this.LOOP_ENDED) return true;
-   else return false;
+   return !this.LOOP_ENDED;
 });
 
 ```
 
 The loop callback is executed with `node.game` as context. In the above example
 the variale `LOOP_ENDED` must be created and set it to true in the logic file to
-end the loop.
+end the loop. For example:
+
+```javascript
+
+stager.extendStep('stage 2', {
+    cb: function() {
+        // Example of pseudo-code condition.
+        if (TOTAL_PLAYER_PAYOFF > 100) this.LOOP_ENDED = true;
+    }
+});
+
 
 #### Game Over
 
