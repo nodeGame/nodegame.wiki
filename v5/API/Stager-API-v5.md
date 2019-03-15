@@ -119,7 +119,7 @@ stager.extendStep('stage 2', {
         if (TOTAL_PLAYER_PAYOFF > 100) this.LOOP_ENDED = true;
     }
 });
-
+```
 
 #### Game Over
 
