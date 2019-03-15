@@ -27,6 +27,8 @@ selectable choice.
     `renderer` function is defined there are no restriction on the
     format.
 
+- **requiredChoice**: if TRUE, at least selection must be made.
+
 - **selectMultiple**: if TRUE multiple cells can be selected.
     
 - **correctChoice**: the array|number|string of correct choice/s.
