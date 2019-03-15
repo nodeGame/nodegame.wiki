@@ -134,7 +134,7 @@ https://www.npmjs.com/) for packaging the game as a publishable module.
 <a name="package_json_card"></a>
 #### Card
 
-A special property of the package.json file is `card`. This property controls how the game is visualized in the home page of nodeGame. All card settings are optional:
+The property `card` inside package.json controls how the game is visualized in the home page of nodeGame. All card settings are optional:
 
 - `name`: another name instead of the game name,
 - `description`: anothe text instead of the package description,
