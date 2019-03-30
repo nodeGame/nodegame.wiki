@@ -162,8 +162,9 @@ stager.onGameOver(function() {
 
 #### Stage Aliases
 
-The same stage can be played again later in the sequence if referenced as an
-alias.
+The same stage can be played again later in the sequence if you define an
+"alias." In the following snippet, we are going to play stage "game" twice,
+using the 'AS' keyword to define the "game2" alias.
 
 
 ```javascript
