@@ -40,102 +40,10 @@
 
 ### Stable version (latest version below)
 
-**Update: some users reported problems with the stable installer. If
-  you experience such problems, please use instructions for the latest
-  version below.**
 
- 1. Right click and 'save as' the installer for your operating system:
- [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.sh)
- or
- [Windows](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.stable.cmd).
- 
- 2. If you are using **Mac/Linux**, open a terminal and type the following commands: 
- 
-    - Navigate to the folder where you have saved the installer, for
-    example in Downloads.
-
-      ```
-      cd Downloads
-      ```
-    
-    - Make the installer executable, and start the installation.
-    
-      ```
-      chmod +x install.stable.sh
-      ./install.stable.sh
-      ```
-    
- 3. If you are in **Windows**, open a command prompt and type the
- following commands:
- 
-    - Navigate to the folder where you have saved the installer, for
-    example in Downloads.
-
-    ```
-    cd Downloads
-    ```
-    
-    - If the installer was saved as a text file, you need to rename it
-    first.
- 
-    ```
-    rename install.stable.cmd.txt install.stable.cmd
-    ```
- 
-    - Start the installation.
- 
-    ```
-    start install.stable.cmd
-    ```
-
-### Latest version
-
- 1. Make sure you have a recent version of
- [git](http://www.git-scm.com) installed (see Preparation above).
- 2. Right click and 'save as' the installer for your operating system:
- [Mac/Linux](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.sh)
- or
- [Windows](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/install.latest.cmd).
- 
- 3. If you are using **Mac/Linux**, open a terminal and type the following
- commands:
- 
-    - Navigate to the folder where you have saved the installer, for
-    example in Downloads.
-
-    ```
-    cd Downloads
-    ```
-
-   - Make the installer executable, and start the installation.
- 
-     ```
-     chmod +x install.latest.sh
-     ./install.latest.sh
-     ```
-
- 4. If you are in **Windows**, open a command prompt and type the
- following commands:
-      
-   - Navigate to the folder where you have saved the installer, for
-     example in Downloads.
-
-     ```
-     cd Downloads
-     ```
-    
-   - If the installer was saved as a text file, you need to rename it
-     first.
- 
-     ```
-     rename install.latest.cmd.txt install.latest.cmd
-     ```
-    
-   - Start the installation.
-
-     ```
-     start install.latest.cmd
-     ```
+- Download the [nodeGame installer](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/nodegame-installer.js) (right-click, save as)
+- To install nodeGame v3 type on a terminal: `node nodegame-installer.js @v3`
+- Follow instructions on screen
 
 ## Running Your First Game
 

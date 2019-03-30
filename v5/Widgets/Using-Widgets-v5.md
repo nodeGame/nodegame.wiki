@@ -37,44 +37,94 @@ node.widgets.lastAppended; // CustomWidget.
 
 
 To destroy a widget and removing it from the DOM, just invoke the
-`destroy` method.
+`destroy` method on the widget itself.
 
 ```js
-node.widgets.instances[0].destroy();
+node.widgets.lastAppended.destroy();
+
+// To destroy all widgets:
+node.widgets.destroyAll();
 ```
+
+## Widget Anatomy
+
+After a widget has been appended, the following HTML div elements are created as
+part of the widget interface:
+
+- **panelDiv**: the outer div containing all other elements below.
+   - **headingDiv**: the div containing the title of the widget.
+   - **bodyDiv**: the div containing the main content of the widget.
+   - **footerDiv**: the div containing the footer of the widget (hidden
+       by default).
 
 ## Widget options
 
-  - `title`: as specified by the user or as found in the prototype
-  - `footer`: as specified by the user or as found in the prototype
-  - `context`: as specified by the user or as found in the prototype
-  - `className`: as specified by the user or as found in the prototype
-  - `id`: user-defined id,
-  - `wid`: random unique widget id.
-  - `hooks`: object containing event listeners.
-  - `disabled`: boolean flag indicating the widget state, set to FALSE.
-  - `highlighted`: boolean flag indicating whether the panelDiv is
-       highlighted, set to FALSE.
-  - `collapsible`: boolean flag, TRUE if the widget can be collapsed
-       and a button to hide body is added to the header.
-  - `collapsed`: boolan flag, TRUE if widget is collapsed (body hidden).
-  - `closable`: boolean flag, TRUE if the widget can be closed (destroyed).
+When creating a new widget instance via `get` or `append`
+
+```js
+node.widgets.get('VisualTimer', options);
+node.widgets.append('VisualTimer', root, options);
+```
+
+the following options are available to control:
+
+**Core elements**
+
+  - `title`: sets the title in the header of the widget. If FALSE, the header is
+    removed. Default: the widget's title.
   
-  TODO collapseTarget also in .js. TODO: check Widgets.destroy
+  - `footer`: sets the content in the footer of the widget. If FALSE, the footer is
+    removed. Default: FALSE.
+    
+  - `context`: sets the Bootstrap framework context for the widget (e.g.,
+    'primary', 'danger', etc.').
+ 
+  - `className`: adds a className to the widget's panelDiv element.
 
-## HTML Elements of a Widget
+**Initial state**
 
-After a widget has been appended to the DOM, the following references
-to the HTML elements of the interface are added as properties of the
-widget:
+  - `disabled`: if TRUE, the widget will start in a disabled state. Default:
+    FALSE.
+  
+  - `highlighted`: if TRUE, the widget will start in a highlighted
+    state. Default: FALSE.
 
-- **panelDiv**: the outer div containing all other elements below.
-- **headingDiv**: the div containing the title of the widget.
-- **bodyDiv**: the div containing the main content of the widget.
-- **footerDiv**: the div containing the footer of the widget (hidden
-  by default).
+  - `collapsed`: if TRUE, the widget will start in a collapsed state. Default:
+    FALSE.
 
+  - `hidden`: if TRUE, the widget will start in a collapsed state. Default:
+    FALSE.
+
+**Buttons in the header**
+
+  - `closable`: if TRUE a button is added in th header to close (destroy) the
+    widget.
+
+  - `collapsible`: if TRUE a button is added in th header to collapse/uncollapse
+    the widget.
+       
+  
+  - `collapseTarget`: if specified, when collapsed, a widget is moved inside
+    this element. Note: a shared collapseTarget element for all widgets can be
+    specified via the global widgets setup.
+
+
+**Other**
+
+  - `docked`: if TRUE, the widget will be docked at the bottom of the page
+
+  - `storeRef:` if FALSE, the widget is not added to `node.widgets.instances`
+    and `node.widgets.lastAppended`. Default: TRUE. Note: cannot be FALSE if
+    `docked` is TRUE.
+
+  - `id`: user-defined id (added as `.id`).
+
+
+Additionally, each widget is assigned a random unique id stored under the
+(`.wid` property)
+
+  - `wid`: random unique widget id.
 
 ## Next
 
-- [Full reference of widget methods](Widget-Methods-v5)
+- [Full reference of widget methods](Widgets-Methods-v5)

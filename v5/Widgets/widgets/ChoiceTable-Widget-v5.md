@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/choice-table-widget.jpg" alt="Illustration of the ChoiceTable widget">
+  <img src="http://nodegame.org/images/wiki/v5/choice-table-widget.jpg" alt="Illustration of the ChoiceTable widget">
   <br>
   <figcaption>The ChoiceTable widget can keep one or multiple options
   selected at the same.</figcaption>
@@ -26,6 +26,8 @@ selectable choice.
     the second the text to display as choice. However, if a custom
     `renderer` function is defined there are no restriction on the
     format.
+
+- **requiredChoice**: if TRUE, at least selection must be made.
 
 - **selectMultiple**: if TRUE multiple cells can be selected.
     

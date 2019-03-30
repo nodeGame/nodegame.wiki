@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/choice-manager-widget.jpeg" alt="Illustration of the ChoiceManager widget">
+  <img src="http://nodegame.org/images/wiki/v5/choice-manager-widget.jpeg" alt="Illustration of the ChoiceManager widget">
   <br>
   <figcaption>The ChoiceManager widget handles multiple forms elements
   together, for example <a

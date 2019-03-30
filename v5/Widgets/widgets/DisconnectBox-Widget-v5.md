@@ -3,7 +3,7 @@
 
 ## Illustration
 <figure>
-  <img src="http://nodegame.org/images/wiki/DisconnectBox.png" alt="Illustration of the
+  <img src="http://nodegame.org/images/wiki/v5/disconnect-box-widget.jpeg" alt="Illustration of the
   DisconnectBox widget.">
 
   <br>

@@ -1,14 +1,12 @@
 - status: incomplete (missing some of the widget description pages)
 - version: 5.x
 
+## Intro
+
 Widgets are reusable user interface components that can be loaded
-dynamically in a nodeGame game. They serve multiple purposes. For
-example, they can display the values of internal timer objects, the
-number of remaining rounds in a stage, the amount of monetary rewards
-gained by a player so far, etc. They can also offer a chat window to
-communicate between experimenter and participants, or simply display
-debugging information during the development and testing of the
-experiment.
+dynamically. They serve multiple purposes. For example, they can display the
+values of a timer, the number of remaining rounds in a stage, the amount of
+monetary rewards gained by a player so far, etc. See below for a complete list.
 
 ## List of Available Widgets
 
@@ -46,11 +44,11 @@ experiment.
     mood.
 - [SVO Gauge](SVOGauge-Widget-v5): displays an interface to measure
     Social Value Orientation (S.V.O.).
-- [Chat](Chat-Widget-v5): builds a chat interface with different
-    communication options.
 
 ### General utilities
 
+- [Chat](Chat-Widget-v5): builds a chat interface with different
+    communication options.
 - [Box Selector](BoxSelector-Widget-v5): builds a button that, if clicked,
     displays different options to chose from.
 
@@ -58,8 +56,8 @@ experiment.
 
 - [Debug Info](DebugInfo-Widget-v5): displays information about the
     state of the node instance.
-- [Debug Wall](BoxSelector-Widget-v5): displays all incoming and outgoing
-    messages and nodegame logs in a configurable div
+- [Debug Wall](DebugWall-Widget-v5): displays all incoming and outgoing
+    messages and nodegame logs.
 
 ### Available Widgets, but description still missing
   

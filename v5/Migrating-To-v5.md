@@ -10,7 +10,7 @@
 - `#node.game.getProperty(property, notFound)` has been simplified and does not
   distinguish if a property is non-existing or undefined. Use the `notFound`
   parameter to set the return value for non-existing properties.
-- Widgets cannot specify the `#destroy()` in the prototype;
+- Widgets can no longer specify the `#destroy()` in the prototype;
   `widget.on('destroyed')` should be used instead. 
 - Classes specified with the className option in `Widgets.append` or
 `Widgets.get` are not added to the default class instead of replacing it.

@@ -3,9 +3,10 @@
 
 ## Illustration
 <figure>
-  <img src="http://nodegame.org/images/wiki/BoxSelector.png" alt="Illustration of the
-  BoxSelector widget.">
-
+  <img src="http://nodegame.org/images/wiki/v5/box-selector-widget-closed.jpeg" alt="Illustration of the
+  BoxSelector widget closed.">
+  <img src="http://nodegame.org/images/wiki/v5/box-selector-widget-opened.jpeg" alt="Illustration of the
+  BoxSelector widget once clicked, displaying contained items.">
   <br>
   <figcaption>Appearance of the BoxSelector widget.</figcaption>
 </figure>
@@ -17,12 +18,11 @@ options to select from.
 
 ## Main Options
 
-
-  - `onclick`: A function that reacts to click on specific items
+  - `onclick`: A function that reacts to click on specific items.
   - `getDescr`: A callback that takes an item and return a description to be
       displayed in the list of items.
   - `getId`: A callback that takes an item and return a unique id to be inserted
-      in the list of items
+      in the list of items.
 
 ## Main Method
 
