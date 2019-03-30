@@ -152,8 +152,25 @@ stager.onGameOver(function() {
 
 ```
 
+#### Stage Aliases
 
-#### Aliases
+The same stage can be played again later in the sequence if referenced as an
+alias.
+
+
+```javascript
+stager.next('game');
+stager.next('something_in_betwen');
+// Now add an alias.
+stager.next('game AS game2');
+```
+
+
+Important! All steps of the aliased stage need to be added _before_ the alias,
+see this [issue](https://github.com/nodeGame/nodegame/issues/58).
+
+
+#### Command Aliases
 
 The following commands are aliases, and can be used interchangeably:
 
