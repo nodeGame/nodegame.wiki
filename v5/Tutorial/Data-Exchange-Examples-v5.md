@@ -180,16 +180,14 @@ Explanation: `node.get` gets the following input parameters:
 
 - The label of the GET message ('validateInput'),
 - The callback function that handles the return message,
-- (Optional) The recipient of the msg. Default: 
-- (Optional) An object with Extra options:
+- (Optional) The recipient of the msg (default: 'SERVER'),
+- (Optional) An object with extra options:
   - timeout: The number of milliseconds after which the return 
-             listener will be removed.
-  - timeoutCb:  A callback function to call when
-                the timeout is fired (no reply received)
-  - executeOnce: TRUE if listener should be removed after one execution. 
-                 It will also terminate the timeout, if set
-  - data: The data field of the GET msg
-  -target Override the default DATA target of the GET msg
+             listener will be removed,
+  - timeoutCb:  A callback function to call on timeout (no reply received),
+  - executeOnce: TRUE if listener should be removed after one execution
+  - data: The data field of the GET msg,
+  - target Override the default DATA target of the GET msg.
 
 **Server-Side (logic.js).**
 
