@@ -1,6 +1,13 @@
+## Running nodeGame on AMT
+
+### Amazon Mechanical Turk (AMT) Official Web sites
 
 - [AMT web site](https://www.mturk.com/)
 - [Official Mechanical Turk blog](https://blog.mturk.com/)
+
+### Running nodeGame on AMT
+
+- [Running a nodeGame Experiment on AMT](nodeGame-Mturk)
 
 ### Social experiments using AMT
 
