@@ -27,7 +27,7 @@ below.
    timer. For more information see the [push-manager page](Push-Manager-v5)
 - `node.sizeManager`<br>
    The object responsible for taking actions when the number of
-   connected players changes. For more information see the page on 
+   connected players changes. For more information see the page on
    [how to handle disconnections](Handling-Disconnections-v5).
 
 ### Game methods
@@ -38,7 +38,8 @@ below.
     the game plot
 - **Game.getCurrentStepObj()**: Returns the current step object from
     the game plot.
-    
+- **Game.getRound()** Returns the current round
+
 #### Get current/previous/next game-stage
 
 - **Game.getCurrentGameStage()**: Return the GameStage that is
@@ -70,4 +71,3 @@ below.
 ## Sources
 
 * [Game.js](https://github.com/nodeGame/nodegame-client/blob/master/lib/core/Game.js)
-* [Inline Documentation](http://nodegame.github.io/nodegame-client/docs/lib/core/Game.js.htm)
