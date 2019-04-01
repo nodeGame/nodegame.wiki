@@ -17,7 +17,7 @@ it. To send data:
 To receive data
 
 | Command  | Descr | 
-|---|---|---|
+|---|---|
 | node.on.data  | catches `node.say` and `node.set` messages with given label  | 
 | node.on  | catches internal events, as well as requests from `node.get` |
 
