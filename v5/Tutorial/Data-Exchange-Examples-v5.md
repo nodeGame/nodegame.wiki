@@ -116,7 +116,7 @@ game), `node.set` can be used to record all of these.
 
 Replace step 2. of Example 2. with:
 
-```javascript.
+```javascript
 node.set({ USER_INPUT: value});
 ```
 
@@ -131,11 +131,11 @@ the step ends (no more actions in the same step). You can then submit the user's
 value together with the end-of-step command: `node.done`. As compared to Example
 1., this solution has the advantage of storing the data in the memory database
 with timestamps and duration; moreover, it makes it easier to save all results
-at the end of the game (see point 6).
+at the end of the game (see point 6 below).
 
 Replace step 2. of Example 1. with:
 
-```javascript.
+```javascript
 node.done({ USER_INPUT: value});
 ```
 
@@ -164,7 +164,7 @@ server-side validation of the input value.
 
 **Client-Side (player.js).**
 
-```javascript.
+```javascript
 node.get('validateInput', function(data) {
     if (data.valid) node.done({USER_INPUT: parsedValue });
 }, 
@@ -193,7 +193,7 @@ Explanation: `node.get` gets the following input parameters:
 
 **Server-Side (logic.js).**
 
-```javascript.
+```javascript
 node.on('get.validateInput', function(msg) {
     // Validate data.
     var valid = true;
