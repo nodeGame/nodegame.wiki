@@ -167,12 +167,11 @@ server-side validation of the input value.
 ```javascript
 node.get('validateInput', function(data) {
     if (data.valid) node.done({USER_INPUT: parsedValue });
-}, 
+},
 'SERVER',
 {
-data: parsedValue 
-}
-);
+    data: parsedValue 
+});
 ```
 
 
