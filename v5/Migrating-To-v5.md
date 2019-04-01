@@ -16,6 +16,8 @@
 `Widgets.get` are not added to the default class instead of replacing it.
 - Widget `Wall` removed, use `DebugWall`.
 - `DoneButton.setText()` removed. Use `DoneButton.button.value`.
+- `#node.widgets.destroy()` removed. Use the destroy method on the widget
+  itself.
 
 ### Non-breaking changes:
 

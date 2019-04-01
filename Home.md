@@ -2,7 +2,7 @@
 
 * **FAQ**
   - [Frequently Asked Questions (FAQ)](FAQ-v5)
-  
+
 * **Welcome 5.x:**
   - [New Features](New-Features-v5)
   - [Migrating to version 5.x](Migrating-To-v5)
@@ -19,13 +19,13 @@
   - [Step Callback Functions](Step-Callback-Functions-v5)
   - [Data Exchange Examples](Data-Exchange-Examples-v5)
   - [Matching: Roles and Partners](Matching-Roles-Partners-v5)
-  - [Player List](PlayerList-v5) 
+  - [Player List](PlayerList-v5)
   - [Memory Database](Memory-Database-v5)
   - [Event Listeners](Event-Listeners-v5)
   - [Waiting Room](Waiting-Room-v5)
-  
+
   _Advanced_:
-  
+
   - [Game Advanced](Game-Advanced-v5)
   - [Channel Configuration](Channel-Configuration-v5)
   - [Requirements Checkings](Requirements-Checkings-v5)
@@ -39,7 +39,7 @@
   - [Go Live](Go-Live-v5)
 
   _Widgets_:
- 
+
   - [Widgets Intro](Widgets-v5)
   - [Using the Widgets](Using-Widgets-v5)
   - [Widget-Steps](Widget-Steps-v5)
@@ -66,7 +66,7 @@
 
 ## Additional Resources
 
-  - [Developer Guide](Developer-Guide)  
+  - [Developer Guide](Developer-Guide)
   - [Report a bug in the software](https://github.com/nodeGame/nodegame/issues)
   - [Mailing List](https://groups.google.com/forum/?fromgroups#!forum/nodegame)
   - [Contact Developer](mailto:info@nodegame.org)
@@ -75,10 +75,10 @@
 
 - [Running nodeGame on the Heroku Cloud](nodeGame-on-Heroku)
 - [Running a nodeGame Experiment on AMT](nodeGame-Mturk)
-- [Literature and Other Readings on AMT](https://github.com/nodeGame/nodegame/wiki/AMT)
-  
+- [Literature and Other Readings on AMT](AMT)
+
 ## Previous Versions of nodeGame
 
   - [v4](Home-v4)
   - [v3](Home-v3)
-  - [Older versions](http://github.com/nodeGame/nodegame.wiki-old-versions)
+  - [Older versions](https://github.com/nodeGame/nodegame.wiki-old-versions)

@@ -26,7 +26,7 @@
    - [DisconnectBox](DisconnectBox-Widget-v5): displays a button users can click
        to disconnect.
    - [BackButton](BackButton-Widget-v5): displays a button users can click
-       to go back to the previous step
+       to go back to the previous step.
 
 3. **New Widgets features**:
 
