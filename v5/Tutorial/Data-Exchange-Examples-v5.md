@@ -56,7 +56,9 @@ if (false === parsedValue) {
 node.say('USER_INPUT', 'SERVER', parsedValue);
 ```
 
-Explanation: `node.say` takes the following input parameters: 
+#### Explanation 
+
+`node.say` takes the following input parameters: 
 
 - a label (`USER_INPUT`), 
 - a recipient (`SERVER`), 
@@ -120,7 +122,9 @@ Replace step 2. of Example 2. with:
 node.set({ USER_INPUT: value});
 ```
 
-Explanation: `node.set` takes the following input parameters:
+#### Explanation
+
+`node.set` takes the following input parameters:
 
 - the value to set, it can be an object or a string; if a string, it will be
   transformed into an object containing a key with the name of the string set to
@@ -152,7 +156,9 @@ Replace step 2. of Example 1. with:
 node.done({ USER_INPUT: value});
 ```
 
-Explanation: `node.done` takes a variable number of input parameters, and each
+#### Explanation
+
+`node.done` takes a variable number of input parameters, and each
 of them is considered as an independent call to `node.set`.
 
 **Server-Side (logic.js).**
@@ -193,7 +199,9 @@ node.get('validateInput', function(data) {
 ```
 
 
-Explanation: `node.get` gets the following input parameters:
+#### Explanation:
+
+`node.get` gets the following input parameters:
 
 - The label of the GET message ('validateInput'),
 - The callback function that handles the return message,
