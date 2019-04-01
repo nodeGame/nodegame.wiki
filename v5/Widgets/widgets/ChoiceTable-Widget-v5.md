@@ -4,10 +4,13 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/choice-table-widget.jpg" alt="Illustration of the ChoiceTable widget">
+  <img src="http://nodegame.org/images/wiki/v5/custominput-date-widget.jpg" alt="Illustration of the CustomInput type 'date' widget">
   <br>
-  <figcaption>The ChoiceTable widget can keep one or multiple options
-  selected at the same.</figcaption>
+    <img src="http://nodegame.org/images/wiki/v5/custominput-zip-widget.jpg" alt="Illustration of the CustomInput type 'us_city_state_zip' widget">
+  <br>
+    <img src="http://nodegame.org/images/wiki/v5/custominput-list-widget.jpg" alt="Illustration of the CustomInput type 'list' widget">
+  <br>
+  <figcaption>The CustomInput widget displays, formats and validate different types of open-ended inputs.</figcaption>
 </figure>
 
 ## Introduction
