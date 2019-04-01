@@ -120,6 +120,15 @@ Replace step 2. of Example 2. with:
 node.set({ USER_INPUT: value});
 ```
 
+Explanation: `node.set` takes the following input parameters:
+
+- the value to set, it can be an object or a string; if a string, it will be
+  transformed into an object containing a key with the name of the string set to
+  true (`{ USER_INPUT: value}`),
+- the recipient (default `SERVER`),
+- (Optional) The text property of the message (if set, you can define
+  `node.on.data` listeners).
+
 Important! The content of each set message is added to the database, there is no
 check for duplicates.
 
@@ -133,11 +142,20 @@ value together with the end-of-step command: `node.done`. As compared to Example
 with timestamps and duration; moreover, it makes it easier to save all results
 at the end of the game (see point 6 below).
 
+
+
+**Client-Side (player.js).**
+
 Replace step 2. of Example 1. with:
 
 ```javascript
 node.done({ USER_INPUT: value});
 ```
+
+Explanation: `node.done` takes a variable number of input parameters, and each
+of them is considered as an independent call to `node.set`.
+
+**Server-Side (logic.js).**
 
 Replace step 3. of Example 1. with:
 
