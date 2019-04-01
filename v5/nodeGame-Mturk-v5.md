@@ -37,11 +37,11 @@ Requirements_ select the Qualification that you have created at step
 remember to grant this qualification to your participants after each
 experimental session is completed.
 
-6. Proceed to the _Design Layout_. Modify the existing template by
-clicking on _Source_ and replacing the entire text with the content of
-the file _mturklinkpage.html_ that you find in the public folder of
-the
-[nodeGame-mturk package](https://github.com/nodeGame/nodegame-mturk). 
+6. Proceed to the _Design Layout_. Modify the existing template by clicking on
+_Source_ and replacing the entire text with the content of the file
+[mturklinkpage.html](https://github.com/nodeGame/nodegame-mturk/blob/master/public/mturklinkpage.html)
+that you find in the public folder of the [nodeGame-mturk
+package](https://github.com/nodeGame/nodegame-mturk).
 
 7. Make sure to adapt the content _mturklinkpage.html_ for your
 purpose. In particular:
