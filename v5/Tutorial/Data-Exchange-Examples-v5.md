@@ -32,7 +32,7 @@ data.  Imagine the following common use case:
 Note! As explained in the [client types page](Client-Types-v5), the client-side
 code goes in file `player.js`, and the server-side code goes in file `logic.js`.
 
-### Example 1: General exchange of data between player and server
+### Example 1: node.say and node.on.data
 
 **Client-Side (player.js).**
 
@@ -108,7 +108,23 @@ node.on.data('WIN', function(msg) {
 });
 ```
 
-### Example 2: Submit data at the end of a step
+
+### Example 2: node.set
+
+If a player takes multiple decision in the same step (e.g., in a real-time
+game), `node.set` can be used to record all of these.
+
+Replace step 2. of Example 2. with:
+
+```javascript.
+node.set({ USER_INPUT: value});
+```
+
+Important! The content of each set message is added to the database, there is no
+check for duplicates.
+
+
+### Example 3: node.done
 
 Let us assume now that after the user typed its decision into the input form,
 the step ends (no more actions in the same step). You can then submit the user's
@@ -140,21 +156,7 @@ node.game.memory.on('insert', function(item) {
 node.game.memory.save('myresults.json');
 ```
 
-### Example 3: Multiple submits of data
-
-If a player takes multiple decision in the same step (e.g., in a real-time
-game), `node.set` can be used to record all of these.
-
-Replace step 2. of Example 2. with:
-
-```javascript.
-node.set({ USER_INPUT: value});
-```
-
-Important! The content of each set message is added to the database, there is no
-check for duplicates.
-
-### Example 4: Get data
+### Example 4: node.get
 
 To invoke a specific function on a remote client and to asynchronously receive
 back the results of the call, use `node.get`. The example below executes
