@@ -140,7 +140,6 @@ var ageForm = node.widgets.append('ChoiceTable', root, {
     title: false,
     requiredChoice: true
 });
-```
 
 // After user made his or her selection, get current values.
 ageForm.getValues();
@@ -153,6 +152,8 @@ ageForm.getValues();
 //     nClicks: 2,
 //     time: 2555
 // };
+```
+
 ## Links
 
 - [ChoiceTableGroup](ChoiceTableGroup-Widget-v5)

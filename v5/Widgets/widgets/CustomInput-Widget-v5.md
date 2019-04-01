@@ -88,7 +88,7 @@ var ageForm = node.widgets.append('CustomInput', root, {
     max: 120,
     requiredChoice: true
 });
-```
+
 
 // After user made his or her selection, get current values.
 ageForm.getValues();
@@ -99,6 +99,8 @@ ageForm.getValues();
 //     timeBegin: 2555,
 //     timeEnd: 2957
 // };
+```
+
 ## Links
 
 - [List of Widgets](Widgets-v5)
