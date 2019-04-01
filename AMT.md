@@ -7,7 +7,7 @@
 
 ### Running nodeGame on AMT
 
-- [Running a nodeGame Experiment on AMT](nodeGame-Mturk)
+- [Running a nodeGame Experiment on AMT](nodeGame-Mturk-v5)
 
 ### Social experiments using AMT
 
