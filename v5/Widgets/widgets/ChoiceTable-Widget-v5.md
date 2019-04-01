@@ -4,13 +4,10 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/custominput-date-widget.jpg" alt="Illustration of the CustomInput type 'date' widget">
+  <img src="http://nodegame.org/images/wiki/v5/custominput-date-widget.jpg" alt="Illustration of the ChoiceTable widget">
   <br>
-    <img src="http://nodegame.org/images/wiki/v5/custominput-zip-widget.jpg" alt="Illustration of the CustomInput type 'us_city_state_zip' widget">
-  <br>
-    <img src="http://nodegame.org/images/wiki/v5/custominput-list-widget.jpg" alt="Illustration of the CustomInput type 'list' widget">
-  <br>
-  <figcaption>The CustomInput widget displays, formats and validate different types of open-ended inputs.</figcaption>
+  <figcaption>The ChoiceTable widget can keep one or multiple options
+  selected at the same.</figcaption>
 </figure>
 
 ## Introduction
@@ -37,9 +34,9 @@ selectable choice.
 - **selectMultiple**: how many choices can be selected at the same time
     (TRUE=unlimited); set it equal to `requiredChoice` to have an exact number
     of choices to be selected.
-    
+
 - **correctChoice**: the array|number|string of correct choice/s.
-    
+
 - **shuffleChoices**: if TRUE, choices are shuffled before being added
     to the table.
 
@@ -55,12 +52,12 @@ selectable choice.
 
 - **freeText**: if TRUE, a textarea will be added under the table,
     if 'string', the text will be added inside the textarea
-    
+
 - **timeFrom**: The timestamp as recorded by
     [`node.timer.setTimestamp`](Timer-API-v5) or FALSE, to measure
     absolute time for current choice. Default: from the beginning of
     current step.
-    
+
 
 ### Additional Options
 
@@ -70,7 +67,7 @@ selectable choice.
 
 - **onclick**: a custom onclick listener function. Context is `this`
     instance.
-    
+
 - **renderer**: a function that will render the choices.
 
 - **className**: the className of the table (string, array), or false
@@ -88,7 +85,7 @@ selectable choice.
 
 - **unsetCurrentChoice(choice)**: programmatically unsets current
     choice/s.
-    
+
 - **getValues(opts)**: returns the values for current selection and
     other paradata. Parameter `opts` optionally configures the return
     value:
@@ -104,8 +101,8 @@ selectable choice.
 - **setValues(opts)**: sets values in the choice table as specified by
     the options:
        - correct: If TRUE, it selects the correct answer. If FALSE or
-         undefined a random selection is made. Default: FALSE.    
-    
+         undefined a random selection is made. Default: FALSE.
+
 - **reset(opts)**: resets current selection and collected
     paradata. Parameter `opts` is an object that may contain:
        - shuffleChoices: If TRUE, choices are shuffled. Default: FALSE.
@@ -126,7 +123,7 @@ The return value is an object containing the following properties:
 - **nClicks**: the total number of clicks across all choices
 - **time**: the time passed in milliseconds from the event specified
     in property `timeFrom`.
-              
+
 
 ## Usecase
 
@@ -148,9 +145,10 @@ var ageForm = node.widgets.append('ChoiceTable', root, {
 // After user made his or her selection, get current values.
 ageForm.getValues();
 // Object {
-//     id: "age"      
+//     id: "age",
 //     attempts: [],
 //     choice: "4"
+//     isCorrect: true,
 //     value:  "51-60",
 //     nClicks: 2,
 //     time: 2555

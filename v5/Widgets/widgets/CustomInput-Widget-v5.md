@@ -2,12 +2,14 @@
  - version : 5.x
 
 ## Illustration
-
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/choice-table-widget.jpg" alt="Illustration of the ChoiceTable widget">
+  <img src="http://nodegame.org/images/wiki/v5/custominput-date-widget.jpg" alt="Illustration of the CustomInput type 'date' widget">
   <br>
-  <figcaption>The ChoiceTable widget can keep one or multiple options
-  selected at the same.</figcaption>
+    <img src="http://nodegame.org/images/wiki/v5/custominput-zip-widget.jpg" alt="Illustration of the CustomInput type 'us_city_state_zip' widget">
+  <br>
+    <img src="http://nodegame.org/images/wiki/v5/custominput-list-widget.jpg" alt="Illustration of the CustomInput type 'list' widget">
+  <br>
+  <figcaption>The CustomInput widget displays, formats and validate different types of open-ended inputs.</figcaption>
 </figure>
 
 ## Introduction
@@ -69,12 +71,17 @@ The return value is an object containing the following properties:
 - **timeEnd**: the time passed in milliseconds from the beginning of the step
     until last character was typed in the form
 
+- **value**: the validated and postprocessed value of the input
+
+- **isCorrect**: TRUE, if there are no errors
+
 ## Usecase
 
 ```js
 var root = W.getElementById('root');
 
 var ageForm = node.widgets.append('CustomInput', root, {
+    id: "age',
     mainText: 'What is your age group?',
     type: 'int',
     min: 0,
@@ -87,11 +94,10 @@ var ageForm = node.widgets.append('CustomInput', root, {
 ageForm.getValues();
 // Object {
 //     id: "age"      
-//     attempts: [],
-//     choice: "4"
-//     isCorrect: false
-//     nClicks: 2,
-//     time: 2555
+//     isCorrect: true,
+//     value: 50,
+//     timeBegin: 2555,
+//     timeEnd: 2957
 // };
 ## Links
 
