@@ -3,11 +3,11 @@
 
 ## Illustration
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/custominput-date-widget.jpg" alt="Illustration of the CustomInput type 'date' widget">
+  <img src="http://nodegame.org/images/wiki/v5/custominput-date-widget.jpeg" alt="Illustration of the CustomInput type 'date' widget">
   <br>
-    <img src="http://nodegame.org/images/wiki/v5/custominput-zip-widget.jpg" alt="Illustration of the CustomInput type 'us_city_state_zip' widget">
+    <img src="http://nodegame.org/images/wiki/v5/custominput-zip-widget.jpeg" alt="Illustration of the CustomInput type 'us_city_state_zip' widget">
   <br>
-    <img src="http://nodegame.org/images/wiki/v5/custominput-list-widget.jpg" alt="Illustration of the CustomInput type 'list' widget">
+    <img src="http://nodegame.org/images/wiki/v5/custominput-list-widget.jpeg" alt="Illustration of the CustomInput type 'list' widget">
   <br>
   <figcaption>The CustomInput widget displays, formats and validate different types of open-ended inputs.</figcaption>
 </figure>
@@ -81,7 +81,7 @@ The return value is an object containing the following properties:
 var root = W.getElementById('root');
 
 var ageForm = node.widgets.append('CustomInput', root, {
-    id: "age',
+    id: 'age',
     mainText: 'What is your age group?',
     type: 'int',
     min: 0,
