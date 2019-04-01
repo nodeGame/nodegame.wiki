@@ -4,8 +4,7 @@
 
 ## Overview
 
-There are 4 main functions to send data, and 1 function to handle receiving
-it. To send data:
+There are 4 main functions to send data:
 
 | Command  | Descr   | Recipient code required  | 
 |---|---|---|
@@ -14,14 +13,15 @@ it. To send data:
 | node.done | terminates current step, and calls node.set  | see `node.set`   | 
 | node.get  | invokes a remote function, and waits for return value | yes, must implement `node.on` event listener |
 
-To receive data
+and 1 function to handle receiving data:
 
 | Command  | Descr | 
 |---|---|
 | node.on.data  | catches `node.say` and `node.set` messages with given label  | 
 | node.on  | catches internal events, as well as requests from `node.get` |
 
-See below for examples with following common use case:
+See below for examples about how to use the commands to exchange data with
+following common use case:
 
 - a player makes a decision by typing a numeric value into an input form,
 - the value is validated, and sent to the server,
