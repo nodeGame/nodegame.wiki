@@ -185,7 +185,7 @@ Explanation: `node.get` gets the following input parameters:
   - timeout: The number of milliseconds after which the return 
              listener will be removed,
   - timeoutCb:  A callback function to call on timeout (no reply received),
-  - executeOnce: TRUE if listener should be removed after one execution
+  - executeOnce: TRUE if listener should be removed after one execution,
   - data: The data field of the GET msg,
   - target Override the default DATA target of the GET msg.
 
@@ -196,7 +196,7 @@ node.on('get.validateInput', function(msg) {
     // Validate data.
     var valid = true;
     if (!J.isInt(msg.data)) valid = false;
-    return return { valid : valid };
+    return { valid : valid };
 };
 ```
 
