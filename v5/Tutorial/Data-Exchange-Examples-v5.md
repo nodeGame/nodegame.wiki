@@ -20,8 +20,8 @@ and 1 function to handle receiving data:
 | node.on.data  | catches `node.say` and `node.set` messages with given label  | 
 | node.on  | catches internal events, as well as requests from `node.get` |
 
-See below for examples about how to use the commands to exchange data with
-following common use case:
+Below, you can find some examples about how to use the commands to exchange
+data.  Imagine the following common use case:
 
 - a player makes a decision by typing a numeric value into an input form,
 - the value is validated, and sent to the server,
