@@ -118,7 +118,7 @@ Additional ssl options are availale. See them typing:
 
 ### Go Live Check List
 
-Finally, follow this [checklist](Going-Live-v5) to make sure you got all the
+Finally, follow this [checklist](Go-Live-v5) to make sure you got all the
 details right.
 
 ## After the HIT is completed
