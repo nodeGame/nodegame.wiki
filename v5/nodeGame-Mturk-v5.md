@@ -99,8 +99,9 @@ from the HIT's page to the nodeGame server.
 
 To do so, you need to obtain a SSL certificate. You can buy one, get one for
 free from [Let's Encrypt](https://letsencrypt.org/), or generate it
-[yourself](https://github.com/nodeGame/nodegame-server/tree/master/ssl)(many
-browsers show a warning when accessing the nodeGame server for the first time).
+[yourself](https://github.com/nodeGame/nodegame-server/tree/master/ssl) (many
+browsers will show a warning when accessing the nodeGame server for the first
+time).
 
 Once you got your certificate, you need to store it together with its private
 key inside the nodegame-server folder `node_modules/nodegame-server/ssl/`. The
@@ -117,8 +118,8 @@ Additional ssl options are availale. See them typing:
 
 ### Go Live Check List
 
-Finally, follow this [checklist](Going-Live) to make sure you got all the details
-right.
+Finally, follow this [checklist](Going-Live-v5) to make sure you got all the
+details right.
 
 ## After the HIT is completed
 
