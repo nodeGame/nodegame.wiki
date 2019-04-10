@@ -46,12 +46,17 @@ Array of strings which determines the display style(s) of the widget
 ### Display Modes
 
 The following strings are valid strings for the `displayModeNames` array:
-- `COUNT_UP_STAGES`: Display only current stage number.
-- `COUNT_UP_ROUNDS`: Display only current round number.
-- `COUNT_UP_STAGES_TO_TOTAL`: Display current and total stage number.
-- `COUNT_UP_ROUNDS_TO_TOTAL`: Display current and total round number.
-- `COUNT_DOWN_STAGES`: Display number of stages left to play.
-- `COUNT_DOWN_ROUNDS`: Display number of rounds left in this stage.
+
+- `COUNT_UP_STAGES`: Displays only current stage number.
+- `COUNT_UP_ROUNDS`: Displays only current round number.
+- `COUNT_UP_STAGES_TO_TOTAL`: Displays current and total stage number.
+- `COUNT_UP_ROUNDS_TO_TOTAL`: Displays current and total round number.
+- `COUNT_DOWN_STAGES`: Displays number of stages left to play.
+- `COUNT_DOWN_ROUNDS`: Displays number of rounds left in this stage.
+- `COUNT_UP_ROUNDS_IFNOT1`: Displays current round number, only if the stage has
+  more than one round.
+- `COUNT_UP_ROUNDS_TO_TOTAL_IFNOT1`: Displays current and total round number,
+  only if the stage has more than one round.
 
 In `flexibleMode` the total stage and round number is unknown
 wherefore it is represented by a question mark.
