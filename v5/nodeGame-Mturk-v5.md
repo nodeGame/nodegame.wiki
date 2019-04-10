@@ -66,7 +66,7 @@ their HIT in time for any reason.
 
 Make sure that your nodeGame server is up and running and properly
 configured. That is, your `auth.settings.js` should have authorization
-enabled and contain the following settings:
+[enabled](Authorization-Rules-v5) and contain the following settings:
 
 ```javascript
 // Remote clients will be able to claim an id via GET request
@@ -91,6 +91,35 @@ claimIdPostProcess: function(code, query, headers) {
     code.HITId = query.h;
 }
 ```
+
+### Enabling Secure Date Transfer (HTTPS)
+
+Amazon Mechanical Turk will require HTTPS to be enabled to make ajax requests
+from the HIT's page to the nodeGame server.
+
+To do so, you need to obtain a SSL certificate. You can buy one, get one for
+free from [Let's Encrypt](https://letsencrypt.org/), or generate it
+[yourself](https://github.com/nodeGame/nodegame-server/tree/master/ssl) (this
+will make browsers showa warning when accessing the nodeGame server for the
+first time).
+
+Once you got your certificate, you need to store it together with its private
+key and inside the nodegame-server folder
+`node_modules/nodegame-server/ssl/`. The files must be named: `certificate.pem`
+and `private.key`.
+
+Then you can start the server with the `ssl` option:
+
+`node launcher --ssl`
+
+Additional ssl options are availale. See them typing:
+
+`node launcher --help`. 
+
+
+### Go Live Check List
+
+Read this [page](Going-Live) to make sure you got all the details right.
 
 ## After the HIT is completed
 

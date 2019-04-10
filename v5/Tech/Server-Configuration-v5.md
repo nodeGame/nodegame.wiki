@@ -65,20 +65,3 @@ See the default
 [sio.js](https://github.com/nodeGame/nodegame-server/blob/master/conf/sio.js)
 configuration file for a working example.
 
-
-## Keep Your Server Up and Running
-
-Some applications can take care of automatically restarting your
-server in case of failure and monitoring the overall health of your
-application.
-
-### PM2
-
-- https://github.com/Unitech/pm2
-- http://pm2.keymetrics.io/docs/usage/quick-start/
-
-### Node Forever
-
-- https://github.com/Unitech/pm2
-- http://blog.nodejitsu.com/keep-a-nodejs-server-up-with-forever
-

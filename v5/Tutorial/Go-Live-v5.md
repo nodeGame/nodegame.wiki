@@ -169,6 +169,32 @@ benefit from using jshint. Install jshint globally with the command
 `npm install -g jshint` (might need admin rights), and then run jshint
 inside your `game/` folder: `jshint --show-non-errors *`.
 
+#### Keep Your Server Up and Running
+
+It is strongly recommended to use a process manager to run your nodeGame
+server. A process manager, will take care of automatically restarting your
+server in case of failure and will monitor the overall health of your
+application. 
+
+##### PM2
+
+[PM2](https://github.com/Unitech/pm2) is powerful process manager with lots of
+features and a well-maintained
+[documentation](http://pm2.keymetrics.io/docs/usage/quick-start/). If you
+install pm2 globally, you can simply start your server with the command:
+
+`pm2 start launcher.js`
+
+and stop it with:
+
+`pm2 stop launcher`
+
+
+To pass additional options, e.g., enabling https:
+
+`pm2 start launcher.js -- --ssl`
+
+
 ### And then...
 
 Make sure you re-run your game at least once after having 
