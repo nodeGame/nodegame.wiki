@@ -46,7 +46,7 @@ closes the InfoPanel.</figcaption>
    // Generate the info panel object.
    var infoPanel = W.generateInfoPanel();
    
-   // Generate the toggle button, and append it to the header.
+   // Generate the toggle button and append it to the header.
    this.historyButton = infoPanel.createToggleButton('History');
    W.getHeader().appendChild(this.historyButton);
    
