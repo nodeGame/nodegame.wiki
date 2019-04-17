@@ -43,20 +43,17 @@ closes the InfoPanel.</figcaption>
 #### Examples:
 
 ```javascript
-   // In this example, the InfoPanel is used to contain the history
-   // of the game. A toggle button is added to the header to open
-   // and close the InfoPanel.
-
+   // Generate the info panel object.
    var infoPanel = W.generateInfoPanel();
-   this.historyButton = infoPanel.createToggleButton('History');
-   this.historyButton.disabled = true;
    
+   // Generate the toggle button, and append it to the header.
+   this.historyButton = infoPanel.createToggleButton('History');
+   W.getHeader().appendChild(this.historyButton);
+   
+   // Add a new div to the info panel.
    this.historyDiv = document.createElement('div'); 
    this.historyDiv.innerHTML = '<h3>Game history</h3>';
-   
    infoPanel.infoPanelDiv.appendChild(this.historyDiv);
-
-   document.body.appendChild(this.historyButton);
 ```  
 
 
