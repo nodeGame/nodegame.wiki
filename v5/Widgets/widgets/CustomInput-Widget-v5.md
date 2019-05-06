@@ -19,8 +19,8 @@ selectable choice.
 
 ## Main Options
 
-- **type**: the type of input. Available: 'number', 'int', 'float', 'text',
-    'date', 'list', 'us_city_state_zip'.
+- **type**: the type of input. Available: `number`, `int`, `float`, `text`,
+    `date`, `list`, `us_city_state_zip`, `us_state`, `us_zip`.
 
 - **validation**: a validation function in place of the default ones. The
     function takes as input parameter the current value of the input, and must
@@ -43,37 +43,112 @@ selectable choice.
 - **preprocess**: a preprocess function transforming the current value of the
     form before it is validated. The function takes as input the HTML input form.
 
-- **requiredChoice**: TRUE, if input is required.
-
-- **mainText**: a text to be displayed above the table.
-
-- **hint**: a smaller text to be displayed after the main text.
-
 - **placeholder**: a placeholder text instead of the default one. 
 
 - **width**: a shortcut to set the width of the HTML input form, applied as a
     CSS style property.
 
+- **checkboxText**: a text to be displayed next to a checkbox below the form.
+
+- **checkboxCb**: a callback function executed when the checkbox is clicked. The
+  function is of the form:
+  
+  ```javascript
+      function(checked, widget) {
+          if (checked) console.log('The checkbox was clicked');
+          else console.log('The tick was removed from the checkbox');
+          // widget is the current instance of CustomInput
+      }
+  ```
+
+### Survey Widgets Options
+
+- **hidden**: If TRUE, the widget is created hidden.
+
+- **requiredChoice**: If TRUE, input is required.
+
+- **mainText**: A text to be displayed above the form.
+
+- **hint**: A smaller text to be displayed after the main text.
+
+### Type-Specific Options:
+
+- **number**, **int**, **float**:
+
+      - `min`: The minimum acceptd value; if type is text, the minimum string
+        length.
+      - `max`: The maximum accepted value; if type is text, the maximum string
+        length.
+      - `strictlyGreater`: If TRUE, values must be stricly greater than min.
+      - `strictlyLess`: If TRUE, values must be strictly less than max.
+
+ **text**:
+      - `min`: The minimum string length in characters.
+      - `max`: The maximum string length in characters.
+      - `strictlyGreater`: If TRUE, length must be stricly greater than min.
+      - `strictlyLess`: If TRUE, length must be strictly less than max.
+
+- **date**:
+
+      - `format`: A string from the set: 'mm-dd-yy', 'dd-mm-yy', 'mm-dd-yyyy',
+            'dd-mm-yyyy', 'mm.dd.yy', 'dd.mm.yy', 'mm.dd.yyyy', 'dd.mm.yyyy',
+            'mm/dd/yy', 'dd/mm/yy', 'mm/dd/yyyy', 'dd/mm/yyyy'. Default:
+            'mm/dd/yyyy'.
+      - `minDate`: If set, dates must be in the future respect to this date.
+      - `maxDate`: If set, dates must be in the past respect to this date.
+
+- **list**:
+      - `listSeparator`: A character or string that delimits the items. Default:
+        ',' (comma).
+      - `minItems`: The minimum number of items.
+      - `maxItems`: The maximum number of items.
+        
+- **us_state_city_zip**:
+      - `listSeparator`: A character or string that delimits state, city and
+        zip. Default: ',' (comma).
+
+- **us_state**:
+
+      - `abbreviation`: If TRUE, US states must be typed with their two-letter code
+        (e.g., NY instead of New York). Default: FALSE.
+      - `territories`: If TRUE, US territories are considered valid. Default:
+        TRUE.
+
+- **us_zip**: (No special options. Note: It currently checks only if it is a 5-digit number.)
+
+
+
 ## Main methods
 
 - **setError(err)**: Sets an error message and highlights the widget
 
+- **setValues(opts)** Sets the values of the form. Available options:
+  
+      - **value**: The value to set.
+      - **values**: Alias for value.
+      - **availableValues**: An array of values from which a random value is
+        chosen (or more than one if type is "list").
+        
+    If not option is specified, a completely random value consistent with the
+    type is chosen. If defined, the preprocess function is called after setting
+    the value.
 
-## getValues Return Value
+### getValues Return Value
 
 The return value is an object containing the following properties:
 
 - **id**: The id of the widget.
 
 - **timeBegin**: the time passed in milliseconds from the beginning of the step
-    until first character was typed in the form
+    until first character was typed in the form.
     
 - **timeEnd**: the time passed in milliseconds from the beginning of the step
-    until last character was typed in the form
+    until last character was typed in the form.
 
-- **value**: the validated and postprocessed value of the input
+- **value**: the validated and postprocessed value of the input.
 
-- **isCorrect**: TRUE, if there are no errors
+- **isCorrect**: TRUE, if there are no errors. This property is not added if
+  getValues is called with property markAttempt = FALSE.
 
 ## Usecase
 
