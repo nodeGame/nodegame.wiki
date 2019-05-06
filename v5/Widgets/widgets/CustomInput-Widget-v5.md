@@ -63,8 +63,6 @@ selectable choice.
 
 ### Survey Widgets Options
 
-- **hidden**: If TRUE, the widget is created hidden.
-
 - **requiredChoice**: If TRUE, input is required.
 
 - **mainText**: A text to be displayed above the form.
