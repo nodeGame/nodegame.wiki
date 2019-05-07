@@ -22,6 +22,20 @@ var customWidget = new MyCustomWidget(options);
 node.widgets.append(customWidget, root);
 ```
 
+
+### Widget Anatomy
+
+After a widget has been appended, the following HTML div elements are created as
+part of the widget interface:
+
+- **panelDiv**: the outer div containing all other elements below.
+   - **headingDiv**: the div containing the title of the widget.
+   - **bodyDiv**: the div containing the main content of the widget.
+   - **footerDiv**: the div containing the footer of the widget (hidden
+       by default).
+
+### References to Existing Widgets
+
 After a new widget is created a reference is added inside the array
 `node.widgets.instances`.
 
@@ -37,6 +51,7 @@ A reference to the last appended widget is stored in under `lastAppended`:
 node.widgets.lastAppended; // CustomWidget.
 ```
 
+### Destroying Widgets
 
 To destroy a widget and removing it from the DOM, just invoke the
 `destroy` method on the widget itself.
@@ -48,22 +63,10 @@ node.widgets.lastAppended.destroy();
 node.widgets.destroyAll();
 ```
 
-### Garbage Collection
+#### Garbage Collection
 
 Previously appended widgets that are no longer found on the page are destroyed
 upon entering a new step.
-
-
-## Widget Anatomy
-
-After a widget has been appended, the following HTML div elements are created as
-part of the widget interface:
-
-- **panelDiv**: the outer div containing all other elements below.
-   - **headingDiv**: the div containing the title of the widget.
-   - **bodyDiv**: the div containing the main content of the widget.
-   - **footerDiv**: the div containing the footer of the widget (hidden
-       by default).
 
 
 ## Next
