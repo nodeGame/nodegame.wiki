@@ -41,7 +41,9 @@
   _Widgets_:
 
   - [Widgets Intro](Widgets-v5)
-  - [Using the Widgets](Using-Widgets-v5)
+  - [Loading the Widgets](Using-Widgets-v5)
+  - [Widgets Options](Widgets-Options-v5)
+  - [Widgets Methods](Widgets-Methods-v5) 
   - [Widget-Steps](Widget-Steps-v5)
   - [Creating a New Widget](Create-New-Widget-v5)
 
