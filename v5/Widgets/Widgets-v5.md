@@ -26,8 +26,6 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
     next stage of the game.
 - [End Screen](EndScreen-Widget-v5): displays end of game information.
 - [Email Form](EmailForm-Widget-v5): input form for email with validation.
-- [Feedback](Feedback-Widget-v5): textarea form with character counting and
-    other features.
 
 ### Survey
 
@@ -37,6 +35,10 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
     manage multiple choice tables.
 - [Choice Manager](ChoiceManager-Widget-v5): groups together and
     manage multiple choice-type widgets.
+- [Custom Input](CustomInput-Widget-v5): a custom text input form with automatic
+    validation for several types: number/float/text/date/us_state etc. 
+- [Feedback](Feedback-Widget-v5): a free text textarea form with character and
+    word counting and other features.
 
 ### Measuraments
 

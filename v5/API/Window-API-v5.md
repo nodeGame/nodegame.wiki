@@ -93,7 +93,20 @@ access and manipulates them easily.
 - **W.write/writeln(text, root)**: Appends a text to the root element.
 - **W.sprintf(string, args, root)**: Appends a formatted string to the
     root element.
-- **W.hide/show(idOrObj)**: Hides/shows an HTML element.
+- **W.hide/show(idOrObj)**: Hides/shows an HTML element; this method calls
+  W.adjustHeaderOffset to make sure things are displayed correctly on page,
+  therefore it should be preferred to manually edit the display style property
+  of an element.
+- **W.cssRule**: Adds a quick CSS rule to the current frame. Example:
+  ```javascript
+      var clear = true;
+      W.cssRule('.choicetable-maintext { padding-bottom: 20px; }', clear);
+  ```
+  This method adds a link tag to the frame or window and stores a reference into
+  `W.styleElement`. Multiple calls will adds rules, unless the clear parameter
+  is set to true (default FALSE). The tag is removed and all rules are cleared
+  whenever the frame is changed, but it will stay valid if the frame is shared
+  across steps or stages. 
 
 <a name="ui"></a>
 ### Manipulating the User Interface
