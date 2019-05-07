@@ -25,7 +25,7 @@ elements (i.e. forms).
     forms. Each element in the array for forms may be:
     - an instantiated widget,
     - a "widget-like" element (`append` and `getValues` methods must exist),
-    - a configuration object for widget, e.g.:           
+    - a configuration object for a widget to be instantiated, e.g.:           
     ```js
     {
         name: 'ChoiceTable',
