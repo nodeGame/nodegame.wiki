@@ -19,7 +19,7 @@ VisualTimer is a [widget](widgets-api) which displays a countdown
 
 ## Construction
 
-VisualRound provides a constructor which accepts an options object.
+VisualTimer provides a constructor which accepts an options object.
 
 ### Options
 
