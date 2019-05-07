@@ -25,7 +25,7 @@ elements (i.e. forms).
     forms. Each element in the array for forms may be:
     - an instantiated widget,
     - a "widget-like" element (`append` and `getValues` methods must exist),
-    - an object with the `name` of the widget and optional settings, e.g.:           
+    - a configuration object for widget, e.g.:           
     ```js
     {
         name: 'ChoiceTable',
@@ -33,6 +33,9 @@ elements (i.e. forms).
         choices: [ 'Yes', 'No' ],
     }
     ```
+- **formsOptions**: An object containing options that are shared with all the
+    forms that have not been instantiated yet (that is when they are passed as
+    configuration objects, and not as widgets).
 - **shuffleForms**: TRUE, if forms should be added in random order to
     the page.    
 - **mainText**: a text to be displayed above the list
