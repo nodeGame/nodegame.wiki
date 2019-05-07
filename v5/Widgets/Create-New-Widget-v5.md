@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Using the Widgets](Using-Widgets-v5)
+- follows from: [Widget-Steps](Widget-Steps-v5)
 
 New widgets are created by registering a class to the widgets
 collection `node.widgets`. See the example below.
