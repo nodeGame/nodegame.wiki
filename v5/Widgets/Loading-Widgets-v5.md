@@ -50,7 +50,7 @@ node.widgets.destroyAll();
 
 ### Garbage Collection
 
-Previously appended Widgets that are no longer found on the page are destroyed
+Previously appended widgets that are no longer found on the page are destroyed
 upon entering a new step.
 
 
