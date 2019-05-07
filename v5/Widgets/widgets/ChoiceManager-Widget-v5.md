@@ -34,7 +34,7 @@ elements (i.e. forms).
     }
     ```
 - **formsOptions**: An object containing options that are shared with all the
-    forms that have not been instantiated yet (that is when they are passed as
+    forms that have not been instantiated yet (that is, when forms are passed as
     configuration objects, and not as widgets).
 - **shuffleForms**: TRUE, if forms should be added in random order to
     the page.    
