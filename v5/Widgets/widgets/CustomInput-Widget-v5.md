@@ -72,44 +72,39 @@ selectable choice.
 ### Type-Specific Options:
 
 - **number**, **int**, **float**:
-
-      - `min`: The minimum acceptd value; if type is text, the minimum string
-        length.
-      - `max`: The maximum accepted value; if type is text, the maximum string
-        length.
-      - `strictlyGreater`: If TRUE, values must be stricly greater than min.
-      - `strictlyLess`: If TRUE, values must be strictly less than max.
+    - `min`: The minimum accepted value.
+    - `max`: The maximum accepted value.
+    - `strictlyGreater`: If TRUE, values must be stricly greater than min.
+    - `strictlyLess`: If TRUE, values must be strictly less than max.
 
  **text**:
-      - `min`: The minimum string length in characters.
-      - `max`: The maximum string length in characters.
-      - `strictlyGreater`: If TRUE, length must be stricly greater than min.
-      - `strictlyLess`: If TRUE, length must be strictly less than max.
+    - `min`: The minimum string length in characters.
+    - `max`: The maximum string length in characters.
+    - `strictlyGreater`: If TRUE, length must be stricly greater than min.
+    - `strictlyLess`: If TRUE, length must be strictly less than max.
 
 - **date**:
-
-      - `format`: A string from the set: 'mm-dd-yy', 'dd-mm-yy', 'mm-dd-yyyy',
+    - `format`: A string from the set: 'mm-dd-yy', 'dd-mm-yy', 'mm-dd-yyyy',
             'dd-mm-yyyy', 'mm.dd.yy', 'dd.mm.yy', 'mm.dd.yyyy', 'dd.mm.yyyy',
             'mm/dd/yy', 'dd/mm/yy', 'mm/dd/yyyy', 'dd/mm/yyyy'. Default:
             'mm/dd/yyyy'.
-      - `minDate`: If set, dates must be in the future respect to this date.
-      - `maxDate`: If set, dates must be in the past respect to this date.
+    - `minDate`: If set, dates must be in the future respect to this date.
+    - `maxDate`: If set, dates must be in the past respect to this date.
 
 - **list**:
-      - `listSeparator`: A character or string that delimits the items. Default:
+    - `listSeparator`: A character or string that delimits the items. Default:
         ',' (comma).
-      - `minItems`: The minimum number of items.
-      - `maxItems`: The maximum number of items.
+    - `minItems`: The minimum number of items.
+    - `maxItems`: The maximum number of items.
         
 - **us_state_city_zip**:
-      - `listSeparator`: A character or string that delimits state, city and
+    - `listSeparator`: A character or string that delimits state, city and
         zip. Default: ',' (comma).
 
 - **us_state**:
-
-      - `abbreviation`: If TRUE, US states must be typed with their two-letter code
+    - `abbreviation`: If TRUE, US states must be typed with their two-letter code
         (e.g., NY instead of New York). Default: FALSE.
-      - `territories`: If TRUE, US territories are considered valid. Default:
+    - `territories`: If TRUE, US territories are considered valid. Default:
         TRUE.
 
 - **us_zip**: (No special options. Note: It currently checks only if it is a 5-digit number.)
@@ -122,9 +117,9 @@ selectable choice.
 
 - **setValues(opts)** Sets the values of the form. Available options:
   
-      - **value**: The value to set.
-      - **values**: Alias for value.
-      - **availableValues**: An array of values from which a random value is
+    - **value**: The value to set.
+    - **values**: Alias for value.
+    - **availableValues**: An array of values from which a random value is
         chosen (or more than one if type is "list").
         
     If not option is specified, a completely random value consistent with the
