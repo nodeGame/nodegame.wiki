@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Using Widgets](Using-Widgets-v5)
+- follows from: [Widgets Methods](Widgets-Methods-v5)
 
 Widgets-steps are a particular type of
 [steps](Step-Callback-Functions-v5) where a widget is loaded in the
