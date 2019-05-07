@@ -22,7 +22,7 @@ var customWidget = new MyCustomWidget(options);
 node.widgets.append(customWidget, root);
 ```
 
-After a new widget is created a reference to is added inside the array
+After a new widget is created a reference is added inside the array
 `node.widgets.instances`.
 
 ```js
@@ -47,6 +47,12 @@ node.widgets.lastAppended.destroy();
 // To destroy all widgets:
 node.widgets.destroyAll();
 ```
+
+### Garbage Collection
+
+Previously appended Widgets that are no longer found on the page are destroyed
+upon entering a new step.
+
 
 ## Widget Anatomy
 
