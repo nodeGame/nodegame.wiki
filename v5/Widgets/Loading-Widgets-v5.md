@@ -62,4 +62,4 @@ part of the widget interface:
 
 ## Next
 
-- [Full reference of widget methods](Widgets-Options-v5)
+- [See all widgets options](Widgets-Options-v5)

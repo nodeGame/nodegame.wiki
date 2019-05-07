@@ -71,4 +71,4 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
 
 ## Next
 
-- [Learn how to use the widgets](Using-Widgets-v5)
+- [Learn how load widgets](Loading-Widgets-v5)
