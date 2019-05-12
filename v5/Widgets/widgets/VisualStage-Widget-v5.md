@@ -9,11 +9,41 @@
 
 ## Introduction
 
-The VisualStage displays the name of previous, current, and next stage.
+The VisualStage displays the name of previous, current, and next stage. 
+
+The name of a step is the value of the step property `name`, or if not found the
+`id` of the step.
   
+## Main Options
+
+- **displayMmode**: iow the step names are displayed: 'inline' or
+'table'. Default: 'inline'. 
+- **current**: if TRUE, the name of the current step is diplayed. Default: TRUE.
+- **next**: if TRUE, the name of the next step is diplayed. Default: TRUE.
+- **previous**: if TRUE, the name of the previous step is diplayed. Default: TRUE.
+- **rounds**: if TRUE, round numbers are displayed after the step name, but only
+  if the stage has more than 1 step.
+- **order**: the order in which current, next, and previous step names are
+  displayed. Default: [ 'current', 'next', 'previous' ] for displayMode 'table',
+  and [ 'previous', 'current', 'next' ] for displayMode 'inline'.
+- **capitalize**: If TRUE, the name of the step is capitalize (applies to every
+  word in the step name). Default: TRUE.
+- **preprocess**: An optional callback transforming the name of step before
+  displaying it. It is applied _after_ the round count is added. Example:
+  ```javascript
+  function preprocess(name, mod, round) {
+     // name is the name of the step.
+     // mod may be 'current', 'previous', 'next'.
+     // round is the step round or  undefined.
+     return name + ' (tutorial)';
+  }
+  ```
+
 ## Main methods
 
-- **writeStage**: updates the display.
+- **updateDisplay()**: updates the display.
+- **getStepName(gameStage, curStage, mod)**: returns the name of the step,
+    including the round number.
 
 ## Listeners
 
@@ -23,8 +53,12 @@ The VisualStage displays the name of previous, current, and next stage.
 
 ```js
 // Creates and append a new VisualStage widget.
-var root = document.body;
-var chat = node.widgets.append('VisualStage', root);
+var root = W.getHeader();
+var options = {
+    rounds: true,
+    previous: false
+};
+var vs = node.widgets.append('VisualStage', root, options);
 
 ```
 

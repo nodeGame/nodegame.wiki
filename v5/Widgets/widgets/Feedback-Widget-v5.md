@@ -45,10 +45,8 @@ None.
 ## Usecase
 
 ```js
-// Creates and append a new DoneButton widget.
-var root = document.body;
+var root = W.getHeader() || document.body;
 var feedback = node.widgets.append('Feedback', root);
-
 ```
 
 ## Links

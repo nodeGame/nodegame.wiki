@@ -13,59 +13,38 @@
 
 ## Introduction
 
-VisualTimer is a [widget](widgets-api) which displays a countdown
-(less than one hour). The timer can trigger events.
+VisualTimer displays a countdown timer (less than one hour) and can periodically
+trigger events.
 
+It is responsive to `PAUSE` and `RESUME` events.
 
-## Construction
+## Main Options
 
-VisualRound provides a constructor which accepts an options object.
+- **startOnPlaying**: if TRUE, at every new step (more precisely, at every new
+  `PLAYING` event), the step property `timer` is read and timer restarted.
+- **stopOnDone**: if TRUE, when `node.done()` is called the timer is stopped.
+- **waitBoxOptions**: an option object to be passed to `TimerBox`.
+- **mainBoxOptions**: an option object to be passed to `TimerBox`.
 
-### Options
+Any options that can be passed to a [GameTimer](Timer-API-v5) object is
+available. In particular:
 
-The options object can have the following attributes:
-- any options that can be passed to a [GameTimer](gametimer-api)
-- `waitBoxOptions`: an option object to be passed to `TimerBox`
-- `mainBoxOptions`: an option object to be passed to `TimerBox`
+- **milliseconds**: total number of milliseconds for countdown; if undefined the
+wait timer will start with the current time left.
+- **timeup**: a function to call, or an event to fire when the timer expires.
 
-If `waitBoxOptions` or `mainBoxOptions` are undefined the widget is
-initialized with two `TimerBox`s representing maximal waiting time and
-remaining time to complete task respectively.
+## Main Methods
 
-## Selected Methods
-
-### VisualTimer.startWaiting
-
-Stops the timer and changes the appearance to a max. wait timer.
-The mainBox will be striked out, the waitBox set active and unhidden. 
-This function call accepts an options object. 
-
-#### Options
-
-The options object can specify the following attributes:
-
-- `milliseconds` Where to start the wait time countdown. If undefined
-the wait timer will start with the current time left on the
-`gameTimer`.
-- any options that can be passed to a [GameTimer](gametimer-api)
-- `waitBoxOptions`: an option object to be passed to `TimerBox`
-- `mainBoxOptions`: an option object to be passed to `TimerBox`
-
-All other options are forwarded directly to `VisualTimer.restart`.
-
-### VisualTimer.startTiming
-
-Starts the timer and changes appearance to a regular countdown. 
-
-The mainBox will be unstriked and set active, the waitBox will be
-hidden. The accepted options object is forwarded directly to
-`VisualTimer.restart`.
-
-
-### VisualTimer.switchActiveBoxTo
-
-Accepts a `TimerBox` as argument, stores `gameTimer.timeLeft` into
-`activeBox` and then switches `activeBox` the argument.
+- **startTiming(opts)**: starts the timer and changes appearance to a regular
+  countdown. The mainBox will be unstriked and set active, the waitBox will be
+  hidden. The options object is passed to `VisualTimer.restart`.
+- **startWaiting(opts)**: stops the timer and changes the appearance to a
+  max. wait timer.  The mainBox will be striked out, the waitBox set active and
+  unhidden.  This function call accepts an options object. The options object is
+  passed to `VisualTimer.restart`.
+- **switchActiveBoxTo**: accepts a `TimerBox` as argument, stores
+  `gameTimer.timeLeft` into `activeBox` and then switches `activeBox` the
+  argument.
 
 ## Listeners
 
@@ -74,16 +53,12 @@ how it reacts.
 
 - `PLAYING`: if the `startOnPlaying` option is true,
   VisualTimer.startTiming is called.
-- `REALLY_DONE`: if the `stopOnDone` option is true,
-  VisualTimer.startWaiting is called.
+- `REALLY_DONE`: if the `stopOnDone` option is true, the timer is stopped.
 
-## TimerBox
+## Nested Classes 
 
-`TimerBox` is the javascript class of the box where the timer is displayed
-
-### Options
-
-The options object can have the following attributes:
+- **TimerBox**: wrapper class containing the div where the timer is
+  displayed. Available options:
 
 - `hideTitle`: Flag which indicates whether to hide the title by default.
 - `hideBody`: Flag which indicates whether to hide the body by default.
@@ -92,6 +67,13 @@ The options object can have the following attributes:
 - `classNameTitle`: Class name of the title div.
 - `classNameBody`: Class name of the body div.
 - `timeLeft`: Time left initially.
+
+## Usecase
+
+```js
+var root = W.getHeader() || document.body;
+var feedback = node.widgets.append(VisualTimer', root);
+```
 
 ## Links
 
