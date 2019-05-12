@@ -4,7 +4,12 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/visual-stage-widget.jpeg" alt="Illustration of the VisualStage widget">
+  <img src="http://nodegame.org/images/wiki/v5/visualstage-table.jpeg"
+  alt="Illustration of the VisualStage widget in 'table' mode">
+</figure>
+<figure>
+  <img src="http://nodegame.org/images/wiki/v5/visualstage-inline.jpeg"
+  alt="Illustration of the VisualStage widget in 'inline' mode">
 </figure>
 
 ## Introduction
