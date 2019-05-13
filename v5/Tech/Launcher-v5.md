@@ -10,7 +10,13 @@ Usage: launcher [options]
 
 Options:
   -V, --version                output the version number
+  
+  ## Path to a conf file, other inline options are ignored.
+  
   -C, --config [confFile]      Specifies a configuration file to load
+  
+  ## Inline options (more limited than a conf file).
+  
   -c, --confDir <confDir>      Sets the configuration directory
   -l, --logDir <logDir>        Sets the log directory
   -L, --logLevel <logDir>      Sets the log level. Values: error(default)|warn|info|silly
@@ -20,13 +26,16 @@ Options:
   -b, --build [components]     Rebuilds the specified components
   -s, --ssl [path-to-ssl-dir]  Starts the server with SSL encryption
   -f, --default [channel]      Sets the default channel
+  
+  ## Options for Phantoms.
+  
   -p, --phantoms <channel>     Connect phantoms to the specified channel
   -n, --nClients <n>           Sets the number of clients phantoms to connect (default: 4)
   -t, --clientType <t>         Sets the client type of connecting phantoms (default: autoplay)
   -T, --runTests               Run tests after all phantoms are game-over (overwrites settings.js in test/)
   -k, --killServer             Kill server after all phantoms are game-over
-  -a --auth [option]           Phantoms auth options. Values: new(default)|createNew|nextAvailable|next|code|id:code&pwd:password|file:path/to/file.
-  -w --wait [milliseconds]     Waits before connecting the next phantom. Default: 1000
+  -a, --auth [option]          Phantoms auth options. Values: new(default)|createNew|nextAvailable|next|code|id:code&pwd:password|file:path/to/file.
+  -w, --wait [milliseconds]    Waits before connecting the next phantom. Default: 1000
   -h, --help                   output usage information
 ```
 
