@@ -72,14 +72,16 @@ Firstly, you need to enable the
 
 * **cookieSupport**: If set, client must support setting
      cookies. Accepted values:
-        - 'persistent': cookies must persist across session
-        - 'session': cookies must be set within same session
+        - 'persistent': cookies must persist across session,
+        - 'session': cookies must be set within same session.
+     
+* **ES6Support**: If TRUE, client must support JavaScript ES6 syntax.
      
 * **nextRoom**: If set, clients that pass the requirements are moved
-     to this room. Default: the waiting room
+     to this room. Default: the waiting room.
 
 * **doChecking**: If TRUE, start testing the requirements
-     *immediately. Default: TRUE
+     *immediately. Default: TRUE.
 
 * **logicPath**: Path to a custom requirements room logic.
 
