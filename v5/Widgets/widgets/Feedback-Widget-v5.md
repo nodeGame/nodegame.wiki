@@ -45,15 +45,48 @@ number of characters and words; optionally it adds a submit button.
 
 ## Main methods
 
-No public methods to call.
+- **sendValues**: 
+- **showCounters**
+- **hideCounters**
 
-## Listeners
+## GetValues
 
-None.
+### Options:
 
-## Events
+- **feedbackOnly**: If TRUE, returns just the feedback (default: FALSE),
+- **keepBreaks**:  If TRUE, returns a value where all line breaks are
+               substituted with HTML <br /> tags (default: FALSE)
+- **verify**:      If TRUE, check if the feedback is valid (default: TRUE),
+- **reset**:       If TRUTHY and the feedback is valid, then it resets
+    the feedback value before returning (default: FALSE),
+- **markAttempt**: If TRUE, getting the value counts as an attempt
+    (default: TRUE),
+- **updateUI**:    If TRUE, the UI (form, input, button) is updated.
+               Default: FALSE.
+- **highlight**:   If TRUE, if feedback is not the valid, widget is
+               is highlighted. Default: (updateUI || FALSE).
+- **send**:        If TRUE, and the email is valid, then it sends
+               a data or set msg. Default: FALSE.
+- **sendAnyway**:  If TRUE, it sends a data or set msg regardless of
+               the validity of the email. Default: FALSE.
+- **say**:         same as send, but deprecated.
+- **sayAnyway**:   same as sendAnyway, but deprecated.
 
-None.
+### Return Value
+
+If option feedbackOnly is TRUE:
+
+```javascript
+{
+    timeBegin: 12345, // Time from the first typed character in last attempt.
+    feedback: 'This is my final feedback,
+    attempts: [ 'I tried this before', 'and this' ],
+    valid: true, // 
+    isCorrect: true // If markAttempt is TRUE
+};
+```
+
+else the feedback string itself.
 
 ## Usecase
 
