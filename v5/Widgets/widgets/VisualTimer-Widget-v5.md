@@ -45,6 +45,7 @@ wait timer will start with the current time left.
 - **switchActiveBoxTo**: accepts a `TimerBox` as argument, stores
   `gameTimer.timeLeft` into `activeBox` and then switches `activeBox` the
   argument.
+- **setToZero**: stops the timer, sets it to zero, and strikes it.
 
 ## Listeners
 
