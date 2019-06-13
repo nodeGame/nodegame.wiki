@@ -32,6 +32,7 @@ number of characters and words; optionally it adds a submit button.
 - **showCharCount**: If TRUE, the character count is shown. Default: true
 - **onsubmit**: Options passed to `getValues` when the submit button is pressed.
     Default: `{ feedbackOnly: true, say: true, updateUI: true }`
+- **setMsg**: If TRUE, a `set` msg is sent instead of a `say` msg. Default: FALSE.
 
 ### Main Texts Options
 
