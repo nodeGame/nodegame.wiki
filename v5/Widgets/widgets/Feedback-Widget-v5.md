@@ -15,7 +15,7 @@ number of characters and words; optionally it adds a submit button.
 ## Main Options
 
 - **mainText**: The main text above the textarea.
-- 
+- **hint**: A smaller text after the main text providing extra information.
 - **maxChars**: The maximum number of characters allowed. Zero means no
   limit. Default: `0`
 - **minChars**:  The minimum number of characters allowed. Zero means no
