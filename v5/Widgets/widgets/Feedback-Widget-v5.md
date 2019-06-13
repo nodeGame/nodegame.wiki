@@ -9,25 +9,39 @@
 
 ## Introduction
 
-Feedback is a widget that displays standard textarea form with validation.
+Feedback is a widget that displays a standard textarea form with validation for
+number of characters and words; optionally it adds a submit button. 
 
 ## Main Options
 
-- **maxLength**: An integer that denotes the max character length the client
-    should submit for feedback. This is used in the feedback input validation,
-    to prevent excessive submissions, but should also be checked in the
-    logic. Default: `800`
-- **minLength**: As maxLength, but minimum length. Default: `1`
-- **maxAttemptLength**: The max length for stored attempts to submit a feedback.
-    Default: `2000`
+- **mainText**: The main text above the textarea.
+- 
+- **maxChars**: The maximum number of characters allowed. Zero means no
+  limit. Default: `0`
+- **minChars**:  The minimum number of characters allowed. Zero means no
+  limit. Default: `0`
+- **maxWords**:  The maximum number of words allowed. Zero means no
+  limit. Default: `0`
+- **minWords**:  The maximum number of words allowed. Zero means no
+  limit. Default: `0`
+- **rows**: The number of initial rows of the textarea. Default: `3`
+- **maxAttemptLength**: The maximum number of characters for stored failed
+    attempts to submit a feedback (stored attempts can be longer than actual
+    transmitted feedback). Zero means no limit. Default: `0`
+- **showSubmit**: If TRUE, the submit button is shown.
 - **showCharCount**: If TRUE, the character count is shown. Default: true
 - **onsubmit**: Options passed to `getValues` when the submit button is pressed.
     Default: `{ feedbackOnly: true, say: true, updateUI: true }`
 
 ### Main Texts Options
 
-- **label**: 'Any feedback about the experiment? Let us know here:',
-- **sent**: 'Sent!'
+- **autoHit**: The smaller sized label after the main text.
+- **submit**: The text on the submit button (when displayed) before the feedback
+  is sent.
+- **sent**: The text on the submit button (when displayed) after the feedback is
+  sent.
+- **counter**: The text counting the characters or words left.
+- **label**: The default main text label. 
 
 ## Main methods
 
@@ -41,12 +55,14 @@ None.
 
 None.
 
-
 ## Usecase
 
 ```js
 var root = W.getHeader() || document.body;
-var feedback = node.widgets.append('Feedback', root);
+var feedback = node.widgets.append('Feedback', root, {
+    maxWords: 200,
+    showSubmit: false
+});
 ```
 
 ## Links
