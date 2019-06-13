@@ -72,7 +72,7 @@ how it reacts.
 
 ```js
 var root = W.getHeader() || document.body;
-var feedback = node.widgets.append(VisualTimer', root);
+var visualTimer = node.widgets.append('VisualTimer', root);
 ```
 
 ## Links
