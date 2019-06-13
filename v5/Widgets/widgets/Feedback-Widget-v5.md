@@ -47,8 +47,10 @@ number of characters and words; optionally it adds a submit button.
 
 - **sendValues(opts)**: Sends a DATA message with label 'feedback' with feedback
   and paradata. Same options for `getValues`, and in addition: 
-        - values: the values to send instead of the value in the textarea
-        - to: the recipient of the message. Default: SERVER.
+
+    - values: the values to send instead of the value in the textarea
+    - to: the recipient of the message. Default: SERVER.
+
 - **showCounters**: Shows the word and character counters.
 - **hideCounters**: Hides the word and character counters.
 
