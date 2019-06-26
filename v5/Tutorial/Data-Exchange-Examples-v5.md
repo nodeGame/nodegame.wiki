@@ -222,7 +222,7 @@ node.on('get.validateInput', function(msg) {
     var valid = true;
     if (!J.isInt(msg.data)) valid = false;
     return { valid : valid };
-};
+});
 ```
 
 
