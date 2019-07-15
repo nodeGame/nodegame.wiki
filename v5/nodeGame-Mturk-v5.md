@@ -2,7 +2,7 @@
 - version: 5.x
 
 [Amazon Mechanical Turk (AMT)](http://mturk.com) is a major online
-platforms for recruiting experimental participants. nodeGame currently
+platform for recruiting experimental participants. nodeGame currently
 offers partial integration with AMT via the [nodeGame-mturk
 package](https://github.com/nodeGame/nodegame-mturk).
 
@@ -30,10 +30,10 @@ most one assignment, as long as you have only one HIT in your group
 (exactly what you want, and what you achieve following this tutorial).
 
 5. You are likely going to run multiple sessions of the same
-experiment, therefore you should avoid that workers that participated
+experiment, therefore you should avoid workers that participated
 in previous sessions join future ones. To achieve this, in the _Worker
 Requirements_ select the Qualification that you have created at step
-1. and choose _has not been granted_ as option. You have now to
+1. and choose the _has not been granted_ option. You have now to
 remember to grant this qualification to your participants after each
 experimental session is completed.
 
@@ -49,13 +49,13 @@ purpose. In particular:
    appropriate content relevant for your experiment.
    - In the enclosed JavaScript script replace `X` and `Y` variables with
      the minimum resolution you would like participants to have.
-   - In the encolsed JavaScript script replace the variable `host`
+   - In the enclosed JavaScript script replace the variable `host`
      with the url of your nodeGame server.
 
 8. Click _Finish_.
 
 9. It is recommended to also create another project called _Trouble
-Ticket_ with 0 dollars reward for submitting a HIT. In this project
+Ticket_ with 0 dollars reward for submitting a HIT. In this project,
 participant can report problems with your experimental HIT, and you
 will be able to assign them a bonus, if needed. In fact,
 there is no other way to pay them if, for example, they fail to submit
@@ -97,7 +97,7 @@ claimIdPostProcess: function(code, query, headers) {
 Amazon Mechanical Turk will require HTTPS to be enabled to make ajax requests
 from the HIT's page to the nodeGame server.
 
-To do so, you need to obtain a SSL certificate. You can buy one, get one for
+To do so, you need to obtain an SSL certificate. You can buy one, get one for
 free from [Let's Encrypt](https://letsencrypt.org/), or generate it
 [yourself](https://github.com/nodeGame/nodegame-server/tree/master/ssl) (many
 browsers will show a warning when accessing the nodeGame server for the first
@@ -111,7 +111,7 @@ Then you can start the server with the `ssl` option:
 
 `node launcher --ssl`
 
-Additional ssl options are availale. See them typing:
+Additional SSL options are available. See them typing:
 
 `node launcher --help`. 
 
