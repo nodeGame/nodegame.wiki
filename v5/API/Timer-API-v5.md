@@ -32,7 +32,9 @@ var options = {
     // The length of the interval (in milliseconds).
     milliseconds: 4000,
     
-    // How often to update the time counter (in milliseconds). 
+    // How often to update the time counter (in milliseconds).
+	// Important! If left undefined, it is equal to milliseconds, so
+    // there will be a single update event when the timer expires.
     update: 1000,
 
     // An event or a function to fire when the timer expires.    
@@ -51,7 +53,14 @@ var options = {
 };
 
 var mytimer = node.timer.createTimer(options);
+
+// Start the timer.
+var mytimer.start();
+
 ```
+
+
+### Other Operations with Timer Objects
 
 GameTimers can be retrieved using the method `getTimer` and the name
 of the timer, or directly by reference under `node.game.timer.timers`.
