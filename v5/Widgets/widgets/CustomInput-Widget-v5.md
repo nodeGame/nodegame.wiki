@@ -77,7 +77,7 @@ selectable choice.
     - `strictlyGreater`: If TRUE, values must be stricly greater than min.
     - `strictlyLess`: If TRUE, values must be strictly less than max.
 
- **text**:
+- **text**:
     - `min`: The minimum string length in characters.
     - `max`: The maximum string length in characters.
     - `strictlyGreater`: If TRUE, length must be stricly greater than min.
