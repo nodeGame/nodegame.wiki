@@ -6,7 +6,8 @@
 <figure>
   <img src="http://nodegame.org/images/wiki/v5/risk-gauge.png" alt="Illustration of the SVOGauge widget">
   <br>
-  <figcaption>Measurament of risk preferences with the Holt and Laury method.</figcaption>
+  <figcaption>Measurament of risk preferences with the Holt and Laury
+  method (only first 3 choices displayed).</figcaption>
 </figure>
 
 ## Introduction
