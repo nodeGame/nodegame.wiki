@@ -9,13 +9,13 @@
   <br>
     <img src="http://nodegame.org/images/wiki/v5/custominput-list-widget.jpeg" alt="Illustration of the CustomInput type 'list' widget">
   <br>
-  <figcaption>The CustomInput widget displays, formats and validate different types of open-ended inputs.</figcaption>
+  <figcaption>CustomInput widgets formatting a date, a US city, state,
+  and ZIP code, and a list of languages.</figcaption>
 </figure>
 
 ## Introduction
 
-ChoiceTable creates a configurable table where each cell is a
-selectable choice.
+The CustomInput widget displays, formats and validate different types of open-ended inputs.
 
 ## Main Options
 
