@@ -27,9 +27,10 @@ selectable choice.
     `renderer` function is defined there are no restriction on the
     format.
 
-- **requiredChoice**: how many choices must selected (TRUE=1); this is a lower
-    bound, an higher number of select choices is allowed, as specified by
-    `selectMultiple`.
+- **requiredChoice**: how many choices must selected (TRUE=1); this is
+    a lower bound, an higher number of select choices is allowed, as
+    specified by `selectMultiple` (you need to specify a value for
+    `selectMultiple` for any value of `requiredChoice` > 1).
 
 - **selectMultiple**: how many choices can be selected at the same time
     (TRUE=unlimited); set it equal to `requiredChoice` to have an exact number
