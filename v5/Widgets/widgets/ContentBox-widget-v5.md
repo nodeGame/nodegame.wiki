@@ -26,7 +26,7 @@ None.
 // A widget step introducing a new stage.
 
     stager.extendStep('donesurvey', {
-	    name: 'The real task begins',
+        name: 'The real task begins',
         widget: {
             name: 'ContentBox',
             options: {
