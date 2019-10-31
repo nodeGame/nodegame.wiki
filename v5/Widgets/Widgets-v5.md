@@ -36,8 +36,8 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
 - [Choice Manager](ChoiceManager-Widget-v5): groups together and
     manage multiple choice-type widgets.
 - [Custom Input](CustomInput-Widget-v5): a custom text input form with automatic
-- [Custom Input](CustomInputGroup-Widget-v5): groups together and
-  manage multiple custom inputs (DEV). 
+- [Custom Input Group](CustomInputGroup-Widget-v5): groups together and
+  manage multiple custom inputs (_DEV_). 
 - [Feedback](Feedback-Widget-v5): a free text textarea form with character and
     word counting and other features.
 
