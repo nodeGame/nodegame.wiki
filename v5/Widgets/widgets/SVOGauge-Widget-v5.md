@@ -15,7 +15,7 @@
 The SVOGauge measures the level of
 [social value orientation (S.V.O.)](https://en.wikipedia.org/wiki/Social_value_orientations)
 of a participant. The default measurement (gauge) is the _"Slider
-Measure," as found in <a
+Measure,"_ as found in <a
 href="http://journal.sjdm.org/11/m25/m25.html" target="_blank">Murphy
 et Al. (2011)</a>.
 
