@@ -15,14 +15,14 @@ The CustomInputGroup widget groups together and handles multiple
   
 ## Main Options
 
-- **orientation**: 'vertical' (shorthand 'v'), 'horizontal' (shorthand 'h').
-
-- **sharedOptions** An object containing options shared with all
-   CustomInputs in items.
+- **orientation**: `vertical` (shorthand `v`), `horizontal` (shorthand `h`).
   
 - **items**: An array of objects containing the configuration options
   for each individual CustomInput. Each object should contain at least
   an `id` and and `mainText` property. 
+
+- **sharedOptions**: An object containing options shared with all
+   CustomInputs in the items array.
 
 - **summary**: An object containing the configuration options for a
   summary field (displayed after the last CustomInput); if of type
