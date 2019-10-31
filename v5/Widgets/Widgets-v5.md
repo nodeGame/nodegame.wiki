@@ -52,7 +52,7 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
 
 ### General utilities
 
-- [ContentBox'](ContentBox-Widget-v5): a simple box for content,
+- [ContentBox](ContentBox-Widget-v5): a simple box for content,
   useful to create widget steps (_DEV_ only).
 - [Chat](Chat-Widget-v5): builds a chat interface with different
     communication options.

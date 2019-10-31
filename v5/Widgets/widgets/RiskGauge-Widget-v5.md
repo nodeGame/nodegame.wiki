@@ -177,5 +177,5 @@ risk.getValues();
 
 ## Links
 
-- [CustomInput](CustomInput-Widget-v5]
+- [CustomInput](CustomInput-Widget-v5)
 - [List of Widgets](Widgets-v5)
