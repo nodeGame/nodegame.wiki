@@ -1,11 +1,11 @@
  - status : complete
- - version : 5.x DEV
+ - version : 5.x _DEV_
 
 ## Illustration
 <figure>
   <img src="http://nodegame.org/images/wiki/v5/custominput-group.png" alt="Illustration of the CustomInput type 'date' widget">
   <br>
-  <figcaption>.</figcaption>
+  <figcaption>CustomInputGroup used to measure preferences for social mobility.</figcaption>
 </figure>
 
 ## Introduction
