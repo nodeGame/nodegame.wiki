@@ -144,7 +144,7 @@ stager.extendStep('step2_respondent', {
     roles: {
         RESPONDENT: {
             timeup: function() {
-                node.game.resTimeup();
+                // Take actions to resolve the timeup.
             },
             cb: function() {
                 // Say to BIDDER the offer was rejected.
