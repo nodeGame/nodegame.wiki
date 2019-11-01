@@ -109,9 +109,6 @@ stager.extendStep('step1_bidder', {
             }
         },
         RESPONDENT: {
-            init: function() {
-                node.game.offerReceived = null;
-            },
             frame: 'resp.html',
             cb: function() {
                // Do different stuff.
