@@ -117,8 +117,8 @@ stager.extendStep('step1_bidder', {
         SOLO: {
             frame: 'solo.html',
             cb: function() {
-                // Do stuff if I am not matched with any one,
-                // for example if the number of players is odd.
+                // This player is not matched with anyone, he or she
+                // just waits..
             }
         }
     }
