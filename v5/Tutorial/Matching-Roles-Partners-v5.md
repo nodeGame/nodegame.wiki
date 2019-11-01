@@ -111,7 +111,7 @@ stager.extendStep('step1_bidder', {
         RESPONDENT: {
             frame: 'resp.html',
             cb: function() {
-               // Do different stuff.
+               // Waits for the answer to arrive, then go to the next step.
             }
         },
         SOLO: {
