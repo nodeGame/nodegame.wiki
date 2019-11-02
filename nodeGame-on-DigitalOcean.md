@@ -179,4 +179,4 @@
    nodegame version number).
    
 
-1. Try if it game is running.
+1. Enjoy your game!
