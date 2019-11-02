@@ -29,42 +29,48 @@
 1. Add additional services, such as backup, as needed (you may be
    charged extra).
    
-1. Choose if you want to use a password or a SSH key to login to your
-   Droplet. The latter is safer and faster, but you will need to
+1. Choose if you want to use a password or a SSH key to login into
+   your Droplet. The latter is safer and faster, but you will need to
    follow the extra steps below.
 
 #### Upload your SSH key
 
-1. [Wikipedia entry](https://wikipedia.org/wiki/Secure_Shell) keys are
-   a way to establish a fast and secure authentication between two
+1. [SSH (Secure SHell)](https://wikipedia.org/wiki/Secure_Shell) keys
+   are a way to establish a fast and secure authentication between two
    computers.
 
-1. Verify if you already have an SSH key on your computer (if you
+1. Verify if you already have a SSH key on your computer (if you
    never heard of SSH keys before, you probably don't have it). Open a
-   terminal (e.g., Git Bash) and type: `cd; cat .ssh/id_rsa.pub`. If
-   you see a long sequence of random characters and numbers,
+   terminal (e.g., Git Bash) and type: 
+   
+   `cd; cat .ssh/id_rsa.pub`. 
+   
+   (where `cd;` just makes sure you are inside your home directory).
+   
+   If you see a long sequence of random characters and numbers,
    congratulations that is your public SSH key, and you can skip to
    Step 5.
    
 1. If you receive a file-not-found error, you need to create a new SSH
-   key for your computer with
-   [ssh-keygen](https://wikipedia.org/wiki/Ssh-keygen). Type:
-   `ssh-keygen.exe` in Windows, or `ssh-keygen` in Linux or Mac. Press
-   enter until the process of creation is completed, and you can leave
-   blank any question on the prompt.
+   key with [ssh-keygen](https://wikipedia.org/wiki/Ssh-keygen). Type:
    
-1. Repeat Step 2, to output the public key to your terminal.
+   `ssh-keygen.exe` in Windows or `ssh-keygen` in Linux and Mac. 
+   
+   Press enter until the process of creation is completed, and you can
+   leave blank any question on the prompt.
+   
+1. Repeat Step 2 and output the public key to your terminal.
 
 1. Copy the public from the terminal (if you don't know how to copy
-   it, you can open the file in your text editor with the command:
+   it, you can open it in your default text editor with the command:
    `cd; start .ssh/id_rsa.pub`).
    
-1. Go to your Digital Ocean account and follow the instructions on the
-   web site to enter your public key. 
+1. Go to Digital Ocean and follow the instructions to enter your
+   public key.
 
 1. Remember! SSH keys are tied to a specific computer. You will need
    to create a new SSH key and upload it to Digital Ocean for every
-   computer you would like to use to log in into your Droplet.
+   computer you would like to use to login into your Droplet.
 
 ### Install nodeGame on Your New Droplet
 
@@ -72,30 +78,51 @@
     site. It should look something like 167.134.32.47 (the actual
     numbers will be different).
 
-1. Open a terminal (e.g., Git Bash) and log in into your Droplet: `ssh
-   root@DROPLET_ADDRESS` (where `DROPLET_ADDRESS` is the address
-   copied at the previous step).
+1. Open a terminal (e.g., Git Bash) and login into your Droplet:
+
+   `ssh root@DROPLET_ADDRESS`
+   
+   (where `DROPLET_ADDRESS` is the address copied at the previous
+   step).
  
 1. Note! If you choose to authenticate yourself with an SSH key
    (section "Upload your SSH key"), you will be immediately logged in
    into your Droplet, otherwise you will be asked for a password.
    
-1. Download the nodegame installer: `wget 
+1. Download the nodegame installer: `wget
+   http://nodegame.org/nodegame-installer.js`.
 
-1. Install nodeGame: `node nodegame-installer.js @dev`. Note `@dev` is
-   optional and it will install the latest development version. For
-   more install options:: `node nodegame-installer.js --help`.
+1. Install nodeGame: 
+
+  `node nodegame-installer.js @dev`. 
+  
+  Note `@dev` is optional and it will install the latest development
+  version. For more install options:
+   
+   `node nodegame-installer.js --help`.
 		
 1. Enter nodegame-vXXX directory (where XXX is replaced by the actual
-   version number installed): `cd nodegame-vXXX`.
+   version number installed): 
+   
+   `cd nodegame-vXXX`.
 
 1. Change nodeGame port from `8080` to `80`, because port `8080` is
-   blocked by Digital Ocean. Type: `nano conf/servernode.js` and
-   uncomment the line saying `servernode.port = 80;` Save the file
-   (follow instruction at the bottom of the terminal).
+   blocked by Digital Ocean. Type: 
+   
+   `nano conf/servernode.js` 
+   
+   and uncomment the line saying 
+   
+   `servernode.port = 80;` 
+   
+   Save the file (follow instruction at the bottom of the terminal).
 
-1. Try to launch nodegame: `node launcher.js`, and access it with your
-   browser at: `http://DROPLET_ADDRESS` (no port necessary).
+1. Try to launch nodegame:
+
+  `node launcher.js` 
+  
+  and access it with your browser at: `http://DROPLET_ADDRESS` (no
+   port necessary).
 
 1. Stop the nodeGame server with Ctrl-c in the terminal.
 
