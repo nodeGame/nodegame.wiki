@@ -64,7 +64,7 @@
 
 1. Copy the public key from the terminal (if you don't know how to
    copy it, you can open it in your default text editor with the
-   command: `cd; start .ssh/id_rsa.pub`). Remember to include `all`
+   command: `cd; start .ssh/id_rsa.pub`). Remember to include _all_
    characters.
    
 1. Go to Digital Ocean and follow the online instructions to enter
@@ -121,7 +121,7 @@
    
    Save the file (follow instruction at the bottom of the terminal).
 
-1. Try to launch nodegame:
+1. Launch nodegame:
 
    `node launcher.js` 
   
@@ -131,13 +131,14 @@
 1. Stop the nodeGame server with Ctrl-c in the terminal.
 
 1. Remember! Your server is running only as long as you keep the SSH
-   connection is open. In order to keep your server running in
-   background, you need to use a process manager, e.g. `pm2`.
+   connection open. To avoid unexpected server's downtime, it is
+   recommended to use a process manager, e.g. `pm2`.
 	
 #### Install PM2
 
-1. pm2 is a free process manager that will take care of keeping
-   nodeGame always running. To install: `npm install pm2 -g`.
+1. [pm2](https://pm2.keymetrics.io) is a free process manager, a
+   program that will take care of keeping nodeGame always running. To
+   install: `npm install pm2 -g`.
 
 1. Go to the nodegame installation directory and type: `pm2 start launcher.js`.
 	
@@ -145,40 +146,38 @@
 	
 1. To restart your server: `pm2 restart launcher`.
 	
-1. To see info about your server: `pm2 info launcher`.
-
-1. For more info about pm2 visit this [page](https://pm2.keymetrics.io).
+1. To see info about your server: `pm2 info launcher`..
 
 
 ### Add Your Game to the Droplet
 
-1. Copy your game inside the `games/` directory. You have two options:
+1. You need to copy your game inside the `games/` directory of your
+   Droplet. You have two options:
 
-1. If your game is on an online git repository (e.g., GitHub), open
-   a terminal and login into your Droplet. Nagivate to the `games/`
-   folder inside the nodegame installation directory and type: 
-   
-   `git clone GIT_ADDRESS` 
-   
-   (where `GIT_ADDRESS` is the address of your git repository).
+#### If your game is on an online git repository (e.g., GitHub)
 
-1. If your game is only on your local computer, open a terminal and
-   navigate to the `games/` folder inside your local nodegame
-   installation directory and type:
+Open a terminal and login into your Droplet. Nagivate to the `games/`
+folder inside the nodegame installation directory and type:
+   
+`git clone GIT_ADDRESS` 
+   
+(where `GIT_ADDRESS` is the address of your git repository).
+
+#### If your game is only on your local computer
+
+Open a terminal and navigate to the `games/` folder inside your local
+nodegame installation directory and type:
      
-   `scp -r YOUR_GAME root@DROPLET_ADDRESS`
+`scp -r YOUR_GAME root@DROPLET_ADDRESS`
 
-   (where `YOUR_GAME` is the name of the directory containing your
-   game, and `DROPLET_ADDRESS` is the address of your Droplet). 
+(where `YOUR_GAME` is the name of the directory containing your
+game, and `DROPLET_ADDRESS` is the address of your Droplet). 
    
-   The above command will copy your game into the root's home
-   directory of your Droplet. You can now login into your Droplet and
-   move the uploaded game into the remote `games/` folder:
+The above command will copy your game into the root's home
+directory of your Droplet. You can now login into your Droplet and
+move the uploaded game into the remote `games/` folder:
    
-   `mv YOUR_GAME nodegame-vXXX/games/`
+`mv YOUR_GAME nodegame-vXXX/games/`
    
-   (where `YOUR_GAME` is the name of your game and `XXX` is the actual
+(where `YOUR_GAME` is the name of your game and `XXX` is the actual
    nodegame version number).
-   
-
-1. Enjoy your game!
