@@ -45,11 +45,12 @@
    
    `cd; cat .ssh/id_rsa.pub`. 
    
-   (where `cd;` just makes sure you are inside your home directory).
+   (where `cd;` makes sure you are inside your home directory,
+   and `cat` print the content of the file to the terminal).
    
    If you see a long sequence of random characters and numbers,
    congratulations that is your public SSH key, and you can skip to
-   Step 5.
+   Step 5. If you are unsure a
    
 1. If you receive a file-not-found error, you need to create a new SSH
    key with [ssh-keygen](https://wikipedia.org/wiki/Ssh-keygen). Type:
@@ -61,9 +62,10 @@
    
 1. Repeat Step 2 and output the public key to your terminal.
 
-1. Copy the public from the terminal (if you don't know how to copy
+1. Copy the public key from the terminal (if you don't know how to copy
    it, you can open it in your default text editor with the command:
-   `cd; start .ssh/id_rsa.pub`).
+   `cd; start .ssh/id_rsa.pub`). Remember to include all characters
+   beginning from `ssh-rsa`.
    
 1. Go to Digital Ocean and follow the online instructions to enter
    your public key.
