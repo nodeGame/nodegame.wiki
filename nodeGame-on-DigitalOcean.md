@@ -17,28 +17,27 @@
 
 1. Choose the Node.JS app Droplet from the Marketplace.
 
-1. Choose the cheapest Droplet (5USD per month). Remeber, you will be
+1. Choose the cheapest Droplet (5USD per month). Remember, you will be
    charged only for the time you actually use it. For instance, if you
-   use it for one day and then dispose it you will be charged
-   approximately 15 cents.
+   use it for one day and then dispose it, you will be charged
+   approximately 12 cents.
    
 1. Choose the hosting data center according to your targeted
    population. For instance, If you plan to mainly reach an American
    audience, you could pick the NYC data center.
    
-1. Choose if you need additional services, such as monitor, backup,
-   etc. (you may be charged extra)
+1. Add additional services, such as backup, as needed (you may be
+   charged extra).
    
-1. Choose if you want to use a password or an SSH key to login to your
+1. Choose if you want to use a password or a SSH key to login to your
    Droplet. The latter is safer and faster, but you will need to
    follow the extra steps below.
 
 #### Upload your SSH key
 
-1. SSH (Secure SHell) keys are a way to establish a fast and secure
-   authentication between two computers. If you would like to know
-   more about the technical details read the [Wikipedia
-   entry](https://wikipedia.org/wiki/Secure_Shell).
+1. [Wikipedia entry](https://wikipedia.org/wiki/Secure_Shell) keys are
+   a way to establish a fast and secure authentication between two
+   computers.
 
 1. Verify if you already have an SSH key on your computer (if you
    never heard of SSH keys before, you probably don't have it). Open a
@@ -48,17 +47,17 @@
    Step 5.
    
 1. If you receive a file-not-found error, you need to create a new SSH
-   key for your computer. Type: `ssh-keygen.exe` in Windows, or
-   ``ssh-keygen` in Linux or Mac. Press enter until the process of
-   creation is completed, and you can leave blank any question on the
-   prompt. You can find more info about ssh-keygen on the
-   [Wikipedia](https://wikipedia.org/wiki/Ssh-keygen).
+   key for your computer with
+   [ssh-keygen](https://wikipedia.org/wiki/Ssh-keygen). Type:
+   `ssh-keygen.exe` in Windows, or `ssh-keygen` in Linux or Mac. Press
+   enter until the process of creation is completed, and you can leave
+   blank any question on the prompt.
    
-1. Repeat Step 2, to output the public key to console.
+1. Repeat Step 2, to output the public key to your terminal.
 
-1. Copy the public from the console. If you don't know how to copy it,
-   you can open the file in your text editor with the command: `start
-   .ssh/id_rsa.pub`.
+1. Copy the public from the terminal (if you don't know how to copy
+   it, you can open the file in your text editor with the command:
+   `cd; start .ssh/id_rsa.pub`).
    
 1. Go to your Digital Ocean account and follow the instructions on the
    web site to enter your public key. 
@@ -73,42 +72,35 @@
     site. It should look something like 167.134.32.47 (the actual
     numbers will be different).
 
-1. Open a terminal (e.g., Git Bash) and type: `ssh root@DROPLET_ADDRESS`
-   (where `DROPLET_ADDRESS` is the address copied at the previous step).
+1. Open a terminal (e.g., Git Bash) and log in into your Droplet: `ssh
+   root@DROPLET_ADDRESS` (where `DROPLET_ADDRESS` is the address
+   copied at the previous step).
  
-1. If you copied your SSH key into Digital Ocean (section "Upload your
-   SSH key") you will be immediately logged in into your Droplet,
-   otherwise you will be asked for a password.
+1. Note! If you choose to authenticate yourself with an SSH key
+   (section "Upload your SSH key"), you will be immediately logged in
+   into your Droplet, otherwise you will be asked for a password.
    
-1. Download the nodegame installer: `wget LINK_TO_INSTALLE
+1. Download the nodegame installer: `wget 
 
 1. Install nodeGame: `node nodegame-installer.js @dev`. Note `@dev` is
    optional and it will install the latest development version. For
-   more install options:: `node nodegame-installer.js --help`
+   more install options:: `node nodegame-installer.js --help`.
 		
 1. Enter nodegame-vXXX directory (where XXX is replaced by the actual
    version number installed): `cd nodegame-vXXX`.
 
 1. Change nodeGame port from `8080` to `80`, because port `8080` is
    blocked by Digital Ocean. Type: `nano conf/servernode.js` and
-   uncomment the line saying `servernode.port = 80;`
+   uncomment the line saying `servernode.port = 80;` Save the file
+   (follow instruction at the bottom of the terminal).
 
-1. Save file (follow instruction at the bottom of the terminal).
+1. Try to launch nodegame: `node launcher.js`, and access it with your
+   browser at: `http://DROPLET_ADDRESS` (no port necessary).
 
-1. Try to launch nodegame: `node launcher.js`
-
-1. Stop the nodeGame server (Ctrl-C).
-
-1. Copy your game inside the games/ directory. You have two options:
-   - If your game is hosted on an online git repository (e.g.,
-   GitHub), enter the `games/` and type: `git clone GIT_ADDRESS`
-   (where `GIT_ADDRESS` is the address of your git repository, e.g., 
-   (choose https or ssh if you have ssh on github)
-	
-1. Try if it game is running.
+1. Stop the nodeGame server with Ctrl-c in the terminal.
 
 1. Remember! Your server is running only as long as you keep the SSH
-   connection open. In order to keep your server running in
+   connection is open. In order to keep your server running in
    background, you need to use a process manager, e.g. `pm2`.
 	
 #### Install PM2
@@ -126,3 +118,35 @@
 
 1. For more info about pm2 visit this [page](https://pm2.keymetrics.io).
 
+
+### Add Your Game to the Droplet
+
+1. Copy your game inside the `games/` directory. You have two options:
+
+1. If your game is on an online git repository (e.g., GitHub), open
+   a terminal and login into your Droplet. Nagivate to the `games/`
+   folder inside the nodegame installation directory and type: 
+   
+   `git clone GIT_ADDRESS` 
+   
+   (where `GIT_ADDRESS` is the address of your git repository.
+
+1. If your game only on your local computer, open a terminal and
+   navigate to the `games/` folder inside your local nodegame
+   installation directory and type:
+     
+   `scp -r YOUR_GAME root@DROPLET_ADDRESS`
+
+   (where `YOUR_GAME` is the name of the directory containing your
+   game, `DROPLET_ADDRESS`). This command will copy your game into the
+   root's home directory of your Droplet. You can now login into your
+   Droplet and move the uploaded game into the remote `games/`
+   folder. For instance,
+   
+   `mv YOUR_GAME nodegame-vXXX/games/`
+   
+   (where `YOUR_GAME` is the name of your game and XXX is the actual
+   nodegame version installed on the Droplet).
+   
+
+1. Try if it game is running.
