@@ -102,13 +102,14 @@
    
    `node nodegame-installer.js --help`.
 		
-1. Enter nodegame-vXXX directory (where XXX is replaced by the actual
-   version number installed): 
+1. Enter the nodegame installation directory:
    
-   `cd nodegame-vXXX`.
+   `cd nodegame-vXXX`
+   
+   (where `XXX` is replaced by the actual nodeGame version number).
 
 1. Change nodeGame port from `8080` to `80`, because port `8080` is
-   blocked by Digital Ocean. Type: 
+   blocked by Digital Ocean: 
    
    `nano conf/servernode.js` 
    
@@ -120,10 +121,10 @@
 
 1. Try to launch nodegame:
 
-  `node launcher.js` 
+   `node launcher.js` 
   
-  and access it with your browser at: `http://DROPLET_ADDRESS` (no
-   port necessary).
+   and open your browser at: `http://DROPLET_ADDRESS` (no port
+   necessary).
 
 1. Stop the nodeGame server with Ctrl-c in the terminal.
 
