@@ -106,7 +106,7 @@
    
    `cd nodegame-vXXX`
    
-   (where `XXX` is replaced by the actual nodeGame version number).
+   (where `XXX` is the actual nodeGame version number).
 
 1. Change nodeGame port from `8080` to `80`, because port `8080` is
    blocked by Digital Ocean: 
@@ -158,24 +158,25 @@
    
    `git clone GIT_ADDRESS` 
    
-   (where `GIT_ADDRESS` is the address of your git repository.
+   (where `GIT_ADDRESS` is the address of your git repository).
 
-1. If your game only on your local computer, open a terminal and
+1. If your game is only on your local computer, open a terminal and
    navigate to the `games/` folder inside your local nodegame
    installation directory and type:
      
    `scp -r YOUR_GAME root@DROPLET_ADDRESS`
 
    (where `YOUR_GAME` is the name of the directory containing your
-   game, `DROPLET_ADDRESS`). This command will copy your game into the
-   root's home directory of your Droplet. You can now login into your
-   Droplet and move the uploaded game into the remote `games/`
-   folder. For instance,
+   game, and `DROPLET_ADDRESS` is the address of your Droplet). 
+   
+   The above command will copy your game into the root's home
+   directory of your Droplet. You can now login into your Droplet and
+   move the uploaded game into the remote `games/` folder:
    
    `mv YOUR_GAME nodegame-vXXX/games/`
    
-   (where `YOUR_GAME` is the name of your game and XXX is the actual
-   nodegame version installed on the Droplet).
+   (where `YOUR_GAME` is the name of your game and `XXX` is the actual
+   nodegame version number).
    
 
 1. Try if it game is running.
