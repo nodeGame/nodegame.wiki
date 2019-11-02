@@ -40,7 +40,7 @@
    computers.
 
 1. Verify if you already have a SSH key on your computer (if you
-   never heard of SSH keys before, you probably don't have it). Open a
+   never heard of SSH keys before, you probably don't have one). Open a
    terminal (e.g., Git Bash) and type: 
    
    `cd; cat .ssh/id_rsa.pub`. 
@@ -65,8 +65,8 @@
    it, you can open it in your default text editor with the command:
    `cd; start .ssh/id_rsa.pub`).
    
-1. Go to Digital Ocean and follow the instructions to enter your
-   public key.
+1. Go to Digital Ocean and follow the online instructions to enter
+   your public key.
 
 1. Remember! SSH keys are tied to a specific computer. You will need
    to create a new SSH key and upload it to Digital Ocean for every
@@ -74,7 +74,7 @@
 
 ### Install nodeGame on Your New Droplet
 
-1. Copy the IP address of your new droplet from the Digital Ocean web
+1. Copy the IP address of your new Droplet from the Digital Ocean web
     site. It should look something like 167.134.32.47 (the actual
     numbers will be different).
 
@@ -85,19 +85,20 @@
    (where `DROPLET_ADDRESS` is the address copied at the previous
    step).
  
-1. Note! If you choose to authenticate yourself with an SSH key
+1. Note! If you chose to authenticate yourself with a SSH key
    (section "Upload your SSH key"), you will be immediately logged in
    into your Droplet, otherwise you will be asked for a password.
    
-1. Download the nodegame installer: `wget
-   http://nodegame.org/nodegame-installer.js`.
+1. Download the nodegame installer: 
+
+   `wget http://nodegame.org/nodegame-installer.js`.
 
 1. Install nodeGame: 
 
   `node nodegame-installer.js @dev`. 
   
-  Note `@dev` is optional and it will install the latest development
-  version. For more install options:
+   Note `@dev` is optional and it will install the latest development
+   version. For more install options:
    
    `node nodegame-installer.js --help`.
 		
