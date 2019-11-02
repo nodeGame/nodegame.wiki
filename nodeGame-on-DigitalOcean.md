@@ -157,27 +157,27 @@
 #### If your game is on an online git repository (e.g., GitHub)
 
 1. Open a terminal and login into your Droplet. Nagivate to the `games/`
-folder inside the nodegame installation directory and type:
+   folder inside the nodegame installation directory and type:
    
-`git clone GIT_ADDRESS` 
+   `git clone GIT_ADDRESS` 
    
-(where `GIT_ADDRESS` is the address of your git repository).
+   (where `GIT_ADDRESS` is the address of your git repository).
 
 #### If your game is only on your local computer
 
 1. Open a terminal and navigate to the `games/` folder inside your local
-nodegame installation directory and type:
+   nodegame installation directory and type:
      
-`scp -r YOUR_GAME root@DROPLET_ADDRESS`
+   `scp -r YOUR_GAME root@DROPLET_ADDRESS`
 
-(where `YOUR_GAME` is the name of the directory containing your
-game, and `DROPLET_ADDRESS` is the address of your Droplet). 
+   (where `YOUR_GAME` is the name of the directory containing your
+   game, and `DROPLET_ADDRESS` is the address of your Droplet). 
    
 2. The above command will copy your game into the root's home
-directory of your Droplet. You can now login into your Droplet and
-move the uploaded game into the remote `games/` folder:
+   directory of your Droplet. You can now login into your Droplet and
+   move the uploaded game into the remote `games/` folder:
    
-`mv YOUR_GAME nodegame-vXXX/games/`
+   `mv YOUR_GAME nodegame-vXXX/games/`
    
-(where `YOUR_GAME` is the name of your game and `XXX` is the actual
+   (where `YOUR_GAME` is the name of your game and `XXX` is the actual
    nodegame version number).
