@@ -95,7 +95,7 @@
 
 1. Install nodeGame: 
 
-  `node nodegame-installer.js @dev`. 
+   `node nodegame-installer.js @dev`. 
   
    Note that the parameter `@dev` is optional and it will install the
    latest development version. For more install options:
