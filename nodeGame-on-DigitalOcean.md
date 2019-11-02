@@ -20,7 +20,7 @@
 1. Choose the cheapest Droplet (5USD per month). Remember, you will be
    charged only for the time you actually use it. For instance, if you
    use it for one day and then dispose it, you will be charged
-   approximately 12 cents.
+   approximately 16 cents.
    
 1. Choose the hosting data center according to your targeted
    population. For instance, If you plan to mainly reach an American
