@@ -97,8 +97,8 @@
 
   `node nodegame-installer.js @dev`. 
   
-   Note `@dev` is optional and it will install the latest development
-   version. For more install options:
+   Note that the parameter `@dev` is optional and it will install the
+   latest development version. For more install options:
    
    `node nodegame-installer.js --help`.
 		
