@@ -135,24 +135,28 @@ is enabled, all players must connect through the address
 `http://yourserver/yourgame/auth/id/password`, where id and password are as you
 specified in your codes list. 
 
-Remember to adjust the number of authorization codes to the expected
-size of your experiment (setting `nCodes`). In online experiment, you
-must consider also those who will start the experiment, but not finish
-it. As a rule-of-thumb, if you plan to collect 100 observations, you
-should create at least 150 codes, or even more for group-experiments.
+- **Adjust number of codes.** Remember to adjust the number of
+authorization codes to the expected size of your experiment (setting
+`nCodes`). In online experiment, you must consider also those who will
+start the experiment, but not finish it. As a rule-of-thumb, if you
+plan to collect 100 observations, you should create at least 150
+codes, or even more for group-experiments.
 
-Notice that authorization rules are not required for lab experiments,
-but there some advantages in using them. In the unlikely event of a
-technical failure of a computer, a disconnection will be detected. If
-you are running your experiment without authorization there is no way
-to recover this participant. If authorization is on, you can open a
-new browser window on any other computer to the address
-`localhost:8080/MYGAME/auth/PLAYER_ID` and then the player is back
-where he/she left.
+- **Lab vs Online.** Notice that authorization rules are not required
+for lab experiments, but there some advantages in using them. In the
+unlikely event of a technical failure of a computer, a disconnection
+will be detected. If you are running your experiment without
+authorization there is no way to recover this participant. If
+authorization is on, you can open a new browser window on any other
+computer to the address `localhost:8080/MYGAME/auth/PLAYER_ID` and
+then the player is back where he/she left.
 
-Finally, make sure you have valid `channel.credentials.js` and
-`channel.secret.js` files (not the sample ones) inside the `channel/`
-folder.
+- **Monitor.** Finally, make sure you have valid
+`channel.credentials.js` and `channel.secret.js` files (not the sample
+ones) inside the `channel/` folder. The former contains the monitor
+user name and password to access the monitor interface from the
+address: `http://yourserver/yourgame/auth/id/password`; the latter
+should contain a random string used to sign the authorization tokens.
 
 
 #### Your Game Code
