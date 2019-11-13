@@ -154,11 +154,11 @@ then the player is back where he/she left.
 Inside dictory  `channel/`:
 
 - **Monitor.** Make sure you have valid `channel.credentials.js` and
-`channel.secret.js` files (not the sample ones) inside the `channel/`
-folder. The former contains the monitor user name and password to
-access the monitor interface from the address:
-`http://yourserver/yourgame/auth/id/password`; the latter should
-contain a random string used to sign the authorization tokens.
+`channel.secret.js` files (not the sample ones). The former contains
+the monitor user name and password to access the monitor interface
+from the address: `http://yourserver/yourgame/auth/id/password`; the
+latter should contain a random string used to sign the authorization
+tokens.
 
 
 #### Your Game Code
