@@ -133,26 +133,38 @@ disconnect the previous one. To enable authorization set `enabled` equal to true
 and specify an [authorization mode](Authorization-Rules-v5). When authorization
 is enabled, all players must connect through the address
 `http://yourserver/yourgame/auth/id/password`, where id and password are as you
-specified in your codes list. Notice that authorization rules are not required
-for lab experiments, but there some advantages in using them. In the unlikely
-event of a technical failure of a computer, a disconnection will be detected. If
-you are running your experiment without authorization there is no way to recover
-this participant. If authorization is on, you can open a new browser window on
-any other computer to the address `localhost:8080/MYGAME/auth/PLAYER_ID` and
-then the player is back where he/she left.
+specified in your codes list. 
 
-Make sure you have valid `channel.credentials.js` and `channel.secret.js` files
-(not the sample ones) inside the `channel/` folder.
+Remember to adjust the number of authorization codes to the expected
+size of your experiment (setting `nCodes`). In online experiment, you
+must consider also those who will start the experiment, but not finish
+it. As a rule-of-thumb, if you plan to collect 100 observations, you
+should create at least 150 codes, or even more for group-experiments.
+
+Notice that authorization rules are not required for lab experiments,
+but there some advantages in using them. In the unlikely event of a
+technical failure of a computer, a disconnection will be detected. If
+you are running your experiment without authorization there is no way
+to recover this participant. If authorization is on, you can open a
+new browser window on any other computer to the address
+`localhost:8080/MYGAME/auth/PLAYER_ID` and then the player is back
+where he/she left.
+
+Finally, make sure you have valid `channel.credentials.js` and
+`channel.secret.js` files (not the sample ones) inside the `channel/`
+folder.
+
 
 #### Your Game Code
 
 - **Set auto-push/disconnect feature.** This feature is recommended
-for online games. If enabled, non-responsive clients will be pinged
-and asked to advance to the next step. If still unresponsive, clients
-are forced to disconnect. To enable, add `pushClients: true` to all
-the steps and/or stages of the game sequence where you would like the
-logic to execute this feature. Read about
-[custom pushClients settings](PushClients-v5).
+for multiplayer online games. If enabled, non-responsive clients will
+be pinged and asked to advance to the next step, after the step timer
+has expired. If still unresponsive, clients are forced to
+disconnect. To enable, add `pushClients: true` to all the steps and/or
+stages of the game sequence where you would like the logic to execute
+this feature. Read about [custom pushClients
+settings](PushClients-v5).
 
 
 - **Clean up your code.** Make sure to remove all `debugger`
