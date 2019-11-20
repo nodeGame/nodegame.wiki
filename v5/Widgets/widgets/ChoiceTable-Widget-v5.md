@@ -82,10 +82,10 @@ selectable choice.
     parameter markAttempt is FALSE. Returns: TRUE/FALSE.
 
 - **setCurrentChoice(choice)**: programmatically sets current
-    choice/s.
+    choice/s. Notice: it does not update the display.
 
 - **unsetCurrentChoice(choice)**: programmatically unsets current
-    choice/s.
+    choice/s. Notice: it does not update the display.
     
 - **isChoiceCurrent(choice)**: TRUE is a choice is selected.
 
@@ -114,7 +114,7 @@ selectable choice.
     paradata. Parameter `opts` is an object that may contain:
        - shuffleChoices: If TRUE, choices are shuffled. Default: FALSE.
 
-- **shuffle**: shuffles the order of the choices
+- **shuffle()**: shuffles the order of the choices
 
 ## Return Value
 
