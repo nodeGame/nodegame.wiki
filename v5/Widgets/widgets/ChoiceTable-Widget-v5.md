@@ -96,11 +96,11 @@ selectable choice.
     other paradata. Parameter `opts` optionally configures the return
     value:
     
-        - markAttempt: if TRUE, getting the value counts as an attempt
+    - markAttempt: if TRUE, getting the value counts as an attempt
          to find the correct answer. Default: TRUE.
-        - highlight: If TRUE, if current value is not the correct
+    - highlight: If TRUE, if current value is not the correct
          value, widget will be highlighted. Default: FALSE.
-        - reset: If TRUE and a correct choice is selected (or not
+    - reset: If TRUE and a correct choice is selected (or not
          specified), then it resets the state of the widgets before
          returning. If object, it is passed directly to the `reset`
          method. Default: FALSE.
