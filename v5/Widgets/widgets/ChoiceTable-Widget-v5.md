@@ -86,6 +86,11 @@ selectable choice.
 
 - **unsetCurrentChoice(choice)**: programmatically unsets current
     choice/s.
+    
+- **isChoiceCurrent(choice)**: TRUE is a choice is selected.
+
+- **getChoiceAtPosition(position)**: returns the choice which is at a
+    given position (useful when choices are displayed randomly).
 
 - **getValues(opts)**: returns the values for current selection and
     other paradata. Parameter `opts` optionally configures the return
