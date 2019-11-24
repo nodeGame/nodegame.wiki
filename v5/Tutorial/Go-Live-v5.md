@@ -161,6 +161,20 @@ latter should contain a random string used to sign the authorization
 tokens.
 
 
+#### Requirement Rules
+
+In file `requirements/requirements.settings.js`:
+
+- **ES6 and other rules.** If you are running an online experiment
+  with custom features, you must check that your experiment will be
+  fully supported. To do so, you need to specify some requirement
+  settings or write custom rules. For instance, if you are using [ES6
+  features ](https://www.w3schools.com/Js/js_es6.asp), you should set
+  the ES6 flag to true; if your experiment requires multimedia
+  content, you could play a video file and asking for its content. See
+  all the options [here](Requirements-Checkings-v5).
+
+
 #### Your Game Code
 
 - **Set auto-push/disconnect feature.** This feature is recommended
