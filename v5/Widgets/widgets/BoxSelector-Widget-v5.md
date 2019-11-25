@@ -38,17 +38,17 @@ can be added and removed any time. It supports
 var root = document.body;
 
 var bs = node.widgets.append('BoxSelector', root, {
-    getId: function(i) {
-        return i.id;
+    getId: function(item) {
+        return item.id;
     },
-    getDescr: function(i) {
-        return i.text;
+    getDescr: function(item) {
+        return item.text;
     },
-    onclick: function(i, id) {
+    onclick: function(item, id) {
 
-        // In this example, a clicked menu item
-        // is removed, and when all items are
-        // clicked the box selector is destroyed.
+        // In this example, when items are clicked
+        // they get removed, and when all items have
+        // been clicked, the box selector is destroyed.
 
         this.removeItem(id);
         if (this.items.length === 0) {
