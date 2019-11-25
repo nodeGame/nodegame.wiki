@@ -15,7 +15,7 @@
 
 Displays a configurable button that if clicked opens a menu with a
 list of items to select from. The items menu is dynamic, items
-can be added and removed any time. It supports 
+can be added and removed any time.
 
 ## Main Options
 
