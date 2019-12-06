@@ -129,47 +129,59 @@ asynchronous loading of a frame) are buffered and emitted later.
 
 ### Terminating the step: the node.done() procedure
 
-1. When `node.done()` is called the `done` callback is triggered (if
-defined). The callback receives any parameter passed to `node.done()`
-and evaluates them and any other condition necessary to finish the
-game. In case a condition is not satisfied, and step should not be
-terminated, the `done` callback can return false to abort the
-`node.done()` procedure. 
+After calling `node.done()` the following steps are evaluated: 
 
-2. In case everything is OK, the `done` callback can simply exit, and
-in this case every parameter passed to `node.done()` will be sent to
-the server, along with data about the duration of the step, and
-whether a 'TIMEUP' event occurred. If multiple parameters are
-specified, separate entries will be sent.
+1. If defined, the `done` callback is triggered. If not, go to
+   step 2. The `done` callback can modify the parameters passed to
+   `node.done()` or prevent the step from halting, if conditions are
+   not satisfied. The `done` callback is defined as a step property,
+   for instance:
 
-3. The `done` callback can also have its own return value to send to
-server. If multiple values need to be sent, they must be encapsulated
-in an array. Any value returned by the `done` callback will overwrite
-the input parameters of `node.done()`.
+```javascript
+stager.extendStep('mystep', {
+    // Done callback.
+    done: function(value) {
+        // In this example, value is equal to 10 (see the cb function).
+        if (value < 0) {
+            // Return false to prevent the step from ending.
+            alert('Negative values not allowed');
+            return false;
+        }
+        if (value < 10) {
+            // Modify the return value if needed.
+            return value * 2;
+        }
+        // Do nothing to keep value as it is.
+    },
+    // Step callback.
+    cb: function() {
+        // User actions omitted.
+        node.done({ offer: 10 });
+    }
+});
+```
 
-4. The state of the client then marked as `DONE`, and no other action
-is possible in this step.
+2. If no `done` callback is defined, or if one is defined and it does
+not return false, the steps ends.
+
+3. The parameters passed to `node.done()` (possibly modified by the
+`done` callback) are sent to the server inside a _done_ message (below
+more details).
+
+4. The state of the client is marked `DONE`, and no other action is
+possible in this step.
 
 5. Depending on the [synchronization rule](Synchronization-v5) of the
 step, the game will enter into the next step or wait for all the
 players to be done (default).
 
 
-#### Timeup events
-
-If a timer is defined as a step property (or in the
-[settings](Settings-and-Treatments-v5)) when it expires it will invoke
-the `timeup` function. The default `timeup` function invokes
-`node.done()` and triggers the procedure above.
-
-
 #### Done messages
 
 The _done_ message is sent from a client and stored in the internal
-database of the logic. It contains any parameter that is passed to
-`node.done()`, and other important information such as the player id,
-the time passed within the step, and if a timeup event was
-registered. For example:
+database of the logic. It contains the parameters passed to
+`node.done()` and other important information such as the player id,
+the time passed within the step, and if a timeup event happened.
 
 
 ```javascript
@@ -180,20 +192,51 @@ node.done({ offer: 100 });
 // The message was saved into the memory and can be accessed.
 node.game.memory.select('done').first();
 
-//   {
-//      "time": 10313,
-//        "timeup": false,
-//        "done": true,
-//        "player": "f18a4b6560d145008e6f951154d74d86",
-//         "stage": {
-//            "stage": 1,
-//            "step": 1,
-//            "round": 1
-//        },
-//        "offer: 100,
-//        "timestamp": 1440000935392
-//    }
+{
+// Time from the beginning of the step. 
+time: 10313,
+//  Flag indicating if timer for the step expired.
+timeup: false,
+// Flag indicating that this is a DONE message. 
+done: true, 
+// The sender of the message.
+player: "f18a4b6560d145008e6f951154d74d86",
+// The stage when the DONE message created.
+stage: {
+            stage: 1,
+            step: 1,
+            round: 1
+        },
+// The parameter passed to node.done
+offer: 100,
+// A unique timestamp when the message was inserted in the database.
+timestamp: 1440000935392
+}
 ```
+
+#### Special Cases
+
+In case multiple parameters are passed, as in:
+
+```javascript
+node.done(param1, param2, param3);
+```
+
+they will be sent in separate done messages. To keep the same
+behavior, the `done` callback must return an array. To send an array
+from the `done` callback, encapsulate it inside an object.
+
+For retro compatibility, if the done callback returns TRUE, the value
+is ignored. This will change in future versions of nodeGame.
+
+### Timeup events
+
+If a timer is defined as a step property (or in the
+[settings](Settings-and-Treatments-v5)) when it expires it will invoke
+the `timeup` function. The default `timeup` function invokes
+`node.done()` and triggers the procedure above.
+
+
 ### Specifying a default callback
 
 Notice that if the callback property (`cb`) of a step is not defined
