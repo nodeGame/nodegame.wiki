@@ -133,9 +133,9 @@ After calling `node.done()` the following steps are evaluated:
 
 1. If defined, the `done` callback is triggered. If not, go to
    step 2. The `done` callback can modify the parameters passed to
-   `node.done()` or prevent the step from halting, if conditions are
-   not satisfied. The `done` callback is defined as a step property,
-   for instance:
+   `node.done()` or prevent the step from terminating, if conditions
+   are not satisfied. The `done` callback is defined as a step
+   property:
 
 ```javascript
 stager.extendStep('mystep', {
@@ -193,24 +193,24 @@ node.done({ offer: 100 });
 node.game.memory.select('done').first();
 
 {
-// Time from the beginning of the step. 
-time: 10313,
-//  Flag indicating if timer for the step expired.
-timeup: false,
-// Flag indicating that this is a DONE message. 
-done: true, 
-// The sender of the message.
-player: "f18a4b6560d145008e6f951154d74d86",
-// The stage when the DONE message created.
-stage: {
-            stage: 1,
-            step: 1,
-            round: 1
-        },
-// The parameter passed to node.done
-offer: 100,
-// A unique timestamp when the message was inserted in the database.
-timestamp: 1440000935392
+    // Time from the beginning of the step. 
+    time: 10313,
+    //  Flag indicating if timer for the step expired.
+    timeup: false,
+    // Flag indicating that this is a DONE message. 
+    done: true, 
+    // The sender of the message.
+    player: "f18a4b6560d145008e6f951154d74d86",
+    // The stage when the DONE message created.
+    stage: {
+                stage: 1,
+                step: 1,
+                round: 1
+            },
+    // The parameter passed to node.done
+    offer: 100,
+    // A unique timestamp when the message was inserted in the database.
+    timestamp: 1440000935392
 }
 ```
 
@@ -226,7 +226,7 @@ they will be sent in separate done messages. To keep the same
 behavior, the `done` callback must return an array. To send an array
 from the `done` callback, encapsulate it inside an object.
 
-For retro compatibility, if the done callback returns TRUE, the value
+For retro compatibility, if the `done` callback returns TRUE, the value
 is ignored. This will change in future versions of nodeGame.
 
 ### Timeup events
