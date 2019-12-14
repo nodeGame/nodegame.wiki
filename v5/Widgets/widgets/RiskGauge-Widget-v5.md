@@ -1,5 +1,5 @@
  - status : complete
- - version : 5.x _DEV_
+ - version : 5.6+
 
 ## Illustration
 
@@ -21,7 +21,7 @@ target="_blank">Holt and Laury (2005)</a>.
 ## Main Options
 
 As in [ChoiceTableGroup](ChoiceTableGroup-Widget-v5). However, options
-`title` and `items` cannot be changed. Optionally:
+`title` and `items` cannot be changed.
 
 
 ## Main methods
@@ -177,5 +177,4 @@ risk.getValues();
 
 ## Links
 
-- [CustomInput](CustomInput-Widget-v5)
 - [List of Widgets](Widgets-v5)

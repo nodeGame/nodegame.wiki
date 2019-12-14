@@ -37,7 +37,7 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
     manage multiple choice-type widgets.
 - [Custom Input](CustomInput-Widget-v5): a custom text input form with automatic
 - [Custom Input Group](CustomInputGroup-Widget-v5): groups together and
-  manage multiple custom inputs (_DEV_ only). 
+  manage multiple custom inputs. 
 - [Feedback](Feedback-Widget-v5): a free text textarea form with character and
     word counting and other features.
 
@@ -48,12 +48,12 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
 - [SVO Gauge](SVOGauge-Widget-v5): displays an interface to measure
     Social Value Orientation (S.V.O.).
 - [Risk Gauge](RiskGauge-Widget-v5): displays an interface to measure
-    risk preferences (_DEV_ only).
+    risk preferences.
 
 ### General utilities
 
 - [ContentBox](ContentBox-Widget-v5): a simple box for content,
-  useful to create widget steps (_DEV_ only).
+  useful to create widget steps.
 - [Chat](Chat-Widget-v5): builds a chat interface with different
     communication options.
 - [Box Selector](BoxSelector-Widget-v5): builds a button that, if clicked,
