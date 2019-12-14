@@ -197,5 +197,5 @@ somo.getValues();
 
 ## Links
 
-- [Custom Input](CustomInput-Widget-v5)
+- [Custom Input Widget](CustomInput-Widget-v5)
 - [List of Widgets](Widgets-v5)
