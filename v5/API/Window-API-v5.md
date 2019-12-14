@@ -44,7 +44,7 @@ easily manipulated via API.
 
 #### API methods
 
-- **[W.generateFrame()](http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html#gamewindow.generateframe)**: generates the frame.
+- **W.generateFrame()**: generates the frame.
 - **W.generateHeader()**: generates the header.
 - **W.generateInfoPanel()**: generates the [Info Panel](InfoPanel-API-v5).
 - **W.setHeaderPosition(position)**: Moves the header in one
@@ -127,6 +127,9 @@ tab's header, etc.
 - **W.promptOnleave(text)**: displays a message if the user
   attempt to close the tab of the experiment.
 - **W.restoreOnleave()**: undoes `W.promptOnleave`
+- **W.noEscape()**: disables Esc terminating the connection in some
+  browsers.
+- **W.restoreEscape()**: undoes `W.noEscape`.
 - **W.disableBackButton(disable)**: disables the back button
   if parameter `disable` is true, re-enables it if false.
 - **W.onFocusIn(cb)**: executes a callback each time the
@@ -136,6 +139,37 @@ tab's header, etc.
 - **W.blinkTitle()**: displays a rotating text on the tab of
   the experiment.
 - **W.playSound(sound)**: Plays a sound, if supported by browser.
+
+#### Configuration options
+
+Some methods can be executed via a configuration option:
+
+- **promptOnleave**: (true/false) see method.
+- **noEscape**: (true/false) see method.
+- **disableRightClick**: (true/false) see method.
+- **disableBackButton**: (true/false) see method.
+
+In addition, the following options are available: 
+
+- **uriPrefix**: (string) sets a prefix that will be appended to all
+  loaded frames (useful for multilanguage support).
+- **waitScreen**: (true/false) enables/disables the grey waiting
+  screen.
+- **adjustFrameHeight**: (true/false) enables/disables the automatic
+  adjusting of the frame's height; if false, it will be set to
+  '100vh'.
+- **defaultHeaderPosition**: ('top'/'bottom'/'left'/'right') sets the
+  default header position.
+
+All configuration options can be specified before the game starts in
+the setup file (see the Ultimatum game
+[example](https://github.com/nodeGame/ultimatum-game/blob/master/game/game.setup.js)),
+or directly invoking the `init` method any time during the game, for
+instance:
+
+```javascript
+W.init({ adjustFrameHeight: false });
+```
 
 <a name="cache"></a>
 ### Caching frames and other static resources 
@@ -158,11 +192,10 @@ upon loading nodeGame, and the results are saved in a global variable.
   
 
 Caching can be enabled also via the optional `options` argument of
-[loadFrame](
-http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html#gamewindow.loadframe
-). Here it can be chosen whether a page should be loaded from the
-cache if it is found there and how to cache the page after it has been
-loaded. By default, the cache is read but not updated.
+loadFrame method. Here it can be chosen whether a page should be
+loaded from the cache if it is found there and how to cache the page
+after it has been loaded. By default, the cache is read but not
+updated.
 
 #### Examples:
 
@@ -186,6 +219,5 @@ W.loadFrame('page1.html', undefined, {
 
 ## Sources
 
-- [Full source and documentation](http://nodegame.github.io/nodegame-window/docs/lib/GameWindow.js.html)
 - [Ultimatum Game Example](https://github.com/nodeGame/ultimatum/blob/master/game/client_types/includes/player.callbacks.js
 )
