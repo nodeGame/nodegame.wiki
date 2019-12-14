@@ -40,7 +40,7 @@
 
   _Widgets_:
 
-  - [Widgets Intro](Widgets-v5)
+  - [Widgets List](Widgets-v5)
   - [Widgets Operations](Widgets-Operations-v5)
   - [Widgets Options](Widgets-Options-v5)
   - [Widgets Methods](Widgets-Methods-v5) 

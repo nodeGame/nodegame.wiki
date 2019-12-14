@@ -4,7 +4,8 @@
 
 ## Introduction
 
-The ContentBox is a simple container for text
+The ContentBox is a simple container for text, specially suited to be
+used as a widget step.
 
 ## Main Options
 
