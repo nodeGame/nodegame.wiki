@@ -126,7 +126,22 @@ stager.extendStep('end', {
             // If TRUE, writes a 'bonus.csv' file.
             // Default: true
             dump: true,
+            
+            // If TRUE, it appends to an existing file (if found).
+            // Default: false
+            append: true,
 
+            // An optional callback function to filter out clients
+            // Default: undefined
+            filter: function(client) {
+                return true; // keeps the client (else skips it).
+            },
+            
+            // An array of client objects to use instead of the clients
+            // in the registry.
+            // Default: undefined
+            clients: [ client1, client2 ]
+            
             // If TRUE, console.log each bonus object
             // Default: false
             print: true
