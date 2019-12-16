@@ -69,4 +69,5 @@ var vs = node.widgets.append('VisualStage', root, options);
 
 ## Links
 
+- [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/VisualStage.js)
 - [List of Widgets](Widgets-v5)

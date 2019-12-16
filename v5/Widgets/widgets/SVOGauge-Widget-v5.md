@@ -74,5 +74,5 @@ svo.getValues();
 
 ## Links
 
-- [ChoiceTableGroup](ChoiceTableGroup-Widget-v5)
+- [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/SVOGauge.js)
 - [List of Widgets](Widgets-v5)

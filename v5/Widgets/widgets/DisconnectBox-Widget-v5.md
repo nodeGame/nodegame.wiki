@@ -31,4 +31,5 @@ var chat = node.widgets.append('DisconnectBox', root);
 
 ## Links
 
+- [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/DisconnectBox.js)
 - [List of Widgets](Widgets-v5)

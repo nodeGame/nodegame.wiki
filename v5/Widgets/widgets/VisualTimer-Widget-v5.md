@@ -78,4 +78,5 @@ var visualTimer = node.widgets.append('VisualTimer', root);
 
 ## Links
 
+- [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/VisualTimer.js)
 - [List of Widgets](Widgets-v5)

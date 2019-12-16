@@ -50,4 +50,5 @@ var doneButton = node.widgets.append('BackButton', root);
 
 ## Links
 
+- [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/BackButton.js)
 - [List of Widgets](Widgets-v5)

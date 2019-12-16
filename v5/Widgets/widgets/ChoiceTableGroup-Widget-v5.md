@@ -116,7 +116,6 @@ scoreTable.getValues();
 
 ## Links
 
+- [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/ChoiceTableGroup.js)
 - [ChoiceTable](ChoiceTable-Widget-v5)
-- [MoodGauge](MoodGauge-Widget-v5)
-- [SVOGauge](SVOGauge-Widget-v5)
 - [List of Widgets](Widgets-v5)

@@ -197,5 +197,6 @@ somo.getValues();
 
 ## Links
 
+- [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/CustomInputGroup.js)
 - [Custom Input Widget](CustomInput-Widget-v5)
 - [List of Widgets](Widgets-v5)

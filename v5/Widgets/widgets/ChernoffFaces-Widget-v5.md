@@ -19,12 +19,15 @@ TODO.
 ## Usecase
 
 ```js
-// Creates and append a new Chat widget.
+
+// TODO: Update.
+// Creates and append a new ChernoffFaces widget.
 var root = document.body;
-var chat = node.widgets.append('Chat', root);
+var chat = node.widgets.append('ChernoffFaces', root);
 
 ```
 
 ## Links
 
+- [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/ChernoffFaces.js)
 - [List of Widgets](Widgets-v5)

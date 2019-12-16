@@ -143,5 +143,6 @@ survey.getValues();
 
 ## Links
 
-- [ChoiceTable](ChoiceTableGroup-Widget-v5)
+
+- [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/ChoiceManager.js)
 - [List of Widgets](Widgets-v5)

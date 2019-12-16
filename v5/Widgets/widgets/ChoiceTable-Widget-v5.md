@@ -163,5 +163,6 @@ ageForm.getValues();
 
 ## Links
 
+- [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/ChoiceTable.js)
 - [ChoiceTableGroup](ChoiceTableGroup-Widget-v5)
 - [List of Widgets](Widgets-v5)

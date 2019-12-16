@@ -171,4 +171,5 @@ ageForm.getValues();
 
 ## Links
 
+- [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/CustomInput.js)
 - [List of Widgets](Widgets-v5)

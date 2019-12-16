@@ -47,4 +47,5 @@ var doneButton = node.widgets.append('DoneButton', root);
 
 ## Links
 
+- [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/DoneButton.js)
 - [List of Widgets](Widgets-v5)

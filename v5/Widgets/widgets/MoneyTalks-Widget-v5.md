@@ -58,4 +58,5 @@ moneyTalks.update(5, true); // Current display is equal to 5.00.
 
 ## Links
 
+- [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/MoneyTalks.js)
 - [List of Widgets](Widgets-v5)

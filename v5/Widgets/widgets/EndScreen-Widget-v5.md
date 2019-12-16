@@ -160,4 +160,5 @@ stager.extendStep('end', {
 
 ## Links
 
+- [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/EndScreen.js)
 - [List of Widgets](Widgets-v5)

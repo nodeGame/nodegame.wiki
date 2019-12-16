@@ -67,4 +67,6 @@ var chat = node.widgets.append('Chat', root, {
 
 ## Links
 
+
+- [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/Chat.js)
 - [List of Widgets](Widgets-v5)

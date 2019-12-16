@@ -77,5 +77,5 @@ mood.getValues();
 
 ## Links
 
-- [ChoiceTableGroup](ChoiceTableGroup-Widget-v5)
+- [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/MoodGauge.js)
 - [List of Widgets](Widgets-v5)

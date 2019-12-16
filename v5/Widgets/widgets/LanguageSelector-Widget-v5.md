@@ -48,4 +48,5 @@ var moneyTalks = node.widgets.append('LanguageSelector', root);
 
 ## Links
 
+- [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/LanguageSelector.js)
 - [List of Widgets](Widgets-v5)
