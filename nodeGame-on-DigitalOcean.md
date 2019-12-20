@@ -9,9 +9,10 @@ You will get 50USD credit to spend during the first month and you will
     costs for you (please notify us if the amount of credit is
     different).
 
-Choose to launch a nodeGame Droplet from the Marketplace or from
-   scratch. "Droplet" is a fancy name to refer to your server hosted
-   in the Digital Ocean cloud. See below both options.
+After you registered, you can choose to launch a nodeGame Droplet from
+   the Marketplace or from scratch. "Droplet" is a fancy name to refer
+   to your server hosted in the Digital Ocean cloud. See below both
+   options.
 
 ### Marketplace Droplet
 
