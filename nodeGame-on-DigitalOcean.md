@@ -1,30 +1,31 @@
-## Instructions
 
 ## Create an Account on Digital Ocean
 
-1. Create an account on Digital Ocean. If you use this referral link:
+First, create an account on Digital Ocean. Please use this referral
+link:
 
     https://m.do.co/c/77e0cad8a86b
     
-    you will get 50USD credit to spend during the first month (the
-    value of offer might vary, please notify us if the amount of
-    credit differs); by doing so, you also will contribute to cover
-    nodeGame's hosting expenses at no extra costs for you.
+You will get 50USD credit to spend during the first month and will you
+    contribute to cover nodeGame's hosting expenses at no extra costs
+    for you (please notify us if the amount of credit is different).
 
-2. You can choose to launch a nodeGame Droplet from the Marketplace
-   app or from scratch. A "Droplet" is a fancy name to refer to your
-   server hosted in the Digital Ocean cloud.
+Choose to launch a nodeGame Droplet from the Marketplace app or from
+   scratch. "Droplet" is a fancy name to refer to your server hosted
+   in the Digital Ocean cloud. See below both options.
 
-### Using the nodeGame App from Marketplace
+### Marketplace Droplet
 
 **Notice: approval is still pending, but the Marketplace app should be
 available soon**
 
 This is the easiest and fastest way of getting nodeGame up and running
 on Digital Ocean. Simply open the Digital Ocean Marketplace, locate
-the nodeGame app and follow the instructions on screen.
+the nodeGame app and follow the instructions on screen. 
 
-### Create a New Droplet from Scratch
+### New Droplet from Scratch
+
+This method involves more steps
 
 1. Create a new Droplet using the web interface. 
 
