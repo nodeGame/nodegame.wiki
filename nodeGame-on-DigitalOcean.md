@@ -6,11 +6,12 @@ link:
 
     https://m.do.co/c/77e0cad8a86b
     
-You will get 50USD credit to spend during the first month and will you
-    contribute to cover nodeGame's hosting expenses at no extra costs
-    for you (please notify us if the amount of credit is different).
+You will get 50USD credit to spend during the first month and you will
+    also contribute to cover nodeGame's hosting expenses at no extra
+    costs for you (please notify us if the amount of credit is
+    different).
 
-Choose to launch a nodeGame Droplet from the Marketplace app or from
+Choose to launch a nodeGame Droplet from the Marketplace or from
    scratch. "Droplet" is a fancy name to refer to your server hosted
    in the Digital Ocean cloud. See below both options.
 
