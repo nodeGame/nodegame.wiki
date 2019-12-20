@@ -2,9 +2,7 @@
 ## Create an Account on Digital Ocean
 
 First, create an account on Digital Ocean. Please use this referral
-link:
-
-    https://m.do.co/c/77e0cad8a86b
+link: [https://m.do.co/c/77e0cad8a86b](https://m.do.co/c/77e0cad8a86b).
     
 You will get 50USD credit to spend during the first month and you will
     also contribute to cover nodeGame's hosting expenses at no extra
@@ -223,7 +221,7 @@ Alternatively, you can look into bash commands such as `scp` or
 
 - **How do I start my game?**
 
-First of all, you may want to Remove the demo game:
+First of all, you may want to remove the demo game:
 
     rm nodegame-stable/games/ultimatum"
 
