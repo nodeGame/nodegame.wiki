@@ -62,11 +62,9 @@ stager.extendStep("mood", {
                                    // is appended.
 
     // Done.
-    done: function(values) { ... } // Executed if there are no errors
-                                   // in the widget (i.e., checkValues()
-                                   // does not fail) and it receives the
-                                   // value of widget getValues() as
-                                   // input parameter.
+    done: function(values) { ... } // Executed if there are no errors, 
+                                   // it receives the return value of
+                                   // the getValues() method as input parameter.
 });
 ```
 
