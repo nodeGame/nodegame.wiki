@@ -58,13 +58,15 @@ stager.extendStep("mood", {
     frame: 'my/custom/frame.html', // Default: a blank page.
 
     // Callback.
-    cb: function() { ... },        // It will be executed after the widget
+    cb: function() { ... },        // Executed after the widget
                                    // is appended.
 
     // Done.
-    done: function() { ... }      // It will be executed after the widget done
-                                  // callback, and only if the return value is
-                                  // not FALSE, e.g. when `checkValues()` fails.
+    done: function(values) { ... } // Executed if there are no errors
+                                   // in the widget (i.e., checkValues()
+                                   // does not fail) and it receives the
+                                   // value of widget getValues() as
+                                   // input parameter.
 });
 ```
 
