@@ -66,19 +66,23 @@
   - [Client Configuration](Client-Configuration-v5)
   - [Server Configuration](Server-Configuration-v5)
 
+## nodeGame on the Cloud
+
+- [Digital Ocean Cloud](nodeGame-on-DigitalOcean)
+- [Heroku Cloud](nodeGame-on-Heroku)
+
+
+## Amazon Mechanical Turk (AMT)
+
+- [Literature and Other Readings on AMT](AMT)
+- [Running a nodeGame Experiment on AMT](nodeGame-Mturk-v5)
+
 ## Additional Resources
 
   - [Developer Guide](Developer-Guide)
   - [Report a bug in the software](https://github.com/nodeGame/nodegame/issues)
   - [Mailing List](https://groups.google.com/forum/?fromgroups#!forum/nodegame)
   - [Contact Developer](mailto:info@nodegame.org)
-
-## Amazon Mechanical Turk (AMT)
-
-- [Literature and Other Readings on AMT](AMT)
-- [Running a nodeGame Experiment on AMT](nodeGame-Mturk-v5)
-- [Running nodeGame on the Digital Ocean Cloud](nodeGame-on-DigitalOcean)
-- [Running nodeGame on the Heroku Cloud](nodeGame-on-Heroku)
 
 ## Previous Versions of nodeGame
 
