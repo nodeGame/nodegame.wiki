@@ -1,4 +1,3 @@
-
 ## Create an Account on Digital Ocean
 
 First, create an account on Digital Ocean. Please use this referral
@@ -9,27 +8,31 @@ You will get 50USD credit to spend during the first month and you will
     costs for you (please notify us if the amount of credit is
     different).
 
-After you registered, you can choose to launch a nodeGame Droplet from
-   the Marketplace or from scratch. "Droplet" is a fancy name to refer
-   to your server hosted in the Digital Ocean cloud. See below both
-   options.
+After registered, you can create a new Digital Ocean server
+   ("droplet") for nodeGame with just a few clicks using the
+   Marketplace app.
 
-### Marketplace Droplet
+### Marketplace App
 
-**Notice: approval is still pending, but the Marketplace app should be
-available soon**
+On the side menu on the right, under the Discover header, click on
+Marketplace, then type nodeGame in the search box.
 
-This is the easiest and fastest way of getting nodeGame up and running
-on Digital Ocean. Simply open the Digital Ocean Marketplace, locate
-the nodeGame app and follow the instructions on screen. 
+<figure>
+  <img
+  src="http://nodegame.org/images/wiki/v5/digital-ocean-marketplace.png"
+  alt="The Digital Ocean Marketplace search interface.">
+</figure>
 
-### New Droplet from Scratch
+In the next page, select "Create NodeGame Droplet."
 
-This method involves more steps
+<figure>
+  <img
+  src="http://nodegame.org/images/wiki/v5/digital-ocean-nodegame-app.png"
+  alt="The Digital Ocean nodeGame App.">
+</figure>
 
-1. Create a new Droplet using the web interface. 
 
-1. Choose the Node.JS app Droplet from the Marketplace.
+#### Droplet Configuration
 
 1. Choose the cheapest Droplet (5USD per month). Remember, you will be
    charged only for the time you actually use it. For instance, if you
@@ -47,7 +50,7 @@ This method involves more steps
    your Droplet. The latter is safer and faster, but you will need to
    follow the extra steps below.
 
-#### Upload your SSH key
+##### Upload your SSH key
 
 1. [SSH (Secure SHell)](https://wikipedia.org/wiki/Secure_Shell) keys
    are a way to establish a fast and secure authentication between two
@@ -88,7 +91,15 @@ This method involves more steps
    to create a new SSH key and upload it to Digital Ocean for every
    computer you would like to use to login into your Droplet.
 
-### Install nodeGame on Your New Droplet
+
+### New Droplet from Scratch
+
+1. Choose the Node.JS app Droplet from the Marketplace.
+
+1. Follow the same steps as in Sec. "Droplet Configuration" above,
+   then continue to the next section.
+
+#### Install nodeGame on Your New Droplet
 
 1. Copy the IP address of your new Droplet from the Digital Ocean web
     site. It should look something like 167.134.32.47 (the actual
