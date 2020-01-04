@@ -68,14 +68,13 @@
 
 ## nodeGame on the Cloud
 
-- [Digital Ocean Cloud](nodeGame-on-DigitalOcean)
-- [Heroku Cloud](nodeGame-on-Heroku)
-
+  - [Digital Ocean Cloud](nodeGame-on-DigitalOcean)
+  - [Heroku Cloud](nodeGame-on-Heroku)
 
 ## Amazon Mechanical Turk (AMT)
 
-- [Literature and Other Readings on AMT](AMT)
-- [Running a nodeGame Experiment on AMT](nodeGame-Mturk-v5)
+  - [Setup your Experiment](nodeGame-Mturk-v5)
+  - [Literature](AMT)
 
 ## Additional Resources
 
