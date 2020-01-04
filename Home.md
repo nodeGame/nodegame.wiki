@@ -80,9 +80,9 @@
 ## Additional Resources
 
   - [Developer Guide](Developer-Guide)
-  - [Report a bug in the software](https://github.com/nodeGame/nodegame/issues)
+  - [Report a Bug / Request a New Feature](https://github.com/nodeGame/nodegame/issues)
   - [Mailing List](https://groups.google.com/forum/?fromgroups#!forum/nodegame)
-  - [Contact Developer](mailto:info@nodegame.org)
+  - [Info Email](mailto:info@nodegame.org)
 
 ## Previous Versions of nodeGame
 
