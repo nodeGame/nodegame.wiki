@@ -92,6 +92,23 @@ follow the guidelines below.
 1. Remember! SSH keys are tied to a specific computer. You will need
    to create a new SSH key and upload it to Digital Ocean for every
    computer you would like to use to login into your Droplet.
+   
+#### Activate the Droplet
+
+Once created, you need to ssh into your droplet once to activate
+it. Open a terminal (e.g., Git Bash) and type:
+
+   `ssh root@DROPLET_ADDRESS`
+   
+   (where `DROPLET_ADDRESS` is the ip address of your droplet that you
+   can find in the dashboad).
+
+
+<figure>
+  <img
+  src="http://nodegame.org/images/wiki/v5/digital-ocean-marketplace.png"
+  alt="The Digital Ocean Marketplace search interface.">
+</figure>
 
 ### Upload Your Game
 
