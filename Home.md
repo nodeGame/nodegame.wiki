@@ -68,8 +68,8 @@
 
 ## nodeGame on the Cloud
 
-  - [Digital Ocean Cloud](nodeGame-on-DigitalOcean)
-  - [Heroku Cloud](nodeGame-on-Heroku)
+  - [Digital Ocean](nodeGame-on-DigitalOcean)
+  - [Heroku](nodeGame-on-Heroku)
 
 ## Amazon Mechanical Turk (AMT)
 
