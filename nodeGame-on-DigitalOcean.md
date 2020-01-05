@@ -34,7 +34,7 @@ In the next page, select "Create NodeGame Droplet."
 
 Go on configuring your droplet in the next page.
 
-#### Droplet Configuration
+### Droplet Configuration
 
 1. Choose the cheapest Droplet (5USD per month). Remember, you will be
    charged only for the time you actually use it. For instance, if you
@@ -92,6 +92,41 @@ Go on configuring your droplet in the next page.
 1. Remember! SSH keys are tied to a specific computer. You will need
    to create a new SSH key and upload it to Digital Ocean for every
    computer you would like to use to login into your Droplet.
+
+
+### Add Your Game to the Droplet
+
+1. You need to copy your game inside the `games/` directory of your
+   Droplet. You have two options:
+
+#### If your game is on an online git repository (e.g., GitHub)
+
+1. Open a terminal and login into your Droplet. Nagivate to the `games/`
+   folder inside the nodegame installation directory and type:
+   
+   `git clone GIT_ADDRESS` 
+   
+   (where `GIT_ADDRESS` is the address of your git repository).
+
+#### If your game is only on your local computer
+
+1. Open a terminal and navigate to the `games/` folder inside your local
+   nodegame installation directory and type:
+     
+   `scp -r YOUR_GAME root@DROPLET_ADDRESS`
+
+   (where `YOUR_GAME` is the name of the directory containing your
+   game, and `DROPLET_ADDRESS` is the address of your Droplet). 
+   
+2. The above command will copy your game into the root's home
+   directory of your Droplet. You can now login into your Droplet and
+   move the uploaded game into the remote `games/` folder:
+   
+   `mv YOUR_GAME nodegame-vXXX/games/`
+   
+   (where `YOUR_GAME` is the name of your game and `XXX` is the actual
+   nodegame version number).
+
 
 
 ### New Droplet from Scratch
@@ -175,39 +210,6 @@ Go on configuring your droplet in the next page.
 	
 1. To see info about your server: `pm2 info launcher`..
 
-
-### Add Your Game to the Droplet
-
-1. You need to copy your game inside the `games/` directory of your
-   Droplet. You have two options:
-
-#### If your game is on an online git repository (e.g., GitHub)
-
-1. Open a terminal and login into your Droplet. Nagivate to the `games/`
-   folder inside the nodegame installation directory and type:
-   
-   `git clone GIT_ADDRESS` 
-   
-   (where `GIT_ADDRESS` is the address of your git repository).
-
-#### If your game is only on your local computer
-
-1. Open a terminal and navigate to the `games/` folder inside your local
-   nodegame installation directory and type:
-     
-   `scp -r YOUR_GAME root@DROPLET_ADDRESS`
-
-   (where `YOUR_GAME` is the name of the directory containing your
-   game, and `DROPLET_ADDRESS` is the address of your Droplet). 
-   
-2. The above command will copy your game into the root's home
-   directory of your Droplet. You can now login into your Droplet and
-   move the uploaded game into the remote `games/` folder:
-   
-   `mv YOUR_GAME nodegame-vXXX/games/`
-   
-   (where `YOUR_GAME` is the name of your game and `XXX` is the actual
-   nodegame version number).
 
 ### Mini Digital Ocean FAQ
 
