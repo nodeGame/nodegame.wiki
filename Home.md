@@ -1,14 +1,5 @@
 ## nodeGame v5 User Manual
 
-* **FAQ**
-  - [Frequently Asked Questions (FAQ)](FAQ-v5)
-
-* **Welcome 5.x:**
-  - [New Features](New-Features-v5)
-  - [Migrating to version 5.x](Migrating-To-v5)
-
-* **Tutorial:**
-
   _Basics_:
 
   - [Installation / Getting Started](Getting-Started-v5)
@@ -47,7 +38,7 @@
   - [Widget-Steps](Widget-Steps-v5)
   - [Creating a New Widget](Create-New-Widget-v5)
 
-* **API Reference:**
+  _API Reference:_
 
   - [Stager API](Stager-API-v5)
   - [Client API](Client-API-v5)
@@ -57,7 +48,7 @@
     - [Window API](Window-API-v5)
   - [Server API](Server-API-v5)
 
-* **Technical Topics:**
+  _Technical Topics:_
 
   - [Launcher Options](Launcher-v5)
   - [List of nodeGame Events](Events-v5)
@@ -65,6 +56,16 @@
   - [Connection Options](Connect-to-Server-v5)
   - [Client Configuration](Client-Configuration-v5)
   - [Server Configuration](Server-Configuration-v5)
+
+  _Migration to 5.x:_
+  
+  - [New Features](New-Features-v5)
+  - [Migrating to version 5.x](Migrating-To-v5)
+
+## FAQ
+
+  - [Frequently Asked Questions (FAQ)](FAQ-v5)
+
 
 ## nodeGame on the Cloud
 
