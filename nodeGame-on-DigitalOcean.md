@@ -125,7 +125,7 @@ If you feel adventurous, you can manually install nodeGame from
 scratch.
 
 1. Choose the Node.JS app Droplet from the Marketplace and follow the
-   same steps as in Section "Droplet Setup" above.
+   same steps as in the section "Droplet Setup" above.
 
 1. From the dashboard, copy the IP address of your new Droplet from
     the Digital Ocean web site. It should look something like
