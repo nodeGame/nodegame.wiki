@@ -48,8 +48,9 @@ follow the guidelines below.
    charged extra).
    
 1. Choose if you want to use a password or a SSH key to login into
-   your Droplet. The latter is safer and faster, but you will need to
-   follow the extra steps below.
+   your Droplet. Using a password requires no additional
+   configuration, but using an SSH key is safer and faster. If you
+   decide to go for the SSH key you please follow the steps below.
 
 ##### Upload your SSH key
 
