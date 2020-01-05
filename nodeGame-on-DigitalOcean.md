@@ -103,11 +103,12 @@ it. Open a terminal (e.g., Git Bash) and type:
    (where `DROPLET_ADDRESS` is the ip address of your droplet that you
    can find in the dashboad).
 
+If successful, you should see something like:
 
 <figure>
   <img
-  src="http://nodegame.org/images/wiki/v5/digital-ocean-marketplace.png"
-  alt="The Digital Ocean Marketplace search interface.">
+  src="http://nodegame.org/images/wiki/v5/digital-ocean-ssh-nodegame.png"
+  alt="The nodeGame droplet's login screen.">
 </figure>
 
 ### Upload Your Game
