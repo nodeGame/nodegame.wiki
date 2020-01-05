@@ -8,7 +8,7 @@ You will get 50USD credit to spend during the first month and you will
     costs for you (please notify us if the amount of credit is
     different).
 
-### nodeGame Marketplace App
+### Create a nodeGame Droplet Using the Marketplace App
 
 After registered, you can create a new Digital Ocean server
    ("droplet") for nodeGame with just a few clicks using the
@@ -50,7 +50,7 @@ follow the guidelines below.
 1. Choose if you want to use a password or a SSH key to login into
    your Droplet. Using a password requires no additional
    configuration, but using an SSH key is safer and faster. If you
-   decide to go for the SSH key you please follow the steps below.
+   decide to go for the SSH key please follow the steps below.
 
 ##### Upload your SSH key
 
@@ -95,52 +95,41 @@ follow the guidelines below.
 
 ### Add Your Game to the Droplet
 
-After you created your nodeGame droplet, you have to manually upload
-   your game inside the `games/` directory of the nodeGame server. You
-   have two options:
+After you created your nodeGame droplet, you may upload your game
+   inside the `games/` directory of the nodeGame server. You have two
+   options:
 
-#### If your game is on an online git repository (e.g., GitHub)
-
-1. Open a terminal and login into your Droplet. Nagivate to the `games/`
-   folder inside the nodegame installation directory and type:
+- **If your game is on an online git repository (e.g., GitHub)**: open
+   a terminal (e.g., Git Bash) and login into your Droplet. Navigate
+   to the `games/` folder inside the nodeGame installation directory
+   and type:
    
    `git clone GIT_ADDRESS` 
    
    (where `GIT_ADDRESS` is the address of your git repository).
 
-#### If your game is only on your local computer
-
-1. Open a terminal and navigate to the `games/` folder inside your local
-   nodegame installation directory and type:
+- **If your game is only on your local computer**: open a terminal and
+   navigate to the `games/` folder inside your local nodegame
+   installation directory and type:
      
-   `scp -r YOUR_GAME root@DROPLET_ADDRESS`
+   `scp -r YOUR_GAME root@DROPLET_ADDRESS:nodegame-vXXX/games/`
 
    (where `YOUR_GAME` is the name of the directory containing your
-   game, and `DROPLET_ADDRESS` is the address of your Droplet). 
-   
-2. The above command will copy your game into the root's home
-   directory of your Droplet. You can now login into your Droplet and
-   move the uploaded game into the remote `games/` folder:
-   
-   `mv YOUR_GAME nodegame-vXXX/games/`
-   
-   (where `YOUR_GAME` is the name of your game and `XXX` is the actual
-   nodegame version number).
+   game, `DROPLET_ADDRESS` is the address of your Droplet, and `XXX`
+   is the actual nodegame version number).
 
 
+### Create a nodeGame Droplet from Scratch
 
-### New Droplet from Scratch
+If you feel adventurous, you can manually install nodeGame from
+scratch.
 
-1. Choose the Node.JS app Droplet from the Marketplace.
+1. Choose the Node.JS app Droplet from the Marketplace and follow the
+   same steps as in Section "Droplet Setup" above.
 
-1. Follow the same steps as in Sec. "Droplet Configuration" above,
-   then continue to the next section.
-
-#### Install nodeGame on Your New Droplet
-
-1. Copy the IP address of your new Droplet from the Digital Ocean web
-    site. It should look something like 167.134.32.47 (the actual
-    numbers will be different).
+1. From the dashboard, copy the IP address of your new Droplet from
+    the Digital Ocean web site. It should look something like
+    167.134.32.47 (the actual numbers will be different).
 
 1. Open a terminal (e.g., Git Bash) and login into your Droplet:
 
