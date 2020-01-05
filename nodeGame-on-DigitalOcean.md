@@ -108,9 +108,9 @@ After you created your nodeGame droplet, you may upload your game
    
    (where `GIT_ADDRESS` is the address of your git repository).
 
-- **If your game is only on your local computer**: open a terminal and
-   navigate to the `games/` folder inside your local nodegame
-   installation directory and type:
+- **If your game is on your local computer**: open a terminal (e.g.,
+   Git Bash) and navigate to the `games/` folder inside your local
+   nodegame installation directory and type:
      
    `scp -r YOUR_GAME root@DROPLET_ADDRESS:nodegame-vXXX/games/`
 
