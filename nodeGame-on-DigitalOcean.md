@@ -8,14 +8,12 @@ You will get 50USD credit to spend during the first month and you will
     costs for you (please notify us if the amount of credit is
     different).
 
+### nodeGame Marketplace App
+
 After registered, you can create a new Digital Ocean server
    ("droplet") for nodeGame with just a few clicks using the
-   Marketplace app.
-
-### Marketplace App
-
-On the side menu on the right, under the Discover header, click on
-Marketplace, then type nodeGame in the search box.
+   Marketplace app. On the side menu on the right, under the Discover
+   header, click on Marketplace, then type nodeGame in the search box.
 
 <figure>
   <img
@@ -32,9 +30,10 @@ In the next page, select "Create NodeGame Droplet."
   <br/><br/>
 </figure>
 
-Go on configuring your droplet in the next page.
+Next, you need to specify your droplet's settings. If unsure, you can
+follow the guidelines below.
 
-### Droplet Configuration
+### Droplet Setup
 
 1. Choose the cheapest Droplet (5USD per month). Remember, you will be
    charged only for the time you actually use it. For instance, if you
@@ -93,11 +92,11 @@ Go on configuring your droplet in the next page.
    to create a new SSH key and upload it to Digital Ocean for every
    computer you would like to use to login into your Droplet.
 
-
 ### Add Your Game to the Droplet
 
-1. You need to copy your game inside the `games/` directory of your
-   Droplet. You have two options:
+After you created your nodeGame droplet, you have to manually upload
+   your game inside the `games/` directory of the nodeGame server. You
+   have two options:
 
 #### If your game is on an online git repository (e.g., GitHub)
 
