@@ -218,7 +218,7 @@ You can find it in your Digital Ocean dashboard.
 
 The easiest one is to use `git`. Upload your code to a git repository
 (e.g., [github](https://github.com/) or
-[bitbucket](https://bitbucket.org/) and then pull the code from the
+[bitbucket](https://bitbucket.org/)) and then pull the code from the
 repository into the games directory of your nodeGame server.
 
 Alternatively, you can look into bash commands such as `scp` or
@@ -228,13 +228,13 @@ Alternatively, you can look into bash commands such as `scp` or
 
 First of all, you may want to remove the demo game:
 
-    rm nodegame-stable/games/ultimatum"
+    rm nodegame-stable/games/ultimatum
 
 Then you need to restart nodeGame server. From the nodeGame
 installation folder type:
 
     pm2 delete launcher
-    pm2 start launcher.js -- --default=yourGameName"
+    pm2 start launcher.js -- --default=yourGameName
 
 
 - **What is pm2 and why should I use it?**
