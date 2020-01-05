@@ -93,7 +93,7 @@ follow the guidelines below.
    to create a new SSH key and upload it to Digital Ocean for every
    computer you would like to use to login into your Droplet.
 
-### Add Your Game to the Droplet
+### Upload Your Game
 
 After you created your nodeGame droplet, you may upload your game
    inside the `games/` directory of the nodeGame server. You have two
