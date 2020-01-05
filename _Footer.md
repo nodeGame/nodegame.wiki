@@ -2,7 +2,7 @@ Go back to the wiki [Home](Home).
 
 ## License
 
-Copyright (C) 2019 Stefano Balietti
+Copyright (C) 2020 Stefano Balietti
 
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
