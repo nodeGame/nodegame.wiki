@@ -93,7 +93,7 @@ follow the guidelines below.
    to create a new SSH key and upload it to Digital Ocean for every
    computer you would like to use to login into your Droplet.
    
-#### Activate the Droplet
+### Activate the Droplet
 
 Once created, you need to ssh into your droplet once to activate
 it. Open a terminal (e.g., Git Bash) and type:
