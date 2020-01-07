@@ -18,7 +18,7 @@ same option in a different way. Available modes:
         waiting room still checks whether enough players are connected
         to start the game).
    - `WAIT_FOR_DISPATCH`: simply waits indefinitely for a dispatch command from
-     the monitor interfance (ideal for Lab experiments).
+     the monitor interface (ideal for Lab experiments).
 
 * **POOL\_SIZE**: (integer|undefined) number of players that must be connected
   to start a new dispatch. If undefined, it is equal to `GROUP_SIZE`.
