@@ -2,9 +2,8 @@
 - version: 5.x
 - follows from: [Requirements Checkings](Requirements-Checkings-v5)
 
-Authorization rules are optional, but highly recommended in online
-experiments. They are specified in the folder `auth/` of the game in
-files:
+Authorization rules are optional, but highly recommended for online
+experiments. Rules are defined in the folder `auth/`, in files:
 
 * _auth.settings.js_: contains the main authorization settings;
 * _auth.js_: contains extra settings for advanced setups.
