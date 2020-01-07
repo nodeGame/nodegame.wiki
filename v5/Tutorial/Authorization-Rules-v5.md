@@ -131,7 +131,7 @@ The monitor address is:
 [channel.credentials.js](https://github.com/nodeGame/nodegame/wiki/Channel-Configuration-v5#file-channelcredentialsjs)).
 
 
-#### Codes format
+### Codes format
 
 A code object contains an id field and optionally a pwd field. For
 example:
