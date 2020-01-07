@@ -14,26 +14,27 @@ To enable authorization for your channel set:
 
 ```javascript
 enabled: true
-```        
-    
+```
+
 Then, specify the authorization `mode`:
 
-   1. **dummy**: Creates dummy ids and passwords in sequential order
+   1. **dummy**: creates dummy ids and passwords in sequential order
    starting from 0. Useful for debugging purposes.
-   
-   2. **auto**: Creates random 8-digit alphanumeric ids and passwords.
-   
+
+   2. **auto**: creates random 8-digit alphanumeric ids and passwords.
+
    3. **local**: reads the authorization codes from a file. By
-                 default, `codes.json` and `code.csv` are tried in
-                 sequence. A custom file can be specified using the
-                 `inFile` variable (supported formats: json and csv).
-                 
+                 default, `codes.json`, `codes.js`, and `code.csv` are
+                 tried sequentially. A custom file can be specified
+                 using the `inFile` variable (supported formats: json,
+                 js, and csv).
+
    4. **remote**: fetches the authorization codes from a remote URI.
                  The only supported protocol at the moment is the
                  [DeSciL](http://www.descil.ethz.ch) protocol. **This
                  option is temporarily disabled**
-                 
-   5. **custom**: The `customCb` property will be executed in order to
+
+   5. **custom**: the `customCb` property will be executed in order to
                  get the authorization codes. The input parameters
                  are: the settings object itself, and a callback for
                  asynchronously returning the codes.
@@ -41,30 +42,34 @@ Then, specify the authorization `mode`:
 ### Authorization Settings
 
 - **nCodes**: (modes: 'dummy', 'auto') The number of codes to
-    create. Default: 100
-     
+    create. For online experiments, it is recommended to create 3 to 5
+    more codes than assignments. Default: 100.
+
 - **addPwd**: (modes: 'dummy', 'auto') If TRUE, a password field is
-    added to each code. Default: FALSE
+    added to each code. Default: FALSE.
 
 - **codesLength**: (modes: 'auto') The length of generated
     codes. Default: `{ id: 8, pwd: 8, AccessCode: 6, ExitCode: 6 }`
 
 - **inFile**: (modes: 'local') The name of the codes file inside `auth/`
    directory or a full path to it. Supported formats: csv and json.
-     
+
 - **dumpCodes**: (all modes) If TRUE, all imported codes will be
-    dumped into file `outFile`. Default: TRUE
+    dumped into file `outFile`. Default: TRUE.
 
 - **outFile**: (all modes) The name of the codes dump file inside
      *`auth/` directory or a full path to it. The variable is only
      *used, if `dumpCodes` is TRUE. Available formats: csv and json.
-       
+
+- **customCb**: (custom mode) The custom callback to create
+  authorization codes associated with mode 'custom'.
+
 ### Linking Ids from Third-Party Services ("Claim Id")
-     
+
 If your participants are recruited through third-party services, such
 as Amazon Mechanical Turk, you need to link the id of the user on the
 external platform with the id on nodeGame. To do so enable _claimId_:
-     
+
 - **claimId**: (all modes) If TRUE, remote clients will be able to
     claim an id via GET request to your channel address +
     '/claimid'. Default: FALSE.
@@ -79,7 +84,7 @@ from the [nodeGame-mturk
 package](https://github.com/nodeGame/nodegame-mturk) package for an
 example.
 
-Other useful options in the process are:
+Claim Id specific options are:
 
 - **claimIdValidateRequest**: (all modes) Must return TRUE if a
     requester is authorized to claim an id.
@@ -89,14 +94,23 @@ Other useful options in the process are:
         return true;
     }
     ```
-    
+
 - **claimIdPostProcess**: (all modes) Manipulates the client object
     after the claim id process succeeded. E.g.:
     ```javascript
     function(code, query, headers) {
         code.WorkerId = query.id;
     }
-    ```  
+    ```
+
+- **claimIdModifyReply**: manipulates the object sent back to the client.
+    ```javascript
+    function(reply, clientObj) {
+        // If claimId and Game server are different, notify the client
+        // about the address of the game server.
+        if (reply.code) reply.host = 'http://mygameserver.com';
+    }
+    ```
 
 ### Game Address with Authorization On
 
@@ -111,7 +125,7 @@ can be omitted, see "Codes format" below).
 
 The monitor address is:
 
-    http://localhost:8080/myexperiment/auth/id/password 
+    http://localhost:8080/myexperiment/auth/id/password
 
 
 (where id and password are as specified in file
@@ -124,14 +138,14 @@ A code object contains an id field and optionally a pwd field. For
 example:
 
 ```javascript
-{ 
-    id: 'foo', 
+{
+    id: 'foo',
     pwd: 'optional_password' // Can be omitted.
-} 
+}
 ```
 
 Moreover, any additional property (besides `id`, and `pwd`) will be
-added to the code objects stored in the channel registry.     
+added to the code objects stored in the channel registry.
 
 ## File: auth.js
 
@@ -166,7 +180,7 @@ only the callback is provided, then it is applied to both 'player' and
    clientType: The client type: e.g. 'player', 'bot', ...
    validSessionCookie: TRUE if the channel session is matched
 }
-``` 
+```
 
 * **clientIdGenerator**: The function must return a string
     representing the id for the connecting client, or undefined to
@@ -187,6 +201,6 @@ only the callback is provided, then it is applied to both 'player' and
 
 * [Synchronization](Synchronization-v5)
 
-## Go Back to 
+## Go Back to
 
 * [Home](Home)
