@@ -70,13 +70,12 @@ If your participants are recruited through third-party services, such
 as Amazon Mechanical Turk, you need to link the id of the user on the
 external platform with the id on nodeGame. To do so enable _claimId_:
 
-- **claimId**: (all modes) If TRUE, remote clients will be able to
-    claim an id via GET request to your channel address +
-    '/claimid'. Default: FALSE.
-
+- **claimId**: (all modes) If TRUE, remote clients can claim a
+    nodeGame id with a GET request to your channel address +
+    `/claimid`. Default: FALSE.
 
 ClaimId GET request must contain at least an _id_ field (usually the
-id of the worker on the online labor market). This _id_ is exchanged
+id of the worker on third-party service). This _id_ is exchanged
 with a valid nodeGame id, which is sent back to the client, and that
 must be used to create a valid authorization link. You can check the
 [mturklinkpage.html](https://github.com/nodeGame/nodegame-mturk/blob/master/public/mturklinkpage.html)
@@ -84,7 +83,7 @@ from the [nodeGame-mturk
 package](https://github.com/nodeGame/nodegame-mturk) package for an
 example.
 
-Claim Id specific options are:
+Other Claim Id options are:
 
 - **claimIdValidateRequest**: (all modes) Must return TRUE if a
     requester is authorized to claim an id.
