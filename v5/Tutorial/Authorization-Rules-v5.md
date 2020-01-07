@@ -61,7 +61,7 @@ Then, specify the authorization `mode`:
      `auth/` directory or a full path to it. The variable is only used
      if `dumpCodes` is TRUE. Available formats: csv and json.
 
-- **customCb**: (custom mode) The custom callback to create
+- **customCb**: (modes: 'custom') The custom callback to create
   authorization codes associated with mode 'custom'.
 
 ### Linking Ids from Third-Party Services ("Claim Id")
