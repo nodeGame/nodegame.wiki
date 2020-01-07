@@ -3,23 +3,21 @@
 - follows from: [Requirements Checkings](Requirements-Checkings-v5)
 
 Authorization rules are optional, but highly recommended in online
-experiments. They are specified in the folder `auth/` of the game. The
-following files are available:
+experiments. They are specified in the folder `auth/` of the game in
+files:
 
-* auth.settings.js
-* auth.js
+* _auth.settings.js_: contains the main authorization settings;
+* _auth.js_: contains extra settings for advanced setups.
 
 ## File: auth.settings.js
 
-This file exports an object containing the authorization settings. To
-enable authorization for your channel set:
+To enable authorization for your channel set:
 
 ```javascript
 enabled: true
-```
+```        
     
-If authorization is enabled, then the next variable examined is the
-authorization `mode`:
+Then, specify the authorization `mode`:
 
    1. **dummy**: Creates dummy ids and passwords in sequential order
    starting from 0. Useful for debugging purposes.
@@ -33,55 +31,15 @@ authorization `mode`:
                  
    4. **remote**: fetches the authorization codes from a remote URI.
                  The only supported protocol at the moment is the
-                 [DeSciL](http://www.descil.ethz.ch) protocol.
+                 [DeSciL](http://www.descil.ethz.ch) protocol. **This
+                 option is temporarily disabled**
                  
    5. **custom**: The `customCb` property will be executed in order to
                  get the authorization codes. The input parameters
                  are: the settings object itself, and a callback for
                  asynchronously returning the codes.
 
-
-### Authorization address
-
-If authorization is enabled, players and monitor must connect through a modified
-address. Assuming you are running your experiment on your local machine and that
-experiment is called _myexperiment_, the monitor is available via:
-
-    http://localhost:8080/myexperiment/monitor/auth/id/password
-
-where id and password are as specified in file
-[channel.credentials.js](https://github.com/nodeGame/nodegame/wiki/Channel-Configuration-v5#file-channelcredentialsjs).
-
-
-Players connect via:
-
-    http://localhost:8080/myexperiment/auth/id/password 
-
-
-For the players, each id and password is loaded/created by the `mode` parameter
-(see above). Password can actually be omitted, if not specified in a code object
-(see below).
-
-
-#### Codes format
-
-A code object contains an id field and optionally a pwd field. For example:
-
-```javascript
-{ 
-    id: 'foo', 
-    pwd: 'optional_password' // Can be omitted.
-} 
-```
-
-Moreover, any additional property (besides `id`, and `pwd`) will be
-added to the code objects stored in the channel registry.
-
-
-### Authorization variables
-
-Additional variables are used by the different authorization modes, as
-explained below.
+### Authorization Settings
 
 - **nCodes**: (modes: 'dummy', 'auto') The number of codes to
     create. Default: 100
@@ -101,23 +59,26 @@ explained below.
 - **outFile**: (all modes) The name of the codes dump file inside
      *`auth/` directory or a full path to it. The variable is only
      *used, if `dumpCodes` is TRUE. Available formats: csv and json.
+       
+### Linking Ids from Third-Party Services ("Claim Id")
      
-### Claiming Ids
-     
-Sometimes, the experimenter does not have full control on the clients
-arriving to the experimental server. This is often the case in online
-labor markets, such as Amazon Mechanical Turk. In these situations,
-preregistering the id of incoming clients is a useful practice. To do
-so enable _claimId_:
+If your participants are recruited through third-party services, such
+as Amazon Mechanical Turk, you need to link the id of the user on the
+external platform with the id on nodeGame. To do so enable _claimId_:
      
 - **claimId**: (all modes) If TRUE, remote clients will be able to
     claim an id via GET request to your channel address +
     '/claimid'. Default: FALSE.
-    
+
+
 ClaimId GET request must contain at least an _id_ field (usually the
 id of the worker on the online labor market). This _id_ is exchanged
 with a valid nodeGame id, which is sent back to the client, and that
-can be used to create an authorization link.
+must be used to create a valid authorization link. You can check the
+[mturklinkpage.html](https://github.com/nodeGame/nodegame-mturk/blob/master/public/mturklinkpage.html)
+from the [nodeGame-mturk
+package](https://github.com/nodeGame/nodegame-mturk) package for an
+example.
 
 Other useful options in the process are:
 
@@ -136,17 +97,51 @@ Other useful options in the process are:
     function(code, query, headers) {
         code.WorkerId = query.id;
     }
-    ```
-    
+    ```  
+
+### Game Address with Authorization On
+
+If authorization is enabled, players and monitor must connect through
+a special address. Assuming your experiment runs on your local machine
+and it is called _myexperiment_, the address for the players is:
+
+    http://localhost:8080/myexperiment/monitor/auth/id/password
+
+(id and password is loaded/created by the `mode` parameter; password
+can be omitted, see "Codes format" below).
+
+The monitor address is:
+
+    http://localhost:8080/myexperiment/auth/id/password 
+
+
+(where id and password are as specified in file
+[channel.credentials.js](https://github.com/nodeGame/nodegame/wiki/Channel-Configuration-v5#file-channelcredentialsjs)).
+
+
+#### Codes format
+
+A code object contains an id field and optionally a pwd field. For
+example:
+
+```javascript
+{ 
+    id: 'foo', 
+    pwd: 'optional_password' // Can be omitted.
+} 
+```
+
+Moreover, any additional property (besides `id`, and `pwd`) will be
+added to the code objects stored in the channel registry.     
+
 ## File: auth.js
 
-This file allows the game developer to define a number of callbacks to fine-tune
-the authorization mechanisms of your channel. Under normal conditions, there is
-no need to modify (or create) this file.
+This file allows the game developer to define a number of callbacks to
+fine-tune the authorization mechanisms of your channel. Usually, there
+is no need to modify (or create) this file.
 
-
-The file must export a function that accept a configuration object as input
-parameter.
+The file must export a function that accept a configuration object as
+input parameter.
 
 The configuration object exposes three methods: `authorization`,
 `clientIdGenerator` and `clientObjDecorator`.
