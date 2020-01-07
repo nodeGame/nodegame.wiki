@@ -58,8 +58,8 @@ Then, specify the authorization `mode`:
     dumped into file `outFile`. Default: TRUE.
 
 - **outFile**: (all modes) The name of the codes dump file inside
-     *`auth/` directory or a full path to it. The variable is only
-     *used, if `dumpCodes` is TRUE. Available formats: csv and json.
+     `auth/` directory or a full path to it. The variable is only used
+     if `dumpCodes` is TRUE. Available formats: csv and json.
 
 - **customCb**: (custom mode) The custom callback to create
   authorization codes associated with mode 'custom'.
