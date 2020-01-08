@@ -72,7 +72,7 @@ First, you need to keep track of earnings updating the `win` property
 of each client. Clients are stored in the channel's registry, and
 information is kept even after a disconnection.
 
-```
+```javascript
 // Assuming the payoff for this round
 var payoff = 10;
 var playerId = '1234';
