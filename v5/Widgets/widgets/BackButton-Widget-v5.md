@@ -1,4 +1,4 @@
- - status : complete
+ - status : incomplete (configuration examples missing)
  - version : 5.x
 
 ## Illustration
@@ -11,7 +11,16 @@
 
 ## Introduction
 
-The BackButton is a customizable button to call for the end of a step.
+The BackButton is a customizable button that brings the game one step
+back.
+
+The button is automatically disabled for all steps in which the user
+is not allowed to go back, such as the first one or at the beginning
+of a new stage if setting `acrossStages` is false.
+
+_Important!_ The button should be used only in single-player
+experiments, in which the logic is not "leading the game," but simply
+waits for the players moves. TODO: add examples.
 
 ## Main Options
 
@@ -42,9 +51,9 @@ If the property is of type string, it is considered the text of the button.
 ## Usecase
 
 ```js
-// Creates and append a new BackButton widget.
-var root = document.body;
-var doneButton = node.widgets.append('BackButton', root);
+// Creates a new BackButton widget and and appends it inside the header.
+var header = W.getHeader();
+var backButton = node.widgets.append('BackButton', header);
 
 ```
 
