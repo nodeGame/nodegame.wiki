@@ -73,7 +73,7 @@ of each client. Clients are stored in the channel's registry, and
 information is kept even after a disconnection.
 
 ```javascript
-// Assuming the payoff for this round
+// Let us assume that the player '1234' got a payoff of 10 this round
 var payoff = 10;
 var playerId = '1234';
 var client = channel.registry.getClient(playerId);
