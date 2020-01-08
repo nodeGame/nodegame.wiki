@@ -46,12 +46,13 @@ None.
 
 ## Usecase
 
-Example adapted from the StopGo game.
+Example adapted from the [StopGo](https://github.com/nodeGame/stopgo)
+game.
 
 *Inside player.js:*
 
 ```js
-// this uses the EndScreen in a Widget Step at the end of the game
+// EndScreen in a Widget Step at the end of the game.
 stager.extendStep('end', {
     donebutton: false,
     frame: 'end.htm',
@@ -78,11 +79,14 @@ stager.extendStep('end', {
 *Inside logic.js:*
 
 First, you need to keep track of earnings updating the `win` property
-of each client. Clients are stored
+of each client. Clients are stored in the channel's registry, and
+information is kept even after a disconnection.
 
 ```
+// Assuming the payoff for this round
 var payoff = 10;
-var client = channel.registry.getClient(id);
+var playerId = '1234';
+var client = channel.registry.getClient(playerId);
 // For nodeGame <= 5.6.1 you need to check if the win property is defined.
 if ('undefined' === typeof client.win) {
     client.win = payoff;
@@ -92,16 +96,15 @@ else {
 }
 ```
 
-At the end of the game you can call the `computeBonus` method of the
-`gameRoom` object.
+At the end of the game, you can call the `computeBonus` method of the
+`gameRoom` object. This method will send the current value of the
+`win` property to the corresponding player and save a file with all
+the values inside the data directory.
 
 ```js
 stager.extendStep('end', {
     cb: function() {
-
-        // Send message to each player that will be caught
-        // by EndScren widget, formatted and  displayed
-        // (all available options shown below).
+        // All available options shown here.
         gameRoom.computeBonus({
 
             // The names of the columns in the dump file.
