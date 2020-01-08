@@ -30,19 +30,9 @@ The email form and feedback form have client side data validation built in.
 - **headerMessage**: A string to display as the heading of the end screen. Default: `'Thank You for Participating!'`
 - **message**: A string for the body of the end screen. Default: `'You have now completed this task and your data has been saved. Please go back to the Amazon Mechanical Turk web site and submit the HIT.'`
 
-### Additional Options
-
-## Main methods
-
-No public methods.
-
 ## Listeners
 
 - **WIN**: Expects an object with the `total` and `end` attributes, denoting the total amount won and the end code, respectively.
-
-## Events
-
-None.
 
 ## Usecase
 
