@@ -28,7 +28,7 @@ Options available from v5.6.2+:
 - **currency**: The currency symbol. Default: '$'.
 - **of**: String following the chance fraction and preceding the winning outcome. Default: ' chance to win '.
 - **sep**: separator between the two options in one lottery. Default:
-  '<span class="sep">and</span>'.
+  `<span class="sep">and</span>`.
 
 
 ## Return Value
