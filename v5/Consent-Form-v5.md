@@ -357,10 +357,7 @@ stager.extendStep('consent', {
         };
     }
 });
-```    
-
-
-* [nodeGame-mturk package](https://github.com/nodeGame/nodegame-mturk)
+```
 
 ## Go Back to 
 
