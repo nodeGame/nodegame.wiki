@@ -20,8 +20,10 @@ target="_blank">Holt and Laury (2005)</a>.
 
 ## Main Options
 
+Options available from v5.6.2+:
+
 - **values**: array of values using to create the Holt and Laury
-  lotteries. Default: [ 2, 1.6, 3.85, 0.1 ],
+  lotteries. Default: [ 2, 1.6, 3.85, 0.1 ].
 - **scale**: a number multiplying the values. Default: 1.
 - **currency**: The currency symbol. Default: '$'.
 - **of**: String following the chance fraction and preceding the winning outcome. Default: ' chance to win '.
