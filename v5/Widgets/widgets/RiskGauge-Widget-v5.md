@@ -20,13 +20,13 @@ target="_blank">Holt and Laury (2005)</a>.
 
 ## Main Options
 
-As in [ChoiceTableGroup](ChoiceTableGroup-Widget-v5). However, options
-`title` and `items` cannot be changed.
-
-
-## Main methods
-    
-As in [ChoiceTableGroup](ChoiceTableGroup-Widget-v5).
+- **values**: array of values using to create the Holt and Laury
+  lotteries. Default: [ 2, 1.6, 3.85, 0.1 ],
+- **scale**: a number multiplying the values. Default: 1.
+- **currency**: The currency symbol. Default: '$'.
+- **of**: String following the chance fraction and preceding the winning outcome. Default: ' chance to win '.
+- **sep**: separator between the two options in one lottery. Default:
+  '<span class="sep">and</span>'.
 
 
 ## Return Value
@@ -39,9 +39,11 @@ TRUE.
 ## Usecase
 
 ```js
-// Creates and append a new SVOGauge widget.
+// Creates and append a new RiskGauge widget.
 var root = document.body;
-var risk = node.widgets.append('RiskGauge', root);
+var risk = node.widgets.append('RiskGauge', root, {
+    currency: 'ECU' // Overwrites the dollar sign.
+});
 
 // After userGet current values.
 risk.getValues();
@@ -65,7 +67,7 @@ risk.getValues();
 //       "choice": "1",
 //       "time": 2740,
 //       "nClicks": 1,
-//       "value": "1/10 chance to win $3.85<span class=\"sep\">and</span>9/10 chance to win $0.10",
+//       "value": "1/10 chance to win ECU0.5<span class=\"sep\">and</span>9/10 chance to win ECU0.10",
 //       "group": "holt_laury",
 //       "groupOrder": 1,
 //       "isCorrect": true,
@@ -76,7 +78,7 @@ risk.getValues();
 //       "choice": "0",
 //       "time": 3683,
 //       "nClicks": 1,
-//       "value": "2/10 chance to win $2.00<span class=\"sep\">and</span>8/10 chance to win $1.60",
+//       "value": "2/10 chance to win ECU2.00<span class=\"sep\">and</span>8/10 chance to win ECU1.60",
 //       "group": "holt_laury",
 //       "groupOrder": 2,
 //       "isCorrect": true,
@@ -87,7 +89,7 @@ risk.getValues();
 //       "choice": "0",
 //       "time": 4057,
 //       "nClicks": 1,
-//       "value": "3/10 chance to win $2.00<span class=\"sep\">and</span>7/10 chance to win $1.60",
+//       "value": "3/10 chance to win ECU2.00<span class=\"sep\">and</span>7/10 chance to win ECU1.60",
 //       "group": "holt_laury",
 //       "groupOrder": 3,
 //       "isCorrect": true,
@@ -98,7 +100,7 @@ risk.getValues();
 //       "choice": "0",
 //       "time": 4657,
 //       "nClicks": 1,
-//       "value": "4/10 chance to win $2.00<span class=\"sep\">and</span>6/10 chance to win $1.60",
+//       "value": "4/10 chance to win ECU2.00<span class=\"sep\">and</span>6/10 chance to win ECU1.60",
 //       "group": "holt_laury",
 //       "groupOrder": 4,
 //       "isCorrect": true,
@@ -109,7 +111,7 @@ risk.getValues();
 //       "choice": "1",
 //       "time": 5605,
 //       "nClicks": 1,
-//       "value": "5/10 chance to win $3.85<span class=\"sep\">and</span>5/10 chance to win $0.10",
+//       "value": "5/10 chance to win ECU3.85<span class=\"sep\">and</span>5/10 chance to win ECU0.10",
 //       "group": "holt_laury",
 //       "groupOrder": 5,
 //       "isCorrect": true,
@@ -120,7 +122,7 @@ risk.getValues();
 //       "choice": "1",
 //       "time": 5929,
 //       "nClicks": 1,
-//       "value": "6/10 chance to win $3.85<span class=\"sep\">and</span>4/10 chance to win $0.10",
+//       "value": "6/10 chance to win ECU3.85<span class=\"sep\">and</span>4/10 chance to win ECU0.10",
 //       "group": "holt_laury",
 //       "groupOrder": 6,
 //       "isCorrect": true,
@@ -131,7 +133,7 @@ risk.getValues();
 //       "choice": "0",
 //       "time": 6666,
 //       "nClicks": 1,
-//       "value": "7/10 chance to win $2.00<span class=\"sep\">and</span>3/10 chance to win $1.60",
+//       "value": "7/10 chance to win ECU2.00<span class=\"sep\">and</span>3/10 chance to win ECU1.60",
 //       "group": "holt_laury",
 //       "groupOrder": 7,
 //       "isCorrect": true,
@@ -142,7 +144,7 @@ risk.getValues();
 //       "choice": "1",
 //       "time": 7002,
 //       "nClicks": 1,
-//       "value": "8/10 chance to win $3.85<span class=\"sep\">and</span>2/10 chance to win $0.10",
+//       "value": "8/10 chance to win ECU3.85<span class=\"sep\">and</span>2/10 chance to win ECU0.10",
 //       "group": "holt_laury",
 //       "groupOrder": 8,
 //       "isCorrect": true,
@@ -153,7 +155,7 @@ risk.getValues();
 //       "choice": "0",
 //       "time": 7897,
 //       "nClicks": 1,
-//       "value": "9/10 chance to win $2.00<span class=\"sep\">and</span>1/10 chance to win $1.60",
+//       "value": "9/10 chance to win ECU2.00<span class=\"sep\">and</span>1/10 chance to win ECU1.60",
 //       "group": "holt_laury",
 //       "groupOrder": 9,
 //       "isCorrect": true,
@@ -164,7 +166,7 @@ risk.getValues();
 //       "choice": "1",
 //       "time": 8571,
 //       "nClicks": 1,
-//       "value": "10/10 chance to win $3.85<span class=\"sep\">and</span>0/10 chance to win $0.10",
+//       "value": "10/10 chance to win ECU3.85<span class=\"sep\">and</span>0/10 chance to win ECU0.10",
 //       "group": "holt_laury",
 //       "groupOrder": 10,
 //       "isCorrect": true,

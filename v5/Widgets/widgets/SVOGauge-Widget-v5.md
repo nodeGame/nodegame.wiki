@@ -21,16 +21,9 @@ et Al. (2011)</a>.
 
 ## Main Options
 
-As in [ChoiceTableGroup](ChoiceTableGroup-Widget-v5). However, options
-`title` and `items` cannot be changed. Optionally:
-
 - **sliders**: is an array of arrays, where each nested element
     specifies the values to split between self and other for each
     choice.
-
-## Main methods
-    
-As in [ChoiceTableGroup](ChoiceTableGroup-Widget-v5).
 
 ## Return Value
 
