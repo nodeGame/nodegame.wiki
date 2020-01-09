@@ -1,8 +1,8 @@
 - status: complete
 - version: 5.x
 
-It is strongly recommended that you always ask the participants for
-informed consent to participate in an experiment. 
+It is strongly recommended that you always ask dor the participants'
+informed consent to participate in a study.
 
 Below you can find two informed consent templates for university and
 corporate research. Just replace the text in curly brackets with the
@@ -122,6 +122,171 @@ information which is relevant for you.
 <style>
   #consent h3 { color: chocolate };
 </style>  
+
+This research project has been reviewed and approved by the {COMPANY}
+Ethics Advisory Board.
+
+<h3>INTRODUCTION</h3>
+
+<p>
+  Thank you for deciding to volunteer in a {COMPANY} project. The
+  purpose of this project is to study people's attitudes towards wealth
+  redistribution by the government.
+</p>
+
+<p>
+  You have no obligation to participate and you may decide to terminate
+your participation at any time. You also understand that the researcher
+has the right to withdraw you from participation in the project at any
+time. Below is a description of the research project, and your consent to
+participate. Read this information carefully.
+</p>
+
+<h3>TITLE OF RESEARCH PROJECT</h3>
+
+Opinion Survey on Wealth Redistribution by the Government.
+
+<h3>PROCEDURES</h3>
+
+<p>
+  The expected duration of this task is
+  about <em><span id="time"></span> minutes</em>, after completing the
+  HIT you will be compensated
+  with <em>$<span id="money"></span> {CURRENCY}</em>.
+</p>
+
+<p>
+During this project, the following will happen: (i) first, you will
+complete a demographics and general interests survey; (ii) then, you will
+complete a survey on your attitudes towards wealth redistribution by the
+government; (iii) you may be asked to write down your views and/or to
+discuss them with another participant.
+</p>
+
+<h3>PERSONAL INFORMATION</h3>
+
+<p>
+This waiver is intended to give you informed consent regarding your
+participation in this project and also to protect your personally
+identifiable information by not asking for specific details, such as your
+name.
+</p>
+
+<p>
+By clicking "Yes, I agree" at the end of this form, you are agreeing that
+you've had time to read and consider this consent waiver and are
+comfortable with what is being asked of you as a participant. Aside from
+your Mechanical Turk ID, no personal information will be collected during
+this study. Your Mechanical Turk ID will not be shared outside of
+{COMPANY} and the confines of this study without your permission,
+and will be promptly deleted after compensation has been successfully
+provided (30 days or less) and after the study has been
+completed. De-identified data may be used for future research or given to
+another investigator for future use without additional consent.
+</p>
+
+<p>
+  If you wish to review or copy any personal information you provided
+  during the study, or if you want us to delete or correct any such data,
+  email your request to {EXPERIMENTER_NAME} at:
+  {EXPERIMENTER_EMAIL}. We will respond to questions or
+  concerns within {DAYS_TO_ANSWER} days. For additional information on how {COMPANY}
+  handles your personal information, please see
+  the <a href="{LINK_TO_PRIVACY_STATEMENT}"
+  target="_blank">{COMPANY}Privacy Statement</a>.
+</p>
+
+<h3>RESEARCH RESULTS & FEEDBACK</h3>
+
+{COMPANY} will own all of the research data and analysis and other results
+(collectively "Research Results") generated from the information you
+provide and your participation in the research project. You may also
+provide suggestions, comments or other feedback ("Feedback") to {COMPANY}
+with respect to the research project. Feedback is entirely voluntary, and
+{COMPANY} shall be free to use, disclose, reproduce, license, or otherwise
+distribute, and leverage the Feedback and Research Results.
+
+<h3>CONFIDENTIALITY</h3>
+
+The research project and information you learn by participating in the
+project is confidential to {COMPANY}. Accordingly, you agree to keep it
+secret as you would your own confidential information and never disclose
+it to anyone else (unless you are required to do under judicial or other
+governmental order). However, you do not need to keep secret specific
+information that is general public knowledge or that you legally receive
+from another source that is not affiliated with {COMPANY} so long as that
+source was entitled to share the information with you and did not obligate
+you to keep it a secret. You agree not to disclose to {COMPANY} any
+non-public information, whether yours or a third party's without notifying
+{COMPANY} in advance.
+
+
+<h3>BENEFITS AND RISKS</h3>
+
+<ul>
+  <li><strong>Benefits:</strong> The research team expects to better
+  understand people's attitudes towards wealth redistribution by the
+  government. You will receive any public benefit that may come these
+  Research Results being shared with the greater scientific
+  community.</li>
+
+  <li><strong>Risks:</strong> During your participation, you may experience
+    risk that should not be any more significant than the risks you
+    experience in your regular daily routine.</li>
+</ul>
+
+<p>
+You accept the risks described above and whatever consequences may come of
+those risks, however unlikely, unless caused by our negligence or
+intentional misconduct.
+</p>
+
+<p>
+You hereby release {COMPANY} and its affiliates from any claim you may
+have now or in the future arising from such risks or consequences. In
+addition, you agree that {COMPANY} will not be liable for any loss,
+damages or injuries that may come of improper use of the study prototype,
+equipment, facilities, or any other deviations from the instructions
+provided by the research team.
+</p>
+
+<p>
+Don't participate in this study if you feel you may not be able to safely
+participate in any way including due to any physical or mental illness,
+condition or limitation. You agree to immediately notify the research team
+of any incident or issue or unanticipated risk or incident.
+</p>
+
+<h3>YOUR AUTHORITY TO PARTICIPATE</h3>
+
+<p>
+You represent that you have the full right and authority to sign this
+form, and if you are a minor that you have the consent (as indicated
+below) of your legal guardian to sign and acknowledge this form. By
+clicking "Yes, I agree" below, you confirm that you understand the purpose
+of the project and how it will be conducted and consent to participate on
+the terms set forth above.
+</p>
+
+<p>
+Should you have any questions concerning this project, please contact
+Dr. Stefano Balietti at decisionresearchlab@outlook.com. Please confirm
+your acceptance by clicking "Yes, I agree" below.
+</p>
+
+<p>
+Upon request, a copy of this consent form will be provided to you for your
+records. On behalf of {COMPANY}, we thank you for your contribution and
+look forward to your research session.
+</p>
+```
+
+### Accept/Reject Informed Consent
+
+You can add interaction to the consent page, if you incapsulate your
+consent form in the <div> below.
+
+```html
 <div id="notAgreed" style="display: none; margin-top: 30px; font-size: 24px;">
   <p>
     You have chosen to <strong>not participate</strong> in this study,
@@ -134,184 +299,32 @@ information which is relevant for you.
   <button class="btn" id="show-consent">Show Consent Form</button>
 </div>
 <div id="consent">
-  This research project has been reviewed and approved by the {COMPANY}
-  Ethics Advisory Board.
 
-  <h3>INTRODUCTION</h3>
+  <!-- -->
+  <!-- Insert Consent Form Here -->
+  <!-- -->
 
+  <!-- Print Consent Form -->
   <p>
-    Thank you for deciding to volunteer in a {COMPANY} project. The
-    purpose of this project is to study people's attitudes towards wealth
-    redistribution by the government.
+    <br/> <input class="btn" type="button" value="Print this page"
+    onclick="window.print()" /> <br/> <br/>
   </p>
 
-  <p>
-    You have no obligation to participate and you may decide to terminate
-  your participation at any time. You also understand that the researcher
-  has the right to withdraw you from participation in the project at any
-  time. Below is a description of the research project, and your consent to
-  participate. Read this information carefully.
-  </p>
-
-  <h3>TITLE OF RESEARCH PROJECT</h3>
-
-  Opinion Survey on Wealth Redistribution by the Government.
-
-  <h3>PROCEDURES</h3>
-
-  <p>
-    The expected duration of this task is
-    about <em><span id="time"></span> minutes</em>, after completing the
-    HIT you will be compensated
-    with <em>$<span id="money"></span> {CURRENCY}</em>.
-  </p>
-
-  <p>
-  During this project, the following will happen: (i) first, you will
-  complete a demographics and general interests survey; (ii) then, you will
-  complete a survey on your attitudes towards wealth redistribution by the
-  government; (iii) you may be asked to write down your views and/or to
-  discuss them with another participant.
-  </p>
-
-  <h3>PERSONAL INFORMATION</h3>
-
-  <p>
-  This waiver is intended to give you informed consent regarding your
-  participation in this project and also to protect your personally
-  identifiable information by not asking for specific details, such as your
-  name.
-  </p>
-
-  <p>
-  By clicking "Yes, I agree" at the end of this form, you are agreeing that
-  you've had time to read and consider this consent waiver and are
-  comfortable with what is being asked of you as a participant. Aside from
-  your Mechanical Turk ID, no personal information will be collected during
-  this study. Your Mechanical Turk ID will not be shared outside of
-  {COMPANY} and the confines of this study without your permission,
-  and will be promptly deleted after compensation has been successfully
-  provided (30 days or less) and after the study has been
-  completed. De-identified data may be used for future research or given to
-  another investigator for future use without additional consent.
-  </p>
-
-  <p>
-    If you wish to review or copy any personal information you provided
-    during the study, or if you want us to delete or correct any such data,
-    email your request to {EXPERIMENTER_NAME} at:
-    {EXPERIMENTER_EMAIL}. We will respond to questions or
-    concerns within {DAYS_TO_ANSWER} days. For additional information on how {COMPANY}
-    handles your personal information, please see
-    the <a href="{LINK_TO_PRIVACY_STATEMENT}"
-    target="_blank">{COMPANY}Privacy Statement</a>.
-  </p>
-
-  <h3>RESEARCH RESULTS & FEEDBACK</h3>
-
-  {COMPANY} will own all of the research data and analysis and other results
-  (collectively "Research Results") generated from the information you
-  provide and your participation in the research project. You may also
-  provide suggestions, comments or other feedback ("Feedback") to {COMPANY}
-  with respect to the research project. Feedback is entirely voluntary, and
-  {COMPANY} shall be free to use, disclose, reproduce, license, or otherwise
-  distribute, and leverage the Feedback and Research Results.
-
-  <h3>CONFIDENTIALITY</h3>
-
-  The research project and information you learn by participating in the
-  project is confidential to {COMPANY}. Accordingly, you agree to keep it
-  secret as you would your own confidential information and never disclose
-  it to anyone else (unless you are required to do under judicial or other
-  governmental order). However, you do not need to keep secret specific
-  information that is general public knowledge or that you legally receive
-  from another source that is not affiliated with {COMPANY} so long as that
-  source was entitled to share the information with you and did not obligate
-  you to keep it a secret. You agree not to disclose to {COMPANY} any
-  non-public information, whether yours or a third party's without notifying
-  {COMPANY} in advance.
-
-
-  <h3>BENEFITS AND RISKS</h3>
-
-  <ul>
-    <li><strong>Benefits:</strong> The research team expects to better
-    understand people's attitudes towards wealth redistribution by the
-    government. You will receive any public benefit that may come these
-    Research Results being shared with the greater scientific
-    community.</li>
-
-    <li><strong>Risks:</strong> During your participation, you may experience
-      risk that should not be any more significant than the risks you
-      experience in your regular daily routine.</li>
-  </ul>
-
-  <p>
-  You accept the risks described above and whatever consequences may come of
-  those risks, however unlikely, unless caused by our negligence or
-  intentional misconduct.
-  </p>
-
-  <p>
-  You hereby release {COMPANY} and its affiliates from any claim you may
-  have now or in the future arising from such risks or consequences. In
-  addition, you agree that {COMPANY} will not be liable for any loss,
-  damages or injuries that may come of improper use of the study prototype,
-  equipment, facilities, or any other deviations from the instructions
-  provided by the research team.
-  </p>
-
-  <p>
-  Don't participate in this study if you feel you may not be able to safely
-  participate in any way including due to any physical or mental illness,
-  condition or limitation. You agree to immediately notify the research team
-  of any incident or issue or unanticipated risk or incident.
-  </p>
-
-  <h3>YOUR AUTHORITY TO PARTICIPATE</h3>
-
-  <p>
-  You represent that you have the full right and authority to sign this
-  form, and if you are a minor that you have the consent (as indicated
-  below) of your legal guardian to sign and acknowledge this form. By
-  clicking "Yes, I agree" below, you confirm that you understand the purpose
-  of the project and how it will be conducted and consent to participate on
-  the terms set forth above.
-  </p>
-
-  <p>
-  Should you have any questions concerning this project, please contact
-  Dr. Stefano Balietti at decisionresearchlab@outlook.com. Please confirm
-  your acceptance by clicking "Yes, I agree" below.
-  </p>
-
-  <p>
-  Upon request, a copy of this consent form will be provided to you for your
-  records. On behalf of {COMPANY}, we thank you for your contribution and
-  look forward to your research session.
-  </p>
+  <!-- Buttons to express consent -->
+  <strong>Do you understand and consent to these terms?</strong><br/>
+  
+  <div style="margin-top: 20px;">
+    <button class="btn-copy btn-info-copy" id="agree"> Yes, I Agree
+    </button>
+  
+    <button class="btn-copy btn-info-copy" id="notAgree">
+      No thanks, I do not want to do this HIT
+    </button>
+  </div>
 </div>
 ```
 
-### Accept/Reject Consent
-
-```html
-<p>
-  <br/> <input class="btn" type="button" value="Print this page"
-  onclick="window.print()" /> <br/> <br/>
-</p>
-
-<strong>Do you understand and consent to these terms?</strong><br/>
-
-<div style="margin-top: 20px;">
-  <button class="btn-copy btn-info-copy" id="agree"> Yes, I Agree
-  </button>
-
-  <button class="btn-copy btn-info-copy" id="notAgree">
-    No thanks, I do not want to do this HIT
-  </button>
-</div>
-```
+In the `player.js` you then simply add:
 
 ```js
 stager.extendStep('consent', {
@@ -319,7 +332,7 @@ stager.extendStep('consent', {
     donebutton: false,
     cb: function() {
         var a, na;
-        // Adjust variables according.
+        // You must define these variables in the settings.
         W.setInnerHTML('time', node.game.settings.time);
         W.setInnerHTML('money', node.game.settings.WIN);
         a = W.gid('agree');
