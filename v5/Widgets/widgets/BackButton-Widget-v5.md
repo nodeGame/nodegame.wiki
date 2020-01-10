@@ -29,12 +29,12 @@ set the logic as either _observer_ or _follower_.
 The player is free to move back and forth the steps, while the logic
 always remains at stage 1.1.1. 
 
-This setting is useful when there from none to just a few
-step-specific actions by the logic; those actions can be defined in
-the init function.
+This configuration is useful when there none or just a few
+step-specific actions by the logic which can be defined in the init
+function.
 
-This setting is also useful when there is a single logic serving
-multiple independent clients.
+Furthermore, this configuration is also useful when there is a single
+logic serving multiple independent clients.
 
 **player.js**
 ```js
