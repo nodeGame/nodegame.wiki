@@ -33,8 +33,8 @@ This configuration is useful when there are none or just a few
 step-specific actions by the logic, which can be defined in the init
 function.
 
-Furthermore, this configuration is useful to have single logic serving
-several independent clients.
+Furthermore, this configuration allows a single logic to serve several
+independent clients.
 
 ##### player.js
 ```js
