@@ -153,9 +153,6 @@ information which is relevant for you.
 ### Corporate Research Consent Form Template
 
 ```html
-<style>
-  #consent h3 { color: chocolate };
-</style>  
 
 This research project has been reviewed and approved by the {COMPANY}
 Ethics Advisory Board.
@@ -164,8 +161,7 @@ Ethics Advisory Board.
 
 <p>
   Thank you for deciding to volunteer in a {COMPANY} project. The
-  purpose of this project is to study people's attitudes towards wealth
-  redistribution by the government.
+  purpose of this project is {EXP_PURPOSE},
 </p>
 
 <p>
