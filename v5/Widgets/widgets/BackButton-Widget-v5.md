@@ -17,12 +17,12 @@ The button is automatically disabled for all steps in which the user
 is not allowed to go back, such as the initial step, or the first step
 of a every new stage if setting `acrossStages` is false.
 
-### Usage
+### Setup
 
-_Important!_ The button should be used only in single-player stages
-and when the logic isn't pushing stage updates. There are two ways of
-implementing this situation and both involves setting the [step
-rules](Synchronization-v5) for both the logic and player.
+_Important!_ The BackButton should be used only in single-player stages
+and when the logic isn't pushing stage updates. That is, you need to
+change default [step rules](Synchronization-v5) for both the logic and
+player.
 
 #### Logic as Observer
 
