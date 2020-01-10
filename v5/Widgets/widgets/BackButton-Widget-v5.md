@@ -65,7 +65,8 @@ step-specific actions and there is only one client per logic.
 
 ##### player.js
 ```js
-// Setting the SOLO rule.
+// Setting the SOLO rule: game steps each time node.done() is called,
+// ignoring the state of other clients.
 const ngc = require('nodegame-client');
 stager.setDefaultStepRule(ngc.stepRules.SOLO);
 
@@ -81,7 +82,10 @@ stager.setOnInit(function() {
 
 ##### logic.js
 ```js
-// Setting the SOLO rule.
+
+// Setting the SOLO rule: game steps each time node.done() is called,
+// ignoring the state of other clients. 
+// However the logic will never call node.done() and remain in step 1.1.1.
 const ngc = require('nodegame-client');
 stager.setDefaultStepRule(ngc.stepRules.SOLO);
 
