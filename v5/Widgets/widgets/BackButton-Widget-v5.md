@@ -49,7 +49,7 @@ stager.setDefaultStepRule(ngc.stepRules.SOLO);
 const ngc = require('nodegame-client');
 stager.setDefaultStepRule(ngc.stepRules.SOLO);
 
-// Example of step-specific action.
+// Example of step-specific actions defined in the init function.
 stager.setOnInit(function() {
     // Waits for DECISION throughout the whole game.
     node.on.data('DECISION', function(msg) { ... });
