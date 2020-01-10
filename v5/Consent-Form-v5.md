@@ -262,8 +262,7 @@ non-public information, whether yours or a third party's without notifying
 
 <p>
 You accept the risks described above and whatever consequences may come of
-those risks, however unlikely, unless caused by our negligence or
-intentional misconduct.
+those risks, however unlikely, unless caused by our negligence or intentional misconduct.
 </p>
 
 <p>
@@ -295,7 +294,7 @@ the terms set forth above.
 
 <p>
 Should you have any questions concerning this project, please contact
-Dr. Stefano Balietti at decisionresearchlab@outlook.com. Please confirm
+{EXPERIMENTER_NAME} at {EXPERIMENTER_EMAIL}. Please confirm
 your acceptance by clicking "Yes, I agree" below.
 </p>
 
