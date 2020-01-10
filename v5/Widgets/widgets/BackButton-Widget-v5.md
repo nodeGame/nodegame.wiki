@@ -19,10 +19,10 @@ of a every new stage if setting `acrossStages` is false.
 
 ### Setup
 
-_Important!_ The BackButton should be used only in single-player stages
-and when the logic isn't pushing stage updates. That is, you need to
-change default [step rules](Synchronization-v5) for both the logic and
-player.
+_Important!_ The BackButton should be used only in single-player
+stages and when the logic isn't pushing stage updates. That is, you
+need to change the default [step rules](Synchronization-v5) to set the
+logic act either as an _observer_ or a _follower_.
 
 #### Logic as Observer
 
