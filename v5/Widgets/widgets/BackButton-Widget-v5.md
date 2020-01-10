@@ -70,6 +70,8 @@ const ngc = require('nodegame-client');
 stager.setDefaultStepRule(ngc.stepRules.SOLO);
 
 stager.setOnInit(function() {
+
+    // Last instruction in the init function.
     // Game must be started manually.
    setTimeout(function() {
        node.game.start();
