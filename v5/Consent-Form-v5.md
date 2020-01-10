@@ -31,11 +31,9 @@ Consent Form Here -->` with your own consent form.
     </div>
     <div id="consent">
     
-      <!-- Begin Consent Form-->
-      
+    
       <!-- Insert Consent Form Here -->
       
-      <!-- End Consent Form-->
     
       <!-- Print Consent Form -->
       <p>
