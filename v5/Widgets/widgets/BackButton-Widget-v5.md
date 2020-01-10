@@ -6,7 +6,6 @@
 <figure>
   <img src="http://nodegame.org/images/wiki/v5/back-button-widget.jpeg" alt="Illustration of the BackButton widget">
   <br>
-  <figcaption>The BackButton is a customizable button to step back the game.</figcaption>
 </figure>
 
 ## Introduction
@@ -15,12 +14,87 @@ The BackButton is a customizable button that brings the game one step
 back.
 
 The button is automatically disabled for all steps in which the user
-is not allowed to go back, such as the first one or at the beginning
-of a new stage if setting `acrossStages` is false.
+is not allowed to go back, such as the initial step, or the first step
+of a every new stage if setting `acrossStages` is false.
 
-_Important!_ The button should be used only in single-player
-experiments, in which the logic is not "leading the game," but simply
-waits for the players moves. TODO: add examples.
+### Usage
+
+_Important!_ The button should be used only in single-player stages
+and when the logic isn't pushing stage updates. There are two ways of
+implementing this situation and both involves setting the [step
+rules](Synchronization-v5) for both the logic and player.
+
+#### Logic as Observer
+
+The player is free to move back and forth the steps, while the logic
+always remains at stage 1.1.1. 
+
+This setting is useful when there from none to just a few
+step-specific actions by the logic; those actions can be defined in
+the init function.
+
+This setting is also useful when there is a single logic serving
+multiple independent clients.
+
+**player.js**
+```js
+// Setting the SOLO rule.
+const ngc = require('nodegame-client');
+stager.setDefaultStepRule(ngc.stepRules.SOLO);
+```
+
+***logic.js**
+```js
+// Setting the SOLO rule.
+const ngc = require('nodegame-client');
+stager.setDefaultStepRule(ngc.stepRules.SOLO);
+
+// Example of step-specific action.
+stager.setOnInit(function() {
+    // Waits for DECISION throughout the whole game.
+    node.on.data('DECISION', function(msg) { ... });
+});
+```
+
+
+#### Logic as Follower
+
+The player is free to move back and forth the steps, and the logic
+always follows suit. This setting is useful when there many
+step-specific actions and there is only one client per logic.
+
+**player.js**
+```js
+// Setting the SOLO rule.
+const ngc = require('nodegame-client');
+stager.setDefaultStepRule(ngc.stepRules.SOLO);
+
+stager.setOnInit(function() {
+    // Game must be started manually.
+   setTimeout(function() {
+       node.game.start();
+   });
+});
+```
+
+***logic.js**
+```js
+// Setting the SOLO rule.
+const ngc = require('nodegame-client');
+stager.setDefaultStepRule(ngc.stepRules.SOLO);
+
+stager.setOnInit(function() {
+    // Keep the logic in sync with the player manually.
+    node.on('in.say.PLAYER_UPDATE', function(msg) {
+        if (msg.text === 'stage') {
+            setTimeout(function() {
+                node.game.gotoStep(msg.data.stage);
+            });
+        }
+    });
+});
+```
+
 
 ## Main Options
 
