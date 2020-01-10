@@ -219,7 +219,7 @@ another investigator for future use without additional consent.
   concerns within {DAYS_TO_ANSWER} days. For additional information on how {COMPANY}
   handles your personal information, please see
   the <a href="{LINK_TO_PRIVACY_STATEMENT}"
-  target="_blank">{COMPANY}Privacy Statement</a>.
+  target="_blank">{COMPANY} Privacy Statement</a>.
 </p>
 
 <h3>RESEARCH RESULTS & FEEDBACK</h3>
@@ -250,9 +250,8 @@ non-public information, whether yours or a third party's without notifying
 <h3>BENEFITS AND RISKS</h3>
 
 <ul>
-  <li><strong>Benefits:</strong> The research team expects to better
-  understand people's attitudes towards wealth redistribution by the
-  government. You will receive any public benefit that may come these
+  <li><strong>Benefits:</strong> The research team expects to {EXP_BENEFITS}.
+  You will receive any public benefit that may come these
   Research Results being shared with the greater scientific
   community.</li>
 
@@ -317,6 +316,8 @@ Note that some variables template-specific.
   decisions" might suffice),
 - {EXP_DESCR}: a more verbose description of the different stages of
   the experiment,
+- {EXP_BENEFITS}: a verbose description of the benefits for society
+  and science for conducting your study,
 - {RESEARCH_LAB}: the name of your research group,
 - {PRIVACY_CONTACT}: the person at your institution answering privacy
   concerns,
