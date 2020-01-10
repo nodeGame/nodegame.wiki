@@ -86,7 +86,7 @@ stager.setOnInit(function() {
 // Setting the SOLO rule: game steps each time node.done() is called,
 // ignoring the state of other clients. 
 // The logic will never call node.done() explicitely, and instead will
-// wait for a stage update from the client and follow it to the same step.
+// wait for a stage update from the client and move to the same step.
 const ngc = require('nodegame-client');
 stager.setDefaultStepRule(ngc.stepRules.SOLO);
 
