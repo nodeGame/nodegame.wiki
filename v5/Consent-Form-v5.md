@@ -2,31 +2,67 @@
 - version: 5.x
 
 It is strongly recommended that you always ask dor the participants'
-informed consent to participate in a study.
+informed consent to participate in a study. 
+
+## Main Page
+
+Below is the page template, in which you need to replace `<!-- Insert
+Consent Form Here -->` with your own consent form.
+
+```html
+<!doctype html>
+<link rel="stylesheet" href="/lib/bootstrap/bootstrap.min.css" />
+<link rel='stylesheet' href='/stylesheets/nodegame.css'></link>
+<style>
+  #consent h3 { color: chocolate };
+</style>
+<body>
+  <div id="container">
+    <div id="notAgreed" style="display: none; margin-top: 30px; font-size: 24px;">
+      <p>
+        You have chosen to <strong>not participate</strong> in this study,
+        therefore you have been disconnected and you can now return the HIT.
+      </p>
+      <p>
+        Thank you for your interest, we hope to have you as a participant in our
+        future studies.
+      </p>
+      <button class="btn" id="show-consent">Show Consent Form</button>
+    </div>
+    <div id="consent">
+    
+      <!-- Begin Consent Form-->
+      
+      <!-- Insert Consent Form Here -->
+      
+      <!-- End Consent Form-->
+    
+      <!-- Print Consent Form -->
+      <p>
+        <br/> <input class="btn" type="button" value="Print this page"
+        onclick="window.print()" /> <br/> <br/>
+      </p>
+    
+      <!-- Buttons to express consent -->
+      <strong>Do you understand and consent to these terms?</strong><br/>
+      
+      <div style="margin-top: 20px;">
+        <button class="btn-copy btn-info-copy" id="agree"> Yes, I Agree
+        </button>
+      
+        <button class="btn-copy btn-info-copy" id="notAgree">
+          No thanks, I do not want to do this HIT
+        </button>
+      </div>
+    </div>
+</body>
+```
+
+## Consent Forms
 
 Below you can find two informed consent templates for university and
 corporate research. Just replace the text in curly brackets with the
 information which is relevant for you.
-
-**List of Variables to Replace** (some are template specific)
-
-- {EXP_PURPOSE}: the purpose of your experiment (try to not give away
-  too much, a generic text such as "to study how groups perform
-  decisions" might suffice),
-- {RESEARCH_LAB}: the name of your research group,
-- {PRIVACY_CONTACT}: the person at your institution answering privacy
-  concerns,
-- {EXPERIMENTER_NAME}: this is you,
-- {EXPERIMENTER_EMAIL}: the email you want participants to write to in
-  case of issues with the study,
-- {IRB_APPROVAL}: the person/body that approved your study, add the
-  approval number if any,
-- {FUNDING_SCHEME}: the funding declaration,
-- {CURRENCY}: the currency in which you pay participants,
-- {COMPANY}: the name of the company which commissioned the study,
-- {DAYS_TO_ANSWER}: expected number of days to answer an email,
-- {LINK_TO_PRIVACY_STATEMENT}: an hyperlink to an official privacy
-  statement.
 
 ### Scientific Research Consent Form Template
 
@@ -281,48 +317,29 @@ look forward to your research session.
 </p>
 ```
 
+### List of Variables to Replace
+
+Note that some variables template-specific.
+
+- {EXP_PURPOSE}: the purpose of your experiment (try to not give away
+  too much, a generic text such as "to study how groups perform
+  decisions" might suffice),
+- {RESEARCH_LAB}: the name of your research group,
+- {PRIVACY_CONTACT}: the person at your institution answering privacy
+  concerns,
+- {EXPERIMENTER_NAME}: this is you,
+- {EXPERIMENTER_EMAIL}: the email you want participants to write to in
+  case of issues with the study,
+- {IRB_APPROVAL}: the person/body that approved your study, add the
+  approval number if any,
+- {FUNDING_SCHEME}: the funding declaration,
+- {CURRENCY}: the currency in which you pay participants,
+- {COMPANY}: the name of the company which commissioned the study,
+- {DAYS_TO_ANSWER}: expected number of days to answer an email,
+- {LINK_TO_PRIVACY_STATEMENT}: an hyperlink to an official privacy
+  statement.
+
 ### Accept/Reject Informed Consent
-
-You can add interaction to the consent page, if you incapsulate your
-consent form in the <div> below.
-
-```html
-<div id="notAgreed" style="display: none; margin-top: 30px; font-size: 24px;">
-  <p>
-    You have chosen to <strong>not participate</strong> in this study,
-    therefore you have been disconnected and you can now return the HIT.
-  </p>
-  <p>
-    Thank you for your interest, we hope to have you as a participant in our
-    future studies.
-  </p>
-  <button class="btn" id="show-consent">Show Consent Form</button>
-</div>
-<div id="consent">
-
-  <!-- -->
-  <!-- Insert Consent Form Here -->
-  <!-- -->
-
-  <!-- Print Consent Form -->
-  <p>
-    <br/> <input class="btn" type="button" value="Print this page"
-    onclick="window.print()" /> <br/> <br/>
-  </p>
-
-  <!-- Buttons to express consent -->
-  <strong>Do you understand and consent to these terms?</strong><br/>
-  
-  <div style="margin-top: 20px;">
-    <button class="btn-copy btn-info-copy" id="agree"> Yes, I Agree
-    </button>
-  
-    <button class="btn-copy btn-info-copy" id="notAgree">
-      No thanks, I do not want to do this HIT
-    </button>
-  </div>
-</div>
-```
 
 In the `player.js` you then simply add:
 
