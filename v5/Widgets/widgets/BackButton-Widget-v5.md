@@ -29,21 +29,21 @@ to set the logic as either _observer_ or _follower_.
 The player is free to move back and forth the steps, while the logic
 always remains at stage 1.1.1. 
 
-This configuration is useful when there none or just a few
-step-specific actions by the logic which can be defined in the init
+This configuration is useful when there are none or just a few
+step-specific actions by the logic, which can be defined in the init
 function.
 
 Furthermore, this configuration is also useful when there is a single
 logic serving multiple independent clients.
 
-**player.js**
+##### player.js
 ```js
 // Setting the SOLO rule.
 const ngc = require('nodegame-client');
 stager.setDefaultStepRule(ngc.stepRules.SOLO);
 ```
 
-**logic.js**
+##### logic.js
 ```js
 // Setting the SOLO rule.
 const ngc = require('nodegame-client');
@@ -63,7 +63,7 @@ The player is free to move back and forth the steps, and the logic
 always follows suit. This setting is useful when there many
 step-specific actions and there is only one client per logic.
 
-**player.js**
+##### player.js
 ```js
 // Setting the SOLO rule.
 const ngc = require('nodegame-client');
@@ -79,7 +79,7 @@ stager.setOnInit(function() {
 });
 ```
 
-***logic.js**
+##### logic.js
 ```js
 // Setting the SOLO rule.
 const ngc = require('nodegame-client');
