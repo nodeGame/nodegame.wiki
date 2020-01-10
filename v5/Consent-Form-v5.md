@@ -1,8 +1,8 @@
 - status: complete
 - version: 5.x
 
-It is strongly recommended that you always ask dor the participants'
-informed consent to participate in a study. 
+It is strongly recommended that you always ask for the participants'
+informed consent to participate in a study.
 
 ## Main Page
 
