@@ -43,7 +43,7 @@ const ngc = require('nodegame-client');
 stager.setDefaultStepRule(ngc.stepRules.SOLO);
 ```
 
-***logic.js**
+**logic.js**
 ```js
 // Setting the SOLO rule.
 const ngc = require('nodegame-client');
