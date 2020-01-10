@@ -161,7 +161,7 @@ Ethics Advisory Board.
 
 <p>
   Thank you for deciding to volunteer in a {COMPANY} project. The
-  purpose of this project is {EXP_PURPOSE},
+  purpose of this project is {EXP_PURPOSE}.
 </p>
 
 <p>
@@ -186,11 +186,7 @@ participate. Read this information carefully.
 </p>
 
 <p>
-During this project, the following will happen: (i) first, you will
-complete a demographics and general interests survey; (ii) then, you will
-complete a survey on your attitudes towards wealth redistribution by the
-government; (iii) you may be asked to write down your views and/or to
-discuss them with another participant.
+During this project, the following will happen: {EXP_DESCR}.
 </p>
 
 <h3>PERSONAL INFORMATION</h3>
@@ -319,6 +315,8 @@ Note that some variables template-specific.
 - {EXP_PURPOSE}: the purpose of your study (try to not give away
   too much, a generic text such as "to study how groups perform
   decisions" might suffice),
+- {EXP_DESCR}: a more verbose description of the different stages of
+  the experiment,
 - {RESEARCH_LAB}: the name of your research group,
 - {PRIVACY_CONTACT}: the person at your institution answering privacy
   concerns,
