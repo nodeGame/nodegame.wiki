@@ -174,7 +174,7 @@ participate. Read this information carefully.
 
 <h3>TITLE OF RESEARCH PROJECT</h3>
 
-Opinion Survey on Wealth Redistribution by the Government.
+{EXP_TITLE}
 
 <h3>PROCEDURES</h3>
 
@@ -315,7 +315,8 @@ look forward to your research session.
 
 Note that some variables template-specific.
 
-- {EXP_PURPOSE}: the purpose of your experiment (try to not give away
+- {EXP_TITLE}: a concise title for the study,
+- {EXP_PURPOSE}: the purpose of your study (try to not give away
   too much, a generic text such as "to study how groups perform
   decisions" might suffice),
 - {RESEARCH_LAB}: the name of your research group,
