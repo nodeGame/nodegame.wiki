@@ -38,15 +38,17 @@ logic serving multiple independent clients.
 
 ##### player.js
 ```js
-// Setting the SOLO rule.
+// Setting the SOLO rule: game steps each time node.done() is called,
+// ignoring the state of other clients.
 const ngc = require('nodegame-client');
 stager.setDefaultStepRule(ngc.stepRules.SOLO);
 ```
 
 ##### logic.js
 ```js
-// Setting the SOLO rule.
-const ngc = require('nodegame-client');
+// Setting the SOLO rule: game steps each time node.done() is called,
+// ignoring the state of other clients. 
+// The logic will never call node.done() and remain in step 1.1.1.
 stager.setDefaultStepRule(ngc.stepRules.SOLO);
 
 // Example of step-specific actions defined in the init function.
@@ -71,7 +73,6 @@ const ngc = require('nodegame-client');
 stager.setDefaultStepRule(ngc.stepRules.SOLO);
 
 stager.setOnInit(function() {
-
     // Last instruction in the init function.
     // Game must be started manually.
    setTimeout(function() {
@@ -82,10 +83,10 @@ stager.setOnInit(function() {
 
 ##### logic.js
 ```js
-
 // Setting the SOLO rule: game steps each time node.done() is called,
 // ignoring the state of other clients. 
-// However the logic will never call node.done() and remain in step 1.1.1.
+// The logic will never call node.done() explicitely, and instead will
+// wait for a stage update from the client and follow it to the same step.
 const ngc = require('nodegame-client');
 stager.setDefaultStepRule(ngc.stepRules.SOLO);
 
