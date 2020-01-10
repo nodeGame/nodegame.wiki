@@ -30,24 +30,24 @@ Consent Form Here -->` with your own consent form.
       <button class="btn" id="show-consent">Show Consent Form</button>
     </div>
     <div id="consent">
-    
-    
+
+
       <!-- Insert Consent Form Here -->
-      
-    
+
+
       <!-- Print Consent Form -->
       <p>
         <br/> <input class="btn" type="button" value="Print this page"
         onclick="window.print()" /> <br/> <br/>
       </p>
-    
+
       <!-- Buttons to express consent -->
       <strong>Do you understand and consent to these terms?</strong><br/>
-      
+
       <div style="margin-top: 20px;">
         <button class="btn-copy btn-info-copy" id="agree"> Yes, I Agree
         </button>
-      
+
         <button class="btn-copy btn-info-copy" id="notAgree">
           No thanks, I do not want to do this HIT
         </button>
@@ -87,7 +87,7 @@ information which is relevant for you.
 <p>
   <strong>There are no foreseeable risks or discomforts to you
     for taking part in this study.</strong> We anticipate that
-  it will take about 
+  it will take about
   <em><span id="time"></span> minutes</em> to complete this
   task. However, you will only be rewarded for completing
   the task, not for the length of time you participate.
@@ -146,8 +146,7 @@ information which is relevant for you.
   <strong>By clicking
     below you are indicating that you consent to participate in this study. Please print out
     a copy of this consent form for your records.</strong>
-</p>               
-<!-- End Consent Form -->
+</p>
 ```
 
 ### Corporate Research Consent Form Template
@@ -369,6 +368,6 @@ stager.extendStep('consent', {
 });
 ```
 
-## Go Back to 
+## Go Back to
 
 * [Home](Home)
