@@ -13,6 +13,11 @@ provided.
 
 ### Go-Live checklist
 
+#### Informed Consent
+
+Have you already inserted an inform consent page in your experiment?
+If not, you can use one of the [default templates](Consent-Form-v5).
+
 #### Channel Options
 
 In file `channel/channel.settings.js`:
