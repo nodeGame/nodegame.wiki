@@ -62,7 +62,7 @@ Below you can find two informed consent templates for university and
 corporate research. Just replace the text in curly brackets with the
 information which is relevant for you.
 
-### Scientific Research Consent Form Template
+### University Research Consent Form Template
 
 ```html
 <p>
@@ -315,7 +315,7 @@ look forward to your research session.
 </p>
 ```
 
-### List of Variables to Replace
+### Explanations of Variables to Replace
 
 Note that some variables template-specific.
 
@@ -337,7 +337,7 @@ Note that some variables template-specific.
 - {LINK_TO_PRIVACY_STATEMENT}: an hyperlink to an official privacy
   statement.
 
-### Accept/Reject Informed Consent
+### Accept/Reject the Informed Consent
 
 In the `player.js` you then simply add:
 
