@@ -3,16 +3,18 @@
 - follows from: [Step Callback Functions](Step-Callback-Functions-v5)
 
 
-The player-list is a special object containing the list of clients
-currently connected in a game room. It is accessible as a property of
-the `node.game` object.
+The player list is a special object containing the list of all the
+clients _currently connected_ to a game room. It is accessible as a
+property of the `node.game` object.
 
 ```javascript
 node.game.playerList;
-node.game.pl; // Shortcut to playerList.
+node.game.pl; // Shorthand alias for playerList.
 ```
 
-When a player disconnects it is removed from the player-list.
+### Usage
+
+When a player disconnects it gets removed from the player list.
 
 ```javascript
 node.game.pl.size(); // 5 players.
@@ -20,17 +22,27 @@ node.game.pl.size(); // 5 players.
 node.game.pl.size(); // 4 players.
 ```
 
-The player-list contains objects of type `Player`, which can be
+To access the players in a two-player game:
+
+```javascript
+var player1 = node.game.pl.first();
+var player2 = node.game.pl.last();
+// Get the ids of the players.
+var id1 = player1.id;
+var id2 = player2.id;
+```
+
+The player list contains objects of type `Player`, which can be
 accessed if the id is of the player is known.
 
 ```javascript
 var player;
-if (node.game.pl.exist('ID') {
-    player = node.game.pl.get('ID');
+if (node.game.pl.exist('PID') {
+    player = node.game.pl.get('PID');
     console.log(player);
     
     // Player {    
-    //     id: "ID",
+    //     id: "PID",
     //     sid: "ZmjmT_A6VQhTpY2CAAAA",
     //     clientType: null,
     //     stage: { stage: 1, step: 2, round: 1 },
@@ -56,6 +68,14 @@ if (node.game.pl.exist('ID') {
 ```
 
 
+If you have a multi-player game, you can get an array of all ids using
+querying the `id` index
+
+```js
+var ids = node.game.pl.id.getAllKeys();
+```
+
+
 It is also possible to cycle through all connected players in a game,
 for example to send each a message.
 
@@ -65,11 +85,20 @@ node.game.pl.each(function(player) {
 });
 ```
 
-_Important_: for security reason, normally only the logic
-[client types](Client-Types-v5) receive player-list updates. So, the
-player-list object in player client types is usually empty. To change
-this behavior edit the `notify` property inside the
-[channel configuration file](Channel-Configuration-v5).
+### NDDB
+
+The player list object is an instance of the
+[NDDB](https://github.com/nodeGame/NDDB) database, so all the NDDB
+methods are available to the player list ast well.
+
+
+### Player vs Logic
+
+_Important_: for security reason, normally only the logic [client
+types](Client-Types-v5) receive player list updates. So, the player
+list object in player client types is usually empty. To change this
+behavior edit the `notify` property inside the [channel configuration
+file](Channel-Configuration-v5).
 
 ## Next
 
