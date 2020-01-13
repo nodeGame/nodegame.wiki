@@ -42,7 +42,7 @@ var ids = node.game.pl.id.getAllKeys();
 
 
 It is also possible to cycle through all connected players in a game,
-for example to send each a message.
+for example to send a message to every player.
 
 ```javascript
 node.game.pl.each(function(player) {
