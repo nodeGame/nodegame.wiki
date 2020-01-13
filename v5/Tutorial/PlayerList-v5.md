@@ -20,13 +20,6 @@ node.game.pl.size(); // 5 players.
 node.game.pl.size(); // 4 players.
 ```
 
-### NDDB
-
-The player list object is an instance of the
-[NDDB](https://github.com/nodeGame/NDDB) database, so all the NDDB
-methods are available to the player list ast well.
-
-
 ### Usage
 
 To access the players in a two-player game:
@@ -38,6 +31,26 @@ var player2 = node.game.pl.last();
 var id1 = player1.id;
 var id2 = player2.id;
 ```
+
+
+If you have a multi-player game, you can get an array of all ids using
+querying the `id` index
+
+```js
+var ids = node.game.pl.id.getAllKeys();
+```
+
+
+It is also possible to cycle through all connected players in a game,
+for example to send each a message.
+
+```javascript
+node.game.pl.each(function(player) {
+    node.say('hello!', player.id);
+});
+```
+
+### Player Objects
 
 The player list contains objects of type `Player`, which can be
 accessed if the id is of the player is known.
@@ -74,23 +87,11 @@ if (node.game.pl.exist('PID') {
     // };
 ```
 
+### NDDB
 
-If you have a multi-player game, you can get an array of all ids using
-querying the `id` index
-
-```js
-var ids = node.game.pl.id.getAllKeys();
-```
-
-
-It is also possible to cycle through all connected players in a game,
-for example to send each a message.
-
-```javascript
-node.game.pl.each(function(player) {
-    node.say('hello!', player.id);
-});
-```
+The player list object is an instance of the
+[NDDB](https://github.com/nodeGame/NDDB) database, so all the NDDB
+methods are available to the player list ast well.
 
 ### Player vs Logic
 
