@@ -12,8 +12,6 @@ node.game.playerList;
 node.game.pl; // Shorthand alias for playerList.
 ```
 
-### Usage
-
 When a player disconnects it gets removed from the player list.
 
 ```javascript
@@ -21,6 +19,15 @@ node.game.pl.size(); // 5 players.
 // One player disconnects.
 node.game.pl.size(); // 4 players.
 ```
+
+### NDDB
+
+The player list object is an instance of the
+[NDDB](https://github.com/nodeGame/NDDB) database, so all the NDDB
+methods are available to the player list ast well.
+
+
+### Usage
 
 To access the players in a two-player game:
 
@@ -84,13 +91,6 @@ node.game.pl.each(function(player) {
     node.say('hello!', player.id);
 });
 ```
-
-### NDDB
-
-The player list object is an instance of the
-[NDDB](https://github.com/nodeGame/NDDB) database, so all the NDDB
-methods are available to the player list ast well.
-
 
 ### Player vs Logic
 
