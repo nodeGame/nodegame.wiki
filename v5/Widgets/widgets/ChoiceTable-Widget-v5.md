@@ -18,7 +18,7 @@ selectable choice.
 ## Main Options
 
 - **orientation**: orientation of the table: vertical ('V') or
-    horizontal ('H')
+    horizontal ('H').
 
 - **choices**: the array of available choices. Elements inside the
     array can be of type: string, number, or array. If array, the
@@ -49,10 +49,10 @@ selectable choice.
     all clickable cells (to the left, or on top, depending on
     orientation) with the content of this option.
 
-- **mainText**: a text to be displayed above the table
+- **mainText**: a text to be displayed above the table.
 
 - **freeText**: if TRUE, a textarea will be added under the table,
-    if 'string', the text will be added inside the textarea
+    if 'string', the text will be added inside the textarea.
 
 - **timeFrom**: The timestamp as recorded by
     [`node.timer.setTimestamp`](Timer-API-v5) or FALSE, to measure
