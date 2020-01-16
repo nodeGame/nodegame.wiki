@@ -20,12 +20,14 @@ selectable choice.
 - **orientation**: orientation of the table: vertical ('V') or
     horizontal ('H').
 
-- **choices**: the array of available choices. Elements inside the
-    array can be of type: string, number, or array. If array, the
-    first element is the 'value' (incorporated in the `id` field) and
-    the second the text to display as choice. However, if a custom
-    `renderer` function is defined there are no restriction on the
-    format.
+- **choices**: the array of available choices. It may contain elements
+    of type: string, number, HTML element, or array. If array, the
+    first element is the value (string or number), and the second one
+    is the display (string, number or HTML element) to
+    display. However, if a custom `renderer` function is defined there
+    are no restriction on the format of choices. As of nodeGame
+    v5.6.4+, it also accepts choices as objects: `{ value: 'x',
+    display: 'y' }`.
 
 - **requiredChoice**: how many choices must selected (TRUE=1); this is
     a lower bound, an higher number of select choices is allowed, as
@@ -58,6 +60,11 @@ selectable choice.
     [`node.timer.setTimestamp`](Timer-API-v5) or FALSE, to measure
     absolute time for current choice. Default: from the beginning of
     current step.
+    
+- **onclick**: a custom onclick listener function. Receives 3 input
+  parameters: the value of the clicked choice, whether it was a remove
+  action, and the reference to the corresponding TD object; context is
+  `this` instance.
 
 
 ### Additional Options
@@ -65,9 +72,6 @@ selectable choice.
 - **group**: the name of the group (number or string), if any.
 
 - **groupOrder**: the order of the table in the group, if any.
-
-- **onclick**: a custom onclick listener function. Context is `this`
-    instance.
 
 - **renderer**: A callback function that fills in the content of each
          table cell. It receives three input parameters:
@@ -81,6 +85,10 @@ selectable choice.
 
 - **className**: the className of the table (string, array), or false
     to have none.
+
+- **listener**: the main onclick listener, handling all the update
+  operations and finally calling the custom onclick listener.
+
 
 ## Main methods
 
@@ -112,6 +120,13 @@ selectable choice.
          specified), then it resets the state of the widgets before
          returning. If object, it is passed directly to the `reset`
          method. Default: FALSE.
+    - processChoice: a function that receives in input a choice and
+         returns its updated value.
+    - addValue: if FALSE, it does not add a .value property. Default
+        TRUE.
+    - sortValue: If TRUE and multiple choices are allowed, the values
+        in the `.value` property are sorted alphabetically. Note! The
+        choices array is not sorted. Default: TRUE.
 
 - **setValues(opts)**: sets values in the choice table as specified by
     the options:
@@ -122,7 +137,7 @@ selectable choice.
     paradata. Parameter `opts` is an object that may contain:
        - shuffleChoices: If TRUE, choices are shuffled. Default: FALSE.
 
-- **shuffle()**: shuffles the order of the choices
+- **shuffle()**: shuffles the order of the choices.
 
 ## Return Value
 

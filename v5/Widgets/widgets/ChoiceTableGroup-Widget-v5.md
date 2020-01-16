@@ -23,6 +23,10 @@ column) is composed of selectable cells of a
 array of configuration objects for each choice table.
 - **shuffleItems**: TRUE, if items should be added in random order to
     the page.
+- **onclick**: a custom onclick listener function. Receives 4 input
+  parameters: the id of the choicetable clicked, value of the clicked
+  choice, whether it was a remove action, and the reference to the
+  corresponding TD object; context is `this` instance.
 
 The remaining options are the same as for
 [ChoiceTable](ChoiceTable-Widget-v5), and are inherited by each choice
@@ -33,6 +37,7 @@ must be the same for all:
 
 - the `orientation` must be the same (vertical or horizontal).
 - the number of available `choices`.
+
 
 
 ## Main methods
