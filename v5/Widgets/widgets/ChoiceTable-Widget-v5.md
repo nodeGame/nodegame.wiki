@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/choice-table--widget.jpg" alt="Illustration of the ChoiceTable widget">
+  <img src="http://nodegame.org/images/wiki/v5/choice-table-widget.jpg" alt="Illustration of the ChoiceTable widget">
   <br>
   <figcaption>The ChoiceTable widget can keep one or multiple options
   selected at the same.</figcaption>
@@ -25,8 +25,8 @@ selectable choice.
     first element is the value (string or number), and the second one
     is the display (string, number or HTML element). However, if a
     custom `renderer` function is defined there are no restriction on
-    the format of choices. As of nodeGame v5.6.4+, choices can also be
-    objects of the type: `{ value: 'x', display: 'y' }`.
+    the format of choices. As of nodeGame v5.6.4+, choices can also
+    contain objects of the type: `{ value: 'x', display: 'y' }`.
 
 - **requiredChoice**: how many choices must selected (TRUE=1); this is
     a lower bound, an higher number of select choices is allowed, as
@@ -145,8 +145,10 @@ The return value is an object containing the following properties:
 - **id**: The id of the widget.
 - **attempts**: If a correct value is specified, all attempts to guess
     it are saved in this array.
-- **choice**: The current choice, that is the position in the original
+- **choice**: The current choice/s, that is the position/s in the original
     choices array.
+- **value**: The current value/s, that is the display text or the
+    value specified in the choices array.
 - **isCorrect**: if a correct choice is specified, or simply any choice
     is required, this variable is TRUE if the requirement is satisfied.
 - **nClicks**: the total number of clicks across all choices
@@ -183,7 +185,7 @@ ageForm.getValues();
 // };
 
 
-// Example with custom values.
+// Example with custom value different from display.
 
 var socialMediaForm = node.widgets.append('ChoiceTable', root, {
     id: 'socialmedia',
