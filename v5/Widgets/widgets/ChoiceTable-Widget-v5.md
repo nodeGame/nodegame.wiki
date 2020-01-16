@@ -23,11 +23,10 @@ selectable choice.
 - **choices**: the array of available choices. It may contain elements
     of type: string, number, HTML element, or array. If array, the
     first element is the value (string or number), and the second one
-    is the display (string, number or HTML element) to
-    display. However, if a custom `renderer` function is defined there
-    are no restriction on the format of choices. As of nodeGame
-    v5.6.4+, it also accepts choices as objects: `{ value: 'x',
-    display: 'y' }`.
+    is the display (string, number or HTML element). However, if a
+    custom `renderer` function is defined there are no restriction on
+    the format of choices. As of nodeGame v5.6.4+, choices can also be
+    objects of the type: `{ value: 'x', display: 'y' }`.
 
 - **requiredChoice**: how many choices must selected (TRUE=1); this is
     a lower bound, an higher number of select choices is allowed, as
@@ -182,6 +181,32 @@ ageForm.getValues();
 //     nClicks: 2,
 //     time: 2555
 // };
+
+
+// Example with custom values.
+
+var socialMediaForm = node.widgets.append('ChoiceTable', root, {
+    id: 'socialmedia',
+    mainText: 'How much time do you spend on social media?',
+    choices: [
+        [ 'very', 'I am a very active user' ],
+        [ 'somewhat', 'I am a somewhat active user' ],
+        [ 'rarely', 'I rarely use them' ],
+        [ 'never', 'I never use them' ]
+   ]
+});
+
+ageForm.getValues();
+// Object {
+//     id: "socialmedia",
+//     attempts: [],
+//     choice: "1"
+//     isCorrect: true,
+//     value:  "somewhat",
+//     nClicks: 1,
+//     time: 1000
+// };
+
 ```
 
 ## Links
