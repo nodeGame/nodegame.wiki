@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/custominput-date-widget.jpg" alt="Illustration of the ChoiceTable widget">
+  <img src="http://nodegame.org/images/wiki/v5/choice-table--widget.jpg" alt="Illustration of the ChoiceTable widget">
   <br>
   <figcaption>The ChoiceTable widget can keep one or multiple options
   selected at the same.</figcaption>
