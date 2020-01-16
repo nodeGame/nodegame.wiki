@@ -69,7 +69,15 @@ selectable choice.
 - **onclick**: a custom onclick listener function. Context is `this`
     instance.
 
-- **renderer**: a function that will render the choices.
+- **renderer**: A callback function that fills in the content of each
+         table cell. It receives three input parameters:
+
+     - A td HTML element,
+     - A choice string/object
+     - The index of the choice element within the choices array
+
+    If may optionally return the _value_ for the choice (otherwise
+    the order in the choices array is used as value).
 
 - **className**: the className of the table (string, array), or false
     to have none.
@@ -86,7 +94,7 @@ selectable choice.
 
 - **unsetCurrentChoice(choice)**: programmatically unsets current
     choice/s. Notice: it does not update the display.
-    
+
 - **isChoiceCurrent(choice)**: TRUE is a choice is selected.
 
 - **getChoiceAtPosition(position)**: returns the choice which is at a
@@ -95,7 +103,7 @@ selectable choice.
 - **getValues(opts)**: returns the values for current selection and
     other paradata. Parameter `opts` optionally configures the return
     value:
-    
+
     - markAttempt: if TRUE, getting the value counts as an attempt
          to find the correct answer. Default: TRUE.
     - highlight: If TRUE, if current value is not the correct
