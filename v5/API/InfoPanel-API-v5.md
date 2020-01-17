@@ -20,7 +20,18 @@ closes the InfoPanel.</figcaption>
 
 ### Generate the Info Panel
 
-- **W.generateInfoPanel()**
+- **W.generateInfoPanel(root, options, force)**: Appends the Info Panel
+  to the page, adds a reference inside the `W` object, and returns
+  it. All input parameters are optional. The options object is
+  directly passed to the Info Panel constructor, and accepts the
+  following options (defaults):
+
+     - 'className': a class name for the info panel div (''),
+     - 'isVisible': if TRUE, the info panel is open immediately (false),
+     - 'onStep:' an action ('clear', 'open', 'close') to perform every
+       new step (null),
+     - 'onStage:' an action ('clear', 'open', 'close') to perform
+       every new stage (null).
 
 #### API methods
 
@@ -45,19 +56,20 @@ closes the InfoPanel.</figcaption>
 ```javascript
    // Generate the info panel object.
    var infoPanel = W.generateInfoPanel();
-   
+   // The reference W.infoPanel is automatically created.
+
    // Generate the toggle button and append it to the header.
    this.historyButton = infoPanel.createToggleButton('History');
    W.getHeader().appendChild(this.historyButton);
-   
+
    // Add a new div to the info panel.
-   this.historyDiv = document.createElement('div'); 
+   this.historyDiv = document.createElement('div');
    this.historyDiv.innerHTML = '<h3>Game history</h3>';
    infoPanel.infoPanelDiv.appendChild(this.historyDiv);
-```  
+```
 
 
 ## Sources
 
-- [Full source and documentation](http://nodegame.github.io/nodegame-window/docs/lib/InfoPanel.js.html)
+- [Info Panel](http://nodegame.github.io/nodegame-window/docs/lib/InfoPanel.js.html)
 
