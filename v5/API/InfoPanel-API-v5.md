@@ -20,11 +20,11 @@ closes the InfoPanel.</figcaption>
 
 ### Generate the Info Panel
 
-- **W.generateInfoPanel(root, options, force)**: Appends the Info Panel
-  to the page, adds a reference inside the `W` object, and returns
-  it. All input parameters are optional. The options object is
-  directly passed to the Info Panel constructor, and accepts the
-  following options (defaults):
+- **W.generateInfoPanel(root, options, force)**: Appends the Info
+  Panel to the page, adds a reference inside the `W` object, and
+  returns it. All input parameters are optional. The options object is
+  passed to the Info Panel constructor, and it accepts the following
+  options (defaults):
 
      - 'className': a class name for the info panel div (''),
      - 'isVisible': if TRUE, the info panel is open immediately (false),
