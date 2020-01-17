@@ -11,7 +11,7 @@ between header and main frame.
 
 <figure>
   <img src="http://nodegame.org/images/wiki/infopanel.jpeg" alt="Illustration of the InfoPanel widget">
-  <br>
+  <br><br>
   <figcaption>In the figure above, the InfoPanel is the area of between the
 header and the main frame, here displayng the "Round Results." In the header,
 you can see the InfoPanel toggle button labeled "History," which opens and
