@@ -156,7 +156,13 @@ stager.extendStep('end', {
             
             // If TRUE, console.log each bonus object
             // Default: false
-            print: true
+            print: true,
+            
+            // nodeGame 5.7.0+
+            // If TRUE, currently diconnected players are added to the
+            // printout and dump file.
+            // Default: false
+            addDisconnected: true
         });
 
         // Do something with eventual incoming data from EndScreen.
