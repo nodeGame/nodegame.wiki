@@ -27,7 +27,7 @@ to set the logic as either _observer_ or _follower_.
 #### Logic as Observer
 
 The player is free to move back and forth the steps, while the logic
-always remains at stage 1.1.1. 
+always remains at stage 1.1.1.
 
 This configuration is useful when there are none or just a few
 step-specific actions by the logic, which can be defined in the init
@@ -47,7 +47,7 @@ stager.setDefaultStepRule(ngc.stepRules.SOLO);
 ##### logic.js
 ```js
 // Setting the SOLO rule: game steps each time node.done() is called,
-// ignoring the state of other clients. 
+// ignoring the state of other clients.
 // The logic will never call node.done() and remain in step 1.1.1.
 stager.setDefaultStepRule(ngc.stepRules.SOLO);
 
@@ -71,33 +71,37 @@ step-specific actions and there is only one client per logic.
 // ignoring the state of other clients.
 const ngc = require('nodegame-client');
 stager.setDefaultStepRule(ngc.stepRules.SOLO);
-
-stager.setOnInit(function() {
-    // Last instruction in the init function.
-    // Game must be started manually.
-   setTimeout(function() {
-       node.game.start();
-   });
-});
 ```
 
 ##### logic.js
 ```js
 // Setting the SOLO rule: game steps each time node.done() is called,
-// ignoring the state of other clients. 
-// The logic will never call node.done() explicitely, and instead will
-// wait for a stage update from the client and move to the same step.
+// ignoring the state of other clients.
 const ngc = require('nodegame-client');
 stager.setDefaultStepRule(ngc.stepRules.SOLO);
 
+// Disabling step syncing for other clients: the logic does not
+// push step updates to other clients when it changes step.
+stager.setDefaultProperty('syncStepping', false);
+
+// In the init function, we set an event lister to manually follow
+// the clients to the same step.
 stager.setOnInit(function() {
-    // Keep the logic in sync with the player manually.
+    // The logic aits for a stage update from the client and then
+    // it moves to the same step.
     node.on('in.say.PLAYER_UPDATE', function(msg) {
         if (msg.text === 'stage') {
             setTimeout(function() {
                 node.game.gotoStep(msg.data.stage);
             });
         }
+    });
+
+    // Last instruction in the init function.
+    // Game on clients must be started manually
+    // (because syncStepping is disabled).
+    setTimeout(function() {
+        node.remoteCommand('start', node.game.pl.first().id);
     });
 });
 ```
@@ -126,7 +130,7 @@ object it may contains the following properties:
 - **text**: sets the text on the button.
 - **enableOnPlaying**: if FALSE a previously disabled button won't be re-enabled
   with a new step. Default: TRUE.
-  
+
 If the property is of type string, it is considered the text of the button.
 
 ## Usecase
