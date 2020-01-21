@@ -12,7 +12,7 @@
 EndScreen is a widget that displays standard information for the end of a game,
 as well as several user forms. It is generally used as a *Widget Step*.
 
-The email form and feedback form have client side data validation built in. 
+The email form and feedback form have client side data validation built in.
 
 ## Main Options
 
@@ -23,7 +23,7 @@ The email form and feedback form have client side data validation built in.
 - **totalWinCurrency**: The currency of the earnings. Default: 'USD'.
 - **totalWinCb**: A callback that receives an object with information such as total earnings, and returns the value to display as total win.
 - **email**: Options to be passed to the Email widget
-- **feedback**: Options to be passed to the Feedback widget 
+- **feedback**: Options to be passed to the Feedback widget
 
 ### Main texts options
 
@@ -60,7 +60,7 @@ stager.extendStep('end', {
                     errString: 'Please enter a valid email and retry'
                 }
             },
-            feedback: { minLength: 50 }             
+            feedback: { minLength: 50 }
         }
     }
 });
@@ -98,14 +98,43 @@ stager.extendStep('end', {
         gameRoom.computeBonus({
 
             // The names of the columns in the dump file.
-            // Default: [ 'id' 'access', 'exit', 'bonus' ]
-            header: [ 'id', 'type', 'workerid', 'hitid',
-                       'assignmentid', 'exit', 'bonus' ],
+            //
+            // The values for  each column are extracted from the
+            // client objects in the registry, property names are
+            // matched exactly. 
+            // 
+            // nodeGame 5.8.0+
+            // Furthermore, it is possible to
+            // specify a different property name by passing an array,
+            // instead of a string, where the first element is the
+            // name of the column in the dump file, and the second
+            // element is the name of the property in the client object.
+            // It is also possible to pass a function as second
+            // element, and in this case the return value is written
+            // to file.
+            //
+            // The default names included depend on other options.
+            // Default: [ 'id' 'type', 'bonus' ].
+            //
+            // If `amt` option is true or AMT information is found,
+            // the following fields are added:
+            // [ 'workerid', 'hitid', 'assignmentid', 'access',
+            //   'exit', 'approve', 'reject' ];
+            //
+            // If `addDisconnected` option is true, the following
+            // fields are added:
+            // [ 'disconnected', 'disconnectedStage' ].
+            //
+            header: [ 
+                'id', [ 'type', 'clientType' ], 'win',
+                [ 'approve', item => !item.disconnected ]
+            ],
 
+            // DEPRECATED 5.8.0+
             // The name of the keys in the registry object from which
-            // the values for the dump file are taken. If a custom
-            // header is provided, then it is equal to header.
-            // Default: [ 'id' 'AccessCode', 'ExitCode', winProperty ] || header
+            // the values for the dump file are taken.
+            // Default: equal to header.
+            //
             headerKeys: [ 'id', 'clientType', 'WorkerId',
                           'HITId', 'AssignmentId', 'ExitCode', 'win' ],
 
@@ -113,8 +142,8 @@ stager.extendStep('end', {
             // rate, and a new property named (winProperty+'Raw') is added.
             // Default: (settings.EXCHANGE_RATE || 1)
             exchangeRate: 1,
-            
-            // The name of the property holding the bonus.            
+
+            // The name of the property holding the bonus.
             // Default: 'win'
             winProperty: 'win',
 
@@ -130,15 +159,15 @@ stager.extendStep('end', {
             // before sending it.
             // Default: undefined
             cb: function(o) { o.win = o.win + 1 },
-            
+
             // If TRUE, sends the computed bonus to each client
             // Default: true
             say: true,
-            
+
             // If TRUE, writes a 'bonus.csv' file.
             // Default: true
             dump: true,
-            
+
             // If TRUE, it appends to an existing file (if found).
             // Default: false
             append: true,
@@ -148,26 +177,33 @@ stager.extendStep('end', {
             filter: function(client) {
                 return true; // keeps the client (else skips it).
             },
-            
+
             // An array of client objects to use instead of the clients
             // in the registry.
             // Default: undefined
             clients: [ client1, client2 ]
-            
+
             // If TRUE, console.log each bonus object
             // Default: false
             print: true,
-            
+
             // nodeGame 5.7.0+
             // If TRUE, currently diconnected players are added to the
             // printout and dump file.
             // Default: false
-            addDisconnected: true
+            addDisconnected: true,
+            
+            // nodeGame 5.8.0+
+            // If TRUE, it forces writing AMT columns into dump file,
+            // if FALSE, it prevents it.
+            // Default: undefined.
+            amt: true
+            
         });
 
         // Do something with eventual incoming data from EndScreen.
-        node.on.data('email', function(msg) {           
-           // Store msg to file.           
+        node.on.data('email', function(msg) {
+           // Store msg to file.
         });
         node.on.data('feedback', function(msg) {
            // Store msg to file.
