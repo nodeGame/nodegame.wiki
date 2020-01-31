@@ -59,7 +59,7 @@ selectable choice.
     [`node.timer.setTimestamp`](Timer-API-v5) or FALSE, to measure
     absolute time for current choice. Default: from the beginning of
     current step.
-    
+
 - **onclick**: a custom onclick listener function. Receives 3 input
   parameters: the value of the clicked choice, whether it was a remove
   action, and the reference to the corresponding TD object; context is
@@ -88,6 +88,8 @@ selectable choice.
 - **listener**: the main onclick listener, handling all the update
   operations and finally calling the custom onclick listener.
 
+  - **oneTimeClick**: If TRUE, a selected choice is immediately deselected;
+  useful to create a buttons group. Default: FALSE. From v5.8.1+
 
 ## Main methods
 
