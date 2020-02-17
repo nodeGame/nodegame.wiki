@@ -37,9 +37,10 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
     manage multiple choice-type widgets.
 - [Custom Input](CustomInput-Widget-v5): a custom text input form with automatic
 - [Custom Input Group](CustomInputGroup-Widget-v5): groups together and
-  manage multiple custom inputs. 
+  manage multiple custom inputs.
 - [Feedback](Feedback-Widget-v5): a free text textarea form with character and
     word counting and other features.
+ - [Slider](Slider-Widget-v5): a slider widget. _DEV version only_
 
 ### Measuraments
 
@@ -67,12 +68,12 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
     messages and nodegame logs.
 
 ### Available Widgets, but description still missing
-  
+
 - [Chernoff Faces](ChernoffFaces-Widget-v5): builds a interface to create
   configurable Chernoff faces.
 - [D3](D3-Widget-v5): creates charts with the
   [D3 library](http://d3js.org/). Experimental!
- 
+
 
 ## Next
 
