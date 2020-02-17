@@ -14,7 +14,7 @@ The Slider widget creates a customizable slider. _The code is still experimental
 - **mainText**: a text to be displayed above the slider.
 - **hint**: an extra informative text, after the main text.
 - **type**: the type of slider: "flat", "volume" (default).
-- **initialValue**: the initial position of the slider. Default: 50.
+- **initialValue**: the initial position of the slider, or "random" for a random position. Default: 50.
 - **displayValue**: if TRUE, the current numeric value of the slider is displayed. Default: TRUE.
 - **required**: if TRUE, it is marked as a required choice.
 - **onmove**: a callback function executed at every move. See usecase for details.
@@ -30,9 +30,10 @@ The Slider widget creates a customizable slider. _The code is still experimental
 
 ```js
 {
-    isCorrect: true, // if correctValue is set value must match it
     value: 69,
-    totalMove: 245 // the amount of moves in absolute value
+    initialValue: 10,
+    isCorrect: true, // if correctValue is set value must match it    
+    totalMove: 245 // the amount of moves in absolute value,
 }
 ```
 ## Usecase
