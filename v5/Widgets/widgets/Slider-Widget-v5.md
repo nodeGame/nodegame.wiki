@@ -45,7 +45,7 @@ var slider = node.widgets.append('Slider', root, {
     correctValue 89,
     displayValue: false,
     mainText: 'Move the slider to position 89',
-    hint: '',
+    hint: 'Be precise!',
     required: true,
     onmove: function(value, diff) {
         console.log('Slider moved to ' + value + ' from ' + (value - diff));
