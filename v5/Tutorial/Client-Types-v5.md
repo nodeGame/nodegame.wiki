@@ -13,7 +13,7 @@ The _player_ type is assigned to participants connecting to the
 experiment with a browser. It has the purpose to load the pages of the
 game, to handle users' interaction with the screen (e.g. the movement
 of the mouse, or the click on a button) and to exchange messages with
-the server. 
+the server.
 
 The _logic_ type is executed on the server and controls the flow of
 operations of a game room, such as creating sub-groups, accessing
@@ -71,15 +71,43 @@ Game developers can define their as many properties as needed to steps
 and stages, but some names are already reserved by the nodeGame engine
 for special purposes. The most important reserved properties are:
 
- * **frame**: the url of the page to load, or an object containing options, or a callback returning an object or an url.
+ * **frame**: url of the page to load, or an object containing options, or a callback returning an object or an url.
  * **cb**: the callback (cb) function to be executed after the frame
  is loaded, but before the player can interact with it.
- * **done**: the callback function that is executed when `node.done`
- is executed to terminate a step.
- * **timer**: the duration of the timer for current step (in milliseconds).
- * **timeup**: the callback function execute when the timer of step
- expires.
- * **init**, **exit**: see below.
+ * **done**: callback function executed after `node.done` (example below).
+ * **timer**: duration of current step (in milliseconds).
+ * **timeup**: callback function executed when the timer expires.
+ * **init**, **exit**: callback functions executed at the beginning and end of a step or stage (example below).
+
+ #### Done callback
+
+The done callback receives the same input parameters of `node.done` and can modify them or completely halt the procedure to terminate the current step if some conditions are not satisfied.
+
+ ```javascript
+ stager.extendStep('instructions', {
+     cb: function() {
+        // In this example, we just call node.done after 2 seconds.
+        setTimeout(function() {
+            node.done({ foo: 'bar' });
+        }, 2000);
+     },
+     // The done callback evaluates if conditions for terminating the
+     // current step are satisfied and/or modifies done parameters.
+     done: function(results) {
+         // results is equal to { foo: 'bar'}.         
+         // If some conditions are not satisfied, the done callback can
+         // block the execution by returning false.
+         if (results.foo !== 'bar') return false;
+         // The done callback can also modify the results that will sent
+         // to the server.
+         results.foo = 'bar2';
+         return results;
+         // Notice: for retro-compatibility returning true is ignored and
+         // not sent to the server. If you need to send a truthy value,
+         // consider sending 1, or [true].
+     }
+ });
+ ```
 
 #### Frame property validity.
 
@@ -87,7 +115,7 @@ By default, a frame is reloaded only between consecutive stages, or consecutive
 rounds. This means that within the same stage, subsequent steps will continue
 using the same frame loaded at step 1 of the stage.
 
-#### Init and Exit Functions
+#### Init and Exit callbacks
 
 It is possible to execute callbacks just before and after a certain
 step is executed. Just add the `init` and `exit` properties to the
