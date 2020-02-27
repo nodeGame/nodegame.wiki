@@ -88,6 +88,7 @@ The done callback receives the same input parameters of `node.done` and can modi
      cb: function() {
         // In this example, we just call node.done after 2 seconds.
         setTimeout(function() {
+            // The value passed to node.done is evaluated by the done callback.
             node.done({ foo: 'bar' });
         }, 2000);
      },
