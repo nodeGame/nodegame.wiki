@@ -58,7 +58,7 @@ All widgets implement a set of standard methods:
 - **getText**: Returns the requested text.
 - **getTexts**: Returns an object with selected texts.
 - **getAllTexts**: Returns an object with all current texts.
-- **setText**: Checks and assigns the value of a text to display.
+- **`setText(requestedText, newText)`**: Checks the value of `requestedText` and assigns the value of `newText` to it for display.
 - **setTexts**: Assigns multiple texts at the same time.
 
 - **getSound**: Returns the requested sound path.
