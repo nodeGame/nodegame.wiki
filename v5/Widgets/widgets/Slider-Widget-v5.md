@@ -78,8 +78,8 @@ var slider = node.widgets.append('Slider', root, {
 // Replacing the default texts: numeric value is replaced with a label.
 var slider2 = node.widgets.append('Slider', root, {
     id: 'myslider2',
-    initialValue: 1,
-    correctValue 7,
+    min: 1,
+    max 7,
     mainText: 'How do you feel?',        
     texts: {
         currentValue: function(widget, value) {
