@@ -34,7 +34,7 @@
   - [Widgets List](Widgets-v5)
   - [Widgets Operations](Widgets-Operations-v5)
   - [Widgets Options](Widgets-Options-v5)
-  - [Widgets Methods](Widgets-Methods-v5) 
+  - [Widgets Methods](Widgets-Methods-v5)
   - [Widget-Steps](Widget-Steps-v5)
   - [Creating a New Widget](Create-New-Widget-v5)
 
@@ -58,7 +58,7 @@
   - [Server Configuration](Server-Configuration-v5)
 
   _Migration to 5.x:_
-  
+
   - [New Features](New-Features-v5)
   - [Migrating to version 5.x](Migrating-To-v5)
 
@@ -86,6 +86,4 @@
 
 ## Previous Versions of nodeGame
 
-  - [v4](Home-v4)
-  - [v3](Home-v3)
   - [Older versions](https://github.com/nodeGame/nodegame.wiki-old-versions)
