@@ -1,5 +1,5 @@
- - status : experimental
- - version : DEV
+ - status : complete
+ - version : 5.9+
 
 ## Illustration
 
@@ -49,9 +49,11 @@ function(widget, value) {
 ```js
 {
     value: 69,
+    noChange: true,
     initialValue: 10,
     isCorrect: true, // if correctValue is set value must match it    
-    totalMove: 245 // the amount of moves in absolute value,
+    totalMove: 245, // the amount of moves in absolute value,
+    time: 3000 // since beginning of step.
 }
 ```
 ## Usecase
