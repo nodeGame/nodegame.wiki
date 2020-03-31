@@ -40,7 +40,7 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
   manage multiple custom inputs.
 - [Feedback](Feedback-Widget-v5): a free text textarea form with character and
     word counting and other features.
- - [Slider](Slider-Widget-v5): a slider widget. _DEV version only_
+- [Slider](Slider-Widget-v5): a slider widget.
 
 ### Measuraments
 
@@ -54,7 +54,7 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
 ### General utilities
 
 - [ContentBox](ContentBox-Widget-v5): a simple box for content,
-  useful to create widget steps.
+  useful to create widget steps, or to be used in surveys between questions.
 - [Chat](Chat-Widget-v5): builds a chat interface with different
     communication options.
 - [Box Selector](BoxSelector-Widget-v5): builds a button that, if clicked,

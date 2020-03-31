@@ -13,6 +13,8 @@ used as a widget step.
 
 - **content**: some content to be displayed (support HTML tags).
 
+- **hint**: a hint text below content (support HTML tags). From v5.9+
+
 ## Main methods
 
 None.
@@ -32,6 +34,7 @@ None.
             name: 'ContentBox',
             options: {
                 mainText: 'You have now finished Part 1.',
+                hint: 'Relax a bit before Part 2'
                 className: 'centered'
             }
         }

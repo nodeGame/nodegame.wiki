@@ -23,7 +23,7 @@ The Slider widget creates a customizable slider.
 - **initialValue**: the initial position of the slider, or "random" for a random position. Default: 50.
 - **correctValue**: if set, this value is used to determined whether the final position of the slider is correct. Default: null
 - **displayValue**: if TRUE, the current numeric value of the slider is displayed. Default: TRUE.
-- **displayNoChange**: if TRUE, a checkbox for "no change" is added; when pressed the slider is reset to the default value. Default: TRUE.
+- **displayNoChange**: if TRUE, a checkbox for "no change" is added; when pressed the slider is reset to the initial value. Default: TRUE.
 - **required**: if TRUE, it is marked as a required choice.
 - **onmove**: a callback function executed at every move. See usecase for details.
 
