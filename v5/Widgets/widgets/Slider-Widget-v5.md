@@ -83,12 +83,12 @@ var slider2 = node.widgets.append('Slider', root, {
     mainText: 'How do you feel?',        
     texts: {
         currentValue: function(widget, value) {
-            let views = [
+            let mood = [
                 'Terrible!', 'Bad', 'Could be better',
                 'Normal',
                 'Not bad', 'Good', 'Great!'
             ];            
-            return views[(value-1)];
+            return mood[(value-1)];
         }
     }
 });
