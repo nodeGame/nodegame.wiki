@@ -37,11 +37,13 @@ The Slider widget creates a customizable slider.
 ### Texts
 
 - **currentValue**: Formats the display of the current value. Default:
-``js
+
+```js
 function(widget, value) {
     return 'Value: ' + value;
 }
-``
+```
+
 - **nochange**: The label for the noChange checkbox. Default: 'No change'.
 
 ## Return Value
