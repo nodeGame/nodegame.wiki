@@ -3,19 +3,27 @@
 
 ## Illustration
 
-To do.
+<figure>
+  <img src="http://nodegame.org/images/wiki/v5/slider-widget.png" alt="Illustration of the Slider widget">
+  <br>
+  <figcaption>The slider widget as a real-effort task.</figcaption>
+</figure>
 
 ## Introduction
 
-The Slider widget creates a customizable slider. _The code is still experimental and may options may change in the future._
+The Slider widget creates a customizable slider.
 
 ## Main Options
 
 - **mainText**: a text to be displayed above the slider.
 - **hint**: an extra informative text, after the main text.
 - **type**: the type of slider: "flat", "volume" (default).
+- **min**: the minimum (left-most) value of the slider. Default: 0.
+- **max**: the maximum (tight-most) value of the slider. Default: 100.
 - **initialValue**: the initial position of the slider, or "random" for a random position. Default: 50.
+- **correctValue**: if set, this value is used to determined whether the final position of the slider is correct. Default: null
 - **displayValue**: if TRUE, the current numeric value of the slider is displayed. Default: TRUE.
+- **displayNoChange**: if TRUE, a checkbox for "no change" is added; when pressed the slider is reset to the default value. Default: TRUE.
 - **required**: if TRUE, it is marked as a required choice.
 - **onmove**: a callback function executed at every move. See usecase for details.
 
@@ -24,7 +32,17 @@ The Slider widget creates a customizable slider. _The code is still experimental
 
 - **className**: the className of the widget (string or array), or
   false to have none.
+- **required**: If TRUE, slider movement is required, and the correct value ( if set) must match the current value.
 
+### Texts
+
+- **currentValue**: Formats the display of the current value. Default:
+``js
+function(widget, value) {
+    return 'Value: ' + value;
+}
+``
+- **nochange**: The label for the noChange checkbox. Default: 'No change'.
 
 ## Return Value
 
@@ -52,6 +70,26 @@ var slider = node.widgets.append('Slider', root, {
         console.log('Slider moved to ' + value + ' from ' + (value - diff));
     }
 });
+
+// Replacing the default texts: numeric value is replaced with a label.
+var slider2 = node.widgets.append('Slider', root, {
+    id: 'myslider2',
+    initialValue: 1,
+    correctValue 7,
+    mainText: 'How do you feel?',        
+    texts: {
+        currentValue: function(widget, value) {
+            let views = [
+                'Terrible!', 'Bad', 'Could be better',
+                'Normal',
+                'Not bad', 'Good', 'Great!'
+            ];            
+            return views[(value-1)];
+        }
+    }
+});
+
+
 ```
 
 ## Links
