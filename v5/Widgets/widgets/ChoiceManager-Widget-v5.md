@@ -73,7 +73,8 @@ var survey = node.widgets.append('ChoiceManager', root, {
     shuffleForms: true,
     forms: [
         // The forms array contains "widget-like" objects.
-        // For instance they can be already instantiated widgets:
+
+        // For instance, they can be already instantiated widgets:
         node.widgets.get('ChoiceTable', {
             id: 'age',
             mainText: 'What is your age group?',
@@ -94,7 +95,7 @@ var survey = node.widgets.append('ChoiceManager', root, {
             ]
         }),
 
-        // Or they can be objects containing all the options to create one.
+        // Or they can be objects containing the options to create new widgets.
 
          {
             name: 'ChoiceTable',
