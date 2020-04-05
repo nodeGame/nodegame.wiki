@@ -48,7 +48,7 @@ elements (i.e. forms).
   false to have none.
 - **group**: the name of the group (number or string), if any.
 - **groupOrder**: the order of the list in the group, if any.
-    
+
 ## Main methods
 
 The main methods are the same as for
@@ -72,17 +72,17 @@ var survey = node.widgets.append('ChoiceManager', root, {
     title: false,
     shuffleForms: true,
     forms: [
-        w.get('ChoiceTable', {
+        // The forms array contains "widget-like" objects.
+        // For instance they can be already instantiated widgets:
+        node.widgets.get('ChoiceTable', {
             id: 'age',
             mainText: 'What is your age group?',
             choices: [
                 '18-20', '21-30', '31-40', '41-50',
                 '51-60', '61-70', '71+', 'Do not want to say'
-            ],
-            title: false,
-            requiredChoice: true
+            ]
         }),
-        w.get('ChoiceTable', {
+        node.widgets.get('ChoiceTable', {
             id: 'job',
             mainText: 'Does your current occupation involve ' +
                 'regular use of artistic or creative skills? ' +
@@ -91,31 +91,39 @@ var survey = node.widgets.append('ChoiceManager', root, {
             choices: [
                 'No', 'Yes, 1y', 'Yes, 1-2y',
                 'Yes, 3-5y','Yes, 5y+', 'Do not want to say'
-            ],
-            title: false,
-            requiredChoice: true
+            ]
         }),
-        w.get('ChoiceTable', {
+
+        // Or they can be objects containing all the options to create one.
+
+         {
+            name: 'ChoiceTable',
             id: 'gender',
             mainText: 'What is your gender?',
             choices: [
                 'Male', 'Female', 'Other', 'Do not want to say'
             ],
-            shuffleChoices: true,
-            title: false,
-            requiredChoice: true
-        }),
-        w.get('ChoiceTable', {
+            shuffleChoices: true
+        },
+        {
+            name: 'ChoiceTable',
             id: 'location',
             mainText: 'What is your location?',
             choices: [
                 'US', 'India', 'Other', 'Do not want to say'
             ],
             shuffleChoices: true,
-            title: false,
-            requiredChoice: true
+            // Override default forms options, by making this question optional.
+            requiredChoice: false
         })
-    ]
+    ],
+
+    // These options are applied to all widgets that are not already
+    // instantiated (in this case the third and fourth one).
+    formsOptions: {
+        title: false,
+        requiredChoice: true
+    }
 });
 
 // After user made his or her selection, get current values.
