@@ -81,7 +81,9 @@ var survey = node.widgets.append('ChoiceManager', root, {
             choices: [
                 '18-20', '21-30', '31-40', '41-50',
                 '51-60', '61-70', '71+', 'Do not want to say'
-            ]
+            ],
+            title: false,
+            requiredChoice: true
         }),
         node.widgets.get('ChoiceTable', {
             id: 'job',
@@ -92,7 +94,9 @@ var survey = node.widgets.append('ChoiceManager', root, {
             choices: [
                 'No', 'Yes, 1y', 'Yes, 1-2y',
                 'Yes, 3-5y','Yes, 5y+', 'Do not want to say'
-            ]
+            ],
+            title: false,
+            requiredChoice: true
         }),
 
         // Or they can be objects containing the options to create new widgets.
