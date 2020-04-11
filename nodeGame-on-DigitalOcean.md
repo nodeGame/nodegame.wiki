@@ -204,7 +204,11 @@ scratch.
 
 1. Remember! Your server is running only as long as you keep the SSH
    connection open. To avoid unexpected server's downtime, it is
-   recommended to use a process manager, e.g. `pm2`.
+   recommended to use a process manager, e.g. `pm2`. Check the section 'Install PM2' for details.
+
+1. Optional. You may want to install the [Nginx](https://nginx.org/) server
+   to handle all incoming connections. This can increase the
+   reliability and robustness of your application. It also makes handling ssl certificate a bit easier. Check the section 'Install Nginx' for details.
 
 #### Install PM2
 
@@ -218,8 +222,29 @@ scratch.
 
 1. To restart your server: `pm2 restart launcher`.
 
-1. To see info about your server: `pm2 info launcher`..
+1. To see info about your server: `pm2 info launcher`.
 
+#### Install Nginx
+
+[Nginx](https://nginx.org/) is an open source web server known for its efficiency and robustness. You can put "in front" of nodeGame to handle all incoming connections. Technically this is called a [reverse proxy](https://en.wikipedia.org/wiki/Reverse_proxy) to nodeGame. Here are the step to setup it.
+
+1. Update the registry of applications with the command: `apt update`.
+
+1. Install Nginx with the command `apt install nginx`.
+
+1. Copy the setup file for nginx from this [address](https://raw.githubusercontent.com/nodeGame/nodegame-digitalocean/master/etc/nginx/sites-enabled/default) and save it under the location: `/etc/nginx/sites-enabled/default`.
+
+1. Restart Nginx with the command: `systemctl restart nginx`.
+
+1. Nginx is now listening on port 80, so you need to make sure nodeGame is listening to another port. Let's pick 8080, or whatever you have specified in the nginx conf file. Inside the nodeGame root directory type:
+
+   `nano conf/servernode.js`
+
+   and set:
+
+   `servernode.port = 8080;`
+
+1. Start nodeGame as usual and it will now receive all the incoming connections from Nginx.
 
 ### Mini Digital Ocean FAQ
 
