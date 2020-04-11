@@ -1,11 +1,10 @@
-## Overview
 
 - [Create an Account with Referral](#account)
 - [Instal nodeGame as a Marketplace App](#marketplace)
 - [Instal nodeGame from scratch](#scratch)
 - [FAQ](#faq)
 
-### Create an Account on Digital Ocean
+## Create an Account on Digital Ocean
 <a name="account"></a>
 
 Please create an account on Digital Ocean using this referral
@@ -16,7 +15,7 @@ You will get 50USD credit to spend during the first month and you will
     costs for you (please notify us if the amount of credit is
     different).
 
-### Create a nodeGame Droplet Using the Marketplace App
+## Create a nodeGame Droplet Using the Marketplace App
 <a name="marketplace"></a>
 
 After registered, you can create a new Digital Ocean server
@@ -60,7 +59,7 @@ follow the guidelines below.
    configuration, but using an SSH key is safer and faster. If you
    decide to go for the SSH key please follow the steps below.
 
-##### Upload your SSH key
+#### Upload your SSH key
 
 1. [SSH (Secure SHell)](https://wikipedia.org/wiki/Secure_Shell) keys
    are a way to establish a fast and secure authentication between two
@@ -105,7 +104,7 @@ follow the guidelines below.
    to create a new SSH key and upload it to Digital Ocean for every
    computer you use to login into your Droplet.
 
-### Activate the Droplet
+#### Activate the Droplet
 
 Once created, you need to ssh into your droplet once to activate
 it. Open a terminal (e.g., Git Bash) and type:
@@ -149,7 +148,7 @@ After you created your nodeGame droplet, you may upload your game
    is the actual nodegame version number).
 
 
-### Create a nodeGame Droplet from Scratch
+## Create a nodeGame Droplet from Scratch
 <a name="scratch"></a>
 
 If you feel adventurous, you can manually install nodeGame from
@@ -220,7 +219,7 @@ scratch.
    to handle all incoming connections. This can increase the
    reliability and robustness of your application. It also makes handling ssl certificate a bit easier. Check the section 'Install Nginx' for details.
 
-#### Install PM2
+### Install PM2
 
 1. [pm2](https://pm2.keymetrics.io) is a free process manager, a
    program that will take care of keeping nodeGame always running. To
@@ -234,7 +233,7 @@ scratch.
 
 1. To see info about your server: `pm2 info launcher`.
 
-#### Install Nginx
+### Install Nginx
 
 [Nginx](https://nginx.org/) is an open source web server known for its efficiency and robustness. You can put "in front" of nodeGame to handle all incoming connections. Technically this is called a [reverse proxy](https://en.wikipedia.org/wiki/Reverse_proxy) to nodeGame. Here are the step to setup it.
 
@@ -256,7 +255,7 @@ scratch.
 
 1. Start nodeGame as usual and it will now receive all the incoming connections from Nginx.
 
-### Mini Digital Ocean FAQ
+## Mini Digital Ocean FAQ
 <a name="faq"></a>
 
 - **How do I login into my server?**
