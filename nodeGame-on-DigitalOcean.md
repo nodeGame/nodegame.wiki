@@ -5,6 +5,7 @@
 - [FAQ](#faq)
 
 <a name="account"></a>
+
 ## Create an Account on Digital Ocean
 
 Please create an account on Digital Ocean using this referral
@@ -16,6 +17,7 @@ You will get 50USD credit to spend during the first month and you will
     different).
 
 <a name="marketplace"></a>
+
 ## Create a nodeGame Droplet Using the Marketplace App
 
 After registered, you can create a new Digital Ocean server
@@ -149,6 +151,7 @@ After you created your nodeGame droplet, you may upload your game
 
 
 <a name="scratch"></a>
+
 ## Create a nodeGame Droplet from Scratch
 
 If you feel adventurous, you can manually install nodeGame from
@@ -256,6 +259,7 @@ scratch.
 1. Start nodeGame as usual and it will now receive all the incoming connections from Nginx.
 
 <a name="faq"></a>
+
 ## Mini Digital Ocean FAQ
 
 - **How do I login into my server?**
