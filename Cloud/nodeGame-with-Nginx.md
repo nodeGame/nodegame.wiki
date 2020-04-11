@@ -4,7 +4,7 @@
 
 1. Install Nginx following the instructions on [their website](https://nginx.org/).
 
-1. Copy the setup file for nginx from this [address](https://raw.githubusercontent.com/nodeGame/nodegame-digitalocean/master/etc/nginx/sites-enabled/default) and save it under the correct location for your operating system:
+1. Copy the Nginx [default configuration file](https://raw.githubusercontent.com/nodeGame/nodegame-digitalocean/master/etc/nginx/sites-enabled/default) and save it under the correct location for your operating system:
 
    - Linux/Mac:  `/etc/nginx/sites-enabled/`.
    - Windows: `C:/nginx/conf/sites-enabled/` (more [details](https://stackoverflow.com/questions/13070986/nginx-windows-setting-up-sites-available-configs))
