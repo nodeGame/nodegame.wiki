@@ -1,7 +1,7 @@
 
 - [Create an Account with Referral](#account)
 - [Instal nodeGame as a Marketplace App](#marketplace)
-- [Instal nodeGame from scratch](#scratch)
+- [Instal nodeGame from Scratch](#scratch)
 - [FAQ](#faq)
 
 <a name="account"></a>
