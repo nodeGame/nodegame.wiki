@@ -2,7 +2,7 @@
 
 First, create an account on Digital Ocean. Please use this referral
 link: [https://m.do.co/c/77e0cad8a86b](https://m.do.co/c/77e0cad8a86b).
-    
+
 You will get 50USD credit to spend during the first month and you will
     also contribute to cover nodeGame's hosting expenses at no extra
     costs for you (please notify us if the amount of credit is
@@ -39,14 +39,13 @@ follow the guidelines below.
    charged only for the time you actually use it. For instance, if you
    use it for one day and then dispose it, you will be charged
    approximately 16 cents.
-   
+
 1. Choose the hosting data center according to your targeted
    population. For instance, If you plan to mainly reach an American
    audience, you could pick the NYC data center.
-   
-1. Add additional services, such as backup, as needed (you may be
-   charged extra).
-   
+
+1. Add additional services, such as backup, as needed (extra charges may occur).
+
 1. Choose if you want to use a password or a SSH key to login into
    your Droplet. Using a password requires no additional
    configuration, but using an SSH key is safer and faster. If you
@@ -60,46 +59,50 @@ follow the guidelines below.
 
 1. Verify if you already have a SSH key on your computer (if you
    never heard of SSH keys before, you probably don't have one). Open a
-   terminal (e.g., Git Bash) and type: 
-   
-   `cd; cat .ssh/id_rsa.pub`. 
-   
+   terminal (e.g., Git Bash) and type:
+
+   `cd; cat .ssh/id_rsa.pub`.
+
    (where `cd;` makes sure you are inside your home directory,
    and `cat` prints the content of the file to the terminal).
-   
+
    If you see a long sequence of random characters and numbers,
-   congratulations that is your public SSH key, and you can skip to
-   Step 5. If you are unsure a
-   
-1. If you receive a file-not-found error, you need to create a new SSH
+   congratulations that is your public SSH key and you can jump to
+   Step 5.
+
+1. If you get a file-not-found error, you need to create a new SSH
    key with [ssh-keygen](https://wikipedia.org/wiki/Ssh-keygen). Type:
-   
-   `ssh-keygen.exe` in Windows or `ssh-keygen` in Linux and Mac. 
-   
+
+   `ssh-keygen.exe` in Windows or `ssh-keygen` in Linux and Mac.
+
    Press enter until the process of creation is completed, and you can
    leave blank any question on the prompt.
-   
+
 1. Repeat Step 2 and output the public key to your terminal.
 
 1. Copy the public key from the terminal (if you don't know how to
    copy it, you can open it in your default text editor with the
    command: `cd; start .ssh/id_rsa.pub`). Remember to include _all_
    characters.
-   
-1. Go to Digital Ocean and follow the online instructions to enter
-   your public key.
+
+1. Go to Digital Ocean and add your public key. This procedure may vary in
+   the future, but here are the current steps:
+
+   - Click on the top-right icon with your name and select "Account" from the dropdown menu.
+   - Select the "Security" tab from the newly open panel.
+   - Click "Add SSH key"
 
 1. Remember! SSH keys are tied to a specific computer. You will need
    to create a new SSH key and upload it to Digital Ocean for every
-   computer you would like to use to login into your Droplet.
-   
+   computer you use to login into your Droplet.
+
 ### Activate the Droplet
 
 Once created, you need to ssh into your droplet once to activate
 it. Open a terminal (e.g., Git Bash) and type:
 
    `ssh root@DROPLET_ADDRESS`
-   
+
    (where `DROPLET_ADDRESS` is the ip address of your droplet that you
    can find in the dashboad).
 
@@ -121,15 +124,15 @@ After you created your nodeGame droplet, you may upload your game
    a terminal (e.g., Git Bash) and login into your Droplet. Navigate
    to the `games/` folder inside the nodeGame installation directory
    and type:
-   
-   `git clone GIT_ADDRESS` 
-   
+
+   `git clone GIT_ADDRESS`
+
    (where `GIT_ADDRESS` is the address of your git repository).
 
 - **If your game is on your local computer**: open a terminal (e.g.,
    Git Bash) and navigate to the `games/` folder inside your local
    nodegame installation directory and type:
-     
+
    `scp -r YOUR_GAME root@DROPLET_ADDRESS:nodegame-vXXX/games/`
 
    (where `YOUR_GAME` is the name of the directory containing your
@@ -152,48 +155,48 @@ scratch.
 1. Open a terminal (e.g., Git Bash) and login into your Droplet:
 
    `ssh root@DROPLET_ADDRESS`
-   
+
    (where `DROPLET_ADDRESS` is the address copied at the previous
    step).
- 
+
 1. Note! If you chose to authenticate yourself with a SSH key
    (section "Upload your SSH key"), you will be immediately logged in
    into your Droplet, otherwise you will be asked for a password.
-   
-1. Download the nodegame installer: 
+
+1. Download the nodegame installer:
 
    `wget http://nodegame.org/nodegame-installer.js`.
 
-1. Install nodeGame: 
+1. Install nodeGame:
 
-   `node nodegame-installer.js @dev`. 
-  
+   `node nodegame-installer.js @dev`.
+
    Note that the parameter `@dev` is optional and it will install the
    latest development version. For more install options:
-   
+
    `node nodegame-installer.js --help`.
-		
+
 1. Enter the nodegame installation directory:
-   
+
    `cd nodegame-vXXX`
-   
+
    (where `XXX` is the actual nodeGame version number).
 
 1. Change nodeGame port from `8080` to `80`, because port `8080` is
-   blocked by Digital Ocean: 
-   
-   `nano conf/servernode.js` 
-   
-   and uncomment the line saying 
-   
-   `servernode.port = 80;` 
-   
+   blocked by Digital Ocean:
+
+   `nano conf/servernode.js`
+
+   and uncomment the line saying
+
+   `servernode.port = 80;`
+
    Save the file (follow instruction at the bottom of the terminal).
 
 1. Launch nodegame:
 
-   `node launcher.js` 
-  
+   `node launcher.js`
+
    and open your browser at: `http://DROPLET_ADDRESS` (no port
    necessary).
 
@@ -202,7 +205,7 @@ scratch.
 1. Remember! Your server is running only as long as you keep the SSH
    connection open. To avoid unexpected server's downtime, it is
    recommended to use a process manager, e.g. `pm2`.
-	
+
 #### Install PM2
 
 1. [pm2](https://pm2.keymetrics.io) is a free process manager, a
@@ -210,11 +213,11 @@ scratch.
    install: `npm install pm2 -g`.
 
 1. Go to the nodegame installation directory and type: `pm2 start launcher.js`.
-	
+
 1. To stop the server type: `pm2 stop launcher`.
-	
+
 1. To restart your server: `pm2 restart launcher`.
-	
+
 1. To see info about your server: `pm2 info launcher`..
 
 
@@ -225,7 +228,7 @@ scratch.
 You will need to open an [SSH (Secure
 SHell)](https://wikipedia.org/wiki/Secure_Shell). Then you type:
 
-    ssh root@my_server_address 
+    ssh root@my_server_address
 
 - **What is the address of my server?**
 
@@ -267,7 +270,7 @@ server with pm2.
 
 Pm2 saves the logs under `~/.pm2/logs`.
 
-You can find more information about pm2 here: 
+You can find more information about pm2 here:
 
 http://pm2.keymetrics.io/docs/usage/quick-start/
 
@@ -276,7 +279,7 @@ http://pm2.keymetrics.io/docs/usage/quick-start/
 
 You might have specified the wrong channel name (or no channel at
 all). This may happen happen, for example, if you manually copy your
-game from an existing directory. 
+game from an existing directory.
 
 To fix the blank screen, open file `public/js/index.js` and find the
 line containing `node.connect`. Make sure that the argument passed to
@@ -285,4 +288,3 @@ channel is specified in file `channel/channe.settings.js` and it
 usually matches the name of your game. For example, if your game is
 named ultimatum, the name of the channel would be `/ultimatum/`; so,
 the correct line should be: `node.connect('/ultimatum')`.
-
