@@ -1,6 +1,14 @@
-## Create an Account on Digital Ocean
+## Overview
 
-First, create an account on Digital Ocean. Please use this referral
+- [Create an Account with Referral](#account)
+- [Instal nodeGame as a Marketplace App](#marketplace)
+- [Instal nodeGame from scratch](#scratch)
+- [FAQ](#faq)
+
+### Create an Account on Digital Ocean
+<a name="account"></a>
+
+Please create an account on Digital Ocean using this referral
 link: [https://m.do.co/c/77e0cad8a86b](https://m.do.co/c/77e0cad8a86b).
 
 You will get 50USD credit to spend during the first month and you will
@@ -9,6 +17,7 @@ You will get 50USD credit to spend during the first month and you will
     different).
 
 ### Create a nodeGame Droplet Using the Marketplace App
+<a name="marketplace"></a>
 
 After registered, you can create a new Digital Ocean server
    ("droplet") for nodeGame with just a few clicks using the
@@ -141,6 +150,7 @@ After you created your nodeGame droplet, you may upload your game
 
 
 ### Create a nodeGame Droplet from Scratch
+<a name="scratch"></a>
 
 If you feel adventurous, you can manually install nodeGame from
 scratch.
@@ -247,6 +257,7 @@ scratch.
 1. Start nodeGame as usual and it will now receive all the incoming connections from Nginx.
 
 ### Mini Digital Ocean FAQ
+<a name="faq"></a>
 
 - **How do I login into my server?**
 
@@ -274,7 +285,9 @@ Alternatively, you can look into bash commands such as `scp` or
 
 First of all, you may want to remove the demo game:
 
-    rm nodegame-stable/games/ultimatum
+    rm nodegame-vXXX/games/ultimatum
+
+where XXX is the actual version of nodeGame installed.
 
 Then you need to restart nodeGame server. From the nodeGame
 installation folder type:
