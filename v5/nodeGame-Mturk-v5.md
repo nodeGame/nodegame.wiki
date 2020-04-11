@@ -13,7 +13,6 @@ The experimenter needs a valid AMT
 [requester account](https://requester.mturk.com/). The HIT creation
 can be carried out using the AMT interface.
 
-
 1. Before creating a new project, create a new _Qualification_. You
 will use this to identify who participated in your experiment. Go to
 Manage/Qualification Types/Create New Qualification Type.
@@ -43,9 +42,9 @@ the file
 [mturklinkpage.html](https://github.com/nodeGame/nodegame-mturk/blob/master/public/mturklinkpage.html),
 from the [nodeGame-mturk
 package](https://github.com/nodeGame/nodegame-mturk). The template
-already includes a consent form, but if you prefer you can include it
+already includes a consent form, but if you prefer you can add it
 as the initial stage of your experiment following [these
-guidelines](Consent-Form-v5).
+guidelines](Consent-Form-v5). **Important:** this file requires that your experiment runs under the [https](https://en.wikipedia.org/wiki/HTTPS) protocol. Read [this wiki page](HTTPS) for more info.
 
 7. Make sure to adapt the content _mturklinkpage.html_ for your
 purpose. In particular:
@@ -96,29 +95,6 @@ claimIdPostProcess: function(code, query, headers) {
 }
 ```
 
-### Enabling Secure Date Transfer (HTTPS)
-
-Amazon Mechanical Turk will require HTTPS to be enabled to make ajax requests
-from the HIT's page to the nodeGame server.
-
-To do so, you need to obtain an SSL certificate. You can buy one, get one for
-free from [Let's Encrypt](https://letsencrypt.org/), or generate it
-[yourself](https://github.com/nodeGame/nodegame-server/tree/master/ssl) (many
-browsers will show a warning when accessing the nodeGame server for the first
-time).
-
-Once you got your certificate, you need to store it together with its private
-key inside the nodegame-server folder `node_modules/nodegame-server/ssl/`. The
-files must be named: `certificate.pem` and `private.key`.
-
-Then you can start the server with the `ssl` option:
-
-`node launcher --ssl`
-
-Additional SSL options are available. See them typing:
-
-`node launcher --help`. 
-
 
 ### Go Live Check List
 
@@ -157,6 +133,6 @@ Important! Make sure to assign the qualification also to dropouts.
 
 * [nodeGame-mturk package](https://github.com/nodeGame/nodegame-mturk)
 
-## Go Back to 
+## Go Back to
 
 * [Home](Home)
