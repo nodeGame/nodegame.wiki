@@ -56,7 +56,7 @@
   - [Connection Options](Connect-to-Server-v5)
   - [Client Configuration](Client-Configuration-v5)
   - [Server Configuration](Server-Configuration-v5)
-  - [Use Nginx](nodeGame-with-Nginx)
+  - [Using Nginx as Reverse Proxy](nodeGame-with-Nginx)
 
   _Migration to 5.x:_
 
