@@ -80,7 +80,7 @@ thrown. Otherwise, nodeGame will try to catch them.
 
 ## NodeGame Events
 
-See the list of all nodeGame [events](Events-v4).
+See the list of all nodeGame [events](Events-v5).
 
 ## Writing Code
 
