@@ -8,7 +8,7 @@ You will get 50USD credit to spend during the first month and you will
 
 ##  Setting Up a Domain Name for Digital Ocean    
 
-1. Buy a [domain name](https://makeawebsitehub.com/cheap-domains/) with the  registrar of your choice.
+1. Buy a <a href="https://makeawebsitehub.com/cheap-domains/" target="_blank">domain name</a> with the  registrar of your choice.
 
 1. [Transfer](https://www.digitalocean.com/community/tutorials/how-to-point-to-digitalocean-nameservers-from-common-domain-registrars) the domain you bought to Digital Ocean.
 
