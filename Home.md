@@ -70,7 +70,7 @@
 ## nodeGame on the Cloud
 
   - [Digital Ocean](nodeGame-on-DigitalOcean)
-  - [Add a Domain Name to a Digital Ocean Droplet](DigitalOcean-Add-Domain-Name)
+  - [Add a Domain Name to a Digital Ocean Droplet](DigitalOcean-Domain-Name)
   - [Digital Ocean FAQ](DigitalOcean-FAQ)
   - [Heroku](nodeGame-on-Heroku)
   - [Using Nginx as Reverse Proxy](nodeGame-with-Nginx)
