@@ -2,9 +2,9 @@
 
 ## Installation and Overview
 
-Install the latest version of nodeGame v.4 using the command:
+Install the latest version of nodeGame using the command:
 
-`node nodegame-installer.js @dev` (for more info see [Getting Started](Getting-Started-v4)).
+`node nodegame-installer.js @dev` (for more info see [Getting Started](Getting-Started-v5)).
 
 Inside the `node_modules` folder you will find several
 dependencies. Specifically, nodeGame is composed by following submodules:
@@ -20,7 +20,7 @@ dependencies. Specifically, nodeGame is composed by following submodules:
  - **nodegame-monitor**: Handles the monitor interface
  - **nodegame-generator**: Generates new games from a boiler plate.
 
-The following modules are experimental, or outdated:
+The following modules are experimental or outdated:
 
  - **shelf.js**: handles settings of cookies and access to local storage
  - **nodegame-db**: generic interface to a database
