@@ -12,7 +12,7 @@ You will get 50USD credit to spend during the first month and you will
 
 1. [Transfer](https://www.digitalocean.com/community/tutorials/how-to-point-to-digitalocean-nameservers-from-common-domain-registrars) the domain you bought to Digital Ocean.
 
-1. From the "Networking" menu, add the domain into the Digital Ocean [control panel](https://www.digitalocean.com/docs/networking/dns/how-to/add-domains/).
+1. From the "Networking" menu, add the domain to the Digital Ocean [control panel](https://www.digitalocean.com/docs/networking/dns/how-to/add-domains/).
 
 1. Create a new [nodeGame droplet](nodeGame-on-DigitalOcean).
 
@@ -20,10 +20,9 @@ You will get 50USD credit to spend during the first month and you will
 
 <figure>
   <img src="http://nodegame.org/images/wiki/digitalocean/digital-ocean-add-dns-record-a.png" alt="The Digital Ocean interface to add a new A DNS record.">
-  <img src="http://nodegame.org/images/wiki/digitalocean/digital-ocean-add-dns-record-a.png" alt="The Digital Ocean interface to add a new CNAME DNS record.">
+  <img src="http://nodegame.org/images/wiki/digitalocean/digital-ocean-add-dns-record-cname.png" alt="The Digital Ocean interface to add a new CNAME DNS record.">
 
   <br>
-  <figcaption>Digital Ocean interface to add new DNS records.</figcaption>
 </figure>
 
 1. The end result should look like this:
@@ -31,7 +30,6 @@ You will get 50USD credit to spend during the first month and you will
 <figure>
   <img src="http://nodegame.org/images/wiki/digitalocean/digital-ocean-dns-records.png" alt="The Digital Ocean interface containing all the DNS records.">
   <br>
-  <figcaption>Digital Ocean interface containing all DNS records.</figcaption>
 </figure>
 
 1. Wait for the changes to propagate through the [DNS network](https://en.wikipedia.org/wiki/Domain_Name_System). It may take from a few minutes to a few hours depending on the registrar.
