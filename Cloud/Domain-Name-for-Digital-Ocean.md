@@ -21,14 +21,14 @@ You will get 50USD credit to spend during the first month and you will
     <figure>
         <img src="http://nodegame.org/images/wiki/digitalocean/digital-ocean-add-dns-record-a.png" alt="The Digital Ocean interface to add a new A DNS record.">
         <img src="http://nodegame.org/images/wiki/digitalocean/digital-ocean-add-dns-record-cname.png" alt="The Digital Ocean interface to add a new CNAME DNS record.">
-        <br><br>
+        <br>
     </figure>
 
 1. The end result should look like this:
 
     <figure>
         <img src="http://nodegame.org/images/wiki/digitalocean/digital-ocean-dns-records.png" alt="The Digital Ocean interface containing all the DNS records.">
-        <br><br>
+        <br>
     </figure>
 
 1. Wait for the changes to propagate through the [DNS network](https://en.wikipedia.org/wiki/Domain_Name_System). It may take from a few minutes to a few hours depending on the registrar.
