@@ -19,8 +19,8 @@ You will get 50USD credit to spend during the first month and you will
 1. Add the following [DNS records](https://www.digitalocean.com/docs/networking/dns/how-to/manage-records/): "A" and "CNAME". Optionally also add a "AAAA" record. See the pictures below:
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/digitalocean/digitalocean-add-dns-record-a.png" alt="The Digital Ocean interface to add a new A DNS record." width="300">
-  <img src="http://nodegame.org/images/wiki/digitalocean/digitalocean-add-dns-record-a.png" alt="The Digital Ocean interface to add a new CNAME DNS record." width="300">
+  <img src="http://nodegame.org/images/wiki/digitalocean/digital-ocean-add-dns-record-a.png" alt="The Digital Ocean interface to add a new A DNS record." width="300">
+  <img src="http://nodegame.org/images/wiki/digitalocean/digital-ocean-add-dns-record-a.png" alt="The Digital Ocean interface to add a new CNAME DNS record." width="300">
 
   <br>
   <figcaption>Digital Ocean interface to add new DNS records.</figcaption>
@@ -29,7 +29,7 @@ You will get 50USD credit to spend during the first month and you will
 1. The end result should look like this:
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/digitalocean/digitalocean-dns-records.png" alt="The Digital Ocean interface containing all the DNS records." width="300">
+  <img src="http://nodegame.org/images/wiki/digitalocean/digital-ocean-dns-records.png" alt="The Digital Ocean interface containing all the DNS records." width="300">
   <br>
   <figcaption>Digital Ocean interface containing all DNS records.</figcaption>
 </figure>
