@@ -72,7 +72,7 @@ stager.extendStep('step1_bidder', {
 
         // If TRUE, a player can be matched with others of the same role.
         // Default: false
-        canMatchSameRole: false 
+        canMatchSameRole: false
 
         // Overwrites the number of requested matches. Default:
         // one for every possible combination, but no more
@@ -135,12 +135,12 @@ below:
 ```javascript
 stager.extendStep('step2_respondent', {
     // Role and partner meaning:
-    //   - falsy      -> delete (default),
-    //   - true       -> keep current value,
+    //   - falsy      -> delete (default),    
     //   - string     -> as is (must exist),
     //   - function   -> must return null or a valid role name
-    role: function() { return this.role },
-    partner: function() { return this.partner },
+    //   - true       -> keep the role reference from previous step, but does   //                   not load new role step properties.
+    role: function() { return this.role; },
+    partner: function() { return this.partner; },
     roles: {
         RESPONDENT: {
             timeup: function() {
@@ -183,10 +183,10 @@ stager.extendStep('step1_bidder', {
     },
     cb: function() {
         var matches, i;
-        
+
         // Get matches for current round.
         matches = this.matcher.getMatches('ARRAY_ROLES_ID');
-        
+
         // Inform each player of its own role and partner id.
         // (note: informing players of role and partner is done
         //  automatically by nodeGame, this is just an example).
@@ -206,31 +206,31 @@ The method `matcher.getMatches()` can automatically format its return
 values according to the value of the first input parameter:
 
  - **'ARRAY'** (default):
- 
+
  ```[ [ 'id1', 'id2' ], [ 'id3', 'id4' ], ... ]```
 
  - **'ARRAY_ROLES'**:
- 
+
  ```[ [ 'ROLE1', 'ROLE2' ], [ 'ROLE1', 'ROLE2' ] ]```
 
  - **'ARRAY\_ROLES\_ID'**:
- 
+
  ```[ { ROLE1: 'id1', ROLE2: 'id2' }, { ROLE1: 'id3', ROLE2: 'id4' }, ... ]```
 
  - **'ARRAY\_ID\_ROLES'**:
- 
+
  ```[ { id1: 'ROLE1', id2: 'ROLE2' }, { id3: 'ROLE1', id4: 'ROLE4' }, ... ]```
 
  - **'OBJ'**:
- 
+
  ```{ id1: 'id2', id2: 'id1', id3: 'id4', id4: 'id3' }```
 
  - **'OBJ\_ROLES\_ID'**:
- 
+
  ```{ ROLE1: [ 'id1', 'id3' ], ROLE2: [ 'id2', 'id4' ] }```
 
  - **'OBJ\_ID\_ROLES'**:
- 
+
  ```{ id1: 'ROLE1', id2: 'ROLE2', id3: 'ROLE1', id4: 'ROLE2' }```
 
 The second optional input parameter select a round different than
@@ -253,7 +253,7 @@ Other useful API methods include:
 
 ## Next Topics
 
-* [Have a closer look at how the player list works](PlayerList-v5) 
+* [Have a closer look at how the player list works](PlayerList-v5)
 
 ## See Also
 
