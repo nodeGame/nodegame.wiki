@@ -30,7 +30,7 @@ There are two predefined sub-databases inside the memory database:
 `player` and `stage`.
 
 ```javascript
-// Items indexed by player.
+// Items indexed by the player id.
 node.game.memory.player.A.size(); // 1
 node.game.memory.player.B.size(); // 2
 
@@ -48,7 +48,7 @@ node.game.memory
         .select('foo', '=', 'bar')
         .and('player', '=', 'A')
         .fetch();
-        
+
         // [ {
         //    foo: "bar",
         //    player: "A",
@@ -77,7 +77,7 @@ Finally, the memory database is an instance of the
 [NDDB](https://github.com/nodeGame/NDDB) database, and inherits all
 its methods.
 
-    
+
 ## Next
 
 * [Learn when and how to define event listeners](Event-Listeners-v5)
