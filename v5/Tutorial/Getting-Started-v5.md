@@ -4,7 +4,7 @@
 
 ## Preparation
 
-- Install version 6.x (or higher) of [node.js](http://nodejs.org) for
+- Install version 10.x (or higher) of [Node.js](http://nodejs.org) for
   your operating system (Win/Mac/Linux).
 - Install [git](https://git-scm.com/) for your operating system (Win/Mac/Linux).
 - Check that _node_ and _git_ are installed. Open a <a
@@ -12,32 +12,39 @@
   target="_blank">terminal</a> or a <a
   href="https://en.wikipedia.org/wiki/Cmd.exe" target="_blank">command
   prompt</a> and type:
-  
+
   ```
   node --version
   ```
-  
-  You should see something like: v6.11.2
+
+  You should see something like: v12.15.0
 
   ```
   npm --version
   ```
-  
-  You should see something like: 3.10.10
+
+  You should see something like: 6.13.4
 
   ```
   git --version
   ```  
 
-  You should see something like: git version 2.16.2
+  You should see something like: git version 2.22.0
 
 
 - **Important**: some Linux distributions install an executable named _nodejs_,
   and it might cause the installation to break. If this is the case, make a
   symbolic link from _nodejs_ to _node_.
 
-- **Important**: for Windows, Git-Bash (installed with git) is the recommended
-  command-prompt, which can be opened as a normal program form the start menu.
+- **Important**: for Windows, [Git-Bash](https://superuser.com/questions/1053633/what-is-git-bash-for-windows-anyway) (installed with git) is the recommended
+  command-prompt, and it can be opened as a normal program form the start menu. Below is a picture of how the Git Bash prompt looks like.
+
+  <figure>
+    <img src="http://nodegame.org/images/wiki/v5/gitbash.png" alt="The Git Bash interface on Windows">
+    <br>
+  </figure>
+
+
 
 
 ## Install nodeGame stable
@@ -52,8 +59,8 @@
 
 - Install the development version with the latest features: `node
   nodegame-installer.js @dev`
-- Install nodeGame v4: `node nodegame-installer.js @v4` 
-- Install nodeGame v3: `node nodegame-installer.js @v3` 
+- Install nodeGame v4: `node nodegame-installer.js @v4`
+- Install nodeGame v3: `node nodegame-installer.js @v3`
 
 ## Running Your First Game
 
