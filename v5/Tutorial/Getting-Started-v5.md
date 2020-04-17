@@ -39,13 +39,6 @@
 - **Important**: for Windows, [Git-Bash](https://superuser.com/questions/1053633/what-is-git-bash-for-windows-anyway) (installed with git) is the recommended
   command-prompt, and it can be opened as a normal program form the start menu. Below is a picture of how the Git Bash prompt looks like.
 
-  <figure>
-    <img src="http://nodegame.org/images/wiki/v5/gitbash.png" alt="The Git Bash interface on Windows">
-    <br>
-  </figure>
-
-
-
 
 ## Install nodeGame stable
 
