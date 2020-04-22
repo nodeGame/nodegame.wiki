@@ -2,85 +2,180 @@
 - version: 5.x
 - follows from: [PlayerList](PlayerList-v5)
 
-The memory database is available as a property if the `node.game`
-object.
+The memory database is available under `node.game.memory` of
+the logic [client type](Client-Types-v5).
 
-```javascript
-node.game.memory;
+### Adding Items to the Memory Database
+
+The database contains all the input parameters of `node.done`, which terminates the step.
+
+```js
+// Client id=A (stage: 1.1.1).
+node.done({ foo: "bar"});
+// Client id=B (stage: 1.1.1).
+node.done({ foo: "bar"});
+
+// Logic.
+node.game.memory.size(); // 2 -> 1 item from A, 1 item from B.
 ```
 
-By default, all `node.set` messages and all the parameters passed to
-`node.done` at the end of a step are saved in the memory database of
-the logic [client type](Client-Types-v5) of the room.
+Clients can automatically save data in the memory database, using the command `node.set`, without terminating the step. This is specially useful for continuous time games.
 
+```js
+// Client id=A (stage: 2.1.1).
+node.set({ value: 1 });
+node.set({ value: 2 });
+// Logic.
+node.game.memory.size(); // 4 (2 items from previous example, and 2 new ones).
+```
+
+Finally, the logic can manually add items to the database. Each item must contain a `player` and `stage` property, or an error will be raised. This is useful to fill in values from disconnected players.
+
+```js
+// Logic.
+node.game.memory.add({
+    player: 'B',
+    stage: { stage 2, step: 1, round 1}
+    value: 3
+});
+node.game.memory.size(); // 5 (4 items from previous examples, and 1 new one).
+```
+
+### Querying the Memory Database
+
+Here are a few examples of database queries:
 
 ```javascript
-// Client A (stage: 1.1.1).
-node.set({ foo: "bar" });
-// Logic.
-node.game.memory.size(); // 1
+// All items that contain a property called 'value'.
+node.game.memory.select('value').fetch();
 
-// Client B. (stage: 1.1.2).
-node.done({ foo: "bar1"}, { foo1: "bar2" });
-// Logic.
-node.game.memory.size(); // 3 -> 1 item from A, 2 items from B.
+// [
+//     {
+//         value: 1,
+//         player: "A",
+//         stage: { stage: 2, step: 1, round : 1 },
+//         timestamp: 1476113729710
+//     },
+//     {
+//         value: 2,
+//         player: "A",
+//         stage: { stage: 2, step: 1, round : 1 },
+//         timestamp: 166146733111
+//     },
+//     {
+//         value: 3,
+//         player: "B",
+//         stage: { stage: 2, step: 1, round : 1 },
+//         timestamp: 176547899812
+//     },
+// ]
+
+// All items that contain a property named 'foo' equal to 'bar' from player 'A'.
+node.game.memory
+    .select('foo', '=', 'bar')
+    .and('player', '=', 'A')
+    .fetch();
+
+// [ {
+//     foo: "bar",
+//     player: "A",
+//     stage: { stage: 1, step: 1, round : 1 },
+//     timestamp: 1476113729710
+// } ]
+
+
+// ALl items from player B and player A.
+node.game.memory
+    .select('value', '>', 0)
+    .or('value', '<', 5)
+    .fetch();
+
+// [
+//     {
+//         value: 1,
+//         player: "A",
+//         stage: { stage: 2, step: 1, round : 1 },
+//         timestamp: 1476113729710
+//     },
+//     {
+//         value: 2,
+//         player: "A",
+//         stage: { stage: 2, step: 1, round : 1 },
+//         timestamp: 166146733111
+//     },
+//     {
+//         value: 3,
+//         player: "B",
+//         stage: { stage: 2, step: 1, round : 1 },
+//         timestamp: 176547899812
+//     },
+// ]
+
 ```
+
+### Hash-Databases
+
+A hash function takes an item from the database an returns an alphanumeric id, that is a "hash". Based on this hash, the memory databases constructs sub-databases for easy access to coherent collections of items.
 
 There are two predefined sub-databases inside the memory database:
-`player` and `stage`.
+- `node.game.memory.player`: hashes items by player id;
+- `node.game.memory.stage`: hashes items by player the stage property.
 
-```javascript
+Here are a few examples about how to use those hash databases:
+
+```js
 // Items indexed by the player id.
-node.game.memory.player.A.size(); // 1
+node.game.memory.player.A.size(); // 3
 node.game.memory.player.B.size(); // 2
 
+
+// Get all items from previous step.
+node.game.memory.stage[node.game.getPreviousStep()).size(); // 2;
+
 // Items indexed by the stage in which they have been created.
-node.game.memory.stage['1.1.1'].size(); // 1
-node.game.memory.stage['1.1.2'].size(); // 2
-node.game.memory.stage[new GameStage('1')].size(); // 1
-node.game.memory.stage[node.game.getPreviousStep()).size(); // 1;
+node.game.memory.stage['1.1.1'].size(); // 2
+node.game.memory.stage['2.1.1'].size(); // 3
+
+// This is equivalent to using a GameStage object.
+// Import the GameStage object.
+const ngc = require('nodegame-client');
+const GameStage = ngc.GameStage;
+node.game.memory.stage[new GameStage('1.1.1')].size(); // 2
 ```
 
-It is also possible to perform custom searches in the database.
 
-```javascript
-node.game.memory
-        .select('foo', '=', 'bar')
-        .and('player', '=', 'A')
-        .fetch();
+#### Defining Custom Hash Databases
 
-        // [ {
-        //    foo: "bar",
-        //    player: "A",
-        //    stage: { stage: 1, step: 1, round : 1 },
-        //    timestamp: 1476113729710
-        // } ]
-```
+It often convenient and more efficient to define a custom hash database.
 
-However, it often more efficient to define a new hash table in the
-init function of the game:
+```js
+// In the init function of logic.
 
-```javascript
-// In the init function.
-node.game.memory.hash('fooa', function(item) {
+node.game.memory.hash('bar_A', function(item) {
     if (item.player === 'A' && item.foo ==='bar') {
         return item;
     }
 });
 
-// During the game.
-node.game.memory.fooa.size(); // 1
+node.game.memory.bar_A.size(); // 1
 ```
 
-### Saving to file
+### Saving Memory Database to a File
 
 You can save the content of the memory (or any subset of it) with:
 
 ```js
 node.game.memory.save('data.json');
+
+// Save data from stage 1.
+node.game.memory.stage['1.1.1'].save('data_stage1.json');
+
+// Save data from player 'A'
+node.game.memory.player.A.save('data_player_A.json');
 ```
 
-The data will be saved under the `data/roomXXX`, where XXX is the room number.
+The data will be saved under `data/roomXXX/`, where XXX is the room number.
+
 
 #### CSV Files
 
@@ -91,29 +186,34 @@ the extension `.csv`.
 node.game.memory.save('data.csv');
 ```
 
-If your data contain objects, their first-level properties are written under the column `propertyname.level1property`. For instance, assuming you have just one object to the memory database (here added manually), and save it to file:
+If your data contain objects, their first-level properties are automatically expanded and written under a new column named `topPropertyName.nestedPropertyName`. For instance, assuming you have just one object in the memory database:
+
 ```js
+// Manually add an item containing objects.
 node.game.memory.add({
     player: 'A',
     stage: { stage: 1, step: 1, round: 1 },
     data: "A",
     nestedData: { decision: "GO", time: 1234 }
 });
-// Save it:
+```
+and you save it to a csv file:
+
+```js
 node.game.memory.save('data.csv');
 ```
 you will get:
 
 ```csv
 "player","stage.stage","stage.step","stage.round","data","nestedData.decision","nestedData.time","timestamp"
-"A",1,1,1,"A","GO",1234,"level1","Hello World",1587540763230
+"A",1,1,1,"A","GO",1234,1587540763230
 ```
 
-However, if you also have objects containing deeper nested objects, you will
-need to write an adapter.
-
+However, if your database has objects nested at deeper levels, you will
+need to write an adapter function.
 
 ```js
+// Adding an item with an object nested in an object.
 node.game.memory.add({
     player: 'A',
     stage: { stage: 1, step: 1, round: 1 },
@@ -130,22 +230,27 @@ node.game.memory.add({
     }
 });
 
-// Not all objects may have the double nested structure.
+// Adding another object without the double nested structure.
 node.game.memory.add({
     player: 'A',
     stage: { stage: 2, step: 1, round: 1 },
     data: 'B'
 })
 
-node.game.memory.save('data.csv', { adapter: {
-    'doubleNestedData.level1': function(x) {
-        if (!x.doubleNestedData) return 'NA';
-        return x.doubleNestedData.level1.level2.level3;
+// Saving the database with an adapter;
+node.game.memory.save('data.csv', {
+    adapter: {
+        'doubleNestedData.level1': function(item) {
+            // In case the item does not contain a double nested structure.
+            if (!item.doubleNestedData) return 'NA';
+            // Return the value of interest from the double nested structure.
+            return item.doubleNestedData.level1.level2.level3;
+        }
     }
-}});
+});
 ```
 
-you will get:
+And you will get:
 
 ```csv
 "player","stage.stage","stage.step","stage.round","data","nestedData.decision","nestedData.time","doubleNestedData.level1var","doubleNestedData.level1","timestamp"
