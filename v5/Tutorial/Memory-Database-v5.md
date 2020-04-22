@@ -19,7 +19,7 @@ node.done({ foo: "bar"});
 node.game.memory.size(); // 2 -> 1 item from A, 1 item from B.
 ```
 
-Clients can automatically save data in the memory database, using the command `node.set`, without terminating the step. This is specially useful for continuous time games.
+Clients can automatically save data in the memory database, using the command `node.set`, without terminating the step. This is specially useful for continuous-time games.
 
 ```js
 // Client id=A (stage: 2.1.1).
@@ -84,10 +84,11 @@ node.game.memory
 // } ]
 
 
-// ALl items from player B and player A.
+// All items with a property 'value' between 0 and 5.
 node.game.memory
     .select('value', '>', 0)
     .or('value', '<', 5)
+    // Consider also
     .fetch();
 
 // [
@@ -119,7 +120,7 @@ A hash function takes an item from the database an returns an alphanumeric id, t
 
 There are two predefined sub-databases inside the memory database:
 - `node.game.memory.player`: hashes items by player id;
-- `node.game.memory.stage`: hashes items by player the stage property.
+- `node.game.memory.stage`: hashes items the stage of creation.
 
 Here are a few examples about how to use those hash databases:
 
@@ -128,16 +129,15 @@ Here are a few examples about how to use those hash databases:
 node.game.memory.player.A.size(); // 3
 node.game.memory.player.B.size(); // 2
 
-
 // Get all items from previous step.
-node.game.memory.stage[node.game.getPreviousStep()).size(); // 2;
+node.game.memory.stage[node.game.getPreviousStep()].size(); // 2;
 
-// Items indexed by the stage in which they have been created.
+// Get items indexed from given stages.
 node.game.memory.stage['1.1.1'].size(); // 2
 node.game.memory.stage['2.1.1'].size(); // 3
 
-// This is equivalent to using a GameStage object.
-// Import the GameStage object.
+// This is equivalent to using a GameStage object
+// (first import the GameStage class).
 const ngc = require('nodegame-client');
 const GameStage = ngc.GameStage;
 node.game.memory.stage[new GameStage('1.1.1')].size(); // 2
@@ -146,11 +146,13 @@ node.game.memory.stage[new GameStage('1.1.1')].size(); // 2
 
 #### Defining Custom Hash Databases
 
-It often convenient and more efficient to define a custom hash database.
+It is often convenient and more efficient to define a custom hash database.
 
 ```js
 // In the init function of logic.
 
+// A hash function containing all items from player A that have a property
+// 'foo' with value 'bar'.
 node.game.memory.hash('bar_A', function(item) {
     if (item.player === 'A' && item.foo ==='bar') {
         return item;
@@ -165,6 +167,7 @@ node.game.memory.bar_A.size(); // 1
 You can save the content of the memory (or any subset of it) with:
 
 ```js
+// Save all items.
 node.game.memory.save('data.json');
 
 // Save data from stage 1.
@@ -172,10 +175,15 @@ node.game.memory.stage['1.1.1'].save('data_stage1.json');
 
 // Save data from player 'A'
 node.game.memory.player.A.save('data_player_A.json');
+
+// Save the result of a query.
+node.game.memory
+    .select('value', '>', 0)
+    .or('value', '<', 5)
+    .save('data_values_05.json');
 ```
 
 The data will be saved under `data/roomXXX/`, where XXX is the room number.
-
 
 #### CSV Files
 
@@ -210,7 +218,7 @@ you will get:
 ```
 
 However, if your database has objects nested at deeper levels, you will
-need to write an adapter function.
+need to write an _adapter_ function.
 
 ```js
 // Adding an item with an object nested in an object.
