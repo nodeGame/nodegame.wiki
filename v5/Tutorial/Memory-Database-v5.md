@@ -72,6 +72,84 @@ node.game.memory.hash('fooa', function(item) {
 node.game.memory.fooa.size(); // 1
 ```
 
+### Saving to file
+
+You can save the content of the memory (or any subset of it) with:
+
+```js
+node.game.memory.save('data.json');
+```
+
+The data will be saved under the `data/roomXXX`, where XXX is the room number.
+
+#### CSV Files
+
+If you prefer to save a CSV (comma separated value) file, you can simply give
+the extension `.csv`.
+
+```js
+node.game.memory.save('data.csv');
+```
+
+If your data contain objects, their first-level properties are written under the column `propertyname.level1property`. For instance, assuming you have just one object to the memory database (here added manually):
+```js
+node.game.memory.add({
+    player: 'A',
+    stage: { stage: 1, step: 1, round: 1 },
+    data: "A",
+    nestedData: { decision: "GO", time: 1234 }
+});
+node.game.memory.save('data.csv');
+```
+You will get:
+
+```csv
+"player","stage.stage","stage.step","stage.round","data","nestedData.decision","nestedData.time","timestamp"
+"A",1,1,1,"A","GO",1234,"level1","Hello World",1587540763230
+```
+
+However, if you also have objects containing deeper nested objects, you will
+need to write an adapter.
+
+
+```js
+node.game.memory.add({
+    player: 'A',
+    stage: { stage: 1, step: 1, round: 1 },
+    data: "A",
+    nestedData: { decision: "GO", time: 1234 },
+    doubleNestedData: {
+        level1var: "level1",
+        level1: {
+            level2var: "level2",
+            level2: {
+                level3: "Hello World"
+            }
+        },
+    }
+});
+
+node.game.memory.add({
+    player: 'A',
+    stage: { stage: 2, step: 1, round: 1 },
+    data: 'B'
+})
+
+node.game.memory.save('data.csv', { adapter: {
+    'doubleNestedData.level1': function(x) {
+        if (!x.doubleNestedData) return 'NA';
+        return x.doubleNestedData.level1.level2.level3;
+    }
+}});
+```
+
+```csv
+"player","stage.stage","stage.step","stage.round","data","nestedData.decision","nestedData.time","doubleNestedData.level1var","doubleNestedData.level1","timestamp"
+"A",1,1,1,"A","GO",1234,"level1","Hello World",1587540763230
+"A",2,1,1,"B","NA","NA","NA","NA",1587540763231
+```
+
+### Learn more about the Memory Database
 
 Finally, the memory database is an instance of the
 [NDDB](https://github.com/nodeGame/NDDB) database, and inherits all
