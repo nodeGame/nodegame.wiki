@@ -217,6 +217,8 @@ you will get:
 "A",1,1,1,"A","GO",1234,1587540763230
 ```
 
+##### Deeper Nested Objects
+
 However, if your database has objects nested at deeper levels, you will
 need to write an _adapter_ function.
 
