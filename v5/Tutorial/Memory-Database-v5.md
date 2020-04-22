@@ -88,7 +88,7 @@ node.game.memory
 node.game.memory
     .select('value', '>', 0)
     .or('value', '<', 5)
-    // Consider also
+    // Consider also the '<>' operator for the same result.
     .fetch();
 
 // [
