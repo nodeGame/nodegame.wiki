@@ -91,7 +91,7 @@ the extension `.csv`.
 node.game.memory.save('data.csv');
 ```
 
-If your data contain objects, their first-level properties are written under the column `propertyname.level1property`. For instance, assuming you have just one object to the memory database (here added manually):
+If your data contain objects, their first-level properties are written under the column `propertyname.level1property`. For instance, assuming you have just one object to the memory database (here added manually), and save it to file:
 ```js
 node.game.memory.add({
     player: 'A',
@@ -99,9 +99,10 @@ node.game.memory.add({
     data: "A",
     nestedData: { decision: "GO", time: 1234 }
 });
+// Save it:
 node.game.memory.save('data.csv');
 ```
-You will get:
+you will get:
 
 ```csv
 "player","stage.stage","stage.step","stage.round","data","nestedData.decision","nestedData.time","timestamp"
@@ -129,6 +130,7 @@ node.game.memory.add({
     }
 });
 
+// Not all objects may have the double nested structure.
 node.game.memory.add({
     player: 'A',
     stage: { stage: 2, step: 1, round: 1 },
@@ -142,6 +144,8 @@ node.game.memory.save('data.csv', { adapter: {
     }
 }});
 ```
+
+you will get:
 
 ```csv
 "player","stage.stage","stage.step","stage.round","data","nestedData.decision","nestedData.time","doubleNestedData.level1var","doubleNestedData.level1","timestamp"
