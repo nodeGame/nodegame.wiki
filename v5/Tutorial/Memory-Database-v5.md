@@ -254,9 +254,9 @@ you will get an `[Object Object]` reference:
 "A",1,1,1,"A","GO",1234,"level1","[Object Object]",1587540763230
 ```
 
-That is, the object nested inside `doubleNestedData.level1` is not exploded automatically for performance reasons. You will need to specify an _adapter_ as option to the save method.
+That is, the object nested inside `doubleNestedData.level1` is not automatically expanded for performance reasons. You will need to specify an _adapter_ as option to the save method.
 
-The adapter is object whose properties are functions that return the value from the item to save under the property name. For instance:
+The adapter is an object whose properties are functions returning the value from the item to save under the property name. For instance:
 
 ```
 // Saving the database with an adapter;
