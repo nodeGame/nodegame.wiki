@@ -219,8 +219,8 @@ you will get:
 
 ##### Deeper Nested Objects
 
-However, if your database has objects nested at deeper levels, you will
-need to write an _adapter_ function.
+However, if your database has objects nested at deeper levels, such in the
+example below:
 
 ```js
 // Adding an item with an object nested in an object.
@@ -239,7 +239,49 @@ node.game.memory.add({
         },
     }
 });
+```
 
+and you save it to a csv file:
+
+```js
+node.game.memory.save('data.csv');
+```
+
+you will get an `[Object Object]` reference:
+
+```csv
+"player","stage.stage","stage.step","stage.round","data","nestedData.decision","nestedData.time","doubleNestedData.level1var","doubleNestedData.level1","timestamp"
+"A",1,1,1,"A","GO",1234,"level1","[Object Object]",1587540763230
+```
+
+That is, the object nested inside `doubleNestedData.level1` is not exploded automatically for performance reasons. You will need to specify an _adapter_ as option to the save method.
+
+The adapter is object whose properties are functions that return the value from the item to save under the property name. For instance:
+
+```
+// Saving the database with an adapter;
+node.game.memory.save('data.csv', {
+    adapter: {
+        'doubleNestedData.level1': function(item) {
+            // Return the value of interest from the double nested structure.
+            return item.doubleNestedData.level1.level2.level3;
+        }
+    }
+});
+```
+
+will generate:
+
+```csv
+"player","stage.stage","stage.step","stage.round","data","nestedData.decision","nestedData.time","doubleNestedData.level1var","doubleNestedData.level1","timestamp"
+"A",1,1,1,"A","GO",1234,"level1","Hello World",1587540763230
+```
+
+Notice that adapter function extracted only one variable from the double nested object. If you wish to extract more values, simply add a new property to the adapter.
+
+Usually, only some specific items in the database will have a deep nested structure such as in the example above. So, you need to make sure that the adapter function can handle those as well.
+
+```js
 // Adding another object without the double nested structure.
 node.game.memory.add({
     player: 'A',
@@ -247,7 +289,7 @@ node.game.memory.add({
     data: 'B'
 })
 
-// Saving the database with an adapter;
+// Improving the adapter to handle any item.
 node.game.memory.save('data.csv', {
     adapter: {
         'doubleNestedData.level1': function(item) {
