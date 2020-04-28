@@ -258,7 +258,7 @@ That is, the object nested inside `doubleNestedData.level1` is not automatically
 
 The adapter is an object whose properties are functions returning a value to save under a column named after the property name. For instance:
 
-```
+```js
 // Saving the database with an adapter;
 node.game.memory.save('data.csv', {
     adapter: {
@@ -279,7 +279,7 @@ will generate:
 
 Notice that adapter function extracted only one variable from the double nested object. If you wish to extract more values, simply add a new property to the adapter.
 
-Usually, only some specific items in the database will have a deep nested structure such as in the example above. So, you need to make sure that the adapter function can handle those as well.
+Usually, only some specific items in the database will have a deep nested structure such as in the example above. So, you need to make sure that the adapter function can handle any item in the database.
 
 ```js
 // Adding another object without the double nested structure.
