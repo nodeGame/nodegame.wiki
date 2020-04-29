@@ -16,14 +16,16 @@ The DoneButton is a customizable button to call for the end of a step.
 
 ## Main Options
 
-- **button**: A reference to an existing HTML button, or undefined to
-  create a new one.
-- **id**: The id of the button, or undefined to equal to 'donebutton'.
+- **id**: The id of the button. Default: 'donebutton'.
+- **button**: A reference to an existing HTML button. Default: it
+  creates a new one.
 - **className**: The name of class for the button, or an array of class
-  names, or undefined for the bootstrap classes 'btn btn-lg btn-primary'.
-- **text**: The text to display on the button, or undefined for 'I am
-  done'.
-  
+  names. Default: 'btn btn-lg btn-primary'.
+- **text**: The text to display on the button. Default: 'Done'.
+- **disableOnDisconnect**: Disable the button upon disconnection. Default: TRUE.
+- **delayOnPlaying**: The number of milliseconds to wait before enabling the
+  button  after the `PLAYING` event is fired (e.g., a new step begins). Default: 800
+
 ## Step properties
 
 Whenever a new step is played the `donebutton` property of the new
@@ -33,7 +35,7 @@ object it may contains the following properties:
 - **text**: sets the text on the button.
 - **enableOnPlaying**: if FALSE a previously disabled button won't be re-enabled
   with a new step. Default: TRUE.
-  
+
 If the property is of type string, it is considered the text of the button.
 
 ## Usecase
