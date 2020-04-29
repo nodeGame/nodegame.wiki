@@ -56,6 +56,7 @@
   - [Connection Options](Connect-to-Server-v5)
   - [Client Configuration](Client-Configuration-v5)
   - [Server Configuration](Server-Configuration-v5)
+  - [Update nodeGame](nodeGame-Update-v5)
 
   _Migration to 5.x:_
 
@@ -75,7 +76,6 @@
   - [Heroku](nodeGame-on-Heroku)
   - [Using Nginx as Reverse Proxy](nodeGame-with-Nginx)
   - [Setting up SSL (https://)](HTTPS)
-
 
 ## Amazon Mechanical Turk (AMT)
 
