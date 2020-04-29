@@ -74,9 +74,14 @@ However, this may cause a conflict with the next update of nodeGame, which needs
 
 ### Update via "Pull-all" Script
 
-This [script](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/legacy/pull-all.sh) automatize the manual update process. Right-click and  save the file inside the nodeGame installation directory. Open a terminal and execute:
+This [script](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/legacy/pull-all.sh) automatize the manual update process.
+
+Right-click and save it inside the nodeGame installation directory.
+
+Open a terminal (in Windows Git Bash) and execute:
 
 ```
+chmod +x pull-all.sh
 ./pull-all.sh
 ```
 
