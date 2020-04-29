@@ -5,13 +5,17 @@
 
 1. Open a terminal and navigate to the nodeGame installation directory.
 
-1. If the name of your installation directory end with `-dev`, you will be able to update nodeGame following the instructions below. If not, please run a new installation.
+1. If the name of your installation directory ends with `-dev`, you will be able to update nodeGame following the instructions below. If not, please run a new installation.
 
-1. You can perform the update manually or use the "pull-all" script.
+1. You can perform the update manually or using the "pull-all" script.
 
 ### Manual update
 
-1. Navigate to the `node_modules/` folder inside the nodeGame installation directory. Enter each of the following sub-directory:
+You need to first update the individual nodeGame components and then rebuild the client file.
+
+#### Updating nodeGame components
+
+Navigate to the `node_modules/` folder inside the nodeGame installation directory. Enter each of the following sub-directory:
 
 - nodegame-client
 - nodegame-server
