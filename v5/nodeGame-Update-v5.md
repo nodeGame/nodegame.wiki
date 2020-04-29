@@ -3,11 +3,11 @@
 
 ### Determine If You Can Update nodeGame
 
-1. Open a terminal and navigate to the nodeGame installation directory.
+Open a terminal and navigate to the nodeGame installation directory.
 
-1. If the name of your installation directory ends with `-dev`, you will be able to update nodeGame following the instructions below. If not, please run a new installation.
+If the name of your installation directory ends with `-dev`, you will be able to update nodeGame following the instructions below. If not, please run a new installation.
 
-1. You can perform the update manually or using the "pull-all" script.
+You can perform the update manually or using the "pull-all" script.
 
 ### Manual update
 
@@ -26,20 +26,19 @@ Navigate to the `node_modules/` folder inside the nodeGame installation director
 - nodegame-monitor
 - JSUS
 - NDDB
-- nodegame-db
-- nodegame-mongodb
 - nodegame-generator
 - nodegame-mturk
+- nodegame-db
+- nodegame-mongodb
 
 and execute the following git command:
 
 ```
 git pull
 ```
-
 #### Rebuild the client file
 
-When you have finished updating all individual modules, you need to rebuild the `nodegame-full.js` file, which is sent to the clients. To do so, you need to start nodeGame with the build option (just the first restart):
+When you have finished updating all the desired nodeGame components, you need to rebuild the client file `nodegame-full.js`. To do so, you need to start nodeGame with the build option (just the first restart):
 
 ```
 node launcher.js -b window,widgets,JSUS,NDDB
@@ -74,4 +73,10 @@ git pull
 
 ### Update via "Pull-all" Script
 
-This [old script](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/legacy/pull-all.sh) automatize the manual update process (Right Click, Save As). However, it does not handle failures: git repository not available, or source code modified.
+This [old script](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/legacy/pull-all.sh) automatize the manual update process. Right-click and  save the file inside the nodeGame installation directory. Open a terminal and execute:
+
+```
+./pull-all.sh
+```
+
+Notice: the script is very basic and does not handle failures, such as: git repositories not available, or source codes modified.
