@@ -44,11 +44,11 @@ When you have finished updating all the desired nodeGame components, you need to
 node launcher.js -b window,widgets,JSUS,NDDB
 ```
 
-There is no need to specify the other components, because they are essentials and automatically included in a new build.
+There is no need to specify other components, because they are either automatically included in every new build or not sent to the client at all.
 
 #### Partial update
 
-If you wish, you can just update some components, e.g. the widgets. In this case, you just need to rebuild the widgets at the next restart.
+If you wish, you can just update some components. For example, if you just updated the widgets, you just need to rebuild the widgets at the next restart.
 
 ```
 node launcher.js -b widgets
@@ -56,24 +56,25 @@ node launcher.js -b widgets
 
 #### Troubleshooting
 
-The manual update will fail if you have made any changes to the source code of any of the components. For instance, every new build (`-b option`) modifies the source code. If the changes can be discarded, you can reset the individual components with the following command:
+The manual update will fail if you have made any changes to the source code inside a component. For instance, every new build (`-b option`) modifies the source code of one or more component. If the changes can be discarded, you can reset the individual components before pulling the new changes:
 
 ```
 git reset --hard
 git pull
 ```
 
-If you want to keep your changes instead, you may commit them, however, that may cause a conflict with the next update of nodeGame.
+If you want to keep your changes, you need to commit them first.
 
 ```
 git add .
 git commit -m "my important changes"
 git pull
 ```
+However, this may cause a conflict with the next update of nodeGame, which needs to be resolved manually.
 
 ### Update via "Pull-all" Script
 
-This [old script](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/legacy/pull-all.sh) automatize the manual update process. Right-click and  save the file inside the nodeGame installation directory. Open a terminal and execute:
+This [script](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/legacy/pull-all.sh) automatize the manual update process. Right-click and  save the file inside the nodeGame installation directory. Open a terminal and execute:
 
 ```
 ./pull-all.sh
