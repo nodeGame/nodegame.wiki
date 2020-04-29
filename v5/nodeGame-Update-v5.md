@@ -1,6 +1,8 @@
 - status: complete
 - version: 5.x
 
+### Determine If You Can Update nodeGame
+
 1. Open a terminal and navigate to the nodeGame installation directory.
 
 1. If the name of your installation directory end with `-dev`, you will be able to update nodeGame following the instructions below. If not, please run a new installation.
