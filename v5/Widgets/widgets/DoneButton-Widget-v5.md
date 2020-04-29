@@ -24,13 +24,13 @@ The DoneButton is a customizable button to call for the end of a step.
 - **text**: The text to display on the button. Default: 'Done'.
 - **disableOnDisconnect**: Disable the button upon disconnection. Default: TRUE.
 - **delayOnPlaying**: The number of milliseconds to wait before enabling the
-  button  after the `PLAYING` event is fired (e.g., a new step begins). Default: 800
+  button  after the `PLAYING` event is fired (e.g., a new step begins). Default: 800.
 
 ## Step properties
 
 Whenever a new step is played the `donebutton` property of the new
 step is evaluated. If FALSE, the button is disabled. If it is an
-object it may contains the following properties:
+object, it may contain the following properties:
 
 - **text**: sets the text on the button.
 - **enableOnPlaying**: if FALSE a previously disabled button won't be re-enabled
