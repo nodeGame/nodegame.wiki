@@ -67,3 +67,7 @@ channel is specified in file `channel/channe.settings.js` and it
 usually matches the name of your game. For example, if your game is
 named ultimatum, the name of the channel would be `/ultimatum/`; so,
 the correct line should be: `node.connect('/ultimatum')`.
+
+- **How do I update the Droplet to the newest version of nodeGame?**
+
+You can follow [these instructions](nodeGame-Update-v5.md).
