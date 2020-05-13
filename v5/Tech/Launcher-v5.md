@@ -10,13 +10,13 @@ Usage: launcher [options]
 
 Options:
   -V, --version                output the version number
-  
+
   ## Path to a conf file, other inline options are ignored.
-  
+
   -C, --config [confFile]      Specifies a configuration file to load
-  
+
   ## Inline options (more limited than a conf file).
-  
+
   -c, --confDir <confDir>      Sets the configuration directory
   -l, --logDir <logDir>        Sets the log directory
   -L, --logLevel <logDir>      Sets the log level. Values: error(default)|warn|info|silly
@@ -26,9 +26,9 @@ Options:
   -b, --build [components]     Rebuilds the specified components
   -s, --ssl [path-to-ssl-dir]  Starts the server with SSL encryption
   -f, --default [channel]      Sets the default channel
-  
+
   ## Options for Phantoms.
-  
+
   -p, --phantoms <channel>     Connect phantoms to the specified channel
   -n, --nClients <n>           Sets the number of clients phantoms to connect (default: 4)
   -t, --clientType <t>         Sets the client type of connecting phantoms (default: autoplay)
@@ -41,25 +41,31 @@ Options:
 
 ### Examples
 
-Connect 6 phantoms to the channel named 'foo'.
+#### Phantoms
+
+Phantoms are headless browsers playing the game (note: you need an `autoplay` or `phantom` client type enabled in the client_types directory of your game).
+
+- Connect 6 phantoms to the channel named 'foo'.
 
 ```javascript
 node launcher -p foo -n 6
 ```
 
-Connect 6 phantoms to the channel named 'foo' where authorization is
+- Connect 6 phantoms to the channel named 'foo' where authorization is
 enabled.
 
 ```javascript
 node launcher -p foo -n 6 -a
 ```
 
-Rebuild the specified modules before launching the server
+#### Rebuild
+
+- Rebuild the specified modules before launching the server
 
 ```javascript
 node launcher -b window,widgets
 ```
 
-## Go Back to 
+## Go Back to
 
 * [Home](Home)
