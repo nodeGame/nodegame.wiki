@@ -87,7 +87,7 @@ online games. In the lab, ideally you should try to run the browser in
 is independent of nodeGame, and must be configured separately. If
 kiosk mode is not available in your university lab, you can restrict
 some of the UI functionlities by editing `_game/game.setup.js_`:
-    
+
     ```javascript
     // Assuming `setup` is the name of the returning variable.
     setup.window = {
@@ -115,7 +115,7 @@ some of the UI functionlities by editing `_game/game.setup.js_`:
         // Or count them and log them at the end.
         node.game.tabswitches++; // (must be initialized before)
     });
-    
+
     // This is called when the focus returns on the experiment's tab.
     W.onFocusIn(function() {
         // Log it, or do nothing.
@@ -138,7 +138,7 @@ disconnect the previous one. To enable authorization set `enabled` equal to true
 and specify an [authorization mode](Authorization-Rules-v5). When authorization
 is enabled, all players must connect through the address
 `http://yourserver/yourgame/auth/id/password`, where id and password are as you
-specified in your codes list. 
+specified in your codes list.
 
 - **Adjust number of codes.** Remember to adjust the number of
 authorization codes to the expected size of your experiment (setting
@@ -206,12 +206,25 @@ benefit from using jshint. Install jshint globally with the command
 `npm install -g jshint` (might need admin rights), and then run jshint
 inside your `game/` folder: `jshint --show-non-errors *`.
 
+#### Running Your Game as Default
+
+If you are running only one game on your nodeGame server, it is a good idea to run it as default on port 80. The goal is to access the game at the address `http://server.com` (instead of `http://server.com:8080/yourgame`).
+
+
+- **Edit server setting.** On the top installation of nodeGame, find file `conf/servernode.js`, and set `servernode.homePage = false` and `servernode.port = 80`.
+
+- **Launcher options.** Launch your game with the option `--default`, that is:
+
+`node launcher.js --default yourgame`
+
+More launcher options [here](Launcher-v5).
+
 #### Keep Your Server Up and Running
 
 It is strongly recommended to use a process manager to run your nodeGame
 server. A process manager, will take care of automatically restarting your
 server in case of failure and will monitor the overall health of your
-application. 
+application.
 
 ##### PM2
 
@@ -234,10 +247,9 @@ To pass additional options, e.g., enabling https:
 
 ### And then...
 
-Make sure you re-run your game at least once after having 
+Make sure you re-run your game at least once after having
 edited your sources with production settings...and you are good to go!
-  
+
 ## Go Back to
 
 * [Home](Home)
-
