@@ -215,7 +215,7 @@ If you are running only one game on your nodeGame server, it is a good idea to r
 
 - **Launcher options.** Launch your game with the option `--default`:
 
-`node launcher.js --default yourgame`
+    `node launcher.js --default yourgame`
 
 More launcher options [here](Launcher-v5).
 
