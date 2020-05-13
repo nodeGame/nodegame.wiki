@@ -211,9 +211,9 @@ inside your `game/` folder: `jshint --show-non-errors *`.
 If you are running only one game on your nodeGame server, it is a good idea to run it as default on port 80. The goal is to access the game at the address `http://server.com` (instead of `http://server.com:8080/yourgame`).
 
 
-- **Edit server setting.** On the top installation of nodeGame, find file `conf/servernode.js`, and set `servernode.homePage = false` and `servernode.port = 80`.
+- **Edit server setting.** Inside the installation folder of nodeGame, find file `conf/servernode.js` and set `servernode.homePage = false` and `servernode.port = 80`.
 
-- **Launcher options.** Launch your game with the option `--default`, that is:
+- **Launcher options.** Launch your game with the option `--default`:
 
 `node launcher.js --default yourgame`
 
