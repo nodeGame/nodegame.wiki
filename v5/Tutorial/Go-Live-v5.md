@@ -33,10 +33,7 @@ the actual game name. Alternatively, you can set the channel of the game as the
 you specify a default channel, other games might no longer be reachable). Notice
 that the name of the pages and treatments are never displayed in the address
 bar, so you don't have to worry about those. To add one or more aliases edit the
-file and type the name of the aliases inside the `alias` field. To set the game
-as the "default" channel, add `defaultChannel: true` (remember to update the
-entry points, and that other games will not be available, see all
-[implications](Channel-Configuration-v5)).
+file and type the name of the aliases inside the `alias` field. Alternatively you can run your game as default (see below).
 
 - **Enable reconnection.** When reconnection is on, clients that disconnects and
 then reconnects are put back into their old game room (instead of the waiting
@@ -212,6 +209,14 @@ If you are running only one game on your nodeGame server, it is a good idea to r
 
 
 - **Edit server setting.** Inside the installation folder of nodeGame, find file `conf/servernode.js` and set `servernode.homePage = false` and `servernode.port = 80`.
+
+- **Check that player endpoint.** In your game directory, locate the file where you establish the connection to the nodeGame server. This is usually in `public/js/index.js`. Find the line containing the statement `node.connect`. Make sure that the connect parameter matches the player endpoint of your game (usually your game name, but you can change it in `channel/channel.settings.js` [file](Channel-Configuration-v5)). For instance, if your game name is 'yourgame', the connect line should be:
+
+```
+node.connect('/yourgame');
+```
+
+
 
 - **Launcher options.** Launch your game with the option `--default`:
 
