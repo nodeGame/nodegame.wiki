@@ -210,7 +210,7 @@ If you are running only one game on your nodeGame server, it is a good idea to r
 
 - **Edit server setting.** Inside the installation folder of nodeGame, find file `conf/servernode.js` and set `servernode.homePage = false` and `servernode.port = 80`.
 
-- **Check that player endpoint.** In your game directory, locate the file where you establish the connection to the nodeGame server. This is usually in `public/js/index.js`. Find the line containing the statement `node.connect`. Make sure that the connect parameter matches the player endpoint of your game (usually your game name, but you can change it in `channel/channel.settings.js` [file](Channel-Configuration-v5)). For instance, if your game name is 'yourgame', the connect line should be:
+- **Check the player endpoint.** Locate the file where you establish the connection to the nodeGame server. This is usually `public/js/index.js`. Find the line containing the statement `node.connect`. Make sure that the connect parameter matches the player endpoint of your game. The player endpoint is usually equal to the name of your game, but you can change it in the [channel settings](Channel-Configuration-v5). For instance, if your game name is `yourgame`, the connect line should be:
 
 ```
 node.connect('/yourgame');
