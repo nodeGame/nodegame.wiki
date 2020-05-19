@@ -15,9 +15,7 @@ methods to:
 - Manipulate objects in the memory database.
 - Define a game sequence.
 
-The _Client API_ is essentially the same in the browser and in
-Node.js. The browser API has the additional methods to manage the user
-interface. 
+The _Client API_ is essentially the same in the browser and in Node.js. The browser API has the additional methods to manage the user interface.
 
 ## API Summary
 
@@ -35,8 +33,8 @@ In the browser:
 In Node.js:
 
 ```javascript
-var ngc  = require('nodegame-client');
-var node = ngc.getClient();
+const ngc  = require('nodegame-client');
+let node = ngc.getClient();
 ```
 
 ### First-level properties and objects
@@ -44,34 +42,29 @@ var node = ngc.getClient();
 A newly instantiated instance of the _Client API_ exposes the
 following properties and objects:
 
-- `node.game`<br> 
-  The game being played. It is the most important
-  object of the API, and it controls and executes all the stages and
-  steps of the [game](Game-API-v5).
+- `node.game`<br>
+  The game being played. It is the most important object of the API, and it controls and executes all the stages and steps of the [game](Game-API-v5).
 - `node.widgets`<br>
   Creates and manages the [widgets](Widgets-v5).
 - `node.window`<br>
   Manages the user interface. It is an alias to the [Window object](Window-API-v5).
 - `node.msg`<br>
-  The msg generator object.
-  Can create custom [game messages](Game-Messages-v5).
+  The msg generator to create custom [game messages](Game-Messages-v5).
 - `node.events`<br>
-  The event manager.
-  Registers a executes [event listeners](Event-Listeners-v5).
+  The event manager. Registers a executes [event listeners](Event-Listeners-v5).
 - `node.socket`<br>
-  The connection socket with the server.
+  The connection socket to the server.
 - `node.player`<br>
-  The player data for the client.
+  The player information about the client.
 - `node.conf`<br>
   The configuration values used by setup functions.
 - `node.timer`<br>
   The timer object to create new timers and handle
   [timing events](Timer-API-v5).
 - `node.JSUS` <br>
-   Collection of helper functions for diverse purpose, from
-   randomization and sorting, to creation of a Latin square.
-   See the [JSUS home page](http://nodegame.github.com/JSUS/) for the full API.
-  
+   Collection of helper functions from the [JSUS package](https://github.com/nodeGame/JSUS), including: randomization and sorting, Latin squares, parsing, and manipulating objects and arrays. Note: in the browser you
+   can simply use the `J` reference.
+
 ### Connecting to a server
 
 - `node.connect(channel, conf)`<br>
@@ -80,26 +73,70 @@ following properties and objects:
   parameter is specified, it will try to guess the name of the channel
   based on the uri of the page.
 
+#### Examples
+
+  ```js
+  // Connect to the ultimatum endpoint (leading slash needed).
+  node.connect('/ultimatum');
+  ```
+
 ### Emitting and catching events locally
 
+- `node.on('KEY', callback)`<br>
+  Registers an event-handler callback that will be executed _each time_ the
+  event 'KEY' is emitted.
+ - `node.once('KEY', callback)`<br>
+  Registers an event handler callback that will be executed only the first
+  time the event 'KEY' is triggered.
 - `node.emit('KEY', params)`<br>
   Emits the event 'KEY' locally.
   Accepts any number of additional parameters.
   All registered event handlers on 'KEY' will be executed.
-- `node.on('KEY', callback)`<br>
-  Registers an event handler callback that will be executed each time the
-  event 'KEY' is triggered.
-- `node.once('KEY', callback)`<br>
-  Registers an event handler callback that will be executed only the first
-  time the event 'KEY' is triggered.
 - `node.off('KEY', callback)`<br>
   Removes all event handlers for event 'KEY', or just the specified callback.
 
-Important!
+ _Important!_
 The emit method by itself does **NOT** send data to other players or the
-server.
-However, emitting particular types of events locally triggers other
-hooks which in turn send the data out.
+server. However, emitting particular types of events locally triggers other
+ event listeners that in turn send the data to the server or other players. Here is a list of existing [events](Events-v5).
+
+#### Examples
+
+Registers a new event local event listener that increments a local variable with the value received by the emitting function; the current value of the local variable is returned back to the emitting function.
+```js
+var localData = 1;
+node.on('INCREMENT_DATA', function(increment) {
+    // Update a local variable.
+    localData += data;
+    // Return a value to the emit function.
+    return localData;
+});
+
+node.emit('INCREMENT_DATA', 1); // returns 2.
+```
+
+In case there are more than one event listeners registered, they are executed in the order they are registered. The return values are returned inside an array.
+
+```js
+var localData = 1;
+node.on('INCREMENT_DATA', function(increment) {
+    // Update a local variable.
+    localData += data;
+    // Return a value to the emit function.
+    return localData;
+});
+node.once('INCREMENT_DATA', function(increment) {
+    // Update a local variable.
+    localData += data;
+    // Return a value to the emit function.
+    return localData;
+});
+
+// First call, two event listeners registered.
+node.emit('INCREMENT_DATA', 1); // returns [2, 3].
+// Second call, after one event listener is removed.
+node.emit('INCREMENT_DATA', 1); // returns 4.
+```
 
 ### Sending events between clients
 
@@ -118,11 +155,13 @@ hooks which in turn send the data out.
 - `node.on.data('KEY', callback)`<br>
   Registers an event handler callback that will be executed when an incoming
   _DATA_ message with the specified 'KEY' label is received.
-  
-  
+
+
 When a `node` instance receives an incoming game message, the event
 _in.[say|get|set].[target]_ is fired with the incoming message as
 input parameter.
+
+#### Examples
 
 ```javascript
 
