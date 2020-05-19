@@ -13,7 +13,7 @@ below.
    instance of the _NDDB_ database. For more information see the
    [Memory-Database page](Memory-Database-v5) or the
    [NDDB home page](http://nodegame.github.com/NDDB/).
-- `pl`|<br>
+- `playerList`|`pl`<br>
    The list of players currently connected. For more information see
    [Player-List page](PlayerList-v5).
 - `timer`<br>
