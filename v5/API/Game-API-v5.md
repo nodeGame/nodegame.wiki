@@ -8,24 +8,24 @@ below.
 
 ### Game properties
 
-- `game.memory`<br>
+- `memory`<br>
    Where the game results are saved. It is a special
    instance of the _NDDB_ database. For more information see the
    [Memory-Database page](Memory-Database-v5) or the
    [NDDB home page](http://nodegame.github.com/NDDB/).
-- `game.pl`<br>
+- `pl`|<br>
    The list of players currently connected. For more information see
    [Player-List page](PlayerList-v5).
-- `game.timer`<br>
+- `timer`<br>
    The default game timer containing how much time is left in current step.
-- `game.settings`<br>
+- `settings`<br>
    The object containing the current treatment's settings (in remote clients).
-- `node.plot`<br>
+- `plot`<br>
    The object containing the game sequence.
-- `node.pushManager`<br>
+- `pushManager`<br>
    The object responsible for making the game keep up with its
    timer. For more information see the [push-manager page](Push-Manager-v5)
-- `node.sizeManager`<br>
+- `sizeManager`<br>
    The object responsible for taking actions when the number of
    connected players changes. For more information see the page on
    [how to handle disconnections](Handling-Disconnections-v5).

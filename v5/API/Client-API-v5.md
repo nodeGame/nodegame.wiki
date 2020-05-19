@@ -3,8 +3,7 @@
 
 ## Introduction
 
-The _Client API_ library exports the `node` object.  It contains
-methods to:
+The _Client API_ library exports the `node` object. It contains methods to:
 
 - Setup the node instance.
 - Connect to a nodeGame server.
@@ -64,6 +63,7 @@ following properties and objects:
 - `node.JSUS` <br>
    Collection of helper functions from the [JSUS package](https://github.com/nodeGame/JSUS), including: randomization and sorting, Latin squares, parsing, and manipulating objects and arrays. Note: in the browser you
    can simply use the `J` reference.
+
 
 ### Connecting to a server
 
