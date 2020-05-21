@@ -55,7 +55,7 @@ var options = {
 var mytimer = node.timer.createTimer(options);
 
 // Start the timer.
-var mytimer.start();
+mytimer.start();
 
 ```
 
