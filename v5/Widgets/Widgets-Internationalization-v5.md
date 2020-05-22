@@ -2,8 +2,11 @@
 - version: 5.x
 - follows from: [Create a New Widget](Create-New-Widget-v5)
 
+You should try to avoid hardcoding any text displayed to the user and instead use the `texts` object to store all your strings.
 
-You should try to avoid hardcoding any text displayed to the user. Instead, define a static `text` variable with the all the display strings.
+### Defining Default Texts
+
+ Define a static class `text` variable with all the display strings:
 
 ```javascript
 
@@ -32,6 +35,8 @@ NewWidget.texts = {
 };
 ```
 
+### Getting Default Texts
+
 Use the `getText` method to access the requested text when your widgets needs it. For instance:
 
 ```js
@@ -45,7 +50,9 @@ this.getText('disconnect'); // '<span style="color: red">You have been ' +
 this.getText('gameMode', 'PRACTICE'); // 'You are in practice mode.'
 ```
 
-If you need to change the value of any text, you can use the `setText` method or initialize the widget with with a custom `texts` property.
+### Overwriting Default Texts
+
+If you need to change the value of any default text, you can use the `setText` method or initialize the widget with a custom `texts` property. For instance, this translates your widget in Spanish:
 
 ```js
 node.widget.append('NewWidget', root, {
