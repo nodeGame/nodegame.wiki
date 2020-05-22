@@ -90,7 +90,7 @@ collection `node.widgets`. See the example below.
 })(node);
 ```
 
-### Load the widget file
+### Load the Widget File
 
 Save your widget under `public/js/NewWidget.js` and then load it
 from `public/index.htm`:
@@ -100,9 +100,10 @@ from `public/index.htm`:
 ```
 (note: the script tag can be placed anywhere _after_ the nodeGame script and _before_ you actually use the widget in your game)
 
+
 ## Next
 
-- [Go back to the widgets list](Widgets-v5)
+- [Make your widget international](Widgets-Internationalization-v5)
 
 ## Additional Resources
 

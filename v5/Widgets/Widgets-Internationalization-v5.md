@@ -1,0 +1,75 @@
+- status: complete
+- version: 5.x
+- follows from: [Create a New Widget](Create-New-Widget-v5)
+
+
+You should try to avoid hardcoding any text displayed to the user. Instead, define a static `text` variable with the all the display strings.
+
+```javascript
+
+/** ### NewWidget.texts
+ *
+ * Default texts to display
+ */
+NewWidget.texts = {
+
+    // Variables in here contains display text.
+    welcomeMessage: 'Hello!',
+
+    // HTML is supported.
+    disconnect: '<span style="color: red">You have been ' +
+        '<strong>disconnected</strong>.</span><br>',
+
+    // Parametric text is supported.
+    gameMode: function(widget, param) {        
+        if (param === 'PRACTICE') {
+            return 'You are in practice mode.';
+        }
+        return 'This is the real game.';
+    },
+
+    // More text variables can be added as needed.
+};
+```
+
+Use the `getText` method to access the requested text when your widgets needs it. For instance:
+
+```js
+// Inside a method of the NewWidget class.
+
+this.getText('welcomeMessage'); // 'Hello!'
+
+this.getText('disconnect'); // '<span style="color: red">You have been ' +
+                            // '<strong>disconnected</strong>.</span><br>'
+
+this.getText('gameMode', 'PRACTICE'); // 'You are in practice mode.'
+```
+
+If you need to change the value of any text, you can use the `setText` method or initialize the widget with with a custom `texts` property.
+
+```js
+node.widget.append('NewWidget', root, {
+    texts: {
+        welcomeMessage: 'Hola!',
+        disconnect: '<span style="color: red">Usted esta ' +
+                    '<strong>desconnectado</strong>.</span><br>',
+        gameMode: function(widget, param) {        
+            if (param === 'PRACTICE') {
+                return 'Usted esta en practice mode.';
+            }
+            return 'Ya empezamos!.';
+        }
+    }
+})
+```
+
+## Next
+
+- [Go back to the widgets list](Widgets-v5)
+
+## Additional Resources
+
+- [Inline documentation](http://nodegame.github.io/nodegame-widgets/docs/index.js.html)
+- [Widgets class (node.widgets)](https://github.com/nodeGame/nodegame-widgets/blob/master/lib/Widgets.js)
+- [Widget class](https://github.com/nodeGame/nodegame-widgets/blob/master/lib/Widget.js)
+- [Widgets folder](https://github.com/nodeGame/nodegame-widgets/tree/master/widgets)
