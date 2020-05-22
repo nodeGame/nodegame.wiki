@@ -7,7 +7,7 @@ collection `node.widgets`. See the example below.
 
 ```javascript
 (function(node) {  // Self-executing function for encapsulation.
-    
+
     // Register the widget in the widgets collection
     // (will be stored at node.widgets.widgets).
     node.widgets.register('NewWidget', NewWidget);
@@ -24,7 +24,7 @@ collection `node.widgets`. See the example below.
 
     // Dependencies are checked when the widget is created.
     NewWidget.dependencies = { JSUS: {} };
-    
+
     // Constructor taking a configuration parameter.
     // The options object is always existing.
     function NewWidget(options) {
@@ -42,11 +42,11 @@ collection `node.widgets`. See the example below.
            // Do something. For example, notify another player.
        });
     }
-    
+
     // Implements the Widget.append method.
     NewWidget.prototype.append = function() {
-        // Widgets are Bootstrap panels. The following HTML 
-        // elements are available at the time when 
+        // Widgets are Bootstrap panels. The following HTML
+        // elements are available at the time when
         // the `append` method is called:
         //
         //   - panelDiv:   the outer container
@@ -58,10 +58,10 @@ collection `node.widgets`. See the example below.
         this.button.onclick = function() { ... };
         this.bodyDiv.appendChild(this.button);
     };
-    
+
     // Implements the Widget.listeners method (optional).
     NewWidget.prototype.listeners = function() {
-        // Listeners added here using `node.on` 
+        // Listeners added here using `node.on`
         // are automatically removed when the widget
         // is destroyed.
         node.on.data('MyEvent', function() { ... });
@@ -76,7 +76,7 @@ collection `node.widgets`. See the example below.
         // Do not forget to emit the event.
         this.emit('highlighted');
     };
-    
+
     // Overwrites some default methods, for example
     // the unhighlight method (optional).
     NewWidget.prototype.unhighlight = function() {
@@ -89,6 +89,16 @@ collection `node.widgets`. See the example below.
 
 })(node);
 ```
+
+### Load the widget file
+
+Save this file under the location `public/js/MyWidget.js`, and then load it
+from the file `public/index.htm`:
+
+```js
+<script src="js/MyWidget.js" charset="utf-8"></script>
+```
+(note: it can be placed anywhere after the nodeGame directive, and before you actually use the widget in your game)
 
 ## Next
 
