@@ -92,11 +92,11 @@ collection `node.widgets`. See the example below.
 
 ### Load the widget file
 
-Save your widget under `public/js/MyWidget.js` and then load it
+Save your widget under `public/js/NewWidget.js` and then load it
 from `public/index.htm`:
 
 ```js
-<script src="js/MyWidget.js" charset="utf-8"></script>
+<script src="js/NewWidget.js" charset="utf-8"></script>
 ```
 (note: the script tag can be placed anywhere _after_ the nodeGame script and _before_ you actually use the widget in your game)
 
