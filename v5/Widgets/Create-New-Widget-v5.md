@@ -104,10 +104,3 @@ from `public/index.htm`:
 ## Next
 
 - [Make your widget international](Widgets-Internationalization-v5)
-
-## Additional Resources
-
-- [Inline documentation](http://nodegame.github.io/nodegame-widgets/docs/index.js.html)
-- [Widgets class (node.widgets)](https://github.com/nodeGame/nodegame-widgets/blob/master/lib/Widgets.js)
-- [Widget class](https://github.com/nodeGame/nodegame-widgets/blob/master/lib/Widget.js)
-- [Widgets folder](https://github.com/nodeGame/nodegame-widgets/tree/master/widgets)
