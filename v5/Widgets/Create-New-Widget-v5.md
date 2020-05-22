@@ -103,4 +103,4 @@ from `public/index.htm`:
 
 ## Next
 
-- [Make your widget international](Widgets-Internationalization-v5)
+- [Make your widget international](Widgets-Language-v5)
