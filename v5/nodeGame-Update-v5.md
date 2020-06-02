@@ -85,4 +85,6 @@ chmod +x pull-all.sh
 ./pull-all.sh
 ```
 
+Following completion of the update, you need to rebuild the client file following the procedure outlined above.
+
 Notice: the script is very basic and does not handle failures, such as: git repositories not available, or source codes modified.
