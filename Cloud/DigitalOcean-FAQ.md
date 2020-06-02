@@ -26,7 +26,7 @@ Alternatively, you can look into bash commands such as `scp` or
 
 First of all, you may want to remove the demo game:
 
-    rm nodegame-vXXX/games/ultimatum
+    rm -r nodegame-vXXX/games/ultimatum
 
 where XXX is the actual version of nodeGame installed.
 
