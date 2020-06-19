@@ -52,9 +52,9 @@ Change the text of the button at a given step.
 ```js
 stager.extendStep('stepId', {
     donebutton: {
-        text: 'Next'
+        text: 'I am done'
     },
-    // Other step properties.
+    // Other step properties follow as needed.
 })
 ```
 
