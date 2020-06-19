@@ -32,20 +32,32 @@ Whenever a new step is played the `donebutton` property of the new
 step is evaluated. If FALSE, the button is disabled. If it is an
 object, it may contain the following properties:
 
-- **text**: sets the text on the button.
+- **text**: sets the text on the button,
 - **enableOnPlaying**: if FALSE a previously disabled button won't be re-enabled
   with a new step. Default: TRUE.
 
 If the property is of type string, it is considered the text of the button.
 
-## Usecase
+## Usecases
 
+Create and append a new DoneButton widget to the header.
 ```js
-// Creates and append a new DoneButton widget.
-var root = document.body;
-var doneButton = node.widgets.append('DoneButton', root);
-
+var header = W.getHeader();
+var doneButton = node.widgets.append('DoneButton', header, {
+    text: 'Continue'
+});
 ```
+
+Change the text of the button at a given step.
+```js
+stager.extendStep('stepId', {
+    donebutton: {
+        text: 'Next'
+    },
+    // Other step properties.
+})
+```
+
 
 ## Links
 
