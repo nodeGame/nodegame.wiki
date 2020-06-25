@@ -70,7 +70,9 @@
 
 ## nodeGame on the Cloud
 
-  - [Digital Ocean](nodeGame-on-DigitalOcean)
+  - [Digital Ocean: nodeGame App](nodeGame-on-DigitalOcean)
+  - [Digital Ocean: Install nodeGame from Scratch](DigitalOcean-nodeGame-From-Scratch)
+  - [Digital Ocean: Add SSH Key](DigitalOcean-SSH-Key)
   - [Digital Ocean: Add a Domain Name](DigitalOcean-Domain-Name)
   - [Digital Ocean FAQ](DigitalOcean-FAQ)
   - [Heroku](nodeGame-on-Heroku)

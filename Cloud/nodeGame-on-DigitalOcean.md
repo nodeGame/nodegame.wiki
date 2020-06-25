@@ -58,52 +58,7 @@ follow the guidelines below.
 1. Choose if you want to use a password or a SSH key to login into
    your Droplet. Using a password requires no additional
    configuration, but using an SSH key is safer and faster. If you
-   decide to go for the SSH key please follow the steps below.
-
-#### Upload your SSH key
-
-1. [SSH (Secure SHell)](https://wikipedia.org/wiki/Secure_Shell) keys
-   are a way to establish a fast and secure authentication between two
-   computers.
-
-1. Verify if you already have a SSH key on your computer (if you
-   never heard of SSH keys before, you probably don't have one). Open a
-   terminal (e.g., Git Bash) and type:
-
-   `cd; cat .ssh/id_rsa.pub`.
-
-   (where `cd;` makes sure you are inside your home directory,
-   and `cat` prints the content of the file to the terminal).
-
-   If you see a long sequence of random characters and numbers,
-   congratulations that is your public SSH key and you can jump to
-   Step 5.
-
-1. If you get a file-not-found error, you need to create a new SSH
-   key with [ssh-keygen](https://wikipedia.org/wiki/Ssh-keygen). Type:
-
-   `ssh-keygen.exe` in Windows or `ssh-keygen` in Linux and Mac.
-
-   Press enter until the process of creation is completed, and you can
-   leave blank any question on the prompt.
-
-1. Repeat Step 2 and output the public key to your terminal.
-
-1. Copy the public key from the terminal (if you don't know how to
-   copy it, you can open it in your default text editor with the
-   command: `cd; start .ssh/id_rsa.pub`). Remember to include _all_
-   characters.
-
-1. Go to Digital Ocean and add your public key. This procedure may vary in
-   the future, but here are the current steps:
-
-   - Click on the top-right icon with your name and select "Account" from the dropdown menu.
-   - Select the "Security" tab from the newly open panel.
-   - Click "Add SSH key"
-
-1. Remember! SSH keys are tied to a specific computer. You will need
-   to create a new SSH key and upload it to Digital Ocean for every
-   computer you use to login into your Droplet.
+   decide to go for the SSH key please follow [this guide](DigitalOcean-SSH-Key). 
 
 #### Activate the Droplet
 
@@ -155,112 +110,9 @@ After you created your nodeGame droplet, you may upload your game
 
 - Start your game as default: `pm2 start launcher.js -- --default YOUR_GAME`
 
-
-
 <a name="scratch"></a>
 
 ## Create a nodeGame Droplet from Scratch
 
-If you feel adventurous, you can manually install nodeGame from
-scratch.
-
-1. Choose the Node.JS app Droplet from the Marketplace and follow the
-   same steps as in the section "Droplet Setup" above.
-
-1. From the dashboard, copy the IP address of your new Droplet from
-    the Digital Ocean web site. It should look something like
-    167.134.32.47 (the actual numbers will be different).
-
-1. Open a terminal (e.g., Git Bash) and login into your Droplet:
-
-   `ssh root@DROPLET_ADDRESS`
-
-   (where `DROPLET_ADDRESS` is the address copied at the previous
-   step).
-
-1. Note! If you chose to authenticate yourself with a SSH key
-   (section "Upload your SSH key"), you will be immediately logged in
-   into your Droplet, otherwise you will be asked for a password.
-
-1. Download the nodegame installer:
-
-   `wget http://nodegame.org/nodegame-installer.js`.
-
-1. Install nodeGame:
-
-   `node nodegame-installer.js @dev`.
-
-   Note that the parameter `@dev` is optional and it will install the
-   latest development version. For more install options:
-
-   `node nodegame-installer.js --help`.
-
-1. Enter the nodegame installation directory:
-
-   `cd nodegame-vXXX`
-
-   (where `XXX` is the actual nodeGame version number).
-
-1. Change nodeGame port from `8080` to `80`, because port `8080` is
-   blocked by Digital Ocean:
-
-   `nano conf/servernode.js`
-
-   and uncomment the line saying
-
-   `servernode.port = 80;`
-
-   Save the file (follow instruction at the bottom of the terminal).
-
-1. Launch nodegame:
-
-   `node launcher.js`
-
-   and open your browser at: `http://DROPLET_ADDRESS` (no port
-   necessary).
-
-1. Stop the nodeGame server with Ctrl-c in the terminal.
-
-1. Remember! Your server is running only as long as you keep the SSH
-   connection open. To avoid unexpected server's downtime, it is
-   recommended to use a process manager, e.g. `pm2`. Check the section 'Install PM2' for details.
-
-1. Optional. You may want to install the [Nginx](https://nginx.org/) server
-   to handle all incoming connections. This can increase the
-   reliability and robustness of your application. It also makes handling ssl certificate a bit easier. Check the section 'Install Nginx' for details.
-
-### Install PM2
-
-1. [pm2](https://pm2.keymetrics.io) is a free process manager, a
-   program that will take care of keeping nodeGame always running. To
-   install: `npm install pm2 -g`.
-
-1. Go to the nodegame installation directory and type: `pm2 start launcher.js`.
-
-1. To stop the server type: `pm2 stop launcher`.
-
-1. To restart your server: `pm2 restart launcher`.
-
-1. To see info about your server: `pm2 info launcher`.
-
-### Install Nginx
-
-[Nginx](https://nginx.org/) is an open source web server known for its efficiency and robustness. You can put "in front" of nodeGame to handle all incoming connections. Technically this is called a [reverse proxy](https://en.wikipedia.org/wiki/Reverse_proxy) to nodeGame. Here are the step to setup it.
-
-1. Update the registry of applications with the command: `apt update`.
-
-1. Install Nginx with the command `apt install nginx`.
-
-1. Copy the setup file for nginx from this [address](https://raw.githubusercontent.com/nodeGame/nodegame-digitalocean/master/etc/nginx/sites-enabled/default) and save it under the location: `/etc/nginx/sites-enabled/default`.
-
-1. Restart Nginx with the command: `systemctl restart nginx`.
-
-1. Nginx is now listening on port 80, so you need to make sure nodeGame is listening to another port. Let's pick 8080, or whatever you have specified in the nginx conf file. Inside the nodeGame root directory type:
-
-   `nano conf/servernode.js`
-
-   and set:
-
-   `servernode.port = 8080;`
-
-1. Start nodeGame as usual and it will now receive all the incoming connections from Nginx.
+If you feel adventurous, you can manually install nodeGame [from
+scratch](DigitalOcean-nodeGame-From-Scratch).
