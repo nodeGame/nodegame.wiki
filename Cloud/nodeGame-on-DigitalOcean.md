@@ -153,7 +153,7 @@ After you created your nodeGame droplet, you may upload your game
 
 - Stop the server: `pm2 stop launcher`
 
-- Start your game as default: `pm2 start launcher.js -- --default=YOUR_GAME`
+- Start your game as default: `pm2 start launcher.js -- --default YOUR_GAME`
 
 
 
