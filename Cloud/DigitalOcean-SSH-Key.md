@@ -8,8 +8,8 @@
 
    `cd; cat .ssh/id_rsa.pub`.
 
-   (where `cd;` makes sure you are inside your home directory,
-   and `cat` prints the content of the file to the terminal).
+   (command `cd;` goes to your home directory
+   and command `cat` shows the content of the file).
 
    If you see a long sequence of random characters and numbers,
    congratulations that is your public SSH key and you can jump to
