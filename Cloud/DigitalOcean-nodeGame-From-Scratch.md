@@ -8,8 +8,25 @@ You will get 50USD credit to spend during the first month and you will
 
 ## Create a nodeGame Droplet from Scratch
 
-1. Choose the Node.JS app Droplet from the Marketplace and follow the
-   same steps as in the section "Droplet Setup" above.
+### Droplet Setup
+
+1. Choose the cheapest Droplet (5USD per month). Remember, you will be
+charged only for the time you actually use it. For instance, if you
+use it for one day and then dispose it, you will be charged
+approximately 16 cents.
+
+1. Choose the hosting data center according to your targeted
+population. For instance, If you plan to mainly reach an American
+audience, you could pick the NYC data center.
+
+1. Add additional services, such as backup, as needed (extra charges may occur).
+
+1. Choose if you want to use a password or a SSH key to login into
+your Droplet. Using a password requires no additional
+configuration, but using an SSH key is safer and faster. If you
+decide to go for the SSH key please follow [this guide](DigitalOcean-SSH-Key).
+
+### nodeGame Setup
 
 1. From the dashboard, copy the IP address of your new Droplet from
     the Digital Ocean web site. It should look something like
