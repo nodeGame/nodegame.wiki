@@ -34,7 +34,7 @@ Then you need to restart nodeGame server. From the nodeGame
 installation folder type:
 
     pm2 delete launcher
-    pm2 start launcher.js -- --default=yourGameName
+    pm2 start launcher.js -- --default yourGameName
 
 
 - **What is pm2 and why should I use it?**
@@ -67,6 +67,17 @@ channel is specified in file `channel/channe.settings.js` and it
 usually matches the name of your game. For example, if your game is
 named ultimatum, the name of the channel would be `/ultimatum/`; so,
 the correct line should be: `node.connect('/ultimatum')`.
+
+
+- **Why do I get a "Bad Gateway Error"?**
+
+This is a generic Nginx error meaning that something went wrong with the nodeGame server. Here are a list diagnostic steps:
+
+- Check if nodeGame is still running. Ssh into the droplet and type `pm2 info launcher`.
+
+- Inspect the pm2 logs for a possible cause of error in `~/.pm2/logs`.
+
+- Remember to launch your game with pm2, otherwise the server will die if you close the shell or lose Internet connection.
 
 - **How do I update the Droplet to the newest version of nodeGame?**
 
