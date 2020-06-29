@@ -66,8 +66,13 @@ var commonOptions = {
             'Creativity',
             'Abstractness'
         ],
+<<<<<<< HEAD
     choices: [ 1, 2, 3, 4, 5, 6, 7 ]
     shuffleItems: true,
+=======
+    choices: [ 1, 2, 3, 4, 5, 6, 7 ],
+    shuffleItems: true, 
+>>>>>>> f4cf7eebf98fe1e1fa188d8941306905004a8e8a
     requiredChoice: true,
     left: 'Lowest',
     right: 'Highest'
