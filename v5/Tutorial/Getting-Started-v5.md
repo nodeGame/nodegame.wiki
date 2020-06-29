@@ -62,9 +62,9 @@ target="_blank">Ultimatum Game</a> included in the default
 installation. To start the server and play the game follow these
 steps:
 
-1. Open a terminal and navigate to the `nodegame` folder
+1. Open a terminal and navigate to the `nodegame` folder (for Windows, Git-Bash is the recommended command-prompt)
 2. Start the server with the command: `node launcher.js`
-3. Open one browser tab pointing to: `localhost:8080`
+3. While the server is running, open one browser tab pointing to: `localhost:8080`
 4. Open more tabs, click "Play with Bots", or manually launch a bot connecting
    to: `localhost:8080/ultimatum/?clientType=autoplay`
 5. Check the monitor interface: `localhost:8080/ultimatum/monitor`
