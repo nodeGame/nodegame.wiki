@@ -11,7 +11,7 @@ Inside your nodegame installation folder type
    node nodegame create-game gamename
 ```
 
-This will create a new game folder named _gamename_ containing all the
+This will create a new game folder named _gamename_ under the nodegame installation folder in games/ folder and games_available/ folder,containing all the
 necessary files that you can then modify to suit your needs.
 
 <a name="directory_structure"></a>
