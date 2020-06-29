@@ -11,11 +11,11 @@ Inside your nodegame installation folder type
    node nodegame create-game gamename
 ```
 
-This will create a new game folder named _gamename_ under the nodegame installation folder in games/ folder and games_available/ folder, containing all the necessary files that you can then modify to suit your needs.
+This will create a new game folder named _gamename_ under the nodeGame installation folder in the `games/` folder and `games_available/` folder, containing all the necessary files that you can then modify to suit your needs (the former being a link to the latter).
 
 **Noted**: The difference between games/folder and games_available/ folder is the following:
 
-- Only the games in the games/ folder are loaded by the server. When you have many games, but only some should be active (i.e., playable), you should keep the games you don't want to be active in games_available. The terminology comes from the Apache server, it is a bit confusing for those not familiar with it. You may think of games as "games_enabled".
+- Only the games in the `games/` folder are loaded by the server. When you have many games, but only some should be active (that is: playable), you should keep the games you don't want to be active in `games_available`. The terminology comes from the Apache server, it may be confusing for those not familiar with it. You may think of games as "games_enabled".
 
 <a name="directory_structure"></a>
 ## Directory Structure
@@ -120,7 +120,7 @@ The `waitingroom.settings.js` file controls the behavior of the
 waiting room. The full list of options is described in the
 [Waiting Room](Waiting-Room-v5) page.
 
-    
+
 ## Next
 
 * [Learn how to define game variables and treatments](Settings-and-Treatments-v5)
