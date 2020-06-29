@@ -66,7 +66,7 @@ var commonOptions = {
             'Creativity',
             'Abstractness'
         ],
-    choices: [ 1, 2, 3, 4, 5, 6, 7 ]
+    choices: [ 1, 2, 3, 4, 5, 6, 7 ],
     shuffleItems: true, 
     requiredChoice: true,
     left: 'Lowest',
