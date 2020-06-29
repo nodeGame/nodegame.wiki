@@ -139,20 +139,6 @@ stager.extendStep('instructions', {
 Likewise, it is possible to add `init` and `exit` callbacks to the
 stage object as well.
 
-Important! Event listeners registered inside the init function of a
-stage / step are valid only for the duration of the stage / step. To
-register an event listener valid throughout the game, set an
-initialization function of the game.
-
-
-```javascript
-stager.setOnInit(function() {
-    node.on('myEvent', function() {
-        console.log('I am valid throughout the whole game.');
-    });
-});
-```
-
 ### The inheritance chain
 
 An inheritance chain is defined for global, stage and step
@@ -172,7 +158,27 @@ then, during the game, invoking `node.game.getProperty("coins")` would
 return 50 in step "decision", 200 in steps "results" inside the "game"
 stage, and 100 in any other step.
 
-Important! Properties `init` and `exit` are not inherited.
+**Important!** Properties `init` and `exit` are not inherited.
+
+
+#### Event listeners validity
+
+Event listeners are functions that are executed when a given event takes place (for instance a mouse click). nodeGame event listeners are registered with the `node.on` api, you can check some examples [here](Data-Exchange-Examples).
+
+Event listeners follow the same inheritance rule of step properties. That is, event listeners registered inside the init (or callback) function of a
+stage / step are valid only for the duration of the stage / step. To
+register an event listener valid throughout the game, set an
+initialization function of the game.
+
+
+```javascript
+stager.setOnInit(function() {
+    // When the event 'myEvent' is fired, this code is executed.
+    node.on('myEvent', function() {
+        console.log('I am valid throughout the whole game.');
+    });
+});
+```
 
 ## Next
 
