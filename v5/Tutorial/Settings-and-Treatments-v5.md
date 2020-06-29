@@ -67,7 +67,7 @@ some names are reserved for special purposes. For example,
    instantiated with the duration (or options) containing in the TIMER
    object.     
  * WAIT\_TIME: the waiting time (in seconds) for a disconnected player
-   to reconnect (see 
+   to reconnect.
  * WAIT\_TIME\_TEXT: the text display to other players while waiting
    for a player to reconnect.
 
@@ -87,7 +87,7 @@ to the game, but rather to the nodeGame engine. For example, if the
 game should be executed in _debug_ mode or not, and the frequency of
 update messages to exchange with the server.
 
-    
+
 ## Next Topics
 
 * Next: [How to create the game sequence](Game-Sequence-v5)

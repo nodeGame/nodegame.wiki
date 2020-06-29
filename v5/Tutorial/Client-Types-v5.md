@@ -67,7 +67,7 @@ stager.extendStep('instructions', {
 
 ### Step Properties
 
-Game developers can define as many step properties as needed, but some names are already reserved by the nodeGame engine for special purposes. The most important reserved properties are:
+Game developers can define their step properties (as many as needed), but some names are reserved by the nodeGame engine for special purposes. The most important reserved properties are:
 
  * **frame**: url of the page to load, or an object containing options, or a callback returning an object or an url.
  * **cb**: the callback (cb) function to be executed after the frame
