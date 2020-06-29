@@ -41,7 +41,7 @@ must be the same for all:
 
 
 ## Main methods
-    
+
 The main methods are the same as for
 [ChoiceTable](ChoiceTable-Widget-v5).
 
@@ -67,7 +67,7 @@ var commonOptions = {
             'Abstractness'
         ],
     choices: [ 1, 2, 3, 4, 5, 6, 7 ]
-    shuffleItems: true, 
+    shuffleItems: true,
     requiredChoice: true,
     left: 'Lowest',
     right: 'Highest'
@@ -91,11 +91,10 @@ for ( ; ++i < len ; ) {
     }
 }
 commonOptions.items = items;
-var scoreTable2 = node.widgets.append('ChoiceTableGroup', root,
-commonOptions);
+var scoreTable2 = node.widgets.append('ChoiceTableGroup', root, commonOptions);
 
 // After user made his or her selection, get current values.
-scoreTable.getValues();
+scoreTable2.getValues();
 // Object {
 //     id: "score"
 //     items: {
