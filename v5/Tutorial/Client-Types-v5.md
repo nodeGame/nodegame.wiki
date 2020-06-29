@@ -67,7 +67,7 @@ stager.extendStep('instructions', {
 
 ### Step Properties
 
-Game developers can define their as many properties as needed to steps
+Game developers can define their properties as many as needed to steps
 and stages, but some names are already reserved by the nodeGame engine
 for special purposes. The most important reserved properties are:
 
