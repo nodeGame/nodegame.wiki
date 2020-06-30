@@ -55,9 +55,11 @@ TRUE, then the return object contains the property
 
 ## Usecase
 
+Create a widget to score images on several dimensions on a Likert scale 1-7.
+
 ```js
-// Create a choice table group where all items have same settings.
-var commonOptions = {
+// 1. Create a choice table group where all items have the same settings.
+var options = {
     id: 'score',
     mainText: 'Score the item above on a scale from 0 to 10',
     items: [
@@ -71,27 +73,32 @@ var commonOptions = {
     requiredChoice: true,
     left: 'Lowest',
     right: 'Highest'
-};           
+};
+// Create and append the widget to the body of the page.
 var root = document.body;
-var scoreTable = node.widgets.append('ChoiceTableGroup', root, commonOptions);
+var scoreTable = node.widgets.append('ChoiceTableGroup', root, options);
 
-
-// Create a choice table with customized settings.
+// 2. Create another widget where some items have different settings.
 var i, len, items;
-i = -1, len = commonOptions.items.length;
+i = -1, len = options.items.length;
+// Create a new array of items to replace the original one.
 items = new Array(len);
 for ( ; ++i < len ; ) {
+    // Instead of a string containing the id of the choice table,
+    // we pass an object specifying the all the options.
     items[i] = {
-        id: commonOptions.items[i],
-        choices: commonOptions.choices,
-        left: commonOptions.items[i]
+        id: options.items[i],
+        choices: options.choices,
+        left: options.items[i]
     };
+    // Here we assign a different class name for choice table 2 and 4.
     if (i == 2 || i == 4) {
-        item.left = '<span class="class-name">' + item.left + '</span';
+        item.left = '<span class="class-name">' + item.left + '</span>';
     }
 }
-commonOptions.items = items;
-var scoreTable2 = node.widgets.append('ChoiceTableGroup', root, commonOptions);
+// Updating the items in the options, and creating the new choice table group.
+options.items = items;
+var scoreTable2 = node.widgets.append('ChoiceTableGroup', root, options);
 
 // After user made his or her selection, get current values.
 scoreTable2.getValues();
