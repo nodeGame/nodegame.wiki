@@ -42,7 +42,7 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
     word counting and other features.
 - [Slider](Slider-Widget-v5): a slider widget.
 
-### Measuraments
+### Measurements
 
 - [Mood Gauge](MoodGauge-Widget-v5): displays an interface to measure
     mood.
