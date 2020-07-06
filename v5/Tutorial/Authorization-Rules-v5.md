@@ -152,11 +152,7 @@ This file allows the game developer to define a number of callbacks to
 fine-tune the authorization mechanisms of your channel. Usually, there
 is no need to modify (or create) this file.
 
-The file must export a function that accept a configuration object as
-input parameter.
-
-The configuration object exposes three methods: `authorization`,
-`clientIdGenerator` and `clientObjDecorator`.
+The file must export a function that takes as input parameter an object that exposes three methods: `authorization`, `clientIdGenerator` and `clientObjDecorator`.
 
 Each of these methods accepts 1 or 2 parameters; the last one must be
 a callback function and the first one is the name of the server
@@ -165,8 +161,8 @@ only the callback is provided, then it is applied to both 'player' and
 'admin' servers.
 
 
-* **authorization**: The function must return true to authorize the
-    connection. It accepts to input parameters: a reference to the
+* **authorization**: This function must return true to authorize the
+    connection. It accepts as input parameters: a reference to the
     channel object, and an object containing information about the
     newly connecting client:
 
@@ -181,20 +177,44 @@ only the callback is provided, then it is applied to both 'player' and
 }
 ```
 
-* **clientIdGenerator**: The function must return a string
+* **clientIdGenerator**: This function must return a string
     representing the id for the connecting client, or undefined to
-    fall back on the default id assignment mechanism. It accepts two
-    parameters as input, exactly as for the authorization function.
+    fallback to the default id-assignment routine. It takes the same
+    input parameters as the authorization function.
 
 
-* **clientObjDecorator**: The function accepts two parameters as
+* **clientObjDecorator**: This function does not have a return value, but it  
+    simply modifies the client object. It takes  two parameters as
     input: the first one is current client object, and second one is
     the info object, as described in the authorization function. The
     properties of the client object depend on the server
     configuration. Modification to the client object will be
     immediately effective, however, some properties can never be
-    modified, or an error will be thrown: id, sid, admin, clientType.
+    modified, or an error will be thrown: `id`, `sid`, `admin`, `clientType`.
 
+### Example
+
+```js
+module.exports = function(auth) {
+
+  // The first parameter 'player' indicates that these authorization settings   // apply only to players (i.e., no logics).
+  auth.authorization('player', function(channel, info) {
+    // TRUE, means client is authorized.
+    return true;
+  });
+
+  // Applies to players only.
+  auth.clientIdGenerator('player', function(channel, info) {
+    // Returns a valid client ID (string) or undefined to default to
+    // assign an id automatically.
+    return;
+  });
+
+  // This applies to all clients (players and logics)
+  auth.clientObjDecorator(function(clientObj, info) {
+      if (info.headers) clientObj.userAgent = info.headers['user-agent'];
+  });
+```
 
 ## Next
 
