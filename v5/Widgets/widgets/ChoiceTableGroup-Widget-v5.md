@@ -123,6 +123,9 @@ scoreTable2.getValues();
 //     }
 // };
 
+// For example, choices on the items can be read as follows:
+var Val = scoreTable2.getValues(); 
+var Choice = Val.items["Overall Quality"].choice; // choice on the 'Overall quality' item
 ```
 
 ## Links
