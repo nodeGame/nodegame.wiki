@@ -8,7 +8,7 @@ The _Game Sequence_ is the sequence of the stages and steps of a game:
 - step: the basic unit of execution of a game, at least including an
   HTML page, and some code to handle user interaction with the page
   and with the server;
-- stage: a collection of steps.
+- stage: a collection of steps, which could contain any number of steps, from 1 to ... a very large number.
 
 An example of game sequence could be the following. First, the
 _instructions_ are shown to the participants; second, a _verification
