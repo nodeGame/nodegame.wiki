@@ -153,6 +153,7 @@ stager.setDefaultProperty("coins", 100);
 stager.extendStage("game", { coins: 200 });
 stager.extendStep("decision", { coins: 50 });
 ```
+**Noted** Globals are properties defined with: stager.setDefaultProperty
 
 then, during the game, invoking `node.game.getProperty("coins")` would
 return 50 in step "decision", 200 in steps "results" inside the "game"
