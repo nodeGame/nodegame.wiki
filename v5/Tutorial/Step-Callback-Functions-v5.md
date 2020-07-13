@@ -42,7 +42,7 @@ In a step callback the game developer usually makes use of the
 the page, and of other methods of the [Client API](Client-API-v5) to
 exchange game messages and perform other game-related tasks.
 
-**Noted**: Compared to stager API, which begins with stager, the Window API begins with W. The stager is used to create the game sequence _before_ the game starts, while the Window is used to manipulate the page while the game is running. Notice that the stager API accepts callbacks which may include other API, simply because they are not executed at the same time. First the stager API runs inside the server, packages the various stager API calls in an object that it is sent to the browser. On the browser, nodeGame runs through the stages defined by the stager API and executes the functions included therein, which may contain, for instance, W. commands. Let me know if this helps, and where in the wiki you think such an explanation would be needed.
+**Noted**: Compared to stager API, which begins with stager, the Window API begins with W. The stager is used to create the game sequence _before_ the game starts, while the Window is used to manipulate the page when the game is running. Notice that the stager API accepts callbacks which may include other API, simply because they are not executed at the same time. On the browser, nodeGame runs through the stages defined by the stager API and executes the functions included therein, which may contain, for instance, W. commands.
 
 The API is available through the following objects:
 
