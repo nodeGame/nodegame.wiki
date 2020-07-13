@@ -224,7 +224,7 @@ In case multiple parameters are passed, as in:
 node.done(param1, param2, param3);
 ```
 
-they will be sent in separate done messages. To keep the same
+They will be sent in separate done messages. To keep the same
 behavior, the `done` callback must return an array. To send an array
 from the `done` callback, encapsulate it inside an object.
 
