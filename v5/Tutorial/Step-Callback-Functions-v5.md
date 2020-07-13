@@ -42,6 +42,8 @@ In a step callback the game developer usually makes use of the
 the page, and of other methods of the [Client API](Client-API-v5) to
 exchange game messages and perform other game-related tasks.
 
+**Noted**: Compared to stager API, which begins with stager, the Window API begins with W. The stager is used to create the game sequence _before_ the game starts, while the Window is used to manipulate the page when the game is running. Notice that the stager API accepts callbacks which may include other API, simply because they are not executed at the same time. On the browser, nodeGame runs through the stages defined by the stager API and executes the functions included therein, which may contain, for instance, W. commands.
+
 The API is available through the following objects:
 
 - `node`: it is the higher-level container of all operations. Contains
@@ -222,7 +224,7 @@ In case multiple parameters are passed, as in:
 node.done(param1, param2, param3);
 ```
 
-they will be sent in separate done messages. To keep the same
+They will be sent in separate done messages. To keep the same
 behavior, the `done` callback must return an array. To send an array
 from the `done` callback, encapsulate it inside an object.
 

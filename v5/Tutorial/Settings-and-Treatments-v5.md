@@ -8,6 +8,8 @@ are: the number of coins that two players would divide in an ultimatum
 game, or the exchange rate between experimental coins and some real
 world currency.
 
+**Important:** To try with the Javascript examples provided in the following, Atom (text editor) is recommended to edit the files in the created new game folder.
+
 Game variables can be grouped together under a common label to create
 a _treatment_. Treatments are defined inside a special game variable:
 the `treatments` object. All the variables defined outside the
