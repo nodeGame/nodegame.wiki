@@ -13,7 +13,7 @@ Inside your nodegame installation folder type
 
 This will create a new game folder named _gamename_ under the nodeGame installation folder in the `games/` folder and `games_available/` folder, containing all the necessary files that you can then modify to suit your needs (the former being a link to the latter).
 
-**Noted**: The difference between games/folder and games_available/ folder is the following:
+**Note**: The difference between games/folder and games_available/ folder is the following:
 
 - Only the games in the `games/` folder are loaded by the server. When you have many games, but only some should be active (that is: playable), you should keep the games you don't want to be active in `games_available`. The terminology comes from the Apache server, it may be confusing for those not familiar with it. You may think of games as "games_enabled".
 
