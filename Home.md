@@ -5,7 +5,7 @@
   - [Installation / Getting Started](Getting-Started-v5)
   - [Game Basics](Game-Basics-v5)
   - [Settings and Treatments](Settings-and-Treatments-v5)
-  - [Run and Test the Examples] (Run%20and%20Test%20the%20Examples)
+  - [Run and Test the Examples] (Run and Test the Examples)
   - [Game Sequence](Game-Sequence-v5)
   - [Client Types](Client-Types-v5)
   - [Step Callback Functions](Step-Callback-Functions-v5)
