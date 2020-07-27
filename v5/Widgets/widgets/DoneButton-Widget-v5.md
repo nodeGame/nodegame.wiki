@@ -60,7 +60,7 @@ stager.extendStep('stepId', {
 })
 ```
 
-Disable the button in a given step
+Disable the button at a given step.
 ```js
 stager.extendStep('anotherStepId', {
     donebutton: false,
