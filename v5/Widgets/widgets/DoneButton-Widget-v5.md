@@ -28,12 +28,11 @@ The DoneButton is a customizable button to call for the end of a step.
 
 ## Step properties
 
-Whenever a new step is played the `donebutton` property of the new
-step is evaluated:
+Whene a new step starts, the step-property `donebutton` is evaluated:
 
-- if FALSE, the button is disabled;
-- if string, it is considered the text of the button,
-- if object, it may contain the following options (see above for explanations):
+- if equal to _FALSE_, the button is disabled;
+- if _string_, it is considered the text of the button,
+- if _object_, it may contain the following options (see above for explanations):
 
     - **text**,
     - **enableOnPlaying**,
