@@ -37,7 +37,7 @@ collection `node.widgets`. See the example below.
        // HTML elements, they should be created in append.
 
        // Furthermore, you can add internal listeners here
-       // or in the listeners method.
+       // or in the listeners method. (optional)
        this.on('destroyed', function() {
            // Do something. For example, notify another player.
        });
@@ -55,7 +55,9 @@ collection `node.widgets`. See the example below.
         //   - footerDiv:  the footer container
         //
         this.button = document.createElement('button');
-        this.button.onclick = function() { ... };
+        this.button.onclick = function() {
+          // Do something.
+        };
         this.bodyDiv.appendChild(this.button);
     };
 
@@ -64,7 +66,9 @@ collection `node.widgets`. See the example below.
         // Listeners added here using `node.on`
         // are automatically removed when the widget
         // is destroyed.
-        node.on.data('MyEvent', function() { ... });
+        node.on.data('MyEvent', function() {
+          // Do something.
+        });
     };
 
     // Overwrites some default methods, for example
