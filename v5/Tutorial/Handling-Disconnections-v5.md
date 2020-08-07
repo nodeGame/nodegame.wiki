@@ -16,10 +16,10 @@ Reconnections can be enabled/disabled in file
 
 * **enabledReconnections**: If TRUE, reconnections are enabled
     (default TRUE).
-    
+
 * **sameStepReconnectionOnly**: If TRUE, reconnections are enabled
     only within the same game step (default: FALSE).
-    
+
 * **disposeFailedReconnections**: If TRUE, clients that tried to
     reconnect but failed are disposed. If FALSE, failed reconnections
     are treated as new connections (default FALSE).  A reconnection
@@ -29,7 +29,7 @@ Reconnections can be enabled/disabled in file
     client's stage and the logic's stage are different.
     - the room in which the client was before disconnecting
       disconnection is no longer existing.
-      
+
 ### Size-Handlers
 
 A more precise way to handle dropouts is to setup a size-handler as a
@@ -87,16 +87,13 @@ defining  the following variables:
 reconnect. Default 30.
 
 * **WAIT\_TIME\_TEXT**: The text to display when on screen to the
-    other players. 
-   
+    other players.
+
 <a name="reconnect"></a>
 ### The Reconnect Callback
 
 The _reconnect_ callback is a fine-grained recovery method for
-bringing reconnecting clients back into the game. It allows a game
-developer to send them any information they might have missed while
-disconnected, and also to execute a custom function before their game
-is resumed.
+bringing reconnecting clients back into the game. For instance, it allows reconnecting client to receive any data missed while disconnected, and also to execute a custom function before their game is resumed to re-init the game state.
 
 The _reconnect_ callback must be specified as a
 [step property](https://github.com/nodeGame/nodegame/wiki/Client-Types-v5#step-properties),
@@ -107,7 +104,7 @@ function receives two parameters:
   reconnected
 * _reconOptions_: a pre-initialized object containing the reconnection
   options to be sent to the reconnecting client.
-  
+
 The _reconnect_ callback must decorate the _reconOptions_ object with
 any property that is necessary to resume the game properly. The
 following properties have a special meaning:
@@ -125,7 +122,7 @@ following properties have a special meaning:
     be modified. The step of reconnection for the client. Default: the
     step in which the client disconnected, or the step at which the
     logic currently is, if more advanced.
-    
+
 * **willBeDone**: this option is preset by the server, and should not
     be modified. If TRUE, the client calls `node.done()` immediately
     after resuming. However, the `done` handler is not invoked, and no
@@ -136,7 +133,7 @@ following properties have a special meaning:
 * **beDone**: this option is preset by the server, and should not be
     modified. If TRUE, it makes game done immediately when entering a step (no
     frame loaded, no callback executed like in `willBeDone`).
-    
+
 Finally, if the _reconnect_ callback returns FALSE, then the
 reconnection procedure is ended immediately and the client disposed.
 
@@ -186,6 +183,6 @@ API](Server-API-v5).
 
 * [Push Manager](PushClients-v5)
 
-## Go Back to 
+## Go Back to
 
 * [Home](Home)
