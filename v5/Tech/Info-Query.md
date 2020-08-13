@@ -14,7 +14,7 @@ http://localhost:8080?q=PARAMETER
 
 where `PARAMETER` can take any of the following values:
 
-####channels
+#### channels
 
 Returns high-level information for every active channel.
 
@@ -43,7 +43,7 @@ _Return value:_
 }
 ```
 
-####games
+#### games
 
 Returns detailed information about the game played in every channel.
 
@@ -77,7 +77,7 @@ _Return value:_
 }
 ```
 
-####info
+#### info
 
 Returns combined info for active games and channels.
 
@@ -100,7 +100,7 @@ _Return value:_
 }
 ```
 
-####waitroom (_v5.10.1+_)
+#### waitroom (_v5.10.1+_)
 
 Returns current status of waiting rooms.
 
