@@ -22,7 +22,7 @@
   - [Channel Configuration](Channel-Configuration-v5)
   - [Requirements Checkings](Requirements-Checkings-v5)
   - [Authorization Rules](Authorization-Rules-v5)
-  - [Synchronization](Synchronization-v5)
+  - [Levels](Levels-v5)
   - [Automated Players](Automated-Players-v5)
   - [Handling Disconnections](Handling-Disconnections-v5)
   - [Push Manager](Push-Clients-v5)
@@ -53,6 +53,7 @@
 
   - [Launcher Options](Launcher-v5)
   - [Info Query](Info-Query-v5)
+  - [Synchronization](Synchronization-v5)
   - [List of nodeGame Events](Events-v5)
   - [Game Messages](Game-Messages-v5)
   - [Connection Options](Connect-to-Server-v5)

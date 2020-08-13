@@ -1,6 +1,5 @@
 - status: complete
 - version: 5.x
-- follows from:  [Authorization Rules](Authorization-Rules-v5)
 
 ## Overview
 
@@ -92,12 +91,10 @@ function myStepRule(step, myStageLevel, pl, game) {
 returns TRUE only if the client itself and all other connected players
 are `DONE`.
 
-  
-## Next
-
-* [Automated Players](Automated-Players-v5)
-
-
 ## Sources
 
 - [stepRules.js](https://github.com/nodeGame/nodegame-client/blob/master/lib/modules/stepRules.js)
+
+## Go Back to
+
+* [Home](Home)
