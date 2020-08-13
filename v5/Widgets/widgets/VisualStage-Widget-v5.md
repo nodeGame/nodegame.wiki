@@ -33,7 +33,7 @@ The name of a step is the value of the step property `name`, or if not found the
   and [ 'previous', 'current', 'next' ] for displayMode 'inline'.
 - **capitalize**: If TRUE, the name of the step is capitalize (applies to every
   word in the step name). Default: TRUE.
- - **replaceUnderscore**: If TRUE, underscores in the name of the step are replaced with spaces. Default: TRUE.
+ - **replaceUnderscore**: If TRUE, underscores in the name of the step are replaced with spaces. Default: TRUE. (from _v5.10.1_+)
 - **preprocess**: An optional callback transforming the name of the step before
   displaying it. It is applied _after_ the round count is added. Example:
   ```javascript
