@@ -218,7 +218,7 @@ module.exports = function(auth) {
 
 ## Next
 
-* [Synchronization](Synchronization-v5)
+* [Levels](Levels-v5)
 
 ## Go Back to
 
