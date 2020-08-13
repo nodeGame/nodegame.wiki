@@ -43,8 +43,8 @@ channel.connectBot({
 
 
     // Id of the Bot:
-    
-    id:        'newId', // The id of the bot, must be unique. Cannot be set 
+
+    id:        'newId', // The id of the bot, must be unique. Cannot be set
                         // if replaceId is also set.
     replaceId: 'oldId'  // The id of a previously disconneceted
                         // client to be replaced. The bot will automatically:
@@ -54,7 +54,7 @@ channel.connectBot({
                         // - updae all all remaining matches (if any),
                         // - be set to DONE, if disconnected client was DONE,
                         // - have step timer set with remaining time left.
-                        // 
+                        //
                         // These options can be changed by `gotoStepOptions`.
 
 
@@ -77,7 +77,7 @@ channel.connectBot({
 
     // Events:
 
-    ready: readyCb, // A callback function to be executed as soon as the 
+    ready: readyCb, // A callback function to be executed as soon as the
                     // bot has connected and received an ID, but before
                     // the init function has been called.
 
@@ -118,7 +118,7 @@ channel.connectPhantom({
     // Creates new valid credentials automatically.
     auth: 'createNew',
     // Uses the next available credentials (if any).
-    auth: 'nextAvaiable'    
+    auth: 'nextAvailable'    
 });
 ```
 
@@ -182,4 +182,3 @@ node.on.data('INFO_CHANNELS', function(msg) {
     });
 });
 ```
-
