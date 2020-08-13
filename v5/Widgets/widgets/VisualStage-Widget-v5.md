@@ -14,15 +14,15 @@
 
 ## Introduction
 
-The VisualStage displays the name of previous, current, and next stage. 
+The VisualStage displays the name of previous, current, and next stage.
 
 The name of a step is the value of the step property `name`, or if not found the
 `id` of the step.
-  
+
 ## Main Options
 
 - **displayMode**: how the step names are displayed: 'inline' or
-'table'. Default: 'inline'. 
+'table'. Default: 'inline'.
 - **current**: if TRUE, the name of the current step is displayed. Default: TRUE.
 - **next**: if TRUE, the name of the next step is displayed. Default: TRUE.
 - **previous**: if TRUE, the name of the previous step is displayed. Default: TRUE.
@@ -33,6 +33,7 @@ The name of a step is the value of the step property `name`, or if not found the
   and [ 'previous', 'current', 'next' ] for displayMode 'inline'.
 - **capitalize**: If TRUE, the name of the step is capitalize (applies to every
   word in the step name). Default: TRUE.
+ - **replaceUnderscore**: If TRUE, underscores in the name of the step are replaced with spaces. Default: TRUE.
 - **preprocess**: An optional callback transforming the name of the step before
   displaying it. It is applied _after_ the round count is added. Example:
   ```javascript
