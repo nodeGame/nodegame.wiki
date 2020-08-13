@@ -74,13 +74,13 @@ some names are reserved for special purposes. For example,
 ### Assigning a treatment to a game room
 
 When a new game starts, the [waiting room](Waiting-Room-v5) selects
-and assigns a treatment among those available.
+and assigns a treatment among those available as shown below.
 
 <a snapshot of the waiting room where you can select the treatments.>
 
 ![](assets/markdown-img-paste-20200813212056132.png)
 
-In the next section, you will learn how to modify and test the settings with provided examples.
+In the later section, you will learn how to modify and test the settings with provided examples.
 
 
 ## Next Topics
