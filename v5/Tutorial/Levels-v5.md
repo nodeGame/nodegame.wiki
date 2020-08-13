@@ -4,20 +4,24 @@
 
 ## Overview
 
-Levels break the game in independent parts, each of which can be played with different synchronization rules and group sizes. The typical use case consists in having an initial single-player level where the game is explained, then the client reaches the waiting room of the next level where it waits to start the multiplayer game.
+Levels break the game in independent parts, each of which can be played with different synchronization rules and group sizes.
+
+The typical use case consists in having an initial single-player level where the game is explained, then the client reaches the waiting room of the next level where it waits to start the multiplayer game.
 
 ## Create a New Level
 
-To create a new game level, create a new folder with the name of the
-level inside the `levels/` directory, for instance `part2`. Then, inside
-the new game level directory, add a `game/` folder, and optionally a
-`waitroom/` folder, following exactly the same structure as for the
-folders with the same name at the top-level of the directory.
+To create a new game level, create a new folder named after the level
+inside the `levels/` directory. For instance to create a level named `part2` `levels/part2/`.
+
+Then, inside the new level directory, add a `game/` folder, and optionally a `waitroom/` folder, following exactly the same structure as for the corresponding folders at the top-level directory.
 
 ## Levels Order
 
-The order of the levels must be specified manually. The game begins by running the code inside the `game/` folder; this is the default level. Then, clients must be moved to the next level manually. For example, the
-client finishing the default level could be moved to a level named `part2` with the following code.
+The order of the levels must be specified manually. The game begins by running the code inside the `game/` folder; this is the default level. Then, clients must be moved to the next level manually.
+
+### Code Example to move clients to a levels
+
+A client finishing the default level could be moved to a next level named `part2` with the following code.
 
 The client sends a message to the logic:
 
@@ -42,9 +46,9 @@ node.on.data('level_done', function(msg) {
 });
 ```
 
-### Settings and Treatments
+## Settings and Treatments
 
-Levels in the `levels/` folder inherit all the settings and treatments from the default level (inside the `game/` folder). In addition, they can also extend them by specifying an own `game.settings.js`.
+Levels in the `levels/` folder inherit all the settings and treatments from the default level (inside the top-level `game/` folder). In addition, they can also add new settings and treatments or extend existing ones by specifying an own `game.settings.js` inside the level's `game/` directory.
 
 ## Next
 
