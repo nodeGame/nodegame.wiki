@@ -52,6 +52,7 @@
   _Technical Topics:_
 
   - [Launcher Options](Launcher-v5)
+  - [Info Query](Info-Query-v5)
   - [List of nodeGame Events](Events-v5)
   - [Game Messages](Game-Messages-v5)
   - [Connection Options](Connect-to-Server-v5)
