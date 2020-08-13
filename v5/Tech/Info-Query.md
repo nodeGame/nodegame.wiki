@@ -14,15 +14,17 @@ http://localhost:8080?q=PARAMETER
 
 where `PARAMETER` can take any of the following values:
 
-- **channels**: returns high-level information for every active channel.
+####channels
 
-Call:
+Returns high-level information for every active channel.
+
+_Call:_
 
 ```
 http://localhost:8080?q=channels
 ```
 
-Return value:
+_Return value:_
 
 ```js
 {
@@ -41,15 +43,17 @@ Return value:
 }
 ```
 
-- **games**: Returns detailed information about the game played in every channel.
+####games
 
-Call:
+Returns detailed information about the game played in every channel.
+
+_Call_:
 
 ```
 http://localhost:8080?q=games
 ```
 
-Return value:
+_Return value:_
 
 ```js
 {
@@ -73,15 +77,17 @@ Return value:
 }
 ```
 
-- **info**: returns combined info for active games and channels.
+####info
 
-Call:
+Returns combined info for active games and channels.
+
+_Call:_
 
 ```
 http://localhost:8080?q=info
 ```
 
-Return value:
+_Return value:_
 
 ```js
 {
@@ -94,15 +100,17 @@ Return value:
 }
 ```
 
-- **waitroom**: returns current status of waiting rooms (_v5.10.1+_).
+####waitroom (_v5.10.1+_)
 
-Call:
+Returns current status of waiting rooms.
+
+_Call:_
 
 ```
 http://localhost:8080?q=waitroom&game=ultimatum
 ```
 
-Return value:
+_Return value:_
 
 ```js
 {"nPlayers":0} // Players currently waiting.
