@@ -2,23 +2,12 @@
 - version: 5.x
 - follows from: [Game Basics](Game-Basics-v5)
 
-All game settings and treatments are contained in file
-`game/game.settings`. Examples of the variables contained in this file
-are: the number of coins that two players would divide in an ultimatum
-game, or the exchange rate between experimental coins and some real
-world currency.
 
-Game variables can be grouped together under a common label to create
-a _treatment_. Treatments are defined inside a special game variable:
-the `treatments` object. All the variables defined outside the
-`treatments` object are shared by all treatments; variables defined
-inside the `treatments` object are available only to a specific
-treatment, and can also overwrite shared variables. In the example
-below, "rich_treatment" overwrites the value of variable "COINS":
+All game variables and treatments are contained in the file
+`game/game.settings`. It is appropriate to store in this files variables such as: the number of coins available in the game, the duration of timers, or the exchange rate between experimental coins and some real world currency.
 
 ```javascript
 {
-  // Default game variables are specified here.
 
   COINS: 100,
 
@@ -33,12 +22,26 @@ below, "rich_treatment" overwrites the value of variable "COINS":
 
   WAIT_TIME_TEXT: 'Somebody disconnected!',
 
+}
+```
+
+### Creating a treatment
+
+Game variables can be grouped together under a common label to create
+a _treatment_. Simply add a variable named `treatments` inside this file to start defining treatments.
+
+Each treatment is an object nested inside the `treatments` object.
+
+```javascript
+{
+  // Other game variables omitted.
+
   // The treatments object is a special default variable
   // which contains treatments objects.
   treatments: {
 
       // Name of the treatment.
-      'rich_treatment': {
+      rich_treatment: {
 
           // One-sentence description (mandatory).
           description: 'Many more coins!',
@@ -50,13 +53,52 @@ below, "rich_treatment" overwrites the value of variable "COINS":
           // Defines a new variable named TEXT.
           TEXT: "You are rich now!"
 
+          // Treatment variables here.
       }
 
       // Other treatments would follow below.
-
   }
 }
 ```
+
+#### Creation of the settings object
+
+Each treatment inherits all the variable defined outside the `treatments` object, while variables defined inside the `treatments` object are available only to a specific treatment. So the final settings object for the treatment will be:
+
+```js
+
+// Name of the treatment.
+{
+
+    EXCHANGE_RATE: 0.0001,
+
+    TIMER: {
+        instructions: 60000,
+        bidder: 30000,
+    },
+
+    WAIT_TIME: 30,
+
+    WAIT_TIME_TEXT: 'Somebody disconnected!',
+
+    // One-sentence description (mandatory).
+    description: 'Many more coins!',
+
+    // Overwrites the default variable COINS,
+    // but still inherits EXCHANGE_RATE.
+    COINS: 1000,
+
+    // Defines a new variable named TEXT.
+    TEXT: "You are rich now!",
+
+    treatmentName: "rich_treatment"
+
+}
+```
+
+The final settings object contains a variable named `treatmentName` with the name of the treatment. The value of the variable `COINS` (defined both inside and outside the treatment object) is equal the value inside the treatment object.
+
+### Reserved game variables
 
 Game developers can define as many game variables as needed, however
 some names are reserved for special purposes. For example,
@@ -80,6 +122,9 @@ and assigns a treatment among those available as shown below.
 
 In the later section, you will learn how to modify and test the settings with provided examples.
 
+##### Where to find the settings object
+
+After a treatment has been decided, the final settings object is stored under `node.game.settings`. More on this later.
 
 ## Next Topics
 
