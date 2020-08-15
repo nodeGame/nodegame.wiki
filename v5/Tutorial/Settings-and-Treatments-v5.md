@@ -61,7 +61,7 @@ Each treatment is an object nested inside the `treatments` object.
 }
 ```
 
-#### Creation of the settings object
+#### The settings object
 
 Each treatment inherits all the variable defined outside the `treatments` object, while variables defined inside the `treatments` object are available only to a specific treatment. So the final settings object for the  "rich_treatment" treatment will be:
 
