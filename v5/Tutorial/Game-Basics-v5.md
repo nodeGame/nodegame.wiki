@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Create-New-Game](Create-New-Game-v5)
+- follows from: [Create New Game](Create-New-Game-v5)
 
 ## Directory Structure: Basic
 
@@ -22,27 +22,29 @@ Advanced:
 * levels/
 * package.json
 
-In this basic guide we focus only on the items in bold. They are
+In this basic guide we focus only on the items in bold, they are
 enough to get you started. For information about the other folders and
-files refers to the [Game Advanced](Game-Advanced-v5) page.
+files refers to the [Game Advanced](Game-Advanced-v5) guide.
 
 ### game/ folder
 
 The files in the `game` folder define the behavior of the game: the
 default settings and available treatments, the sequence of game stages
 and their implementation in different client types. The following
-files are available:
+files and sub-folders are available:
 
 * game.settings.js
 * game.stages.js
 * game.setup.js
 * client_types/
 
+Below we give a brief overview, but we will come back with more details at later.
+
 #### game.settings.js
 
 The `game.settings` file contains all the game variables. Examples of
 game variables are: the number of coins that two players would divide
-in an ultimatum game, or the exchange rate between experimental coins
+in an ultimatum game or the exchange rate between experimental coins
 and some real world currency. More details in the
 [settings and treatments page](Settings-and-Treatments-v5).
 
@@ -57,11 +59,9 @@ of the game. More details in the
 The `game.setup` file is optional and it can be used to load
 additional settings and to share them across all game rooms. For
 example, a large array of file paths loaded from file system should be
-imported here. Important! The return value of this file is _not_ sent
-automatically to all connected clients, but it is rather made
-available only to the logic client types (see next section). Moreover,
-it is copied by reference, so that any modification will be shared
-across all game rooms too.
+imported here.
+
+Important! The return value of this file is _not_ sent to all connected clients, but it is available only to the logic client types (see next section). Moreover, it is copied by reference, so that any modification will be shared across all game rooms too.
 
 <a name="client_types"></a>
 #### The client_types/ folder
