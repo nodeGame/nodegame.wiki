@@ -2,6 +2,7 @@
 - version: 5.x
 - follows from: [Getting Started](Getting-Started-v5)
 
+## Create a New Game
 
 Inside your nodegame installation folder type
 
