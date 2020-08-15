@@ -83,4 +83,4 @@ In the later section, you will learn how to modify and test the settings with pr
 
 ## Next Topics
 
-* Next: [game.setup.js](Game-Setup-v5)
+* Next: [Learn how to run the examples](Run-and-Test-the-Examples-v5)
