@@ -98,17 +98,17 @@ Each treatment inherits all the variable defined outside the `treatments` object
 
 **Note!** In the final settings object:
 
-- The treatment is stored under a variable named `treatmentName`
-- The value of the variables defined both inside and outside the treatment object (here: `COINS`) is always equal the value inside the treatments object.
+- the treatment is stored under a variable named `treatmentName`,
+- the value of the variables defined both inside and outside the treatment object (here: `COINS`) is always equal the value inside the treatments object.
 
 
-##### Where to find the settings object
+#### Where to find the settings object
 
 After a treatment has been decided, the final settings object is stored under `node.game.settings`. More on this later.
 
 #### The standard treatment
 
-If no treatment is defined, all game variables are grouped together under a treatment named 'standard'.
+If no treatment is defined, all game variables are grouped together under a treatment named `standard`.
 
 ### Reserved game variables
 
