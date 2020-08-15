@@ -43,9 +43,7 @@ Below we give a brief overview, but we will come back with more details at later
 #### game.settings.js
 
 The `game.settings` file contains all the game variables. Examples of
-game variables are: the number of coins that two players would divide
-in an ultimatum game or the exchange rate between experimental coins
-and some real world currency. More details in the
+game variables are: the timer for each step, the number of coins to win, or the exchange rate between experimental coins and some real world currency. Variables can be grouped together to create treatments. More details in the
 [settings and treatments page](Settings-and-Treatments-v5).
 
 #### game.stages.js
@@ -57,16 +55,15 @@ of the game. More details in the
 #### game.setup.js
 
 The `game.setup` file is optional and it can be used to load
-additional settings and to share them across all game rooms. For
-example, a large array of file paths loaded from file system should be
-imported here.
+additional resources that are shared across all game rooms. For
+example, a database of images' path should be imported here.
 
-Important! The return value of this file is _not_ sent to all connected clients, but it is available only to the logic client types (see next section). Moreover, it is copied by reference, so that any modification will be shared across all game rooms too.
+Technical note! The return value of this file is _not_ sent to all connected clients, but it is available only to the logic client types (see next section). Moreover, it is "copied by reference," so that any modification will be shared across all game rooms too.
 
 <a name="client_types"></a>
 #### The client_types/ folder
 
-The folder contains the implementation of the sequence in different
+This folder contains the implementation of the sequence for different
 client types. Each client type goes through the same sequence, but can
 execute completely different code.
 
@@ -88,7 +85,7 @@ For more details, refer to the [client types page](Client-Types-v5).
 ### The public/ folder
 
 The `public/` folder contains all the static files that will be served
-by the game. A file `index.htm` must be found here.
+by the game. A file `index.htm` must be found here. Important! All files inside this directory are accessible through the browser.
 
 If you wish to create HTML pages dynamically, for example customizing
 the language of each page, you should use the `views/` folder. Views
@@ -106,4 +103,4 @@ waiting room. The full list of options is described in the
 
 ## Next
 
-* [Learn how to define game variables and treatments](Settings-and-Treatments-v5)
+* [Define game variables and treatments](Settings-and-Treatments-v5)
