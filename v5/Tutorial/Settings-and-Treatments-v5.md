@@ -98,13 +98,9 @@ Each treatment inherits all the variable defined outside the `treatments` object
 
 **Note!** In the final settings object:
 
-- the treatment is stored under a variable named `treatmentName`,
-- the value of the variables defined both inside and outside the treatment object (here: `COINS`) is always equal the value inside the treatments object.
+- the treatment name is stored under a variable named `treatmentName`,
+- the value of game variables defined both inside and outside the treatment object (here: `COINS`) is always equal the value inside the treatments object.
 
-
-#### Where to find the settings object
-
-After a treatment has been decided, the final settings object is stored under `node.game.settings`. More on this later.
 
 #### The standard treatment
 
@@ -131,6 +127,10 @@ When a new game starts, the [waiting room](Waiting-Room-v5) selects
 and assigns a treatment among those available. This can be either done automatically, or users can be choose a treatment themselves as shown below.
 
 ![](assets/markdown-img-paste-20200813212056132.png)
+
+#### Where to find the settings object
+
+After a treatment has been decided, the final settings object is stored under `node.game.settings`. More on this later.
 
 In the later sections, you will learn how to modify and test the settings with provided examples.
 
