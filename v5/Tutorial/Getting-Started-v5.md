@@ -73,4 +73,4 @@ steps:
 ## Next Topics
 
 Next:
-[Learn about how to create new games in nodeGame](Create-New-Game-v5)
+[Create a new game in nodeGame](Create-New-Game-v5)

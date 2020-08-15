@@ -19,4 +19,4 @@ This will create a new game folder named _gamename_ under the nodeGame installat
 
 ## Next
 
-* [Learn about the game directory basic structure](Game-Basics-v5)
+* [Learn about the files and folders inside a new game](Game-Basics-v5)
