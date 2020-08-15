@@ -53,10 +53,10 @@ Each treatment is an object nested inside the `treatments` object.
           // Defines a new variable named TEXT.
           TEXT: "You are rich now!"
 
-          // Treatment variables here.
+          // Other treatment variables here.
       }
 
-      // Other treatments would follow below.
+      // Other treatments here.
   }
 }
 ```
