@@ -106,6 +106,10 @@ Each treatment inherits all the variable defined outside the `treatments` object
 
 After a treatment has been decided, the final settings object is stored under `node.game.settings`. More on this later.
 
+#### The standard treatment
+
+If no treatment is defined, all game variables are grouped together under a treatment named 'standard'.
+
 ### Reserved game variables
 
 Game developers can define as many game variables as needed, however
