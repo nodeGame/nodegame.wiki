@@ -3,6 +3,7 @@
   _Basics_:
 
   - [Installation / Getting Started](Getting-Started-v5)
+  - [Create a New Game](Create-New-Game-v5)
   - [Game Basics](Game-Basics-v5)
   - [Settings and Treatments](Settings-and-Treatments-v5)
   - [Run and Test the Examples](Run-and-Test-the-Examples-v5)
