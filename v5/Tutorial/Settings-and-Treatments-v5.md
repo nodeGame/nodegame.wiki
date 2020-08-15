@@ -101,33 +101,35 @@ Each treatment inherits all the variable defined outside the `treatments` object
 - The treatment is stored under a variable named `treatmentName`
 - The value of the variables defined both inside and outside the treatment object (here: `COINS`) is always equal the value inside the treatments object.
 
+
+##### Where to find the settings object
+
+After a treatment has been decided, the final settings object is stored under `node.game.settings`. More on this later.
+
 ### Reserved game variables
 
 Game developers can define as many game variables as needed, however
 some names are reserved for special purposes. For example,
 
- * TIMER: an object containing the values (in milliseconds) of the
+ * **TIMER**: an object containing the values (in milliseconds) of the
    timers of each step. If a step with the same of one of the
    properties of the TIMER object is found, then a new timer is
    instantiated with the duration (or options) containing in the TIMER
    object.     
- * WAIT\_TIME: the waiting time (in seconds) for a disconnected player
+ * **WAIT\_TIME**: the waiting time (in seconds) for a disconnected player
    to reconnect.
- * WAIT\_TIME\_TEXT: the text display to other players while waiting
+ * **WAIT\_TIME\_TEXT**: the text display to other players while waiting
    for a player to reconnect.
 
 ### Assigning a treatment to a game room
 
 When a new game starts, the [waiting room](Waiting-Room-v5) selects
-and assigns a treatment among those available as shown below.
+and assigns a treatment among those available. This can be either done automatically, or users can be choose a treatment themselves as shown below.
 
 ![](assets/markdown-img-paste-20200813212056132.png)
 
-In the later section, you will learn how to modify and test the settings with provided examples.
+In the later sections, you will learn how to modify and test the settings with provided examples.
 
-##### Where to find the settings object
-
-After a treatment has been decided, the final settings object is stored under `node.game.settings`. More on this later.
 
 ## Next Topics
 
