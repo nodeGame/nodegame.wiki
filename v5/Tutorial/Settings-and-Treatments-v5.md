@@ -63,7 +63,7 @@ Each treatment is an object nested inside the `treatments` object.
 
 #### Creation of the settings object
 
-Each treatment inherits all the variable defined outside the `treatments` object, while variables defined inside the `treatments` object are available only to a specific treatment. So the final settings object for the treatment will be:
+Each treatment inherits all the variable defined outside the `treatments` object, while variables defined inside the `treatments` object are available only to a specific treatment. So the final settings object for the  "rich_treatment" treatment will be:
 
 ```js
 
@@ -96,7 +96,7 @@ Each treatment inherits all the variable defined outside the `treatments` object
 }
 ```
 
-The final settings object contains a variable named `treatmentName` with the name of the treatment. The value of the variable `COINS` (defined both inside and outside the treatment object) is equal the value inside the treatment object.
+The final settings object contains a variable named `treatmentName` with the name of the treatment. The value of the variable `COINS` (defined both inside and outside the treatment object) is equal the value inside the object.
 
 ### Reserved game variables
 
