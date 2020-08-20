@@ -74,7 +74,7 @@ var chat2 = node.widgets.append('Chat', root, {
         {
             recipient: '456456456456',
             name: 'Ralf'
-        },
+        }
     ],
     title: 'Mistery Chat',
     collapsible: true,
