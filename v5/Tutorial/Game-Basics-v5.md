@@ -85,11 +85,16 @@ For more details, refer to the [client types page](Client-Types-v5).
 ### The public/ folder
 
 The `public/` folder contains all the static files that will be served
-by the game. A file `index.htm` must be found here. Important! All files inside this directory are accessible through the browser.
+by the game; it must contain a file named `index.htm` that will be served first to connecting clients.
+
+Please note:
+
+- All files inside this directory are accessible through the browser. _Do not store sensitive information in the `public/` folder_.
+
+- When running a game as _default_, sub-directories in `public/` may overshadow nodeGame's default directories. For instance, adding a `lib/` inside `public/` will overshadow the nodeGame's `lib/` folder, from which libraries such as Bootstrap are served. Default directories are: `javascripts/`, `stylesheets/`, `lib/` `fonts/`  `images/`  `javascripts/`  `lib/`  `pages/`  `sounds/` `stylesheets/`.
 
 If you wish to create HTML pages dynamically, for example customizing
-the language of each page, you should use the `views/` folder. Views
-are explained in the [views page](Views-v5) of the advanced guide.
+the language of each page, you may create [views](Views-v5), explained in the advanced guide.
 
 ### The waitroom/ folder
 
