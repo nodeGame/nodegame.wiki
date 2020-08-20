@@ -28,17 +28,18 @@ array of configuration objects for each choice table.
   choice, whether it was a remove action, and the reference to the
   corresponding TD object; context is `this` instance.
 
-The remaining options are the same as for
-[ChoiceTable](ChoiceTable-Widget-v5), and are inherited by each choice
-table, if not overwritten inside the `items` object.
+The remaining options are mainly the same as for
+[ChoiceTable](ChoiceTable-Widget-v5) and are inherited by each choice
+table (if not overwritten inside the `items` object).
 
-Important! Options may be different across choice tables, but some
-must be the same for all:
+The following constraints to the options apply:
 
-- the `orientation` must be the same (vertical or horizontal).
-- the number of available `choices`.
+- `orientation`: must be the same (vertical or horizontal),
+- `choices`: length must be the same,
 
+Not supported ChoiceTable options:
 
+- `left`, `right`, `choicesSetSize`.
 
 ## Main methods
 
@@ -124,7 +125,7 @@ scoreTable2.getValues();
 // };
 
 // For example, choices on the items can be read as follows:
-var Val = scoreTable2.getValues(); 
+var Val = scoreTable2.getValues();
 var Choice = Val.items["Overall Quality"].choice; // choice on the 'Overall quality' item
 ```
 

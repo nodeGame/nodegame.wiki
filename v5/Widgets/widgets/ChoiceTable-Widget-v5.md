@@ -65,6 +65,10 @@ selectable choice.
   action, and the reference to the corresponding TD object; context is
   `this` instance.
 
+- **separator**: a string used to delimit id and choice number inside the DOM.
+  Default: "::".
+
+
 
 ### Additional Options
 
