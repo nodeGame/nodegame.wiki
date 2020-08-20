@@ -32,12 +32,12 @@ The remaining options are mainly the same as for
 [ChoiceTable](ChoiceTable-Widget-v5) and are inherited by each choice
 table (if not overwritten inside the `items` object).
 
-The following constraints to the options apply:
+The following constraints apply:
 
 - `orientation`: must be the same (vertical or horizontal),
 - `choices`: length must be the same,
 
-Not supported ChoiceTable options:
+The following options are not supported:
 
 - `left`, `right`, `choicesSetSize`.
 
