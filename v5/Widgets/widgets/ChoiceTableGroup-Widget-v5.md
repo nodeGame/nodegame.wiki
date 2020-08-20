@@ -58,8 +58,9 @@ TRUE, then the return object contains the property
 
 Create a widget to score images on several dimensions on a Likert scale 1-7.
 
+#### 1. Create a choice table group where all items have the same settings.
+
 ```js
-// 1. Create a choice table group where all items have the same settings.
 var options = {
     id: 'score',
     mainText: 'Score the item above on a scale from 0 to 10',
@@ -78,8 +79,10 @@ var options = {
 // Create and append the widget to the body of the page.
 var root = document.body;
 var scoreTable = node.widgets.append('ChoiceTableGroup', root, options);
+```
+#### 2. Create another widget where some items have different settings.
 
-// 2. Create another widget where some items have different settings.
+```js
 var i, len, items;
 i = -1, len = options.items.length;
 // Create a new array of items to replace the original one.
