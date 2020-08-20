@@ -91,7 +91,7 @@ Please note:
 
 - All files inside this directory are accessible through the browser. _Do not store sensitive information in the `public/` folder_.
 
-- When running a game as _default_, sub-directories in `public/` may overshadow nodeGame's default directories; for instance, adding a `lib/` inside `public/` will overshadow the nodeGame's `lib/` folder, from which libraries such as Bootstrap are served. Default directories are: `fonts/`,  `images/`,  `javascripts/`,  `lib/`,  `pages/`,  `sounds/`, `stylesheets/`.
+- When running a game as _default_, sub-directories in `public/` may overshadow nodeGame's default directories; for instance, adding a `lib/` folder inside `public/` will overshadow the nodeGame's `lib/` folder, from which libraries such as Bootstrap are served. Default directories are: `fonts/`,  `images/`,  `javascripts/`,  `lib/`,  `pages/`,  `sounds/`, `stylesheets/`.
 
 If you wish to create HTML pages dynamically, for example go customize
 the language of each page, you may use [views](Views-v5), which are explained in the advanced guide.
