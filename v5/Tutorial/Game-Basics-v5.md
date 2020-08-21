@@ -93,7 +93,7 @@ Please note:
 
 - When running a game as _default_, sub-directories in `public/` may overshadow nodeGame's default directories. Default directories are:
 
-- `fonts/`,  `images/`,  `javascripts/`,  `lib/`,  `pages/`,  `sounds/`, `stylesheets/`.
+    - `fonts/`,  `images/`,  `javascripts/`,  `lib/`,  `pages/`,  `sounds/`, `stylesheets/`.
 
 For instance, adding a `lib/` folder inside `public/` will overshadow the nodeGame's `lib/` folder, from which libraries such as Bootstrap are served.
 
