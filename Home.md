@@ -9,6 +9,7 @@
   - [Run and Test the Examples](Run-and-Test-the-Examples-v5)
   - [Game Sequence](Game-Sequence-v5)
   - [Client Types](Client-Types-v5)
+  - [Default Step Properties](Default-Step-Propeties-v5)
   - [Step Callback Functions](Step-Callback-Functions-v5)
   - [Data Exchange Examples](Data-Exchange-Examples-v5)
   - [Matching: Roles and Partners](Matching-Roles-Partners-v5)
