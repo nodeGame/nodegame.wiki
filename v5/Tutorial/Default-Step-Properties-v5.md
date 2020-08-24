@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Game-Sequence](Client-Types-v5)
+- follows from: [Client Types](Client-Types-v5)
 
 ## Default Step Properties
 
