@@ -56,7 +56,16 @@ treatment (as in `game.settings.js`)
 
 ### Adding step properties
 
-The task of the game developer here is to add/extend the properties of
+Step properties are variables that are read by the nodeGame engine when the game reaches a given step.
+
+Step properties are divided in two groups:
+
+- _default_: the nodeGame engine reads them and automatically executes some routines. For instance, `frame` property contains the name of the html page to load.
+- _user-defined_: the specific design of the game requires them; more info below.
+
+#### Stager API tp add step properties
+
+The task of the game developer is to add the step properties for
 all the steps defined in the game sequence.
 
 For this, the following APIs are available:
@@ -65,7 +74,8 @@ For this, the following APIs are available:
 - `stager.extendStage`: adds a property to a stage,
 - `stager.setDefaultProperty`: adds a property for the whole game,
 - `stager.setOnInit`: adds a function executed before the game starts
-- `stager.setOnGameover`: adds a function executed after the game ended.
+- `stager.setOnGameover`: adds a function executed after the game ends.
+
 
 For instance:
 
@@ -78,11 +88,8 @@ adds a game variable into the "instructions" step.
 
 ### The inheritance chain
 
-An inheritance chain is defined for default, stage, and step
-properties. That is, steps inherit all the properties defined by the
-stage in which they are included; stages inherit all "default"
-properties defined at the stager level.
-
+All _user-defined_ and most of the _default_ step properties are inherited following the "inheritance chain." That is, steps inherit all the properties defined by the stage in which they are included; stages inherit all "default"
+properties defined at the game level.
 
 For example, if we define the property "coins" as follows:
 
