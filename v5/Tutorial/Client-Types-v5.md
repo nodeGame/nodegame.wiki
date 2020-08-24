@@ -4,21 +4,19 @@
 
 ## Overview
 
-Client types are particular implementations of a
-[game sequence](Game-Sequence), and each one can be radically
-different depending on what its purpose is. Two client types are
-mandatory: _player_ and _logic_.
+Client types implement the [game sequence](Game-Sequence); each client type can be radically different depending on what its purpose is (player, bot, phantom, or logic).
+
+Two client types are mandatory: _player_ and _logic_.
 
 The _player_ type is assigned to participants connecting to the
 experiment with a browser. It has the purpose to load the pages of the
-game, to handle users' interaction with the screen (e.g. the movement
+game, to handle users' interaction with the screen (e.g., the movement
 of the mouse, or the click on a button) and to exchange messages with
 the server.
 
 The _logic_ type is executed on the server and controls the flow of
 operations of a game room, such as creating sub-groups, accessing
-external datasets, handling player disconnections, etc. Its
-implementation obviously varies depending on the experimental design.
+external datasets, handling player disconnections, etc.
 
 Other optional client types can be defined, for example to create
 automated players (bots), used to interact with human participants, or
