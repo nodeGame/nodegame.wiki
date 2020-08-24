@@ -33,7 +33,7 @@ Each client type is defined in a separate file inside the
 - the _logic_ client type is defined in: `game/client_types/logic.js`.
 
 Client types are constructed by adding properties to the "empty"
-stages and steps created in the game sequence, and available through
+stages and steps created in the game sequence and available through
 the [stager object](Stager-API-v5).
 
 ### Defining a client type
@@ -70,11 +70,13 @@ adds a game variable into the instructions step.
 
 ### The inheritance chain
 
-An inheritance chain is defined for global, stage and step
+An inheritance chain is defined for default, stage, and step
 properties. That is, steps inherit all the properties defined by the
 stage in which they are included; stages inherit all "default"
-properties defined at the stager level. For example, if we define the
-property coins as follows:
+properties defined at the stager level.
+
+
+For example, if we define the property "coins" as follows:
 
 
 ```javascript
@@ -82,18 +84,17 @@ stager.setDefaultProperty("coins", 100);
 stager.extendStage("game", { coins: 200 });
 stager.extendStep("decision", { coins: 50 });
 ```
-**Note:** Globals are properties defined with: stager.setDefaultProperty
 
 Then, during the game, invoking `node.game.getProperty("coins")` would
-return 50 in step "decision", 200 in steps "results" inside the "game"
+return 50 in the step "decision" and 200 in the step "results" of the "game"
 stage, and 100 in any other step.
 
-**Important!** Properties `init` and `exit` are not inherited.
 
+### Event listeners validity
 
-#### Event listeners validity
+Event listeners are functions that are executed when a given event takes place (for instance a mouse click).
 
-Event listeners are functions that are executed when a given event takes place (for instance a mouse click). nodeGame event listeners are registered with the `node.on` api, you can check some examples [here](Data-Exchange-Examples).
+nodeGame event listeners are registered with the `node.on` api, you can check some examples [here](Data-Exchange-Examples).
 
 Event listeners follow the same inheritance rule of step properties. That is, event listeners registered inside the init (or callback) function of a
 stage / step are valid only for the duration of the stage / step. To
