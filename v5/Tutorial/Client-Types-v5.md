@@ -54,9 +54,18 @@ treatment (as in `game.settings.js`)
 * **setup**: the nodeGame setup (as in `game.setup.js`)
 * **gameRoom**: a reference to the game room object.
 
+### Adding step properties
+
 The task of the game developer here is to add/extend the properties of
-each step (as defined in the game sequence) using the APIs:
-`stager.extendStep`, `stager.extendStage`, `stager.setDefaultProperty`, `stager.setOnInit`, `stager.setOnGameover.`
+all the steps defined in the game sequence.
+
+For this, the following APIs are available:
+
+- `stager.extendStep`: adds a property to a step,
+- `stager.extendStage`: adds a property to a stage,
+- `stager.setDefaultProperty`: adds a property for the whole game,
+- `stager.setOnInit`: adds a function executed before the game starts
+- `stager.setOnGameover`: adds a function executed after the game ended.
 
 For instance:
 
@@ -65,8 +74,7 @@ stager.extendStep('instructions', {
     coins: settings.COINS
 });
 ```
-adds a game variable into the instructions step.
-
+adds a game variable into the "instructions" step.
 
 ### The inheritance chain
 
