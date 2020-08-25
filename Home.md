@@ -40,6 +40,7 @@
   - [Widgets Methods](Widgets-Methods-v5)
   - [Widget-Steps](Widget-Steps-v5)
   - [Creating a New Widget](Create-New-Widget-v5)
+  - [Widgets' Language](Widgets-Language-v5)
 
   _API Reference:_
 

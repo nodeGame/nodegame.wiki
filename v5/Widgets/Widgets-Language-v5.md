@@ -2,11 +2,13 @@
 - version: 5.x
 - follows from: [Create a New Widget](Create-New-Widget-v5)
 
-You should try to avoid hardcoding any text displayed to the user and instead use the `texts` object to store all your strings.
+All the text displayed to the user should be parametrized: instead of hardcoding, use the `texts` object to store all your text strings.
+
+This has the key advantage of enabling the easy replacing of any text with another, without changing the code of the widget. 
 
 ### Defining Default Texts
 
- Define a static class `text` variable with all the display strings:
+ Define a static `texts` variable with all the display strings:
 
 ```javascript
 

@@ -17,6 +17,14 @@ collection `node.widgets`. See the example below.
     NewWidget.version = '0.0.1';
     NewWidget.description = 'This widget does this';
 
+    NewWidget.texts = {
+        // Texts here (more info on this later).
+    };
+
+    NewWidget.sounds = {
+        // Sounds here (if any).
+    };
+
     // Title is displayed in the header.
     NewWidget.title = 'New Widget';
     // Classname is added to the widgets.
@@ -107,4 +115,4 @@ from `public/index.htm`:
 
 ## Next
 
-- [Make your widget international](Widgets-Language-v5)
+- [Learn about the texts object](Widgets-Language-v5)
