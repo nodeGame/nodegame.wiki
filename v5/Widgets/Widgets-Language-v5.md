@@ -2,13 +2,13 @@
 - version: 5.x
 - follows from: [Create a New Widget](Create-New-Widget-v5)
 
-All the text displayed to the user should be parametrized: instead of hardcoding, use the `texts` object to store all your text strings.
+All the text displayed to the user should be parametrized: instead of hardcoding it, make use of the `texts` object to store all your text strings.
 
-This has the key advantage of enabling the easy replacing of any text with another, without changing the code of the widget. 
+This has the key advantage of enabling the easy replacing of any text with another, without changing the code of the widget.
 
 ### Defining Default Texts
 
- Define a static `texts` variable with all the display strings:
+ If you are creating a new widget, define a static `texts` variable with all the display strings:
 
 ```javascript
 
@@ -66,7 +66,7 @@ node.widget.append('NewWidget', root, {
             if (param === 'PRACTICE') {
                 return 'Usted esta en practice mode.';
             }
-            return 'Ya empezamos!.';
+            return 'Ya empezamos!';
         }
     }
 })
