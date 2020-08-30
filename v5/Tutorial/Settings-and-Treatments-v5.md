@@ -130,7 +130,7 @@ and assigns a treatment among those available. This can be either done automatic
 
 #### Where to find the settings object
 
-After a treatment has been decided, the final settings object is stored under `node.game.settings`. More on this later.
+After a treatment has been decided, the final settings object is stored under `node.game.settings`. More on this later (see [Game Setup](Game-Setup-v5)).
 
 In the later sections, you will learn how to modify and test the settings with provided examples.
 
