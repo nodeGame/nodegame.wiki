@@ -53,7 +53,7 @@ node launcher.js
 
 ### More on Settings and Treatments
 
-All the game variables of the selected treatment are automatically sent to every connected client and stored as `node.game.settings`. For example, if you select a "rich" treatment, type `node.game.settings`in the browser console, and you will be able to see the settings object.
+All the game variables of the selected treatment are automatically sent to every connected client and stored as `node.game.settings`. For example, if you select a "rich" treatment, type `node.game.settings` in the browser console, and you will be able to see the settings object.
 
 ![](assets/markdown-img-paste-20200901201509890.png)
 
