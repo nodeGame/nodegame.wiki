@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Memory Database](Memory-Database-v5)
+- follows from: [Game Setup](Game-Setup-v5)
 
 Event listeners are functions that are executed when a specific event
 occurs. There exists two types of events:
@@ -8,7 +8,7 @@ occurs. There exists two types of events:
 - **internal**: they are generated within the game or by the nodeGame
     engine. The event can have any name; a full list is available of
     nodeGame events can be found [here](Events-v5).
-    
+
 - **incoming**: they are triggered by an incoming message from the
     server. The generated event is in the form of
     'in.[target].[action]', where [target] and [action] are properties
@@ -72,7 +72,7 @@ of the levels described above:
 * `node.events.game`
 * `node.events.stage`
 * `node.events.step`
-    
+
 ## Next
 
 * [Learn how to configure the waiting room](Waiting-Room-v5)
