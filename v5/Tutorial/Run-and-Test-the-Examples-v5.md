@@ -55,6 +55,7 @@ node launcher.js
 
 All the game variables of the selected treatment are automatically sent to every connected client and stored as `node.game.settings`.
 
+![](assets/markdown-img-paste-20200901201509890.png)
 
 Moreover, all treatment's settings are also available during the definition of client types (see Section [Client Types](Client-Types-v5)).
 
