@@ -3,13 +3,13 @@
 
 ## Will My Game run Correctly in Every New Release of nodeGame?
 
-All new releases of nodeGame follow [semantic versioning](https://www.geeksforgeeks.org/introduction-semantic-versioning/). Your game is guaranteed to run in any non-major new release. Consider the examples below:
+All new releases of nodeGame follow [semantic versioning](https://www.geeksforgeeks.org/introduction-semantic-versioning/). Your game is guaranteed to run in any non-major new release. Consider the exemplary version changes:
 
-- Version change from _5.0.0_ to _5.0.1_ (patch): your game will run fine without changes.
+- From _5.0.0_ to _5.0.1_ (patch): your game will run fine without changes.
 
-- Version change from _5.0.x or to _5.1.0_ (minor release): your game will run fine without changes, but minor UI modifications are possible, such as the default size of a font inside a widget. Experimental (undocumented) API might also change.
+- From _5.0.x or to _5.1.0_ (minor release): your game will run fine without changes, but minor UI modifications are possible, such as the default size of a font inside a widget. Experimental (undocumented) API might also change.
 
-- Version change from _5.x.y_ to _6.0.0_ (major release): you should test your game carefully and probably update some of its code. For every major release a [migration guide](Migrating-To-v5) is available highlighting all backward-incompatible changes and how to fix your code.
+- From _5.x.y_ to _6.0.0_ (major release): you should test your game carefully and probably update some of its code. For every major release a [migration guide](Migrating-To-v5) is available highlighting all backward-incompatible changes and how to fix your code.
 
 If your game fails to run after a minor or patch update, please report this unexpected behavior immediately.
 
