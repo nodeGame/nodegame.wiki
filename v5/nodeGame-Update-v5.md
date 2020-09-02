@@ -1,11 +1,29 @@
 - status: complete
 - version: 5.x
 
-### Determine If You Can Update nodeGame
+## Will My Game run Correctly in the Updated Version?
+
+New releases of nodeGame follow [semantic versioning](https://www.geeksforgeeks.org/introduction-semantic-versioning/). Your game is guaranteed to run in non-major release, that is minor and patches.
+
+If nodeGame's version moves from 5.0.0 to 5.0.1 or 5.1.0, your game should run unchanged. If that is not the case please report the unexpected behavior immediately.
+
+If nodeGame's version changes from _5_ to _6_, you should test your game again carefully and likely update some of its code. A major version migration [guide](Migrating-To-v5) will highlight all backward-incompatible changes and how to update old code.
+
+## Determine If You Can Update nodeGame via Git
 
 Open a terminal and navigate to the nodeGame installation directory.
 
-If the name of your installation directory ends with `-dev`, you will be able to update nodeGame following the instructions below. If not, please run a new installation.
+If the name of your installation directory ends with `-dev`, you will be able to update nodeGame, otherwise you will need to run a new installation and copy over your games. Both methods are explained below.
+
+## Run a New Installation
+
+Download the latest version of the nodeGame installer and execute it following the instructions [in this page](https://nodegame.org/install.htm). If you prefer, you may want to install the _dev_ version to make future updates smoother. See more details [here](Getting-Started-v5#installing-alternative-nodegame-versions).
+
+After the installation is finished, copy over the `games/` and `games_available/` folders inside the new nodeGame folder. Important! Check for hard links in the games folder still pointing to the old folder and in that case update them accordingly.
+
+After you have verified that the new installation succeeded, you may delete the old nodeGame folder.
+
+## Updating nodegame via Git
 
 You can perform the update manually or using the "pull-all" script.
 
