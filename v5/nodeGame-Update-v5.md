@@ -1,7 +1,7 @@
 - status: complete
 - version: 5.x
 
-## Will My Game run Correctly in the Updated Version?
+## Will My Game run Correctly in Every New Release of nodeGame?
 
 All new releases of nodeGame follow [semantic versioning](https://www.geeksforgeeks.org/introduction-semantic-versioning/). Your game is guaranteed to run in any non-major new release. If unsure consider the examples below.
 
@@ -11,11 +11,13 @@ If nodeGame's version changes from _5_ to _6_ (major release), you should test y
 
 ## Determine If You Can Update nodeGame via Git
 
-Open a terminal and navigate to the nodeGame installation directory.
+The fastest way to update nodeGame to the latest version is to use Git. However, you can do so only if you have installed the development version of nodeGame.
+
+To check if you can update nodeGame via Git, open a terminal and navigate to the nodeGame installation directory.
 
 If the name of your installation directory ends with `-dev`, you will be able to update nodeGame, otherwise you will need to run a new installation and copy over your games. Both methods are explained below.
 
-## Run a New Installation
+## Updating nodeGame by Running a New Installation
 
 Download the _latest_ version of the nodeGame installer and run it following the instructions [in this page](https://nodegame.org/install.htm). If you prefer, you may want to install the [_dev version_](Getting-Started-v5#installing-alternative-nodegame-versions) to enable future updates via Git.
 
@@ -27,7 +29,7 @@ After you have verified that the new installation succeeded, you may delete the 
 
 You can perform the update _manually_ or using the _"pull-all"_ script.
 
-### Manual update
+### Manual Git update
 
 You need to first update the individual nodeGame components and then rebuild the client file.
 
