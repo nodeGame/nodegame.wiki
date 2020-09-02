@@ -7,15 +7,15 @@ All new releases of nodeGame follow [semantic versioning](https://www.geeksforge
 
 - Version change from _5.0.0_ to _5.0.1_ (patch) or to _5.1.0_ (minor release): your game should run fine without changes. If not, please report this unexpected behavior immediately.
 
-- Version change from _5_ to _6_ (major release): you should test your game again carefully and likely update some of its code. For every major release a [migration guide](Migrating-To-v5) is available to  highlight all backward-incompatible changes and how to fix your code.
+- Version change from _5_ to _6_ (major release): you should test your game carefully and likely update some of its code. For every major release a [migration guide](Migrating-To-v5) is available highlighting all backward-incompatible changes and how to fix your code.
 
-## Determine If You Can Update nodeGame via Git
+## Determine If You Can Update nodeGame with Git
 
-The fastest way to update nodeGame to the latest version is to use Git. However, you can do so only if you have installed the development version of nodeGame.
+The fastest way to update nodeGame to the latest version is to use [Git](https://git-scm.com/). However, you can do so only in the development version of nodeGame.
 
-To check if you can update nodeGame via Git, open a terminal and navigate to the nodeGame installation directory.
+To check if you can update nodeGame with Git, open a terminal and navigate to the nodeGame installation directory.
 
-If the name of your installation directory ends with `-dev`, you will be able to update nodeGame, otherwise you will need to run a new installation and copy over your games. Both methods are explained below.
+If the name of your installation directory ends with `-dev`, you will be able to use Git, otherwise you will need to run a new installation and copy over your games. Both methods are explained below.
 
 ## Updating nodeGame by Running a New Installation
 
