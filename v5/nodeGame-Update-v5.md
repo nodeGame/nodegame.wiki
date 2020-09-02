@@ -1,7 +1,7 @@
 - status: complete
 - version: 5.x
 
-## Will My Game run Correctly in Every New Release of nodeGame?
+## Will My Game Run Correctly in Every New Release of nodeGame?
 
 All new releases of nodeGame follow [semantic versioning](https://www.geeksforgeeks.org/introduction-semantic-versioning/). Your game is guaranteed to run in any non-major new release. Consider the following examples of version changes:
 
