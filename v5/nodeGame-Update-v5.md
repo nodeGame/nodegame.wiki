@@ -19,7 +19,7 @@ If the name of your installation directory ends with `-dev`, you will be able to
 
 ## Updating nodeGame by Running a New Installation
 
-Download the _latest_ version of the nodeGame installer and run it following the instructions [in this page](https://nodegame.org/install.htm). If you prefer, you may want to install the [_dev version_](Getting-Started-v5#installing-alternative-nodegame-versions) to enable future updates via Git.
+Download the _latest_ version of the nodeGame installer and run it following [these instructions](https://nodegame.org/install.htm). If you wish, you may install the [_dev version_](Getting-Started-v5#installing-alternative-nodegame-versions) to enable future Git updates.
 
 After the installation is finished, copy over the `games/` and `games_available/` folders inside the new nodeGame directory. Important! Check for hard links in the games folder still pointing to the old folder and, in that case, update them accordingly.
 
@@ -94,7 +94,7 @@ However, this may cause a conflict with the next update of nodeGame, which needs
 
 ### Update via "Pull-all" Script
 
-This [script](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/legacy/pull-all.sh) automatize the manual update process.
+This [script](https://raw.githubusercontent.com/nodeGame/nodegame/master/bin/legacy/pull-all.sh) automatizes the manual update process.
 
 Right-click and save it inside the nodeGame installation directory.
 
