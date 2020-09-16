@@ -28,7 +28,9 @@ Download the _latest_ version of the nodeGame installer and run it following [th
 
 After the installation is finished, copy over the `games/` and `games_available/` folders inside the new nodeGame directory. Important! Check for hard links in the games folder still pointing to the old folder and, in that case, update them accordingly.
 
-After you have verified that the new installation succeeded, you may delete the old version of nodeGame.
+If you had special settings in the `conf/` directory (e.g., specifying the port), you will also need to manually copy over.
+
+After you have verified that the new installation succeeded, you may delete the old version of nodeGame (in production environments you may also store a copy of the `log/` folder).
 
 ## Updating nodegame via Git
 

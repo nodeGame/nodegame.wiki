@@ -1,4 +1,6 @@
-## Towards the next version of NodeGame 
+## Towards the next version of NodeGame
+
+***This roadmap is no longer updated***
 
 This page contains the list of new features and improvements currently
 under development or to be developed in the near future. Feel free to
