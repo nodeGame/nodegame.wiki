@@ -26,6 +26,7 @@ Options:
   -b, --build [components]     Rebuilds the specified components
   -s, --ssl [path-to-ssl-dir]  Starts the server with SSL encryption
   -f, --default [channel]      Sets the default channel
+  -P, --port [port]            Sets the port of the server (v5.12.0+)
 
   ## Options for Phantoms.
 
