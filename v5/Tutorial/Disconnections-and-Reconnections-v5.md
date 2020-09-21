@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Synchronization](Synchronization-v5)
+- follows from: [Automated Players](Automated-Players-v5)
 
 ## Available Methods for Handling Disconnections
 

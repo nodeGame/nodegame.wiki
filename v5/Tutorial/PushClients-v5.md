@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Handling Disconnections](Handling-Disconnections-v5)
+- follows from: [Disconnections and Reconnections](Disconnections-and-Reconnections-v5)
 
 ## How to Enable the Push Manager
 
@@ -42,7 +42,7 @@ timeup function, and then try to step forward.
 
 4. The reply to the ping must arrive to the logic before
 `replyWaitTime` milliseconds, otherwise the client will be
-disconnected. 
+disconnected.
 
 5. If a reply is received in time, then another timer is started of
 duration `checkPushWaitTime`, after which it will be checked if the
@@ -58,8 +58,8 @@ disconnected.
 * [PushManager Class](https://github.com/nodeGame/nodegame-client/blob/master/lib/core/PushManager.js)
 * [Listener for Push Events](https://github.com/nodeGame/nodegame-client/blob/master/listeners/internal.js)
 * [Listener for Timeup](https://github.com/nodeGame/nodegame-server/blob/master/lib/rooms/GameRoom.js)
-  
-## Go Back to 
+
+## Go Back to
 
 * [Go Live](Go-Live-v5)
 * [Home](Home)

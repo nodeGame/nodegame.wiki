@@ -105,4 +105,4 @@ http://localhost:8080/?clientType=autoplay
 
 ## Next
 
-* Next: [Handling Disconnections](Handling-Disconnections-v5)
+* Next: [Disconnections and Reconnections](Disconnections-and-Reconnections-v5)
