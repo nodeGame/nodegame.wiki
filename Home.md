@@ -26,7 +26,7 @@
   - [Authorization Rules](Authorization-Rules-v5)
   - [Levels](Levels-v5)
   - [Automated Players](Automated-Players-v5)
-  - [Handling Disconnections](Handling-Disconnections-v5)
+  - [Disconnections and Reconnections](Disconnections-and-Reconnections-v5)
   - [Push Manager](Push-Clients-v5)
   - [Views](Views-v5)
   - [Logging](Logging-v5)
