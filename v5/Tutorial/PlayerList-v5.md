@@ -13,8 +13,7 @@ node.game.pl; // Shorthand alias for playerList.
 ### Player vs Logic
 
 For security reason, by default only the logic [client
-types](Client-Types-v5) receive player list updates, while the player
-list of the player client types is empty.
+type](Client-Types-v5) receive player list updates, while player client types have an empty player list.
 
 To change this behavior edit the `notify` property inside the [channel configuration file](Channel-Configuration-v5).
 
