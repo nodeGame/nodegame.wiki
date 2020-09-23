@@ -31,7 +31,7 @@ node.game.pl.size(); // 5 players again.
 
 #### Listeners
 
-When a new player connects (or reconnects) following listeners are fired:
+When a new player connects (or reconnects) the following listeners are fired:
 
 ```javascript
 // New connection.
