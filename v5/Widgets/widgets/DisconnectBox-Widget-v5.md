@@ -12,22 +12,38 @@
 
 ## Introduction
 
-Displays a button users can click to disconnect.
- 
+Offers features to handle disconnections and reconnections.
+
+## Options
+
+- **showDiscBtn**: If TRUE, a button to disconnect is shown. Default: FALSE.
+
+- **showStatus**: If TRUE, the current status (connected/disconnected) is shown. Default: FALSE.
+
+- **connectCb**: A callback executed when a connection is detected.
+
+- **disconnectCb**: A callback executed when a disconnection is detected.
+
+
+## Texts
+
+- `leave`: The text on the disconnect button.
+- `left`: The text on the button after user has clicked it.
+
+
+
 ## Usecase
 
 ```js
 // Creates and appends a new DisconnectBox widget.
 var root = document.body;
-var chat = node.widgets.append('DisconnectBox', root);
-
+var disc = node.widgets.append('DisconnectBox', root, {
+    showDiscBtn: true,
+    disconnectCb: function() {
+        alert('Hey you disconnected!');
+    }
+});
 ```
-
-## Texts
-
-- `leave`: The text on the button. 
-- `left`: The text on the button after user has clicked it.
-
 
 ## Links
 
