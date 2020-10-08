@@ -27,9 +27,10 @@ Offers features to handle disconnections and reconnections.
 
 ## Texts
 
-- `leave`: The text on the disconnect button.
-- `left`: The text on the button after user has clicked it.
-
+- **leave**: The text on the disconnect button.
+- **left**: The text on the button after user has clicked it.
+- **disconnected**: Message for status "disconnected."
+- **connected**: Message for status "connected."
 
 
 ## Usecase
