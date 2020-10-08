@@ -1,3 +1,7 @@
+_Note: This page describe a general procedure to generate a SSH key and it applies also for other platforms like GitHub._
+
+### Procedure to generate and upload a SSH public key 
+
 1. [SSH (Secure SHell)](https://wikipedia.org/wiki/Secure_Shell) keys
    are a way to establish a fast and secure authentication between two
    computers.
