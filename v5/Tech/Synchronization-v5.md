@@ -97,7 +97,7 @@ To create a game in which players play independently from each other (for instan
 
 ```js
 // Set the default step rule for all the stages.
-stager.setDefaultStepRule(stepRules.WAIT);
+stager.setDefaultStepRule(ngc.stepRules.SOLO);
 ```
 
 The players will now step freely through the game steps, while the logic remain on the first stage (1.1-1).
