@@ -95,7 +95,7 @@ are `DONE`.
 
 To create a game in which players play independently from each other (for instance a labeling task), simply add the line below to both `player.js` and `logic.js`:
 
-```
+```js
 // Set the default step rule for all the stages.
 stager.setDefaultStepRule(stepRules.WAIT);
 ```
