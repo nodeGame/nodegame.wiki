@@ -91,6 +91,39 @@ function myStepRule(step, myStageLevel, pl, game) {
 returns TRUE only if the client itself and all other connected players
 are `DONE`.
 
+### Example: Single/concurrent game play
+
+To create a game in which players play independently from each other (for instance a labeling task), simply add the line below to both `player.js` and `logic.js`:
+
+```
+// Set the default step rule for all the stages.
+stager.setDefaultStepRule(stepRules.WAIT);
+```
+
+The players will now step freely through the game steps, while the logic remain on the first stage (1.1-1).
+
+These settings may require to adjust your code. In the logic, you should insert all your event listeners in the init function of the game, while in the player you may use `node.say` to signal specific game events (for instance, game ends).
+
+The logic can listen to individual players changing steps with the following listener:
+
+```js
+node.on.data('done', function(msg) {
+    console.log('Client ' + msg.from + ' finished stage ' + msg.stage);
+});
+```
+
+In addition, you should disable the wait screen on players (because they are not waiting for other players):
+```js
+W.init({ waitScreen: false });
+```
+
+Sometimes in single-player games, you may want to create just one logic for all clients. If so, add this option to the `waitroom.setings.js` file:
+
+```js
+DISPATCH_TO_SAME_ROOM: true
+```
+
+
 ## Sources
 
 - [stepRules.js](https://github.com/nodeGame/nodegame-client/blob/master/lib/modules/stepRules.js)
