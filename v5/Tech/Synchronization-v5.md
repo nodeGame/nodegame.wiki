@@ -97,6 +97,7 @@ To create a game in which players play independently from each other (for instan
 
 ```js
 // Set the default step rule for all the stages.
+// Assuming you have at the top: const ngc = require('nodegame-client');
 stager.setDefaultStepRule(ngc.stepRules.SOLO);
 ```
 
