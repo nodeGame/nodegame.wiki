@@ -319,7 +319,7 @@ its methods.
 
 ## Next
 
-* [Learn when and how to define event listeners](Event-Listeners-v5)
+* [Learn about the Game Setup file ](Game-Setup-v5)
 
 ## Sources
 

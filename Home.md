@@ -15,6 +15,7 @@
   - [Matching: Roles and Partners](Matching-Roles-Partners-v5)
   - [Player List](PlayerList-v5)
   - [Memory Database](Memory-Database-v5)
+  - [Game Setup](Game-Setup-v5)
   - [Event Listeners](Event-Listeners-v5)
   - [Waiting Room](Waiting-Room-v5)
 
