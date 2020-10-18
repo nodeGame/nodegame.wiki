@@ -22,7 +22,7 @@ treatments: {
         bidTime: 10000
     },
 
-    // New treatment addeed:
+    // New treatment added:
     rich:{
         description: "Many more coins!",
         COINS: 1000,
