@@ -116,7 +116,7 @@ node.game.memory
 
 ### Hash-Databases
 
-A hash function takes an item from the database an returns an alphanumeric id, that is a "hash". Based on this hash, the memory databases constructs sub-databases for easy access to coherent collections of items.
+A hash function takes an item from the database and returns an alphanumeric id, that is a "hash". Based on this hash, the memory databases constructs sub-databases for easy access to coherent collections of items.
 
 There are two predefined sub-databases inside the memory database:
 - `node.game.memory.player`: hashes items by player id;
