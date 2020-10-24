@@ -1,28 +1,20 @@
 - status: complete
 - version: 5.x
 
-## Migrating to nodeGame 5.0
+## Migrating to nodeGame 6.0
 
 ### Potentially breaking backward compatibility:
 
-- The [Chat](Chat-Widget-v5) widget has been completely rewritten. Previous
-    versions are not compatible.
-- `#node.game.getProperty(property, notFound)` has been simplified and does not
-  distinguish if a property is non-existing or undefined. Use the `notFound`
-  parameter to set the return value for non-existing properties.
-- Widgets can no longer specify the `#destroy()` in the prototype;
-  `widget.on('destroyed')` should be used instead. 
-- Classes specified with the className option in `Widgets.append` or
-`Widgets.get` are not added to the default class instead of replacing it.
-- Widget `Wall` removed, use `DebugWall`.
-- `DoneButton.setText()` removed. Use `DoneButton.button.value`.
-- `#node.widgets.destroy()` removed. Use the destroy method on the widget
-  itself.
+- `node.done()` accepts at most one parameter (before any number of parameters accepted and converted in set messages).
+- `node.done()` treats `true` as a normal value (before was transformed into `[true]`).
+- Methods removed from the [Timer API](Timer-API-v6): `node.timer.randomEmit`, `node.timer.randomDone`, `node.timer.randomExec`; use `node.timer.random().exec|done|emit`.
+- Step-property `role` equal to `true` executes the full role (before was simply keeping the role reference).
+- Stages and step names cannot contain neither dots nor numbers (before only a warning was raised).
 
 ### Non-breaking changes:
 
-- `Window.HTMLRenderer` has been updated to display functions correctly.
-- `#node.say()` handles an array for multiple recipients
+- Widget `required` or `requiredChoice` flags can always block the node.done procedure if the widget requires user action (before only in widget-steps).
+
 
 ## Next Topics
 

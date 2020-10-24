@@ -3,57 +3,40 @@
 
 ## New features in nodeGame 5.x
 
-1. **Improved Monitor Interface**:
+1. **Single-player template**: added a single-player [game template](Create-A-New-Game-v6) setting the right synchronization configuration with one logic hosting all clients in a classic "Guess the Number" game.
 
-   - Client List is more compact, highlights currently selected room, displays
-       total player and admin counts and room treatment.
-   - All commands have been reorganized in small widgets that are responsive to
-       the room currently selected.
-   - Added a chat manager to easily start conversations with connected users.
-   - Added WaitingRoom, RequirementRoom and ServerInfo viewers.
-   - Added DebugWall at the bottom of the page.
-   - Several visual improvements.
-   - Performance improved by reducing the total number of messages exchanged.
+1. **Improved CSV support**: CSV files are [automatically updated](Memory-Database-v6). New options to flatten database items and group them before saving to file system.
 
-2. **New Widgets**:
+1. **Improved reconnect support**: improved default [reconnection](Disconnection-and-Reconnections-v6) mechanism:
+    - role and partner automatically set,
+    - default reconnect callback resends game messages from same step
 
-   - [Chat](Chat-Widget-v5): crates a configurable chat window (this is a
-       complete rewrite of previous Chat widget).
-   - [DebugWall](DebugWall-Widget-v5): displays all incoming and outgoing messages
-       and nodegame logs in a configurable div.
-   - [BoxSelector](BoxSelector-Widget-v5): displays a configurable button that
-       if clicked opens a menu with a list of options to select from.
-   - [DisconnectBox](DisconnectBox-Widget-v5): displays a button users can click
-       to disconnect.
-   - [BackButton](BackButton-Widget-v5): displays a button users can click
-       to go back to the previous step.
+1. **Client Timer API reworked**: simpler and more powerful [API](Timer-API-v6) to create random events, including probabilistic events such as: `node.timer.random(3000, 6000).prob(0.2).done()`.
 
-3. **New Widgets features**:
+1. **New Game methods**: new [Game](Game-API-v6) methods to get references to current stage/step id and number and to compare it against other ids or game-stage objects: `isStep`, `isStage`, `isRound`, `isWidgetStep`, `getStepId`, `getStageId`.
 
-   - Widgets can be closed, collapsed and restored via buttons on the header.
-   - Widgets can be docked at the bottom of the page; docked widgets are
-       automatically rotated if not enough space is available on page.
-   - `#Widget.emit()` and `#Widget.on()`: widgets emit events: 'destroyed',
-       'hidden', 'shown', 'hidden', 'enabled', 'disabled'.
-   - `#Widget.panel` control if the panel is automatically added at creation of
-       the widget
+1. **Improved Widgets**: several improvements including:
+    - Auto-scroll into widgets requiring user's action,
+    - Required widgets which are still requiring user action can now block the node.done procedure also outside of widget-steps,
+    - New method: `Widget.isActionRequired`,
+    - New risk-elicitation widget: [Bomb](Widget-RiskGauge-v6) method.
 
-4. **New Waiting Room execution mode**: `WAIT_FOR_DISPATCH` simply waits
-   indefinitely until a start command is received from the monitor interface
-   (ideal for lab experiments).
+1. **Server improvements**:
+    - Port can be specified via command-line.
+    - GameRoom [API](Server-API-v6) extended with new method `updateWin` and more options available for method `computeBonus`.
+    - Channels can be disabled in [channel.settings.js](Channel-Configuration-v6) file.
 
-5. **Support for array of recipients**: `#node.say` supports an array of
-   recipients.
+1. **Miscellaneous:**
+    - Role, partner, and session automatically added to every database entry.
+    - Window: auto-scroll up when loading a new frame.
+    - Errors messages from clients are automatically printed to console.
 
-6. **Improved installer**: more reliability checks added and an easier way to
-   install older version was introduced.
 
 ## Contributors
 
 - Stefano Balietti <ste@nodegame.org>
-- Ewen Wang <wang.yuxu@husky.neu.edu>
 
-Special thanks to Edgar Andrade and Forough Poursabzi-Sangdeh for bug reporting.
+Special thanks to Arjen Stolk for bug reporting and features discussion.
 
 ## Next Topics
 

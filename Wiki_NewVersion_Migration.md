@@ -4,26 +4,26 @@ This page is for nodeGame wiki's administrators.
 
 ## Steps
 
-Assuming we are migrating from v3 to v4.
+Assuming we are migrating from v5 to v6.
 
-- Copy folder v3 to v4. 
+- Copy folder v5 to v6.
 - Commit now, and after each command below.
-- Inside v4 executes the following commands:
+- Inside v6 executes the following commands:
 
 ```bash
 # Replace all instances of vx with vy inside files.
-find . -type f -not -path "./images/*" -exec sed -i 's/v3/v4/g' {} +
+find . -type f -not -path "./images/*" -exec sed -i 's/v5/v6/g' {} +
 
 ## Double checks images are fine.
 
-## Replace all instances of v3 with v4 in file names.
-find . -name '*v3.md' -type f -exec bash -c 'git mv "$1" "${1/v3/v4}"' -- {} \;
+## Replace all instances of v5 with v6 in file names.
+find . -name '*v5.md' -type f -exec bash -c 'git mv "$1" "${1/v5/v6}"' -- {} \;
 ```
 
-- Make a copy of old Home.md to Home-v3.md
+- Make a copy of old Home.md to Home-v5.md
 
 - Rename links in top level files (such as Home.md)
 
-- Make migration, and new feature page (include contributors) page in v4.
+- Make migration, and new feature page (include contributors) page in v6.
 
 - Upload new images in the wiki to nodegame.org
