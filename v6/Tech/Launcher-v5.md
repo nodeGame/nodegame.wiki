@@ -42,6 +42,14 @@ Options:
 
 ### Examples
 
+#### Setting the port
+
+Makes the game available on port 8081 (`http://localhost:8081/mygame/`);
+
+```js
+node launcher -P 8081
+```
+
 #### Phantoms
 
 Phantoms are headless browsers playing the game (note: you need an `autoplay` or `phantom` client type enabled in the client_types directory of your game).
@@ -66,6 +74,8 @@ node launcher -p foo -n 6 -a
 ```javascript
 node launcher -b window,widgets
 ```
+
+Notice: no need to specify the module 'client' because it is always automatically rebuilt.
 
 ## Go Back to
 
