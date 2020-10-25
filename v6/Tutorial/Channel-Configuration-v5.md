@@ -9,6 +9,7 @@ will be reserved to join the experiment:
 
     http://localhost:8080/myexperiment/
 
+(assuming server runs on port 8080)
 
 The following files are available:
 
@@ -18,34 +19,43 @@ The following files are available:
 
 ### File: channel.settings.js
 
-Channel's default options usually will do just fine for most users.
-However, if in need, `channel/channel.settings.js` file will allow you
+The channel default options usually do just fine for most users.
+However, the `channel/channel.settings.js` file allows you
 to configure the channel to a very low level of detail.
 
-Each channel is divided into two internal servers: 'player' and
-'admin.' Each server has a different endpoint, and connecting to it
-grants different privileges in what kind of messages and commands can
-be executed. The endpoint is an address to which socket.io will
-connect from the index file of the game.
+Each channel is divided into two internal servers: _'player'_ server and
+_'admin'_ server. Each server is reachable through a different "endpoint," that is a socket.io address specified as a parameter to the `node.connect` method.
 
-The options for the player and admin server are specified inside the
+The _player_ and _admin_ servers grant different privileges to connected clients. For instance, admins can directly control the status of the game, pausing and resuming, while players can simply send and receive game messages.
+
+The _player_ and _admin_ server can be configured individually using the
 `playerServer` and `adminServer` properties. However, if both servers
 share the same options, then there is no need to declare these
 objects. In this case, the default endpoints will be used: the name of
-the channel (for player server), and the name of channel /admin (for
-admin server). 
+the channel (for player server), and the name of channel followed by "/admin" (for admin server). For instance, if your channel is named "foo", the default endpoints are:
 
-However, if only the endpoint is different between server and admin
-server, then `playerServer` and `adminServer` can be specified as
-string containing the names of the endpoints.
+**player server**: "/foo",
+**admin server**: "/foo/admin".
+
+If the only difference between the two server is the endpoint, the `playerServer` and `adminServer` properties can be reduced to
+strings containing the names of the endpoints.
 
 If `playerServer` and `adminServer` are specified as objects, then
-property _endpoint_ contains the endpoints for each server.
+property _endpoint_ contains the endpoint for each server.
 
 An example of configuration object follows:
 
 ```javascript
 module.exports = {
+
+    /**
+    * ## enabled (boolean) Optional
+    *
+    * If TRUE, the channel is loaded by nodeGame
+    *
+    * Default: TRUE.
+    */
+    // enabled: true,
 
    /**
      * ## name (string) Optional
@@ -54,7 +64,7 @@ module.exports = {
      *
      * Default: the name of the game, as found in the package.json file.
      */
-    // name: '{NAME}',
+    // name: 'channelName',
 
     /**
      * ## alias (string|array) Optional
@@ -305,12 +315,12 @@ module.exports = function(settings, done) {
 
 This file is used only if authorization is enabled.
 
-### File: channel.credentials.js 
+### File: channel.credentials.js
 
 Contains user name and password to access the monitor interface. For example:
 
 ```javascript
-module.exports = function(settings, done) { 
+module.exports = function(settings, done) {
     return {
         user: 'admin',
         pwd: 'password'
@@ -324,6 +334,6 @@ This file is used only if authorization is enabled.
 
 * [Requirements Checkings](Requirements-Checkings-v5)
 
-## Go Back to 
+## Go Back to
 
 * [Home](Home)
