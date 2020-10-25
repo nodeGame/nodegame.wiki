@@ -100,7 +100,7 @@ _Return value:_
 }
 ```
 
-#### waitroom (_v5.10.1+_)
+#### waitroom
 
 Returns current status of waiting rooms.
 
@@ -108,6 +108,12 @@ _Call:_
 
 ```
 http://localhost:8080?q=waitroom&game=ultimatum
+```
+
+Select the waiting room of a particular level within the game:
+
+```
+http://localhost:8080?q=waitroom&game=ultimatum&level=level2
 ```
 
 _Return value:_
