@@ -5,8 +5,7 @@
 ## Available Methods for Handling Disconnections
 
 In every online experiment, deciding how to handle disconnections
-(dropouts) is key. nodeGame offers a standard solution and a large
-array of customization options.
+(i.e., dropouts) is key. nodeGame offers a standard solution and many customization options.
 
 <a name="channel"></a>
 ### Channel Reconnection Options
@@ -38,13 +37,13 @@ are fired when a change in the size of the
 [player-list](PlayerList-v5) takes place. There are three types of
 size-handlers:
 
-* **minPlayers**: checked whenever a player disconnects.
+* **minPlayers**: fired when a player disconnects.
 
-* **maxPlayers**: checked whenever a player connects or reconnects.
+* **maxPlayers**: fired when a player connects or reconnects.
 
-* **exactPlayers**: checked whenever player
+* **exactPlayers**: fired when a player
   connects/disconnects/reconnects. _Important_: it cannot be defined
-  if either `minPlayers` or `maxPlayers` is also set.
+  if either `minPlayers` or `maxPlayers` is set.
 
 All the size-handlers follow the same syntax. Their value can be a
 number (_threshold_), or an array containing up to three elements
@@ -52,12 +51,9 @@ ordered as follows:
 
 1. _threshold_: the desired value of min/max/exact connected players.
 
-2. _threshold\_cb_: a callback executed when the specified threshold
-is passed.
+2. _threshold\_cb_: a callback executed when the specified the number of connected players is larger or smaller than the threshold (e.g., less than minPlayers, or more than maxPlayers, or different from exactPlayers).
 
-3. _recovery\_cb_: a callback executed when the number of connected
-players is correct again (viz. after _threshold\_cb_ was executed
-once).
+3. _recovery\_cb_: a callback executed after that _threshold\_cb_ was fired once and the number of connected players is correct again.
 
 #### Default behavior when a size handler is set.
 
@@ -93,10 +89,18 @@ reconnect. Default 30.
 ### The Reconnect Callback
 
 The _reconnect_ callback is a fine-grained recovery method for
-bringing reconnecting clients back into the game. For instance, it allows reconnecting client to receive any data missed while disconnected and it executes a custom function to re-init the game state before resuming.
+bringing reconnecting clients back into the game. For instance, it may send back any message missed while disconnected or execute a custom function on the reconnecting clients to re-init the game before resuming.
 
 The _reconnect_ callback is specified as a
-[step property](https://github.com/nodeGame/nodegame/wiki/Client-Types-v5#step-properties) of the logic and it receives two input parameters:
+[step property](https://github.com/nodeGame/nodegame/wiki/Client-Types-v5#step-properties) of the logic and may accept the following values.
+
+#### Default callback
+
+The default callback is enabled by setting this option to `true`, and it will resend all messages sent in the current step.
+
+#### Custom callback
+
+It is a user-defined function that receives two input parameters:
 
 * _player_: the object representation of the player that just
   reconnected,
@@ -104,17 +108,18 @@ The _reconnect_ callback is specified as a
   options to be sent to the reconnecting client.
 
 The _reconnect_ callback must decorate the _reconOptions_ object with
-any property that is necessary to resume the game properly. The
+the properties necessary to resume the game properly. The
 following properties have a special meaning:
 
 * **plot**: an object whose properties will replace the step
-    properties of current step. It is preset with the "timer"
-    property, containing the time left in current step.
+    properties of current step. It is prefilled with the following properties:
+        - "timer": the time left in current step,
+        - "role": the role of the client in current step (if any),
+        - "partner": the partner of the client in current step (if any).
 
-* **cb**: this function will be called in the reconnecting client just
-    before resuming. It receives the whole _reconOptions_ object
-    itself as input parameter. Its purpose is to do all local
-    modifications to prepare the client for resuming the game.
+* **cb**: a function called in the reconnecting client to prepare it for  
+    resuming the game. It receives the _reconOptions_ object
+    as input parameter.
 
 * **targetStep**: this option is preset by the server, and should not
     be modified. The step of reconnection for the client. Default: the
@@ -135,6 +140,21 @@ following properties have a special meaning:
 Finally, if the _reconnect_ callback returns FALSE, then the
 reconnection procedure is ended immediately and the client disposed.
 
+##### Example
+
+If the reconnecting client is expecting to access a value stored in a previous step (e.g., `node.game.counter`), the reconnect callback would decorate the _reconOptions_ object as follows:
+
+
+```js
+stager.extendStep('game', {
+    reconnect: function(player, reconOpts) {
+        reconOpts.counter = 100;
+        reconOpts.cb: function(reconOpts) {
+            node.game.counter = reconOpts.counter;
+        };
+    }
+});
+```
 
 ## What Happens When a Client Attempts to Reconnect
 
