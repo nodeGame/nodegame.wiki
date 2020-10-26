@@ -115,6 +115,14 @@ timer.start();
 timer.doTimeUp();
 ```
 
+#### Other Timer operations
+
+- **stop**: stops and clear timer (resuming not possible, restart required),
+- **pause**: pauses timer (resuming possible),
+- **resume**: resumes a paused timer,
+- **init**: inits a stopped timer (without starting it),
+- **restart**: restarts a stopped timer (inits and starts it).
+
 ### setTimeout
 
 The setTimeout is a shortcut to create and start a game timer with the same syntax of the JavaScript setTimeout method.
