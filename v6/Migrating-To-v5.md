@@ -6,7 +6,7 @@
 ### Potentially breaking backward compatibility:
 
 - `node.done()` accepts at most one parameter (before any number of parameters accepted and converted in set messages).
-- `node.done()` treats `true` as a normal value (before was transformed into `[true]`).
+- `node.done()` treats `true` as a normal value (before it was ignored).
 - Methods removed from the [Timer API](Timer-API-v6): `node.timer.randomEmit`, `node.timer.randomDone`, `node.timer.randomExec`; use `node.timer.random().exec|done|emit`.
 - Step-property `role` equal to `true` executes the full role (before was simply keeping the role reference).
 - Stages and step names cannot contain neither dots nor numbers (before only a warning was raised).

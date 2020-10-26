@@ -4,11 +4,7 @@
 
 ## Overview
 
-The step callback is defined in the `cb` (callback) step property
-associated with a step. The step callback is executed after a step has
-been initialized, and its frame -- if defined -- fully loaded. The
-user cannot yet interact with the page until the execution of the step
-callback is finished.
+The step callback is defined in the `cb` (callback) step property. The step callback is executed after the step has been initialized and its frame (if one is defined) fully loaded. The user cannot interact with the page until the execution of the step callback is finished.
 
 Step callbacks have two purposes:
 
@@ -25,11 +21,11 @@ stager.extendStep('instructions', {
     cb: function() {
         console.log('I am the step callback.');
         console.log('I decide when terminate this step!');
-        // The user clicks a button when he/she finished
-        // reading the instructions page.
-        var button = W.getElementById('read');
+        // The user clicks a button with id "read" when he/she finished
+        // reading the instructions page and we proceed to the next step.
+        var button = W.gid('read');
         button.onclick = function() {
-            node.done('ok!');
+            node.done();
         };
     }
 });
@@ -39,10 +35,10 @@ stager.extendStep('instructions', {
 
 In a step callback the game developer usually makes use of the
 [Window API](Window-API-v5) to handle the interaction of the user with
-the page, and of other methods of the [Client API](Client-API-v5) to
+the page and of the [Client API](Client-API-v5) to
 exchange game messages and perform other game-related tasks.
 
-**Note**: Compared to Stager API, which begins with stager, the Window API begins with W. The Stager is used to create the game sequence _before_ the game starts, while the Window is used to manipulate the page when the game is running. Notice that the Stager API accepts callbacks which may include other API, simply because they are not executed at the same time. On the browser, nodeGame runs through the stages defined by the Stager API and executes the functions included therein, which may contain, for instance, W. commands.
+**Note**: Compared to Stager API, which begins with stager, the Window API begins with W. The Stager is used to create the game sequence _before_ the game starts, while the Window is used to manipulate the page when the game is running. Notice that the Stager API accepts callbacks which may contain other APIs, but they are not executed at the time in which they are created, only later. On the browser, nodeGame runs through the stages defined by the Stager API and executes all callback functions and, for instance, Window commands.
 
 The API is available through the following objects:
 
@@ -50,19 +46,17 @@ The API is available through the following objects:
   methods to connect/disconnect from a server, send and receive
   messages, and a reference to the prototypes of all nodeGame classes.
 - `node.game`: it is the context of execution of the step callback
-function (in other words, the `this` reference is a pointer to
+functions (in other words, the `this` reference is a pointer to
 `node.game`). Contains the memory database and the player list and
 methods to control the flow of the game.
-- `node.window`: it is available when the step callback is executed in
- the browser, (and its shortcut `W`), exposing methods to manipulate
- the browser's window.
+- `node.window` (shortcut `W`): it is available when the step callback is executed in the browser and it exposes methods to manipulate the browser's window.
 - `node.widgets`: contains methods to load and manage widgets (some
   widgets are available only in the browser).
 - `node.timer`: contains methods to set timers and emit random events.
 
 #### Summary of the most common API operations
 
-* sending game messages: 
+* Sending game messages:
 
 ```javascript
 
@@ -73,24 +67,14 @@ methods to control the flow of the game.
     // Send a message labeled 'offer' to a certain receiver,
     // with a data value equal to 100.
     node.say('offer', receiverId, 100);
-    
+
 ```
 
-
-* setting a timer:
-
-```javascript
-   // Creates a timer that will emit after 10 seconds
-   // the local event 'TIMEUP'.
-   var timer = node.timer.createTimer(10000);
-   timer.start();
-```
-
-* registering event listeners:
+* Registering event listeners:
 
 ```javascript
    // node.on.data
-   
+
    // Listens to incoming message of type 'data'
    // For example, node.say sends messages of type 'data'.
 
@@ -99,12 +83,12 @@ methods to control the flow of the game.
    });   
 
    // node.on
-   
+
    // Listens to local events
-   
+
    node.on('TIMEUP', function() {
        console.log('The timer expired.');
-   }); 
+   });
 ```
 
 Important! An event listener registered inside a step callback
@@ -113,14 +97,24 @@ messages in the same step. In fact, messages arriving before the
 execution of the step callback function is terminated (including
 asynchronous loading of a frame) are buffered and emitted later.
 
-* accessing the game dataset (usually on the logic client type):
+
+* Setting a timer:
+
+```javascript
+   // Creates a timer that will emit after 10 seconds
+   // the local event 'TIMEUP'.
+   var timer = node.timer.createTimer(10000);
+   timer.start();
+```
+
+* Accessing the game dataset (usually on the logic client type):
 
 ```javascript
    // Select all offers greater than 10.
    var db = node.game.memory.select('offer', '>' 10).fetch();
 ```
 
-* accessing the list of connected (usually on the logic client type):
+* Accessing the list of connected (on the logic client type):
 
 ```javascript
    // Sends a message to all connected players.
@@ -131,7 +125,7 @@ asynchronous loading of a frame) are buffered and emitted later.
 
 ### Terminating the step: the node.done() procedure
 
-After calling `node.done()` the following steps are evaluated: 
+After calling `node.done()` the following steps are evaluated:
 
 1. If defined, the `done` callback is triggered. If not, go to
    step 2. The `done` callback can modify the parameters passed to
@@ -142,7 +136,9 @@ After calling `node.done()` the following steps are evaluated:
 ```javascript
 stager.extendStep('mystep', {
     // Done callback.
-    done: function(value) {
+    done: function(data) {
+        var value = data.offer;
+
         // In this example, value is equal to 10 (see the cb function).
         if (value < 0) {
             // Return false to prevent the step from ending.
@@ -151,7 +147,7 @@ stager.extendStep('mystep', {
         }
         if (value < 10) {
             // Modify the return value if needed.
-            return value * 2;
+            return data.offer = value * 2;
         }
         // Do nothing to keep value as it is.
     },
@@ -166,7 +162,7 @@ stager.extendStep('mystep', {
 2. If no `done` callback is defined, or if one is defined and it does
 not return false, the steps ends.
 
-3. The parameters passed to `node.done()` (possibly modified by the
+3. The parameter passed to `node.done()` (possibly modified by the
 `done` callback) are sent to the server inside a _done_ message (below
 more details).
 
@@ -183,7 +179,7 @@ players to be done (default).
 The _done_ message is sent from a client and stored in the internal
 database of the logic. It contains the parameters passed to
 `node.done()` and other important information such as the player id,
-the time passed within the step, and if a timeup event happened.
+the time passed within the step, if a timeup event happened, the role and the partner (if any).
 
 
 ```javascript
@@ -195,12 +191,16 @@ node.done({ offer: 100 });
 node.game.memory.select('done').first();
 
 {
-    // Time from the beginning of the step. 
+    // Time from the beginning of the step.
     time: 10313,
     //  Flag indicating if timer for the step expired.
     timeup: false,
-    // Flag indicating that this is a DONE message. 
-    done: true, 
+    // Flag indicating that this is a DONE message.
+    done: true,
+    // The role of the player in the step (as assigned by the matcher).
+    role: 'BIDDER',
+    // The partner of the player in the step (as assigned by the matcher).
+    partner: "adaf4b65868hdegdeldkpoij222109",
     // The sender of the message.
     player: "f18a4b6560d145008e6f951154d74d86",
     // The stage when the DONE message created.
@@ -216,21 +216,6 @@ node.game.memory.select('done').first();
 }
 ```
 
-#### Special Cases
-
-In case multiple parameters are passed, as in:
-
-```javascript
-node.done(param1, param2, param3);
-```
-
-They will be sent in separate done messages. To keep the same
-behavior, the `done` callback must return an array. To send an array
-from the `done` callback, encapsulate it inside an object.
-
-For retro compatibility, if the `done` callback returns TRUE, the value
-is ignored. This will change in future versions of nodeGame.
-
 ### Timeup events
 
 If a timer is defined as a step property (or in the
@@ -243,7 +228,7 @@ the `timeup` function. The default `timeup` function invokes
 
 Notice that if the callback property (`cb`) of a step is not defined
 nor extended, the default callback is applied. The default callback
-just prints the name of the step, does nothing.
+just prints the name of the step and nothing else.
 
 It is possible to overwrite the default callback with a custom one:
 
@@ -253,9 +238,8 @@ stager.setDefaultCallback(function() {
 });
 ```
 
-The default callback is inserted into all steps that did not define one when the
-stager gets finalized (when the game runs or by calling `stager.getState()`)
+The default callback is inserted into all steps that did not define one when the stager gets finalized (when the game runs or by calling `stager.getState()`)
 
 ## Next Topics
 
-* [Look at concrete examples of how to exchange data between players and server](Data-Exchange-Examples-v5) 
+* [Examples of how to exchange data between players and server](Data-Exchange-Examples-v5)
