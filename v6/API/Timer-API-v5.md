@@ -4,8 +4,7 @@
 ## Overview
 
 The _Timer API_ is a subset of the [Client API](Client-API-v5) and it
-is used to create new game timers, register a timed event, measure the
-time passed between two events, etc.
+is used to create new game timers, measure the time passed between two events, randomly fire events, etc.
 
 ## Using the Timer API
 
@@ -13,54 +12,120 @@ time passed between two events, etc.
 
 The object `node.timer` is automatically instantiated whenever a
 nodegame-client object is created. It contains all the methods of the
-Timer API, and allows to instantiate new GameTimer objects.
+Timer API, and allows one to instantiate new GameTimer objects.
 
 A GameTimer is a configurable object to measure time lapses, time
 differences, and to fire events at a specific moment in
-time. GameTimers pause automatically whenever the game is paused, and
+time.
+
+GameTimers pause automatically whenever the game is paused, and
 resume automatically when the game is resumed.
 
-To create a new GameTimer use the method `createTimer`.
+To create a new GameTimer use the method `createTimer` or its alias `create`.
 
-```javascript
+#### Examples
 
-var options = {
+Create a timer that will fire "TIMEUP" event after 10 seconds.
 
-    // The name of the timer. If missing, a random name will be created.
-    name: 'mytimer',
-    
-    // The length of the interval (in milliseconds).
-    milliseconds: 4000,
-    
-    // How often to update the time counter (in milliseconds).
-	// Important! If left undefined, it is equal to milliseconds, so
-    // there will be a single update event when the timer expires.
-    update: 1000,
+```js
+var timer = node.timer.create(10000);
+// Timers do not start automatically.
+timer.start();
 
-    // An event or a function to fire when the timer expires.    
-    timeup: 'MY_EVENT',
-    
-    // Array of functions or events to fire at every update.    
-    hooks: [
-
-        myFunc,
-        
-        'MY_EVENT_UPDATE',
-        
-        // It is possible to specify the context of execution of a function.
-        { hook: myFunc2, ctx: that, }
-    ]    
-};
-
-var mytimer = node.timer.createTimer(options);
-
-// Start the timer.
-mytimer.start();
-
+// Anywhere in the game code you can listen to the "TIMEUP" event.
+node.on("TIMEUP", function() {
+    alert("Time is up!");
+});
 ```
 
+You can specify a recurrent timer that fires at periodic intervals specifying the `update` parameter.
 
-### Other Operations with Timer Objects
+
+```js
+var timer = node.timer.create({
+
+    // Timer expires after 10 seconds.
+    milliseconds: 10000,
+
+    // Every second the hooks are executed/fired.
+    update: 1000,
+
+    // An array of events or functions.
+    hooks: [
+
+        // Update functions receive the number of milliseconds left and a
+        // reference to the game timer itself as input parameters.
+        function(timeLeft, timer) {
+            console.log((timeLeft/1000) + " seconds to go.");
+        },
+
+        // It is possible to specify the context of execution of a hook.
+        {
+            hook: function(timeLeft, timer) {
+                console.log("Hello " + this.name + "! You have " +
+                            (timeLeft/1000) + " seconds left.")
+            },
+            ctx: {
+                name: 'Mickey'
+            }
+        },
+
+        // This event is fired every second.
+        'ONE_SECOND_PASSED',
+    ]
+});
+// Timers do not start automatically.
+timer.start();
+
+// Anywhere in the game code you can listen to the "TIMEUP" event.
+node.on("ONE_SECOND_PASSED", function(timeLeft, timer) {
+    console.log((timeLeft/1000) + " seconds to go.");
+});
+```
+
+To change the behavior of the timer when it expires use the `timeup` property.
+
+```js
+node.timer.create({
+    milliseconds: 10000,
+    timeup: 'TIMER_DONE' // Functions are accepted as well.
+})
+.start();
+```
+
+Finally, you can specify a name for a timer for your reference.
+
+```js
+var timer = node.timer.create({
+
+    name: 'myName',
+
+    milliseconds: 10000
+})
+
+timer.name; // myName
+```
+
+You can force a timeup early on with the method `doTimeUp`.
+
+```js
+var timer = node.timer.create(10000);
+// Timers do not start automatically.
+timer.start();
+timer.doTimeUp();
+```
+
+### setTimeout
+
+The setTimeout is a shortcut for creating a timer. HERE
+
+```js
+node.timer.setTimeout(function() {
+    console.log("Time expired!")
+}, 10000);
+```
+
+### Setting Timestamps and Measuring Time Differences
 
 GameTimers can be retrieved using the method `getTimer` and the name
 of the timer, or directly by reference under `node.game.timer.timers`.
