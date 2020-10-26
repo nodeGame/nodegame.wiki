@@ -300,6 +300,8 @@ node.timer.random(20000).prob(function() {
 
 * `createTimer`
 * `destroyTimer`
+* `destroyStepTimers`
+* `destroyStageTimers`
 * `destroyAllTimers`
 * `setTimestamp`
 * `getTimestamp`
