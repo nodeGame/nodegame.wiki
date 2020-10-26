@@ -93,18 +93,6 @@ node.timer.create({
 .start();
 ```
 
-Finally, you can specify a name for a timer for your reference.
-
-```js
-var timer = node.timer.create({
-
-    name: 'myName',
-
-    milliseconds: 10000
-})
-
-timer.name; // myName
-```
 
 You can force a timeup early on with the method `doTimeUp`.
 
@@ -116,6 +104,8 @@ timer.doTimeUp();
 ```
 
 #### Other Timer operations
+
+After a timer has been created the following methods are available to control its behavior:
 
 - **stop**: stops and clear timer (resuming not possible, restart required),
 - **pause**: pauses timer (resuming possible),
@@ -167,19 +157,40 @@ Accepted values for validity are:
 - **stage**: the entire stage (across steps)
 - **step**: current step (default).
 
+### Retrieving Timers
+
+To retrieve a timer for which you no longer have a direct reference you need to name it and then use the method `node.timer.getTimer`.
+
+```js
+var timer = node.timer.create({
+
+    name: 'myName',
+
+    milliseconds: 10000
+})
+
+timer.name; // myName
+
+// Retrieving the timer by name.
+var timer2 = node.timer.getTimer('myName');
+timer2.name; // myName
+```
+
+Alternatively, all timers can be found in the `node.game.timer.timers` collection.
+
+### Destroying Timers
+
+The following methods are available to destroy timers (cannot be undone):
+
+- **node.timer.destroyTimer(timer)**: a given timer,
+- **node.timer.destroyStepTimers()**: all timers with validity current step,
+- **node.timer.destroyStageTimers()**: all timers with validity current stage,
+- **node.timer.destroyAllTimers()**: all timers (use with caution!).
 
 ### Setting Timestamps and Measuring Time Differences
 
-GameTimers can be retrieved using the method `getTimer` and the name
-of the timer, or directly by reference under `node.game.timer.timers`.
-
-To destroy timers that are not needed anymore, use `destroyTimer` or
-`destroyAllTimers` methods.
-
-### Timestamps and Time Differences
-
-It is possible to mark the time of specific event using the command
-`setTimestamp` and a name of the timestamp.
+It is possible to timestamp specific events using the command
+`setTimestamp` and choosing a name for it.
 
 ```javascript
 node.timer.setTimestamp('mytimestamp');
@@ -226,15 +237,61 @@ beginning of step 1.1.1 is stored under '1.1.1'.
 
 ### Random Events
 
-To fire an event or execute a callback randomly within a certain time
-interval you can use the `randomEmit` and `randomExec` methods.
+To fire an event or execute a callback at random within a certain time
+interval you can use the `node.timer.random(minWait, maxWait)` method and chain the appropriate handler:
+
+- **emit**: emits an event,
+- **exec**: executes a callback,
+- **done**: calls node.done,
+- **timeup**: calls node.timer.doTimeup.
+
+For instance:
 
 ```javascript
-// Fire an event randomly in the next 20 seconds.
-node.timer.randomEmit('MYEVENT', 20000);
+// Emits the event 'MY_EVENT' randomly in the next 20 seconds.
+node.timer.random(20000).emit('MY_EVENT');
 
-// Executes a callback function in the next 15 seconds.
-node.timer.randomExec(myCallback, 20000);
+// Emits the event 'MY_EVENT' randomly between the next 10 and 20 seconds.
+node.timer.random(10000, 20000).emit('MY_EVENT');
+```
+
+#### Defaults
+
+The default value of minWait is 1000 and maxWait is 5000, so the following code will randomly emit an event between 1 and 5 seconds.
+
+```javascript
+// Or even shorter.
+node.timer.random().emit('MY_EVENT');
+node.timer.random.emit('MY_EVENT');
+```
+
+#### Exact waiting time
+
+The `wait` method is equivalent to having a random timer with where minWait and maxWait are the same.
+
+```js
+// Equivalent to node.timer.random(20000, 20000).emit('MY_EVENT');
+node.timer.wait(20000).emit('MY_EVENT');
+```
+
+#### Probabilistic events
+
+It's possible to add a probability that an event will fire, a function will be executed, etc. with the `prob` method.
+
+```js
+// With probability 0.5, the event is fired randomly in the next 20 seconds.
+node.timer.random(20000).prob(0.5).emit('MY_EVENT');
+```
+
+If the probability of execute to fire the timer is not known in advance, a function can be specified as a parameter to `prob`.
+
+```js
+// With probability 0.5, the event is fired randomly in the next 20 seconds.
+node.timer.random(20000).prob(function() {
+    // Condition probability on current score in the game (0-1).
+    // Higher scores have lower probability to fire here.
+    return Math.random() > node.game.score;
+}).emit('MY_EVENT');
 ```
 
 ## API
@@ -250,8 +307,6 @@ node.timer.randomExec(myCallback, 20000);
 * `getTimeSince`
 * `getTimeDiff`
 * `getTimer`
-* `randomEmit`
-* `randomExec`
 
 ### GameTimer Class
 
