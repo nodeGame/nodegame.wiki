@@ -130,12 +130,34 @@ Using the method from the Timer API instead of the native JS setTimeout brings a
 - the timeout is automatically paused and resumed when the game is paused and resumed,
 - the timeout is tied to the step in which it is created and automatically disposed if the step is terminated earlier.
 
-To extend the validity of the timeout across steps, use the `validity` flag (third parameter) with values 'stage' or 'game'.
+
+### Timer validity
+
+Timers are valid only within the step in which they are created. This means that, regardless of whether the timer expired or not, the timer will be disposed when entering the next step.
+
+To change the default behavior and extend the life of a timer across steps use the `validity flag`. For instance:
 
 ```js
+node.timer.create({
+
+    milliseconds: 10000,
+    // Keeps the timer alive through all the steps of the current stage.
+    validity: 'stage'
+})
+.start();
+
+// With the setTimeout syntax.
 node.timer.setTimeout(function() {
     console.log("Time expired!")
-}, 'stage');
+}, 10000, 'stage');
+```
+
+Accepted values for validity are:
+
+- **ng**: as long as nodeGame is running (across games)
+- **game**: the entire game (across stages)
+- **stage**: the entire stage (across steps)
+- **step**: current step (default).
 
 
 ### Setting Timestamps and Measuring Time Differences
