@@ -117,13 +117,26 @@ timer.doTimeUp();
 
 ### setTimeout
 
-The setTimeout is a shortcut for creating a timer. HERE
+The setTimeout is a shortcut to create and start a game timer with the same syntax of the JavaScript setTimeout method.
 
 ```js
 node.timer.setTimeout(function() {
     console.log("Time expired!")
 }, 10000);
 ```
+
+Using the method from the Timer API instead of the native JS setTimeout brings about two advantages:
+
+- the timeout is automatically paused and resumed when the game is paused and resumed,
+- the timeout is tied to the step in which it is created and automatically disposed if the step is terminated earlier.
+
+To extend the validity of the timeout across steps, use the `validity` flag (third parameter) with values 'stage' or 'game'.
+
+```js
+node.timer.setTimeout(function() {
+    console.log("Time expired!")
+}, 'stage');
+
 
 ### Setting Timestamps and Measuring Time Differences
 
