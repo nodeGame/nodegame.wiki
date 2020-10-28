@@ -48,17 +48,16 @@ node launcher.js
 
  Then open the browser and you should be able to see the changes as below:
 
-[[assets/markdown-img-paste-20200827163508441.png]]
+ ![Illustration of the Waiting Room](v6/assets/tutorial/markdown-img-paste-20200827163508441.png)
 
 
 ### More on Settings and Treatments
 
 All the game variables of the selected treatment are automatically sent to every connected client and stored as `node.game.settings`. For example, if you select a "rich" treatment, type `node.game.settings` in the browser console, and you will be able to see the settings object.
 
-[[assets/markdown-img-paste-20200901201509890.png]]
+![Illustration of the Waiting Room](v6/assets/tutorial/markdown-img-paste-20200901201509890.png)
 
 Moreover, all treatment's settings are also available during the definition of client types (see Section [Client Types](Client-Types-v6)).
-
 
 
 # Next Topics

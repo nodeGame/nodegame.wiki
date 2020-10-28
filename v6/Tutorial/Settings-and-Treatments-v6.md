@@ -126,7 +126,7 @@ some names are reserved for special purposes. For example,
 When a new game starts, the [waiting room](Waiting-Room-v6) selects
 and assigns a treatment among those available. This can be either done automatically, or users can be choose a treatment themselves as shown below.
 
-![](../assets/markdown-img-paste-20200813212056132.png)
+![Illustration of the Waiting Room](v6/assets/tutorial/markdown-img-paste-20200813212056132.png)
 
 #### Where to find the settings object
 
