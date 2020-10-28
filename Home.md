@@ -1,6 +1,6 @@
 ## nodeGame v6 User Manual
 
-**Happy News!!** Version 6 released 10/28/2020. _Update in Progress, please hold on_
+**Happy News!!** Version 6 released 10/29/2020. 
 
   _Migration to 6.x:_
 
