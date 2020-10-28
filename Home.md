@@ -2,10 +2,10 @@
 
 **Happy News!!** Version 6 released 10/28/2020. _Update in Progress, please hold on_
 
-_Migration to 6.x:_
+  _Migration to 6.x:_
 
-- [New Features](New-Features-v6)
-- [Migrating to version 5.x](Migrating-To-v6)
+  - [New Features](New-Features-v6)
+  - [Migrating to version 6.x](Migrating-To-v6)
 
   _Basics_:
 
