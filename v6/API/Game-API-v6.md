@@ -84,7 +84,7 @@ below.
 
 - **Game.isStep(step, compareStage)**: Returns TRUE if current step matches input parameter (rounds are not considered).
 
-    _string|GameStage|number_ `step` The name of the stage, its ordinal position in the game sequence, or its object representation. If string, the object is resolved with `GamePlot.normalizeGameStage`.
+    _string|GameStage|number_ `step` The name of the stage, its ordinal position in the game sequence, or its object representation. If string, the object is resolved with `GamePlot.normalizeGameStage`.<br>
     _GameStage_ `compareStage` Optional. The stage to compare against. Default: current game stage.
 
     Returns _boolean_ TRUE if stage matches input parameter
