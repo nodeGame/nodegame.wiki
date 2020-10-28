@@ -3,7 +3,7 @@
 
 ## Illustration
 
-![Illustration of the BackButton widget](assets/back-button-widget.jpeg)
+![Illustration of the BackButton widget](./assets/back-button-widget.jpeg)
 
 ## Introduction
 
