@@ -69,9 +69,9 @@ you will get:
 
 Note that the "stage" object was decomposed into columns "stage", "step", and "round" and _not_ "stage.stage", "stage.step", and "stage.round" (like for property nestedData). This is because a default **adapter** for the "stage" property is already preset to handle its nested values.
 
-#### Using and Adapter for Deep Nested Objects
+#### Specifying an Adapter for Items Containing Nested Properties
 
-However, if your database has objects nested at deeper levels, such in the
+If your database contains objects nested at levels deeper than two, such in the
 example below:
 
 ```js
@@ -102,7 +102,7 @@ memory.save('data.csv');
 you will get an `[Object Object]` reference:
 
 ```csv
-"player","stage.stage","stage.step","stage.round","data","nestedData.decision","nestedData.time","doubleNestedData.level1var","doubleNestedData.level1","timestamp"
+"player","stage","step","round","data","nestedData.decision","nestedData.time","doubleNestedData.level1var","doubleNestedData.level1","timestamp"
 "A",1,1,1,"A","GO",1234,"level1","[Object Object]",1587540763230
 ```
 
@@ -125,7 +125,7 @@ memory.save('data.csv', {
 will generate:
 
 ```csv
-"player","stage.stage","stage.step","stage.round","data","nestedData.decision","nestedData.time","doubleNestedData.level1var","doubleNestedData.level1","timestamp"
+"player","stage","step","round","data","nestedData.decision","nestedData.time","doubleNestedData.level1var","doubleNestedData.level1","timestamp"
 "A",1,1,1,"A","GO",1234,"level1","Hello World",1587540763230
 ```
 
@@ -157,7 +157,7 @@ memory.save('data.csv', {
 And you will get:
 
 ```csv
-"player","stage.stage","stage.step","stage.round","data","nestedData.decision","nestedData.time","doubleNestedData.level1var","doubleNestedData.level1","timestamp"
+"player","stage","step","round","data","nestedData.decision","nestedData.time","doubleNestedData.level1var","doubleNestedData.level1","timestamp"
 "A",1,1,1,"A","GO",1234,"level1","Hello World",1587540763230
 "A",2,1,1,"B","NA","NA","NA","NA",1587540763231
 ```
