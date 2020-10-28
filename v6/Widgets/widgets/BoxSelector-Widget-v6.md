@@ -11,6 +11,14 @@
   <figcaption>Appearance of the BoxSelector widget.</figcaption>
 </figure>
 
+[[assetsbox-selector-widget-closed.jpeg|alt="Illustration of the
+BoxSelector widget closed]]
+<br>
+[[assetsbox-selector-widget-closed.jpeg|alt="Illustration of the
+BoxSelector widget once clicked, displaying contained items]]
+<br>
+Appearance of the BoxSelector widget
+
 ## Introduction
 
 Displays a configurable button that if clicked opens a menu with a
