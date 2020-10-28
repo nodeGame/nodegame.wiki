@@ -82,7 +82,9 @@ below.
     node.game.isStage('ultimatum', { stage: 2, step: 1, round: 3 });
     ```
 
-- **Game.isStep(step, compareStage)**: Returns TRUE if current step matches input parameter (rounds are not considered).
+- **Game.isStep(step, compareStage)**
+
+    Returns TRUE if current step matches input parameter (rounds are not considered).
 
     - `step` {_string|GameStage|number_} The name of the stage, its ordinal position in the game sequence, or its object representation. If string, the object is resolved with `GamePlot.normalizeGameStage`.<br>
     - `compareStage` {_GameStage_} Optional. The stage to compare against. Default: current game stage.
