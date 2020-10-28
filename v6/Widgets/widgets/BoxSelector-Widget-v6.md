@@ -5,9 +5,12 @@
 
 [[assets/box-selector-widget-closed.jpeg|alt=Illustration of the
 BoxSelector widget closed]]
+
 <br>
+
 [[assets/box-selector-widget-opened.jpeg|alt=Illustration of the
 BoxSelector widget once clicked, displaying contained items]]
+
 <br>
 Appearance of the BoxSelector widget
 
