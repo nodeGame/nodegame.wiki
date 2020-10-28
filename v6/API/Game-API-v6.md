@@ -65,9 +65,9 @@ below.
 
     Returns the id of current step in current stage, or in another user-specified stage.
 
-    - PARAM `stage` {_object_} Optional. A GameStage object. Default: current game stage.
+    - `stage` {_object_} Optional. A GameStage object. Default: current game stage.
 
-    - Returns _string|null_ The id of (current) step, or NULL if not found
+    Returns {_string|null_} The id of (current) step, or NULL if not found
 
 
 - **Game.isStage(stage, compareStage)**
@@ -78,7 +78,7 @@ below.
 
     - `compareStage` {_GameStage_}: Optional. The stage to compare against. Default: current game stage.
 
-    - Returns {_boolean_} TRUE if stage matches input parameter
+    Returns {_boolean_} TRUE if stage matches input parameter
 
     Example:
 
@@ -97,7 +97,7 @@ below.
 
     - `compareStage` {_GameStage_} Optional. The stage to compare against. Default: current game stage.
 
-    - Returns {_boolean_} TRUE if stage matches input parameter
+    Returns {_boolean_} TRUE if stage matches input parameter
 
     Example:
 
@@ -114,7 +114,7 @@ below.
 
     - `round` {_GameStage|number_} The round number or its object representation. If object, it is resolved with `GamePlot.normalizeGameStage`.
 
-    - Returns _boolean_ TRUE if stage matches input parameter
+    Returns _boolean_ TRUE if stage matches input parameter
 
     Example:
 
