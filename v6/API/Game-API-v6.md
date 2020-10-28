@@ -57,7 +57,7 @@ below.
 
     Returns the id of current stage, or of another user-specified stage.
 
-    - `stage` {_object_}: Optional. A GameStage object. Default: current game stage.
+     - `stage` {_object_} Optional. A GameStage object. Default: current game stage.
 
     Returns _string|null_ The id of (current) stage, or NULL if not found
 
@@ -67,17 +67,18 @@ below.
 
     - `stage` {_object_} Optional. A GameStage object. Default: current game stage.
 
-    Returns _string|null_ The id of (current) step, or NULL if not found
+    - Returns _string|null_ The id of (current) step, or NULL if not found
 
 
 - **Game.isStage(stage, compareStage)**
 
     Returns TRUE if current stage matches input parameter (steps and rounds are not considered).
 
-    - `stage` {_string|GameStage|number_}: The name of the stage, its ordinal position in the game sequence, or its object representation. If string, the object is resolved with `GamePlot.normalizeGameStage`.<br>
+    - `stage` {_string|GameStage|number_} The name of the stage, its ordinal position in the game sequence, or its object representation. If string, the object is resolved with `GamePlot.normalizeGameStage`.
+
     - `compareStage` {_GameStage_}: Optional. The stage to compare against. Default: current game stage.
 
-    Returns _boolean_ TRUE if stage matches input parameter
+    - Returns {_boolean_} TRUE if stage matches input parameter
 
     Example:
 
@@ -92,10 +93,11 @@ below.
 
     Returns TRUE if current step matches input parameter (rounds are not considered).
 
-    - `step` {_string|GameStage|number_} The name of the stage, its ordinal position in the game sequence, or its object representation. If string, the object is resolved with `GamePlot.normalizeGameStage`.<br>
+    - `step` {_string|GameStage|number_} The name of the stage, its ordinal position in the game sequence, or its object representation. If string, the object is resolved with `GamePlot.normalizeGameStage`.
+
     - `compareStage` {_GameStage_} Optional. The stage to compare against. Default: current game stage.
 
-    - Returns _boolean_ TRUE if stage matches input parameter
+    - Returns {_boolean_} TRUE if stage matches input parameter
 
     Example:
 
@@ -112,7 +114,7 @@ below.
 
     - `round` {_GameStage|number_} The round number or its object representation. If object, it is resolved with `GamePlot.normalizeGameStage`.
 
-    Returns _boolean_ TRUE if stage matches input parameter
+    - Returns _boolean_ TRUE if stage matches input parameter
 
     Example:
 
