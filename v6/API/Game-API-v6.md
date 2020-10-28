@@ -65,7 +65,7 @@ below.
 
     Returns the id of current step in current stage, or in another user-specified stage.
 
-    - `stage` {_object_} Optional. A GameStage object. Default: current game stage.
+    - PARAM `stage` {_object_} Optional. A GameStage object. Default: current game stage.
 
     - Returns _string|null_ The id of (current) step, or NULL if not found
 
