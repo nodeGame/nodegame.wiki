@@ -10,6 +10,16 @@
   <figcaption>Appearance of the Chat widget.</figcaption>
 </figure>
 
+![Illustration of the Chat widget in the monitor interface](v6/assets/widgets/chat-widget-monitor.jpeg)
+<br>
+Chat widget in Monitor interface.
+<br><br>
+![Illustration of the Chat widget from a player's perspective](v6/assets/widgets/chat-widget-client.jpeg)
+<br>
+BoxSelector widget from a player's perspective.
+<br>
+
+
 ## Introduction
 
 It creates a configurable chat between participants or participants and

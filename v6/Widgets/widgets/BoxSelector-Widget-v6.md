@@ -5,11 +5,11 @@
 
 ![Illustration of the BoxSelector widget closed](v6/assets/widgets/box-selector-widget-closed.jpeg)
 <br>
-BoxSelector widget closed
+BoxSelector widget closed.
 <br><br>
 ![Illustration of the BoxSelector widget opened, showing available items](v6/assets/widgets/box-selector-widget-opened.jpeg)
 <br>
-BoxSelector widget opened, showing available items
+BoxSelector widget opened, showing available items.
 <br>
 
 ## Introduction
