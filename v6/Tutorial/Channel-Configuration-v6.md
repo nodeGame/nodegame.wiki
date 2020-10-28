@@ -36,8 +36,8 @@ The _player_ and _admin_ servers can be configured individually using a configur
 The property _endpoint_ contains the endpoint of each server. However, if this option is omitted, the default endpoints are: the name of
 the channel (for player server), and the name of channel followed by "/admin" (for admin server). For instance, if your channel is named "foo", the default endpoints are:
 
-- **player server**: "/foo",
-- **admin server**: "/foo/admin".
+- **player server**: "/foo"
+- **admin server**: "/foo/admin"
 
 If the endpoint is the only difference between the two servers, the `playerServer` and `adminServer` properties can be reduced to
 strings containing the name of the endpoints.
