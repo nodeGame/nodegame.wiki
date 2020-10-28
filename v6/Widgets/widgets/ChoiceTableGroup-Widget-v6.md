@@ -3,13 +3,15 @@
 
 ## Illustration
 
-<figure> <img
-  src="http://nodegame.org/images/wiki/v6/choice-table-group-widget.jpeg"
-  alt="Illustration of the ChoiceTableGroup widget"> <br>
-  <figcaption>The ChoiceTableGroup widget groups together and manages
+![Illustration of the ChoiceTableGroup widget](v6/assets/widgets/choice-table-group-widget.jpeg)
+  <br>
+  The ChoiceTableGroup widget groups together and manages
   sets of <a
   href="https://github.com/nodeGame/nodegame/wiki/ChoiceTable-Widget-v6">ChoiceTable</a>
-  widgets.</figcaption> </figure>
+  widgets.
+  <br>
+
+
 
 ## Introduction
 
