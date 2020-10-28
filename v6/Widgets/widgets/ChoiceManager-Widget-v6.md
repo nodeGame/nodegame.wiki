@@ -3,14 +3,11 @@
 
 ## Illustration
 
-<figure>
-  <img src="http://nodegame.org/images/wiki/v6/choice-manager-widget.jpeg" alt="Illustration of the ChoiceManager widget">
-  <br>
-  <figcaption>The ChoiceManager widget handles multiple forms elements
-  together, for example <a
-  href="https://github.com/nodeGame/nodegame/wiki/ChoiceTable-Widget-v6">ChoiceTable</a>
-  widgets.</figcaption>
-</figure>
+![Illustration of the ChoiceManager widget](v6/assets/widgets/choice-manager-widget.jpeg)
+<br>
+The ChoiceManager widget handles multiple form elements together, for example <a
+href="https://github.com/nodeGame/nodegame/wiki/ChoiceTable-Widget-v6">ChoiceTable</a> widgets.
+<br>
 
 ## Introduction
 
