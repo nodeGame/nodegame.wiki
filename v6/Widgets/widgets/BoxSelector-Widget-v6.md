@@ -3,16 +3,14 @@
 
 ## Illustration
 
-[[assets/box-selector-widget-closed.jpeg|alt=Illustration of the
-BoxSelector widget closed]]
-
+![Illustration of the BoxSelector widget closed](assets/box-selector-widget-closed.jpeg)
 <br>
-
-[[assets/box-selector-widget-opened.jpeg|alt=Illustration of the
-BoxSelector widget once clicked, displaying contained items]]
-
+BoxSelector widget closed
+<br><br>
+![Illustration of the BoxSelector widget opened, showing available items](assets/box-selector-widget-opened.jpeg)
 <br>
-Appearance of the BoxSelector widget
+BoxSelector widget opened, showing available items
+<br>
 
 ## Introduction
 
