@@ -2,19 +2,11 @@
  - version : 6.x
 
 ## Illustration
-<figure>
-  <img src="http://nodegame.org/images/wiki/v6/box-selector-widget-closed.jpeg" alt="Illustration of the
-  BoxSelector widget closed.">
-  <img src="http://nodegame.org/images/wiki/v6/box-selector-widget-opened.jpeg" alt="Illustration of the
-  BoxSelector widget once clicked, displaying contained items.">
-  <br>
-  <figcaption>Appearance of the BoxSelector widget.</figcaption>
-</figure>
 
-[[assetsbox-selector-widget-closed.jpeg|alt="Illustration of the
+[[assets/box-selector-widget-closed.jpeg|alt="Illustration of the
 BoxSelector widget closed]]
 <br>
-[[assetsbox-selector-widget-closed.jpeg|alt="Illustration of the
+[[assets/box-selector-widget-opened.jpeg|alt="Illustration of the
 BoxSelector widget once clicked, displaying contained items]]
 <br>
 Appearance of the BoxSelector widget
