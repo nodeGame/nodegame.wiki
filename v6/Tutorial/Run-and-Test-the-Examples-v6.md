@@ -48,7 +48,7 @@ node launcher.js
 
  Then open the browser and you should be able to see the changes as below:
 
-[[assets/markdown-img-paste-20200827163508441.png]]
+[[../assets/markdown-img-paste-20200827163508441.png]]
 
 
 ### More on Settings and Treatments
