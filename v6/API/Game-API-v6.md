@@ -57,13 +57,15 @@ below.
 
     Returns the id of current stage, or of another user-specified stage.
 
-    `stage` {_object_}: Optional. A GameStage object. Default: current game stage.
+    - `stage` {_object_}: Optional. A GameStage object. Default: current game stage.
 
     Returns _string|null_ The id of (current) stage, or NULL if not found
 
-- **Game.getStepId(stage)**: Returns the id of current step, or of another user-specified stage.
+- **Game.getStepId(stage)**
 
-    _object_ `stage` Optional. A GameStage object. Default: current game stage.
+    Returns the id of current step in current stage, or in another user-specified stage.
+
+    - `stage` {_object_} Optional. A GameStage object. Default: current game stage.
 
     Returns _string|null_ The id of (current) step, or NULL if not found
 
@@ -72,8 +74,8 @@ below.
 
     Returns TRUE if current stage matches input parameter (steps and rounds are not considered).
 
-    `stage` {_string|GameStage|number_}: The name of the stage, its ordinal position in the game sequence, or its object representation. If string, the object is resolved with `GamePlot.normalizeGameStage`.<br>
-    `compareStage` {_GameStage_}: Optional. The stage to compare against. Default: current game stage.
+    - `stage` {_string|GameStage|number_}: The name of the stage, its ordinal position in the game sequence, or its object representation. If string, the object is resolved with `GamePlot.normalizeGameStage`.<br>
+    - `compareStage` {_GameStage_}: Optional. The stage to compare against. Default: current game stage.
 
     Returns _boolean_ TRUE if stage matches input parameter
 
