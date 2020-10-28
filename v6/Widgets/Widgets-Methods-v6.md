@@ -38,9 +38,10 @@ All widgets implement a set of standard methods:
 - **isDisabled**: Returns TRUE if widget is currently disabled.
 - **isHidden**: Returns TRUE if widget is currently hidden.
 - **isAppended**: Returns TRUE if widget has been appended.
-  
+- **isActionRequired**: Returns TRUE if widget requires user action.
+
 ### Title, footer, context
-  
+
 - **setTitle**: writes content to the HTML title of the widget.
 - **setFooter**: writes content to the HTML footer of the widget.
 - **setContext**: sets the Bootstrap context class, i.e. 'primary', 'info',
