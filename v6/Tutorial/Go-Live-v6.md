@@ -1,5 +1,5 @@
 - status: complete
-- version: 5.x
+- version: 6.x
 - follows from: [Logging](Logging-v6)
 
 ## Overview

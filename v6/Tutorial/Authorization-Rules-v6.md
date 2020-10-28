@@ -1,5 +1,5 @@
 - status: complete
-- version: 5.x
+- version: 6.x
 - follows from: [Requirements Checkings](Requirements-Checkings-v6)
 
 Authorization rules are optional, but highly recommended for online

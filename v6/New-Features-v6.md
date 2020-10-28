@@ -1,7 +1,7 @@
 - status: complete
-- version: 5.x
+- version: 6.x
 
-## New features in nodeGame 5.x
+## New features in nodeGame 6.x
 
 1. **Single-player template**: added a single-player [game template](Create-A-New-Game-v6) setting the right synchronization configuration with one logic hosting all clients in a classic "Guess the Number" game.
 

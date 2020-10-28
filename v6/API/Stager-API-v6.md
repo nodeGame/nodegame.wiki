@@ -1,7 +1,7 @@
 # Stager API
 
 - status: complete
-- version: 5.x
+- version: 6.x
 
 ## Overview
 

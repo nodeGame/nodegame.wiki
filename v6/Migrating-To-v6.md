@@ -1,5 +1,5 @@
 - status: complete
-- version: 5.x
+- version: 6.x
 
 ## Migrating to nodeGame 6.0
 

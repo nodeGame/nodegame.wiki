@@ -1,5 +1,5 @@
 - status: complete
-- version: 5.x
+- version: 6.x
 - follows from: [Automated Players](Automated-Players-v6)
 
 ## Available Methods for Handling Disconnections

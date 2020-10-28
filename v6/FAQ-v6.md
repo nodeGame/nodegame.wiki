@@ -1,5 +1,5 @@
 - status: in progress
-- version: 5.x
+- version: 6.x
 
 ## Frequently Asked Questions
 

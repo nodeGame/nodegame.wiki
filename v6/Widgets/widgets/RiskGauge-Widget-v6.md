@@ -1,5 +1,5 @@
  - status : complete
- - version : 5.x, 5.6+, 5.12+
+ - version : 6.x
 
 ## Illustration
 
@@ -20,7 +20,7 @@ elicitations methods available (gauges):
 href="https://www.aeaweb.org/articles?id=10.1257/000282802762024700"
 target="_blank">Holt and Laury (2005)</a>.
 
-- _"Bomb"_ (v6.12.0+): a decision on how many boxes to open, but one could be a bomb. Reference: <a href="https://link.springer.com/article/10.1007/s11166-013-9170-z" target="_blank">Crosetto and Filippin (2013)</a>.
+- _"Bomb"_: a decision on how many boxes to open, but one could be a bomb. Reference: <a href="https://link.springer.com/article/10.1007/s11166-013-9170-z" target="_blank">Crosetto and Filippin (2013)</a>.
 
 
 ## Main Options

@@ -1,5 +1,5 @@
 - status: complete
-- version: 5.x
+- version: 6.x
 - follows from: [Game Advanced](Game-Advanced-v6)
 
 NodeGame supports multiple games at the same time, each one

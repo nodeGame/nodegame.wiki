@@ -1,5 +1,5 @@
 - status: complete
-- version: 5.x
+- version: 6.x
 - follows from: [Memory Database](Memory-Database-Select-Queries-v6)
 
 ### Saving Memory Database to a File

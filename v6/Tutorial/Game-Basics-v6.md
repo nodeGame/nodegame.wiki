@@ -1,5 +1,5 @@
 - status: complete
-- version: 5.x
+- version: 6.x
 - follows from: [Create New Game](Create-New-Game-v6)
 
 ## Directory Structure: Basic

@@ -1,5 +1,5 @@
 - status: complete
-- version: 5.x
+- version: 6.x
 - follows from: [Getting Started](Getting-Started-v6)
 
 ## Create a New Game

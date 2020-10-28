@@ -1,5 +1,5 @@
 - status: complete
-- version: 5.x
+- version: 6.x
 - follows from: [Memory Database](Memory-Database-v6)
 
 The `game.setup` file is the place for the settings that are not directly related to the game, but rather to the nodeGame engine.

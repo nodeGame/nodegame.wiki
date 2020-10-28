@@ -1,5 +1,5 @@
 - status: complete
-- version: 5.x
+- version: 6.x
 - follows from: [Widgets](Widgets-Options-v6)
 
 ## Default methods

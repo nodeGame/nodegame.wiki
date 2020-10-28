@@ -1,5 +1,5 @@
 - status: incomplete (missing some of the widget description pages)
-- version: 5.x
+- version: 6.x
 
 ## Intro
 

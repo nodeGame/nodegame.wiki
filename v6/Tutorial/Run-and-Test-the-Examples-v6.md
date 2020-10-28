@@ -1,5 +1,5 @@
 - status: complete
-- version: 5.x
+- version: 6.x
 - follows from: [Settings and Treatments](Settings-and-Treatments-v6)
 
 In the following sections, several JavaScript examples will be provided. To try out these examples, you will need a text editor to edit the files on your computer. We recommend the [Atom](https://atom.io/) editor and this guide shows you how to [configure it](https://nodegame.org/data/courses/oe/pdf/Appendix_oe_configure_atom.pdf) properly.

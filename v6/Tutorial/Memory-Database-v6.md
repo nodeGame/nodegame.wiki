@@ -1,5 +1,5 @@
 - status: complete
-- version: 5.x
+- version: 6.x
 - follows from: [PlayerList](PlayerList-v6)
 
 The memory database is available under `node.game.memory` of

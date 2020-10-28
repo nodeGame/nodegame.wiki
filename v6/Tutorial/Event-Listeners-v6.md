@@ -1,5 +1,5 @@
 - status: complete
-- version: 5.x
+- version: 6.x
 - follows from: [Game Setup](Game-Setup-v6)
 
 Event listeners are functions that are executed when a specific event

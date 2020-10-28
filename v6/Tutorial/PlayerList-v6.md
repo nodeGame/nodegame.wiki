@@ -1,5 +1,5 @@
 - status: complete
-- version: 5.x
+- version: 6.x
 - follows from: [Step Callback Functions](Step-Callback-Functions-v6)
 
 The player list is a special object containing the list of all the
