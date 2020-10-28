@@ -19,7 +19,7 @@
 
 1. **Improved reconnect support**: improved default [reconnection](Disconnection-and-Reconnections-v6) mechanism:
     - role and partner automatically set,
-    - default reconnect callback resends game messages from same step
+    - default reconnect callback resends game messages from same step.
 
 1. **Client Timer API reworked**: simpler and more powerful [API](Timer-API-v6) to create random events, including probabilistic events. Example:
     ```js
