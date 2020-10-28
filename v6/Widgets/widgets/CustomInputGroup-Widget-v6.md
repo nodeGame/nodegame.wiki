@@ -1,5 +1,5 @@
  - status : complete
- - version : 5.6+
+ - version : 6.x
 
 ## Illustration
 <figure>
@@ -12,14 +12,14 @@
 
 The CustomInputGroup widget groups together and handles multiple
   [CustomInput](CustomInput-Widget-v6] widgets.
-  
+
 ## Main Options
 
 - **orientation**: `vertical` (shorthand `v`), `horizontal` (shorthand `h`).
-  
+
 - **items**: An array of objects containing the configuration options
   for each individual CustomInput. Each object should contain at least
-  an `id` and and `mainText` property. 
+  an `id` and and `mainText` property.
 
 - **sharedOptions**: An object containing options shared with all
    CustomInputs in the items array.
@@ -28,12 +28,12 @@ The CustomInputGroup widget groups together and handles multiple
   summary field (displayed after the last CustomInput); if of type
   `string`, the object `{ mainText: summary }` will be created.
 
-- **oninput**: A callback called when any input is changed. It 
+- **oninput**: A callback called when any input is changed. It
   It is executed after validation of the input, and receives three
   input parameters: the result of the input validation (see
   [CustomInput](CustomInput-Widget-v6), a reference to the CustomInput
-  object, and a reference to this widget. 
-  
+  object, and a reference to this widget.
+
 - **validation**: A validation callback for all inputs. By default, it
   is called when `getValues` is executed, but not ony input change. It
   receives three input parameters: an object containing the widget's
@@ -54,13 +54,13 @@ The CustomInputGroup widget groups together and handles multiple
 - **setError(err)**: Sets an error message and highlights the widget
 
 - **setValues(opts)** Sets the values of the form. Available options:
-  
+
     - **items**: The array of values for each custom input (see
   `setValues` options for [CustomInput](CustomInput-Widget-v6)).
     - **textarea**: Value for the textarea.
-        
+
     If not option is specified, a completely random value consistent with the
-    type is chosen. 
+    type is chosen.
 
 ### getValues Return Value
 
@@ -70,7 +70,7 @@ The return value is an object containing the following properties:
 
 - **timeBegin**: the time passed in milliseconds from the beginning of the step
     until first character was typed in the form.
-    
+
 - **timeEnd**: the time passed in milliseconds from the beginning of the step
     until last character was typed in the form.
 

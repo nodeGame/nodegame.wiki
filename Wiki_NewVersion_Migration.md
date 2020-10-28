@@ -26,4 +26,6 @@ find . -name '*v5.md' -type f -exec bash -c 'git mv "$1" "${1/v5/v6}"' -- {} \;
 
 - Make migration, and new feature page (include contributors) page in v6.
 
-- Upload new images in the wiki to nodegame.org
+- Check images in assets folder
+
+- Check versions different from 5.x (e.g., 5.6+ in some recently added widgets)
