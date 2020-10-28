@@ -108,7 +108,7 @@ stager.doLoopStage('stage 2', function() {
 ```
 
 The loop callback is executed with `node.game` as context. In the above example
-the variale `LOOP_ENDED` must be created and set it to true in the logic file to
+the variable `LOOP_ENDED` must be created and set it to true in the logic file to
 end the loop. For example:
 
 ```javascript

@@ -138,7 +138,7 @@ stager.extendStep('step2_respondent', {
     //   - falsy      -> delete (default),    
     //   - string     -> as is (must exist),
     //   - function   -> must return null or a valid role name
-    //   - true       -> keep the role reference from previous step, but does   //                   not load new role step properties.
+    //   - true       -> keep the role reference from previous step, but does not load new role step properties.
     role: function() { return this.role; },
     partner: function() { return this.partner; },
     roles: {
