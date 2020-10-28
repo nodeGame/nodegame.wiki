@@ -4,7 +4,7 @@
 
 ### Saving Memory Database to a File
 
-You can save the content of the memory databe with the save and saveSync commands:
+You can save the content of the memory database with the save and saveSync commands:
 
 ```js
 // Store reference.
