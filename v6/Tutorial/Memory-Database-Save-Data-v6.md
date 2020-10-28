@@ -44,7 +44,9 @@ the extension `.csv`.
 memory.save('data.csv');
 ```
 
-If your data contain objects, their first-level properties are automatically expanded and written under a new column named `topPropertyName.nestedPropertyName`. For instance, assuming you have just one object in the memory database:
+If your data contain objects, their first-level properties are automatically expanded and written under a new column named `topPropertyName.nestedPropertyName`.
+
+For instance, assuming you have just one object in the memory database:
 
 ```js
 // Manually add an item containing objects.
