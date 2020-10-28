@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Widgets Operations](Widgets-Operations-v5)
+- follows from: [Widgets Operations](Widgets-Operations-v6)
 
 ## Widget options
 
@@ -72,4 +72,4 @@ Additionally, each widget is assigned a random unique id stored under the
 
 ## Next
 
-- [See all widgets methods](Widgets-Methods-v5)
+- [See all widgets methods](Widgets-Methods-v6)

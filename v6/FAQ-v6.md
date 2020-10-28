@@ -167,7 +167,7 @@ The following might be coded by the developer:
 
 You can start off using the
 [generator](https://github.com/nodeGame/nodegame-generator) module
-(Windows users read [here](Game-Basics-v5)). In your Terminal window,
+(Windows users read [here](Game-Basics-v6)). In your Terminal window,
 go to the nodegame folder and type:
 
 ```
@@ -347,7 +347,7 @@ your game, for example
 [JQuery](https://jquery.com/). Frame loading in nodeGame makes use of
 [iframes](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe),
 therefore such libraries are normally not immediately accessible from
-the `player.js` [client type](Client-Types-v5). Two solutions are available.
+the `player.js` [client type](Client-Types-v6). Two solutions are available.
 
 **Solution 1**
 
@@ -394,7 +394,7 @@ _Multi-steps stages_
 
 `node.on` creates an event listener that is bound to the **step** in
 which it is created (for details see the
-[Event Listeners page](Event-Listeners-v5)). So after the step is
+[Event Listeners page](Event-Listeners-v6)). So after the step is
 finished, it is destroyed. If the HTTP server (or the browser) caches
 the HTML page, the script inside the page will not be reloaded at each
 new step, and therefore the event listener is not readded upon
@@ -442,7 +442,7 @@ frameWindow.mySettingsCb(...);
 6. **How do I define a global variable?**
 
 If you want to create global variables, you can include them in the
-[game.settings.js](Game-Basics-v5) file. 
+[game.settings.js](Game-Basics-v6) file. 
 
 To access the content of a global variable defined in
 game.settings.js, say `myGlobalVariable`, you can do the following:
@@ -467,7 +467,7 @@ To debug _client-side_ errors:
 
 - Operate in client **debug** mode, if there is an error the client
   will crash immediately (**not** recommended in
-  [production](Going-Live-v5)). Set debug = TRUE in `player.js` or
+  [production](Going-Live-v6)). Set debug = TRUE in `player.js` or
   `game.setup.js`.
 - Open the Javascript console in your browser and looks for errors.
 - The last error (if any) is available at `node.errorManager.lastError`
@@ -482,7 +482,7 @@ To debug _server-side_ errors:
 
 - Operate in server **debug** mode, if there is an error on the server
   it will crash immediately (**not** recommended in
-  [production](Going-Live-v5)). Start nodegame with debug flag: ``node
+  [production](Going-Live-v6)). Start nodegame with debug flag: ``node
   launcher -d``
 - Then you can check the server logs:
     - `messages.log`: all messages exchanged to and from the server
@@ -503,4 +503,4 @@ supplied by default for security reasons, as every new game needs to
 personalize them. However, the channel directory normally includes two
 `.sample` files that you can simply edit and rename. For more
 information, refer to the
-[channel configuration](Channel-Configuration-v5) page.
+[channel configuration](Channel-Configuration-v6) page.

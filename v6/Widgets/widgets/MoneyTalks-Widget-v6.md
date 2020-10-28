@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/money-talks-widget.jpeg" alt="Illustration of the MoneyTalks widget">
+  <img src="http://nodegame.org/images/wiki/v6/money-talks-widget.jpeg" alt="Illustration of the MoneyTalks widget">
 </figure>
 
 ## Introduction
@@ -59,4 +59,4 @@ moneyTalks.update(5, true); // Current display is equal to 5.00.
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/MoneyTalks.js)
-- [List of Widgets](Widgets-v5)
+- [List of Widgets](Widgets-v6)

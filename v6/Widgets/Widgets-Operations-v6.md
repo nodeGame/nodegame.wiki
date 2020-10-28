@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Widgets](Widgets-v5)
+- follows from: [Widgets](Widgets-v6)
 
 ## Loading Widgets
 
@@ -71,4 +71,4 @@ upon entering a new step.
 
 ## Next
 
-- [See all widgets options](Widgets-Options-v5)
+- [See all widgets options](Widgets-Options-v6)

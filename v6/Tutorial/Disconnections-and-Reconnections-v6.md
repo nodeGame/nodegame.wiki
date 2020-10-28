@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Automated Players](Automated-Players-v5)
+- follows from: [Automated Players](Automated-Players-v6)
 
 ## Available Methods for Handling Disconnections
 
@@ -32,9 +32,9 @@ Reconnections can be enabled/disabled in file
 ### Size-Handlers
 
 A more precise way to handle dropouts is to setup a size-handler as a
-[step property](https://github.com/nodeGame/nodegame/wiki/Client-Types-v5#step-properties). Size-handlers
+[step property](https://github.com/nodeGame/nodegame/wiki/Client-Types-v6#step-properties). Size-handlers
 are fired when a change in the size of the
-[player-list](PlayerList-v5) takes place. There are three types of
+[player-list](PlayerList-v6) takes place. There are three types of
 size-handlers:
 
 * **minPlayers**: fired when a player disconnects.
@@ -92,7 +92,7 @@ The _reconnect_ callback is a fine-grained recovery method for
 bringing reconnecting clients back into the game. For instance, it may send back any message missed while disconnected or execute a custom function on the reconnecting clients to re-init the game before resuming.
 
 The _reconnect_ callback is specified as a
-[step property](https://github.com/nodeGame/nodegame/wiki/Client-Types-v5#step-properties) of the logic and may accept the following values.
+[step property](https://github.com/nodeGame/nodegame/wiki/Client-Types-v6#step-properties) of the logic and may accept the following values.
 
 #### Default callback
 
@@ -195,11 +195,11 @@ paused.
 ## Replacing Disconnected Players with Bots.
 
 To replace a disconnected player with a bot refer to the [Server
-API](Server-API-v5).
+API](Server-API-v6).
 
 ## Next
 
-* [Push Manager](PushClients-v5)
+* [Push Manager](PushClients-v6)
 
 ## Go Back to
 

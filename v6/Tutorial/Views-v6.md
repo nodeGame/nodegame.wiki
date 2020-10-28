@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Push Manager](Push-Clients-v5)
+- follows from: [Push Manager](Push-Clients-v6)
 
 ## Overview
 
@@ -129,7 +129,7 @@ and allows to select one from a list.
   
 ## Next Topics
 
-Next: [Logging](Logging-v5)
+Next: [Logging](Logging-v6)
 
 ## See Also
 

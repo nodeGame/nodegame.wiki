@@ -9,7 +9,7 @@ All new releases of nodeGame follow [semantic versioning](https://www.geeksforge
 
 - From _5.0.x or to _5.1.0_ (minor release): your game will run fine without changes, but minor UI modifications are possible, such as the default size of a font inside a widget. Experimental (undocumented) API might also change.
 
-- From _5.x.y_ to _6.0.0_ (major release): you should test your game carefully and probably update some of its code. For every major release a [migration guide](Migrating-To-v5) is available highlighting all backward-incompatible changes and how to fix your code.
+- From _5.x.y_ to _6.0.0_ (major release): you should test your game carefully and probably update some of its code. For every major release a [migration guide](Migrating-To-v6) is available highlighting all backward-incompatible changes and how to fix your code.
 
 If your game fails to run after a minor or patch update, please report this unexpected behavior immediately.
 
@@ -24,7 +24,7 @@ If the name of your installation directory ends with `-dev`, you will be able to
 
 ## Updating nodeGame by Running a New Installation
 
-Download the _latest_ version of the nodeGame installer and run it following [these instructions](https://nodegame.org/install.htm). If you wish, you may install the [_dev version_](Getting-Started-v5#installing-alternative-nodegame-versions) to enable future Git updates.
+Download the _latest_ version of the nodeGame installer and run it following [these instructions](https://nodegame.org/install.htm). If you wish, you may install the [_dev version_](Getting-Started-v6#installing-alternative-nodegame-versions) to enable future Git updates.
 
 After the installation is finished, copy over the `games/` and `games_available/` folders inside the new nodeGame directory. Important! Check for hard links in the games folder still pointing to the old folder and, in that case, update them accordingly.
 

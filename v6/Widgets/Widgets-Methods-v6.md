@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Widgets](Widgets-Options-v5)
+- follows from: [Widgets](Widgets-Options-v6)
 
 ## Default methods
 
@@ -77,4 +77,4 @@ All widgets implement a set of standard methods:
 
 ## Next
 
-- [Make a widget-step](Widget-Steps-v5)
+- [Make a widget-step](Widget-Steps-v6)

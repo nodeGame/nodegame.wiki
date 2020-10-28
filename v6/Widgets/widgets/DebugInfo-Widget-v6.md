@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/debug-info-widget.jpeg" alt="Illustration of the DebugInfo widget">
+  <img src="http://nodegame.org/images/wiki/v6/debug-info-widget.jpeg" alt="Illustration of the DebugInfo widget">
 </figure>
 
 ## Introduction
@@ -34,4 +34,4 @@ var chat = node.widgets.append('DebugInfo', root);
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/DebugInfo.js)
-- [List of Widgets](Widgets-v5)
+- [List of Widgets](Widgets-v6)

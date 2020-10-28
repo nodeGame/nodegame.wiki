@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Client Types](Client-Types-v5)
+- follows from: [Client Types](Client-Types-v6)
 
 ## Overview
 
@@ -14,7 +14,7 @@ Step callbacks have two purposes:
 ## Implementation
 
 As any other step property, the step callback is defined by extending
-a step of the game sequence using the [Stager API](Stager-API-v5).
+a step of the game sequence using the [Stager API](Stager-API-v6).
 
 ```javascript
 stager.extendStep('instructions', {
@@ -34,8 +34,8 @@ stager.extendStep('instructions', {
 ### Handling user interaction
 
 In a step callback the game developer usually makes use of the
-[Window API](Window-API-v5) to handle the interaction of the user with
-the page and of the [Client API](Client-API-v5) to
+[Window API](Window-API-v6) to handle the interaction of the user with
+the page and of the [Client API](Client-API-v6) to
 exchange game messages and perform other game-related tasks.
 
 **Note**: Compared to Stager API, which begins with stager, the Window API begins with W. The Stager is used to create the game sequence _before_ the game starts, while the Window is used to manipulate the page when the game is running. Notice that the Stager API accepts callbacks which may contain other APIs, but they are not executed at the time in which they are created, only later. On the browser, nodeGame runs through the stages defined by the Stager API and executes all callback functions and, for instance, Window commands.
@@ -169,7 +169,7 @@ more details).
 4. The state of the client is marked `DONE`, and no other action is
 possible in this step.
 
-5. Depending on the [synchronization rule](Synchronization-v5) of the
+5. Depending on the [synchronization rule](Synchronization-v6) of the
 step, the game will enter into the next step or wait for all the
 players to be done (default).
 
@@ -219,7 +219,7 @@ node.game.memory.select('done').first();
 ### Timeup events
 
 If a timer is defined as a step property (or in the
-[settings](Settings-and-Treatments-v5)) when it expires it will invoke
+[settings](Settings-and-Treatments-v6)) when it expires it will invoke
 the `timeup` function. The default `timeup` function invokes
 `node.done()` and triggers the procedure above.
 
@@ -242,4 +242,4 @@ The default callback is inserted into all steps that did not define one when the
 
 ## Next Topics
 
-* [Examples of how to exchange data between players and server](Data-Exchange-Examples-v5)
+* [Examples of how to exchange data between players and server](Data-Exchange-Examples-v6)

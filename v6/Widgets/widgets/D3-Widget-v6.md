@@ -30,4 +30,4 @@ var chat = node.widgets.append('D3', root);
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/D3.js)
-- [List of Widgets](Widgets-v5)
+- [List of Widgets](Widgets-v6)

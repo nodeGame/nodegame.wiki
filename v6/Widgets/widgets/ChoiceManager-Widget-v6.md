@@ -4,18 +4,18 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/choice-manager-widget.jpeg" alt="Illustration of the ChoiceManager widget">
+  <img src="http://nodegame.org/images/wiki/v6/choice-manager-widget.jpeg" alt="Illustration of the ChoiceManager widget">
   <br>
   <figcaption>The ChoiceManager widget handles multiple forms elements
   together, for example <a
-  href="https://github.com/nodeGame/nodegame/wiki/ChoiceTable-Widget-v5">ChoiceTable</a>
+  href="https://github.com/nodeGame/nodegame/wiki/ChoiceTable-Widget-v6">ChoiceTable</a>
   widgets.</figcaption>
 </figure>
 
 ## Introduction
 
 The ChoiceManager widget is similar to the
-[ChoiceTableGroup](ChoiceTableGroup-Widget-v5), but it is more
+[ChoiceTableGroup](ChoiceTableGroup-Widget-v6), but it is more
 flexible, because it can handle different type of choice selector
 elements (i.e. forms).
 
@@ -52,7 +52,7 @@ elements (i.e. forms).
 ## Main methods
 
 The main methods are the same as for
-[ChoiceTable](ChoiceTable-Widget-v5).
+[ChoiceTable](ChoiceTable-Widget-v6).
 
 ## Return Value
 
@@ -158,4 +158,4 @@ survey.getValues();
 
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/ChoiceManager.js)
-- [List of Widgets](Widgets-v5)
+- [List of Widgets](Widgets-v6)

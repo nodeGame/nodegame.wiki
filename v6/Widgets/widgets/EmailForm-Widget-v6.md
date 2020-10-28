@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/email-widget.jpeg" alt="Illustration of the EmailForm widget">
+  <img src="http://nodegame.org/images/wiki/v6/email-widget.jpeg" alt="Illustration of the EmailForm widget">
 </figure>
 
 ## Introduction
@@ -47,4 +47,4 @@ var emailForm = node.widgets.append('EmailForm', root);
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/EmailForm.js)
-- [List of Widgets](Widgets-API-v5)
+- [List of Widgets](Widgets-API-v6)

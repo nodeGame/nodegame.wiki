@@ -44,7 +44,7 @@ from the [nodeGame-mturk
 package](https://github.com/nodeGame/nodegame-mturk). The template
 already includes a consent form, but if you prefer you can add it
 as the initial stage of your experiment following [these
-guidelines](Consent-Form-v5). **Important:** this file requires that your experiment runs under the [https](https://en.wikipedia.org/wiki/HTTPS) protocol. Read [this wiki page](HTTPS) for more info.
+guidelines](Consent-Form-v6). **Important:** this file requires that your experiment runs under the [https](https://en.wikipedia.org/wiki/HTTPS) protocol. Read [this wiki page](HTTPS) for more info.
 
 7. Make sure to adapt the content _mturklinkpage.html_ for your
 purpose. In particular:
@@ -69,7 +69,7 @@ their HIT in time for any reason.
 
 Make sure that your nodeGame server is up and running and properly
 configured. That is, your `auth.settings.js` should have authorization
-[enabled](Authorization-Rules-v5) and contain the following settings:
+[enabled](Authorization-Rules-v6) and contain the following settings:
 
 ```javascript
 // Remote clients will be able to claim an id via GET request
@@ -98,7 +98,7 @@ claimIdPostProcess: function(code, query, headers) {
 
 ### Go Live Check List
 
-Finally, follow this [checklist](Go-Live-v5) to make sure you got all the
+Finally, follow this [checklist](Go-Live-v6) to make sure you got all the
 details right.
 
 ## After the HIT is completed

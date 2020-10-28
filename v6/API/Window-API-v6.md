@@ -46,7 +46,7 @@ easily manipulated via API.
 
 - **W.generateFrame()**: generates the frame.
 - **W.generateHeader()**: generates the header.
-- **W.generateInfoPanel()**: generates the [Info Panel](InfoPanel-API-v5).
+- **W.generateInfoPanel()**: generates the [Info Panel](InfoPanel-API-v6).
 - **W.setHeaderPosition(position)**: Moves the header in one
   of the four cardinal positions: 'top', 'bottom', 'left', 'right.'
 - **W.loadFrame(uri, cb, options)**: loads a page from the given uri,

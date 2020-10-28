@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/done-button-widget.jpeg" alt="Illustration of the DoneButton widget">
+  <img src="http://nodegame.org/images/wiki/v6/done-button-widget.jpeg" alt="Illustration of the DoneButton widget">
   <br>
   <figcaption>The DoneButton is a customizable button to call for the end
   of a step.</figcaption>
@@ -71,4 +71,4 @@ stager.extendStep('anotherStepId', {
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/DoneButton.js)
-- [List of Widgets](Widgets-v5)
+- [List of Widgets](Widgets-v6)

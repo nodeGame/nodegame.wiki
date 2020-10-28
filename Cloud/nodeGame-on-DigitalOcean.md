@@ -26,7 +26,7 @@ After registered, you can create a new Digital Ocean server
 
 <figure>
   <img
-  src="http://nodegame.org/images/wiki/v5/digital-ocean-marketplace.png"
+  src="http://nodegame.org/images/wiki/v6/digital-ocean-marketplace.png"
   alt="The Digital Ocean Marketplace search interface.">
 </figure>
 
@@ -34,7 +34,7 @@ In the next page, select "Create NodeGame Droplet."
 
 <figure>
   <img
-  src="http://nodegame.org/images/wiki/v5/digital-ocean-nodegame-app.png"
+  src="http://nodegame.org/images/wiki/v6/digital-ocean-nodegame-app.png"
   alt="The Digital Ocean nodeGame App.">
   <br/><br/>
 </figure>
@@ -74,7 +74,7 @@ If successful, you should see something like:
 
 <figure>
   <img
-  src="http://nodegame.org/images/wiki/v5/digital-ocean-ssh-nodegame.png"
+  src="http://nodegame.org/images/wiki/v6/digital-ocean-ssh-nodegame.png"
   alt="The nodeGame droplet's login screen.">
 </figure>
 

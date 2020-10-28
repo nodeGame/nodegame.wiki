@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/back-button-widget.jpeg" alt="Illustration of the BackButton widget">
+  <img src="http://nodegame.org/images/wiki/v6/back-button-widget.jpeg" alt="Illustration of the BackButton widget">
   <br>
 </figure>
 
@@ -21,7 +21,7 @@ of a every new stage if setting `acrossStages` is false.
 
 _Important!_ The BackButton should be used only in single-player
 stages and when the logic isn't pushing stage updates. That is, you
-need to change the default [synchronization rules](Synchronization-v5)
+need to change the default [synchronization rules](Synchronization-v6)
 to set the logic as either _observer_ or _follower_.
 
 #### Logic as Observer
@@ -145,4 +145,4 @@ var backButton = node.widgets.append('BackButton', header);
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/BackButton.js)
-- [List of Widgets](Widgets-v5)
+- [List of Widgets](Widgets-v6)

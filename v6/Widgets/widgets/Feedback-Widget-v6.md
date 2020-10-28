@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/feedback-widget.jpeg" alt="Illustration of the Feedback widget">
+  <img src="http://nodegame.org/images/wiki/v6/feedback-widget.jpeg" alt="Illustration of the Feedback widget">
 </figure>
 
 ## Introduction
@@ -107,4 +107,4 @@ var feedback = node.widgets.append('Feedback', root, {
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/Feedback.js)
-- [List of Widgets](Widgets-API-v5)
+- [List of Widgets](Widgets-API-v6)

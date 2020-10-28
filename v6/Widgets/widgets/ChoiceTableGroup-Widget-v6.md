@@ -4,18 +4,18 @@
 ## Illustration
 
 <figure> <img
-  src="http://nodegame.org/images/wiki/v5/choice-table-group-widget.jpeg"
+  src="http://nodegame.org/images/wiki/v6/choice-table-group-widget.jpeg"
   alt="Illustration of the ChoiceTableGroup widget"> <br>
   <figcaption>The ChoiceTableGroup widget groups together and manages
   sets of <a
-  href="https://github.com/nodeGame/nodegame/wiki/ChoiceTable-Widget-v5">ChoiceTable</a>
+  href="https://github.com/nodeGame/nodegame/wiki/ChoiceTable-Widget-v6">ChoiceTable</a>
   widgets.</figcaption> </figure>
 
 ## Introduction
 
 ChoiceTableGroup creates a configurable table where each row (or
 column) is composed of selectable cells of a
-[ChoiceTable](ChoiceTable-Widget-v5) widget.
+[ChoiceTable](ChoiceTable-Widget-v6) widget.
 
 ## Main Options
 
@@ -29,7 +29,7 @@ array of configuration objects for each choice table.
   corresponding TD object; context is `this` instance.
 
 The remaining options are mainly the same as for
-[ChoiceTable](ChoiceTable-Widget-v5) and are inherited by each choice
+[ChoiceTable](ChoiceTable-Widget-v6) and are inherited by each choice
 table (if not overwritten inside the `items` object).
 
 The following constraints apply:
@@ -44,7 +44,7 @@ The following options are not supported:
 ## Main methods
 
 The main methods are the same as for
-[ChoiceTable](ChoiceTable-Widget-v5).
+[ChoiceTable](ChoiceTable-Widget-v6).
 
 ## Return Value
 
@@ -135,5 +135,5 @@ var Choice = Val.items["Overall Quality"].choice; // choice on the 'Overall qual
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/ChoiceTableGroup.js)
-- [ChoiceTable](ChoiceTable-Widget-v5)
-- [List of Widgets](Widgets-v5)
+- [ChoiceTable](ChoiceTable-Widget-v6)
+- [List of Widgets](Widgets-v6)

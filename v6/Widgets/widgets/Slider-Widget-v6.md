@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img width=500 src="http://nodegame.org/images/wiki/v5/slider-widget.png" alt="Illustration of the Slider widget">
+  <img width=500 src="http://nodegame.org/images/wiki/v6/slider-widget.png" alt="Illustration of the Slider widget">
   <br>
   <figcaption>The slider widget as a real-effort task (type=volume).</figcaption>
 </figure>
@@ -99,4 +99,4 @@ var slider2 = node.widgets.append('Slider', root, {
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/Slider.js)
-- [List of Widgets](Widgets-v5)
+- [List of Widgets](Widgets-v6)

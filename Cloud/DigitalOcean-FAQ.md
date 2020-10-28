@@ -81,4 +81,4 @@ This is a generic Nginx error meaning that something went wrong with the nodeGam
 
 - **How do I update the Droplet to the newest version of nodeGame?**
 
-You can follow [these instructions](nodeGame-Update-v5.md).
+You can follow [these instructions](nodeGame-Update-v6.md).

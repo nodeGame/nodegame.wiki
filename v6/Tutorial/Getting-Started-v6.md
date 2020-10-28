@@ -44,7 +44,7 @@
 
 - Download the [nodeGame installer](https://nodegame.org/nodegame-installer.js) (right-click, save as)
 - Open a terminal and navigate to the folder where you downloaded the installer
-- Install nodeGame v5 with the command: `node nodegame-installer.js`
+- Install nodeGame v6 with the command: `node nodegame-installer.js`
 - Follow instructions on screen
 
 
@@ -73,4 +73,4 @@ steps:
 ## Next Topics
 
 Next:
-[Create a new game in nodeGame](Create-New-Game-v5)
+[Create a new game in nodeGame](Create-New-Game-v6)

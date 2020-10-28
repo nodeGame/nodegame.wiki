@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Game Basics](Game-Basics-v5)
+- follows from: [Game Basics](Game-Basics-v6)
 
 
 All game variables and treatments are contained in the file
@@ -123,7 +123,7 @@ some names are reserved for special purposes. For example,
 
 ### Assigning a treatment to a game room
 
-When a new game starts, the [waiting room](Waiting-Room-v5) selects
+When a new game starts, the [waiting room](Waiting-Room-v6) selects
 and assigns a treatment among those available. This can be either done automatically, or users can be choose a treatment themselves as shown below.
 
 ![](assets/markdown-img-paste-20200813212056132.png)
@@ -137,4 +137,4 @@ In the later sections, you will learn how to modify and test the settings with p
 
 ## Next Topics
 
-* Next: [Learn how to run the examples](Run-and-Test-the-Examples-v5)
+* Next: [Learn how to run the examples](Run-and-Test-the-Examples-v6)

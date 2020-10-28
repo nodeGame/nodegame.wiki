@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Step Callbacks](Step-Callbacks-Functions-v5)
+- follows from: [Step Callbacks](Step-Callbacks-Functions-v6)
 
 ## Overview
 
@@ -29,7 +29,7 @@ data.  Imagine the following common use case:
   the player,
 - the server sends the final payoffs to all players.
 
-Note! As explained in the [client types page](Client-Types-v5), the client-side
+Note! As explained in the [client types page](Client-Types-v6), the client-side
 code goes in file `player.js`, and the server-side code goes in file `logic.js`.
 
 ### Example 1: node.say and node.on.data
@@ -228,4 +228,4 @@ node.on('get.validateInput', function(msg) {
 
 ## Next Topics
 
-* [Match players together and assign them roles](Matching-Roles-Partners-v5) 
+* [Match players together and assign them roles](Matching-Roles-Partners-v6) 

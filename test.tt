@@ -1,0 +1,109 @@
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git checkout -- <file>..." to discard changes in working directory)
+
+	modified:   Cloud/DigitalOcean-Domain-Name.md
+	modified:   Cloud/DigitalOcean-FAQ.md
+	modified:   Cloud/DigitalOcean-SSH-Key.md
+	modified:   Cloud/DigitalOcean-nodeGame-From-Scratch.md
+	modified:   Cloud/HTTPS.md
+	modified:   Cloud/nodeGame-on-DigitalOcean.md
+	modified:   Cloud/nodeGame-on-Heroku.md
+	modified:   Cloud/nodeGame-with-Nginx.md
+	modified:   v6/API/Client-API-v6.md
+	modified:   v6/API/Game-API-v6.md
+	modified:   v6/API/InfoPanel-API-v6.md
+	modified:   v6/API/Matcher-API-v6.md
+	modified:   v6/API/Server-API-v6.md
+	modified:   v6/API/Stager-API-v6.md
+	modified:   v6/API/Table-API-v6.md
+	modified:   v6/API/Timer-API-v6.md
+	modified:   v6/API/Window-API-v6.md
+	modified:   v6/Consent-Form-v6.md
+	modified:   v6/FAQ-v6.md
+	modified:   v6/Migrating-To-v6.md
+	modified:   v6/New-Features-v6.md
+	modified:   v6/Tech/Client-Configuration-v6.md
+	modified:   v6/Tech/Connect-to-Server-v6.md
+	modified:   v6/Tech/Events-v6.md
+	modified:   v6/Tech/Game-Messages-v6.md
+	modified:   v6/Tech/Info-Query-v6.md
+	modified:   v6/Tech/Launcher-v6.md
+	modified:   v6/Tech/Server-Configuration-v6.md
+	modified:   v6/Tech/Synchronization-v6.md
+	modified:   v6/Tech/Write-Custom-Monitor-v6.md
+	modified:   v6/Tutorial/Authorization-Rules-v6.md
+	modified:   v6/Tutorial/Automated-Players-v6.md
+	modified:   v6/Tutorial/Channel-Configuration-v6.md
+	modified:   v6/Tutorial/Client-Types-v6.md
+	modified:   v6/Tutorial/Create-New-Game-v6.md
+	modified:   v6/Tutorial/Data-Exchange-Examples-v6.md
+	modified:   v6/Tutorial/Default-Step-Properties-v6.md
+	modified:   v6/Tutorial/Disconnections-and-Reconnections-v6.md
+	modified:   v6/Tutorial/Event-Listeners-v6.md
+	modified:   v6/Tutorial/Game-Advanced-v6.md
+	modified:   v6/Tutorial/Game-Basics-v6.md
+	modified:   v6/Tutorial/Game-Sequence-v6.md
+	modified:   v6/Tutorial/Game-Setup-v6.md
+	modified:   v6/Tutorial/Getting-Started-v6.md
+	modified:   v6/Tutorial/Go-Live-v6.md
+	modified:   v6/Tutorial/Levels-v6.md
+	modified:   v6/Tutorial/Logging-v6.md
+	modified:   v6/Tutorial/Matching-Roles-Partners-v6.md
+	modified:   v6/Tutorial/Memory-Database-Save-Data-v6.md
+	modified:   v6/Tutorial/Memory-Database-Select-Queries-v6.md
+	modified:   v6/Tutorial/Memory-Database-v6.md
+	modified:   v6/Tutorial/PlayerList-v6.md
+	modified:   v6/Tutorial/PushClients-v6.md
+	modified:   v6/Tutorial/Requirements-Checkings-v6.md
+	modified:   v6/Tutorial/Run-and-Test-the-Examples-v6.md
+	modified:   v6/Tutorial/Settings-and-Treatments-v6.md
+	modified:   v6/Tutorial/Step-Callback-Functions-v6.md
+	modified:   v6/Tutorial/Views-v6.md
+	modified:   v6/Tutorial/Waiting-Room-v6.md
+	modified:   v6/Widgets/Create-New-Widget-v6.md
+	modified:   v6/Widgets/Widget-Steps-v6.md
+	modified:   v6/Widgets/Widgets-Language-v6.md
+	modified:   v6/Widgets/Widgets-Methods-v6.md
+	modified:   v6/Widgets/Widgets-Operations-v6.md
+	modified:   v6/Widgets/Widgets-Options-v6.md
+	modified:   v6/Widgets/Widgets-v6.md
+	modified:   v6/Widgets/widgets/BackButton-Widget-v6.md
+	modified:   v6/Widgets/widgets/BoxSelector-Widget-v6.md
+	modified:   v6/Widgets/widgets/Chat-Widget-v6.md
+	modified:   v6/Widgets/widgets/ChernoffFaces-Widget-v6.md
+	modified:   v6/Widgets/widgets/ChoiceManager-Widget-v6.md
+	modified:   v6/Widgets/widgets/ChoiceTable-Widget-v6.md
+	modified:   v6/Widgets/widgets/ChoiceTableGroup-Widget-v6.md
+	modified:   v6/Widgets/widgets/ContentBox-widget-v6.md
+	modified:   v6/Widgets/widgets/CustomInput-Widget-v6.md
+	modified:   v6/Widgets/widgets/CustomInputGroup-Widget-v6.md
+	modified:   v6/Widgets/widgets/D3-Widget-v6.md
+	modified:   v6/Widgets/widgets/DebugInfo-Widget-v6.md
+	modified:   v6/Widgets/widgets/DebugWall-Widget-v6.md
+	modified:   v6/Widgets/widgets/DisconnectBox-Widget-v6.md
+	modified:   v6/Widgets/widgets/DoneButton-Widget-v6.md
+	modified:   v6/Widgets/widgets/EmailForm-Widget-v6.md
+	modified:   v6/Widgets/widgets/EndScreen-Widget-v6.md
+	modified:   v6/Widgets/widgets/Feedback-Widget-v6.md
+	modified:   v6/Widgets/widgets/LanguageSelector-Widget-v6.md
+	modified:   v6/Widgets/widgets/MoneyTalks-Widget-v6.md
+	modified:   v6/Widgets/widgets/MoodGauge-Widget-v6.md
+	modified:   v6/Widgets/widgets/RiskGauge-Widget-v6.md
+	modified:   v6/Widgets/widgets/SVOGauge-Widget-v6.md
+	modified:   v6/Widgets/widgets/Slider-Widget-v6.md
+	modified:   v6/Widgets/widgets/VisualRound-Widget-v6.md
+	modified:   v6/Widgets/widgets/VisualStage-Widget-v6.md
+	modified:   v6/Widgets/widgets/VisualTimer-Widget-v6.md
+	modified:   v6/nodeGame-Mturk-v6.md
+	modified:   v6/nodeGame-Update-v6.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+	test.tt
+
+no changes added to commit (use "git add" and/or "git commit -a")

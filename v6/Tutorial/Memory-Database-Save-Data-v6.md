@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Memory Database](Memory-Database-Select-Queries-v5)
+- follows from: [Memory Database](Memory-Database-Select-Queries-v6)
 
 ### Saving Memory Database to a File
 
@@ -260,7 +260,7 @@ its methods.
 
 ## Next
 
-* [Learn about the Game Setup file ](Game-Setup-v5)
+* [Learn about the Game Setup file ](Game-Setup-v6)
 
 ## Sources
 

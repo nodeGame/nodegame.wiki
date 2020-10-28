@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Create a New Widget](Create-New-Widget-v5)
+- follows from: [Create a New Widget](Create-New-Widget-v6)
 
 All the text displayed to the user should be parametrized: instead of hardcoding it, make use of the `texts` object to store all your text strings.
 
@@ -74,7 +74,7 @@ node.widget.append('NewWidget', root, {
 
 ## Next
 
-- [Go back to the widgets list](Widgets-v5)
+- [Go back to the widgets list](Widgets-v6)
 
 ## Additional Resources
 

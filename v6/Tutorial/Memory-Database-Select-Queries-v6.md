@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Memory Database](Memory-Database-v5)
+- follows from: [Memory Database](Memory-Database-v6)
 
 ### Querying the Memory Database
 
@@ -173,7 +173,7 @@ memory.bar_A.size(); // 1
 
 ## Next
 
-* [Learn how to save data to file system](Memory-Database-Save-Data-v5)
+* [Learn how to save data to file system](Memory-Database-Save-Data-v6)
 
 ## Sources
 

@@ -42,15 +42,15 @@ A newly instantiated instance of the _Client API_ exposes the
 following properties and objects:
 
 - `node.game`<br>
-  The game being played. It is the most important object of the API, and it controls and executes all the stages and steps of the [game](Game-API-v5).
+  The game being played. It is the most important object of the API, and it controls and executes all the stages and steps of the [game](Game-API-v6).
 - `node.widgets`<br>
-  Creates and manages the [widgets](Widgets-v5).
+  Creates and manages the [widgets](Widgets-v6).
 - `node.window`<br>
-  Manages the user interface. It is an alias to the [Window object](Window-API-v5).
+  Manages the user interface. It is an alias to the [Window object](Window-API-v6).
 - `node.msg`<br>
-  The msg generator to create custom [game messages](Game-Messages-v5).
+  The msg generator to create custom [game messages](Game-Messages-v6).
 - `node.events`<br>
-  The event manager. Registers a executes [event listeners](Event-Listeners-v5).
+  The event manager. Registers a executes [event listeners](Event-Listeners-v6).
 - `node.socket`<br>
   The connection socket to the server.
 - `node.player`<br>
@@ -59,7 +59,7 @@ following properties and objects:
   The configuration values used by setup functions.
 - `node.timer`<br>
   The timer object to create new timers and handle
-  [timing events](Timer-API-v5).
+  [timing events](Timer-API-v6).
 - `node.JSUS` <br>
    Collection of helper functions from the [JSUS package](https://github.com/nodeGame/JSUS), including: randomization and sorting, Latin squares, parsing, and manipulating objects and arrays. Note: in the browser you
    can simply use the `J` reference.
@@ -98,7 +98,7 @@ following properties and objects:
  _Important!_
 The emit method by itself does **NOT** send data to other players or the
 server. However, emitting particular types of events locally triggers other
- event listeners that in turn send the data to the server or other players. Here is a list of existing [events](Events-v5).
+ event listeners that in turn send the data to the server or other players. Here is a list of existing [events](Events-v6).
 
 #### Examples
 
@@ -226,7 +226,7 @@ node.get('myData', 'receiver', function(response) {
 
 
 For the all configuration options accepted by `node.setup` refer to
- the [configuration guide](Client-Configuration-v5).
+ the [configuration guide](Client-Configuration-v6).
 
 After invoking `node.setup`, all settings are stored in the
 `node.conf` object.
@@ -299,9 +299,9 @@ privileges.  They allow to setup, and execute commands on remote
 
 ## Additional Client API pages
 
-- [Stager API](Stager-API-v5)
-- [Matcher API](Matcher-API-v5)
-- [Client API](Client-API-v5)
-- [Game API](Game-API-v5)
-- [Timer API](Timer-API-v5)
-- [Window API](Window-API-v5)
+- [Stager API](Stager-API-v6)
+- [Matcher API](Matcher-API-v6)
+- [Client API](Client-API-v6)
+- [Game API](Game-API-v6)
+- [Timer API](Timer-API-v6)
+- [Window API](Window-API-v6)

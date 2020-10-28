@@ -3,7 +3,7 @@
 
 ## Introduction
 
-The _InfoPanel API_ is a subset of the [Window](Window-API-v5) API. The Info
+The _InfoPanel API_ is a subset of the [Window](Window-API-v6) API. The Info
 Panel is a configurable extra panel at the top of the screen, normally placed
 between header and main frame.
 

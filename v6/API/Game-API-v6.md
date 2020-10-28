@@ -2,7 +2,7 @@
 - version: 5.x
 
 The _Game API_ controls the flow of the game. It is a subset of the
-[Client API](Client-API-v5) and it is accessible through the object
+[Client API](Client-API-v6) and it is accessible through the object
 `node.game`. The most common methods and properties are described
 below.
 
@@ -11,11 +11,11 @@ below.
 - `memory`<br>
    Where the game results are saved. It is a special
    instance of the _NDDB_ database. For more information see the
-   [Memory-Database page](Memory-Database-v5) or the
+   [Memory-Database page](Memory-Database-v6) or the
    [NDDB home page](http://nodegame.github.com/NDDB/).
 - `playerList` | `pl`<br>
    The list of players currently connected. For more information see
-   [Player-List page](PlayerList-v5).
+   [Player-List page](PlayerList-v6).
 - `timer`<br>
    The default game timer containing how much time is left in current step.
 - `settings`<br>
@@ -24,11 +24,11 @@ below.
    The object containing the game sequence.
 - `pushManager`<br>
    The object responsible for making the game keep up with its
-   timer. For more information see the [push-manager page](Push-Manager-v5)
+   timer. For more information see the [push-manager page](Push-Manager-v6)
 - `sizeManager`<br>
    The object responsible for taking actions when the number of
    connected players changes. For more information see the page on
-   [how to handle disconnections](Handling-Disconnections-v5).
+   [how to handle disconnections](Handling-Disconnections-v6).
 
 ### Game methods
 

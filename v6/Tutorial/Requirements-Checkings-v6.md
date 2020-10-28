@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Waiting Room](Waiting-Room-v5)
+- follows from: [Waiting Room](Waiting-Room-v6)
     
 The requirements room is the component responsible for checking the
 technical suitability of an incoming client to play the game.
@@ -121,7 +121,7 @@ The `requirements` object exposes the following methods:
     
 ## Next
 
-* [Authorization Rules](Authorization-Rules-v5)
+* [Authorization Rules](Authorization-Rules-v6)
 
 ## Go Back to 
 

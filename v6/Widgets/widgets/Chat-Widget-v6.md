@@ -3,8 +3,8 @@
 
 ## Illustration
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/chat-widget-monitor.jpeg" alt="Illustration of the Chat widget in the monitor interface." width="300">
-  <img src="http://nodegame.org/images/wiki/v5/chat-widget-client.jpeg" alt="Illustration of the Chat widget from a player's perspective." width="300">
+  <img src="http://nodegame.org/images/wiki/v6/chat-widget-monitor.jpeg" alt="Illustration of the Chat widget in the monitor interface." width="300">
+  <img src="http://nodegame.org/images/wiki/v6/chat-widget-client.jpeg" alt="Illustration of the Chat widget from a player's perspective." width="300">
 
   <br>
   <figcaption>Appearance of the Chat widget.</figcaption>
@@ -100,4 +100,4 @@ var chat2 = node.widgets.append('Chat', root, {
 
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/Chat.js)
-- [List of Widgets](Widgets-v5)
+- [List of Widgets](Widgets-v6)

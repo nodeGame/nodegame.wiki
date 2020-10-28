@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Getting Started](Getting-Started-v5)
+- follows from: [Getting Started](Getting-Started-v6)
 
 ## Create a New Game
 
@@ -26,4 +26,4 @@ As a result, a new game folder named _gamename_ will be created under the nodeGa
 
 ## Next
 
-* [Learn about the files and folders inside a new game](Game-Basics-v5)
+* [Learn about the files and folders inside a new game](Game-Basics-v6)

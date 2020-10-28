@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Step Callback Functions](Step-Callback-Functions-v5)
+- follows from: [Step Callback Functions](Step-Callback-Functions-v6)
 
 The player list is a special object containing the list of all the
 clients _currently connected_ to a game room. It is accessible as a property of the `node.game` object.
@@ -13,9 +13,9 @@ node.game.pl; // Shorthand alias for playerList.
 ### Player vs Logic
 
 For security reason, by default only the logic [client
-type](Client-Types-v5) receive player list updates, while player client types have an empty player list.
+type](Client-Types-v6) receive player list updates, while player client types have an empty player list.
 
-To change this behavior edit the `notify` property inside the [channel configuration file](Channel-Configuration-v5).
+To change this behavior edit the `notify` property inside the [channel configuration file](Channel-Configuration-v6).
 
 ### Player List updates
 
@@ -128,7 +128,7 @@ methods are available to the player list ast well.
 
 ## Next
 
-* [Memory Database](Memory-Database-v5)
+* [Memory Database](Memory-Database-v6)
 
 ## Sources
 

@@ -3,8 +3,8 @@
 
 ## Illustration
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/VisualTimer.png" alt="Illustration of the VisualTimer widget when timing.">
-  <img src="http://nodegame.org/images/wiki/v5/VisualTimerWaiting.png" alt="Illustration of the VisualTimer widget when waiting.">
+  <img src="http://nodegame.org/images/wiki/v6/VisualTimer.png" alt="Illustration of the VisualTimer widget when timing.">
+  <img src="http://nodegame.org/images/wiki/v6/VisualTimerWaiting.png" alt="Illustration of the VisualTimer widget when waiting.">
 
   <br>
   <figcaption>Appearance of the VisualTimer widget before and after waiting has started.</figcaption>
@@ -26,7 +26,7 @@ It is responsive to `PAUSE` and `RESUME` events.
 - **waitBoxOptions**: an option object to be passed to `TimerBox`.
 - **mainBoxOptions**: an option object to be passed to `TimerBox`.
 
-Any options that can be passed to a [GameTimer](Timer-API-v5) object is
+Any options that can be passed to a [GameTimer](Timer-API-v6) object is
 available. In particular:
 
 - **milliseconds**: total number of milliseconds for countdown; if undefined the
@@ -79,4 +79,4 @@ var visualTimer = node.widgets.append('VisualTimer', root);
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/VisualTimer.js)
-- [List of Widgets](Widgets-v5)
+- [List of Widgets](Widgets-v6)

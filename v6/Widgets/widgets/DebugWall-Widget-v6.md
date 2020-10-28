@@ -3,7 +3,7 @@
 
 ## Illustration
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/debug-wall-widget.jpeg" alt="Illustration of the
+  <img src="http://nodegame.org/images/wiki/v6/debug-wall-widget.jpeg" alt="Illustration of the
   DebugWall widget.">
 
   <br>
@@ -39,4 +39,4 @@ var chat = node.widgets.append('DebugWall', root);
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/DebugWall.js)
-- [List of Widgets](Widgets-v5)
+- [List of Widgets](Widgets-v6)

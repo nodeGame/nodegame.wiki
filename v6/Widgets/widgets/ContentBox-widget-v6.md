@@ -13,7 +13,7 @@ used as a widget step.
 
 - **content**: some content to be displayed (support HTML tags).
 
-- **hint**: a hint text below content (support HTML tags). From v5.9+
+- **hint**: a hint text below content (support HTML tags). From v6.9+
 
 ## Main methods
 
@@ -44,4 +44,4 @@ None.
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/ContentBox.js)
-- [List of Widgets](Widgets-v5)
+- [List of Widgets](Widgets-v6)

@@ -3,7 +3,7 @@
 
 ## Illustration
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/disconnect-box-widget.jpeg" alt="Illustration of the
+  <img src="http://nodegame.org/images/wiki/v6/disconnect-box-widget.jpeg" alt="Illustration of the
   DisconnectBox widget.">
 
   <br>
@@ -49,4 +49,4 @@ var disc = node.widgets.append('DisconnectBox', root, {
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/DisconnectBox.js)
-- [List of Widgets](Widgets-v5)
+- [List of Widgets](Widgets-v6)

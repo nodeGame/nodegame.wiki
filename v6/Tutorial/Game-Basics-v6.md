@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Create New Game](Create-New-Game-v5)
+- follows from: [Create New Game](Create-New-Game-v6)
 
 ## Directory Structure: Basic
 
@@ -24,7 +24,7 @@ Advanced:
 
 In this basic guide we focus only on the items in bold, they are
 enough to get you started. For information about the other folders and
-files refers to the [Game Advanced](Game-Advanced-v5) guide.
+files refers to the [Game Advanced](Game-Advanced-v6) guide.
 
 ### game/ folder
 
@@ -44,13 +44,13 @@ Below we give a brief overview, but we will come back with more details at later
 
 The `game.settings` file contains all the game variables. Examples of
 game variables are: the timer for each step, the number of coins to win, or the exchange rate between experimental coins and some real world currency. Variables can be grouped together to create treatments. More details in the
-[settings and treatments page](Settings-and-Treatments-v5).
+[settings and treatments page](Settings-and-Treatments-v6).
 
 #### game.stages.js
 
 The `game.stages` file defines the _sequence_ of stages and steps
 of the game. More details in the
-[game sequence page](Game-Sequence-v5).
+[game sequence page](Game-Sequence-v6).
 
 #### game.setup.js
 
@@ -80,7 +80,7 @@ Each client type must be saved in its own file that determines also
 the name of the client type, that is the `player` client type is saved
 in the `player.js` file.
 
-For more details, refer to the [client types page](Client-Types-v5).
+For more details, refer to the [client types page](Client-Types-v6).
 
 ### The public/ folder
 
@@ -100,7 +100,7 @@ For instance, adding a `lib/` folder inside `public/` will overshadow the nodeGa
 #### Views
 
 If you wish to create HTML pages dynamically, for example go customize
-the language of each page, you may use [views](Views-v5), which are explained in the advanced guide.
+the language of each page, you may use [views](Views-v6), which are explained in the advanced guide.
 
 ### The waitroom/ folder
 
@@ -109,9 +109,9 @@ settings.
 
 The `waitingroom.settings.js` file controls the behavior of the
 waiting room. The full list of options is described in the
-[Waiting Room](Waiting-Room-v5) page.
+[Waiting Room](Waiting-Room-v6) page.
 
 
 ## Next
 
-* [Define game variables and treatments](Settings-and-Treatments-v5)
+* [Define game variables and treatments](Settings-and-Treatments-v6)

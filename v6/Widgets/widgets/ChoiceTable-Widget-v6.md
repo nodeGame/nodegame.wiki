@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/choice-table-widget.jpg" alt="Illustration of the ChoiceTable widget">
+  <img src="http://nodegame.org/images/wiki/v6/choice-table-widget.jpg" alt="Illustration of the ChoiceTable widget">
   <br>
   <figcaption>The ChoiceTable widget can keep one or multiple options
   selected at the same.</figcaption>
@@ -25,7 +25,7 @@ selectable choice.
     first element is the value (string or number), and the second one
     is the display (string, number or HTML element). However, if a
     custom `renderer` function is defined there are no restriction on
-    the format of choices. As of nodeGame v5.6.4+, choices can also
+    the format of choices. As of nodeGame v6.6.4+, choices can also
     contain objects of the type: `{ value: 'x', display: 'y' }`.
 
 - **requiredChoice**: how many choices must selected (TRUE=1); this is
@@ -56,7 +56,7 @@ selectable choice.
     if 'string', the text will be added inside the textarea.
 
 - **timeFrom**: The timestamp as recorded by
-    [`node.timer.setTimestamp`](Timer-API-v5) or FALSE, to measure
+    [`node.timer.setTimestamp`](Timer-API-v6) or FALSE, to measure
     absolute time for current choice. Default: from the beginning of
     current step.
 
@@ -93,7 +93,7 @@ selectable choice.
   operations and finally calling the custom onclick listener.
 
   - **oneTimeClick**: If TRUE, a selected choice is immediately deselected;
-  useful to create a buttons group. Default: FALSE. From v5.8.1+
+  useful to create a buttons group. Default: FALSE. From v6.8.1+
 
 ## Main methods
 
@@ -220,5 +220,5 @@ ageForm.getValues();
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/ChoiceTable.js)
-- [ChoiceTableGroup](ChoiceTableGroup-Widget-v5)
-- [List of Widgets](Widgets-v5)
+- [ChoiceTableGroup](ChoiceTableGroup-Widget-v6)
+- [List of Widgets](Widgets-v6)

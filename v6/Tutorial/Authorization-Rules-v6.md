@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Requirements Checkings](Requirements-Checkings-v5)
+- follows from: [Requirements Checkings](Requirements-Checkings-v6)
 
 Authorization rules are optional, but highly recommended for online
 experiments. Rules are defined in the folder `auth/`, in files:
@@ -128,7 +128,7 @@ The monitor address is:
 
 
 (where id and password are as specified in file
-[channel.credentials.js](https://github.com/nodeGame/nodegame/wiki/Channel-Configuration-v5#file-channelcredentialsjs)).
+[channel.credentials.js](https://github.com/nodeGame/nodegame/wiki/Channel-Configuration-v6#file-channelcredentialsjs)).
 
 
 ### Codes format
@@ -218,7 +218,7 @@ module.exports = function(auth) {
 
 ## Next
 
-* [Levels](Levels-v5)
+* [Levels](Levels-v6)
 
 ## Go Back to
 

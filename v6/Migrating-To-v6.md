@@ -18,4 +18,4 @@
 
 ## Next Topics
 
-Next: [Start the Tutorial v5](Getting-Started-v5)
+Next: [Start the Tutorial v6](Getting-Started-v6)

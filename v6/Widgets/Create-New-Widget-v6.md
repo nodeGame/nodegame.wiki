@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Widget-Steps](Widget-Steps-v5)
+- follows from: [Widget-Steps](Widget-Steps-v6)
 
 New widgets are created by registering a class to the widgets
 collection `node.widgets`. See the example below.
@@ -115,4 +115,4 @@ from `public/index.htm`:
 
 ## Next
 
-- [Learn about the texts object](Widgets-Language-v5)
+- [Learn about the texts object](Widgets-Language-v6)

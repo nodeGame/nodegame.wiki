@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Event Listeners](Event-Listeners-v5)
+- follows from: [Event Listeners](Event-Listeners-v6)
 
 The waiting room is the component responsible for dispatching new
 games when certain criteria are met. It is highly configurable, and
@@ -219,7 +219,7 @@ their still responsive.
 
 ## Next
 
-* [Game Advanced](Game-Advanced-v5)
+* [Game Advanced](Game-Advanced-v6)
 
 ## Sources
 

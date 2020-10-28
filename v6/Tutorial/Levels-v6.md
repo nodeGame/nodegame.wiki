@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from:  [Authorization Rules](Authorization-Rules-v5)
+- follows from:  [Authorization Rules](Authorization-Rules-v6)
 
 ## Overview
 
@@ -29,7 +29,7 @@ The client sends a message to the logic:
 node.say('level_done');
 ```
 
-Upon receiving it, the logic uses the [Server API](Server-API-v5)
+Upon receiving it, the logic uses the [Server API](Server-API-v6)
 to move the client to next room (usually the waiting room of the next
 level).
 
@@ -52,4 +52,4 @@ Levels in the `levels/` folder inherit all the settings and treatments from the 
 
 ## Next
 
-* [Automated Players](Automated-Players-v5)
+* [Automated Players](Automated-Players-v6)

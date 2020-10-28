@@ -1,9 +1,9 @@
 - status: complete
 - version: 5.x
-- follows from: [PlayerList](PlayerList-v5)
+- follows from: [PlayerList](PlayerList-v6)
 
 The memory database is available under `node.game.memory` of
-the logic [client type](Client-Types-v5).
+the logic [client type](Client-Types-v6).
 
 The memory database is an instance of the [NDDB](https://github.com/nodeGame/NDDB) database and inherits all its methods.
 
@@ -57,7 +57,7 @@ memory.size(); // 5 (4 items from previous examples, and 1 new one).
 
 ## Next
 
-* [Learn how to query the database](Memory-Database-Select-Queries-v5)
+* [Learn how to query the database](Memory-Database-Select-Queries-v6)
 
 ## Sources
 

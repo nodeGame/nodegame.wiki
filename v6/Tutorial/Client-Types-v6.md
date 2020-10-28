@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Game-Sequence](Game-Sequence-v5)
+- follows from: [Game-Sequence](Game-Sequence-v6)
 
 ## Overview
 
@@ -32,7 +32,7 @@ Each client type is defined in a separate file inside the
 
 Client types are constructed by adding step properties to the "empty"
 stages and steps created in the game sequence and available through
-the [stager](Stager-API-v5).
+the [stager](Stager-API-v6).
 
 ### Defining a client type
 
@@ -129,8 +129,8 @@ stager.setOnInit(function() {
 
 ## Next
 
-[Default Step Properties](Default-Step-Properties-v5)
+[Default Step Properties](Default-Step-Properties-v6)
 
 ## See Also
 
-- The full [Stager API](Stager-API-v5)
+- The full [Stager API](Stager-API-v6)

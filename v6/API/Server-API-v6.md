@@ -3,7 +3,7 @@
 
 ## Overview
 
-All logic [client types](Client-Types-v5) have access to the _Game
+All logic [client types](Client-Types-v6) have access to the _Game
 Room_ object in which they are instantiated. This object, in turn,
 contains a reference to the _Channel_ object in which it is embedded.
 
@@ -233,8 +233,8 @@ which makes it useful for testing.
 
 #### Bots
 
-To connect a bot of [client type](Client-Types-v5) equal to 'bot' to
-the [waiting room](Waiting-Room-v5):
+To connect a bot of [client type](Client-Types-v6) equal to 'bot' to
+the [waiting room](Waiting-Room-v6):
 
 ```javascript
 channel.connectBot();
@@ -293,7 +293,7 @@ channel.connectBot({
 
     // Setup:
 
-    // This object is passed to `node.setup`, see Client-Configuration-v5.
+    // This object is passed to `node.setup`, see Client-Configuration-v6.
     setup: {
        // This also updates settings object passed in client type function.
        settings: { foo: 'bar' } // node.game.settings.foo = 'bar'.
@@ -303,8 +303,8 @@ channel.connectBot({
 
 #### Phantoms
 
-To connect a phantom of [client type](Client-Types-v5) equal to
-'autoplay' to the [requirements room](Requirements-Checkings-v5):
+To connect a phantom of [client type](Client-Types-v6) equal to
+'autoplay' to the [requirements room](Requirements-Checkings-v6):
 
 ```javascript
 channel.connectPhantom();

@@ -1,10 +1,10 @@
 - status: complete
 - version: 5.x
-- follows from: [Step Callback Functions](Step-Callback-Functions-v5)
+- follows from: [Step Callback Functions](Step-Callback-Functions-v6)
 
 ## Overview
 
-Sometimes, the same [client type](Client-Types-v5) in the same step
+Sometimes, the same [client type](Client-Types-v6) in the same step
 should behave differently depending on the _role_ that each player
 assumes in that particular game step.
 
@@ -16,7 +16,7 @@ the other one is waiting to receive it (role = 'RESPONDENT').
 
 It is possible to define roles and to automatically assign them (_only
 matching in pairs is currently supported_) by adding properties to
-game steps using the [stager API](Stager-API-v5), as explained in the
+game steps using the [stager API](Stager-API-v6), as explained in the
 code examples below.
 
 
@@ -253,8 +253,8 @@ Other useful API methods include:
 
 ## Next Topics
 
-* [Have a closer look at how the player list works](PlayerList-v5)
+* [Have a closer look at how the player list works](PlayerList-v6)
 
 ## See Also
 
-* [Matcher API](Matcher-API-v5)
+* [Matcher API](Matcher-API-v6)

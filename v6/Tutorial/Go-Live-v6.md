@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Logging](Logging-v5)
+- follows from: [Logging](Logging-v6)
 
 ## Overview
 
@@ -16,7 +16,7 @@ provided.
 #### Informed Consent
 
 Have you already inserted an inform consent page in your experiment?
-If not, you can use one of the [default templates](Consent-Form-v5).
+If not, you can use one of the [default templates](Consent-Form-v6).
 
 #### Channel Options
 
@@ -39,14 +39,14 @@ file and type the name of the aliases inside the `alias` field. Alternatively yo
 then reconnects are put back into their old game room (instead of the waiting
 room). To enable reconnection set `enableReconnections` equal to true. Depending
 on the design of your game, you might have to write a custom [reconnection
-handler](Handling-Disconnections-v5). Reconnection also requires authorization
+handler](Handling-Disconnections-v6). Reconnection also requires authorization
 to be enabled and properly configured (see below).
 
 - **Disable Channel Query Parameters.** Channel query parameters (also called
 socket-io query parameters) are passed as extra parameters along the url of the
 nodeGame server. They instruct a nodeGame channel to setup the incoming
 connection in a given way, for example defining [the client type and connecting
-room](Channel-Configuration-v5#sioquery).  Channel query parameters should be
+room](Channel-Configuration-v6#sioquery).  Channel query parameters should be
 disabled when running experiments online (remember you can still add
 computer-controlled players from the monitor interface), while they might be
 kept on in the lab as long the browser runs in kiosk mode (see point 3. of this
@@ -54,7 +54,7 @@ list). To disable channel query parameters set `sioQuery = false`.
 
 - **Change the default admin endpoint.** If you are running an online game, you
 should change the administrative endpoint from `/admin` to something else; to do
-so set `adminServer = '/myendpoint'`. See the [Game Advanced](Game-Advanced-v5)
+so set `adminServer = '/myendpoint'`. See the [Game Advanced](Game-Advanced-v6)
 page for details.
 
 
@@ -68,7 +68,7 @@ debugging the application, but undesirable in production mode. To disable debug
 mode set `setup.debug = false` (assuming that the name of your returning
 variable is `setup`).
 
-- **Set the verbosity level of the clients.** Clients [log](Logging-v5) a lot
+- **Set the verbosity level of the clients.** Clients [log](Logging-v6) a lot
 of information while running a game. It is usually a good idea to hide away this
 information from end-users for two reasons: to prevent malicious usage of such
 information, and also because excessive console printing can lower the game
@@ -132,7 +132,7 @@ In file `auth/auth.settings.js`:
 - **Specify authorization rules.** When authorization is on, only one tab per
 browser is allowed to connect to the game. Connecting a second tab will
 disconnect the previous one. To enable authorization set `enabled` equal to true
-and specify an [authorization mode](Authorization-Rules-v5). When authorization
+and specify an [authorization mode](Authorization-Rules-v6). When authorization
 is enabled, all players must connect through the address
 `http://yourserver/yourgame/auth/id/password`, where id and password are as you
 specified in your codes list.
@@ -174,7 +174,7 @@ In file `requirements/requirements.settings.js`:
   features ](https://www.w3schools.com/Js/js_es6.asp), you should set
   the ES6 flag to true; if your experiment requires multimedia
   content, you could play a video file and asking for its content. See
-  all the options [here](Requirements-Checkings-v5).
+  all the options [here](Requirements-Checkings-v6).
 
 
 #### Your Game Code
@@ -186,7 +186,7 @@ has expired. If still unresponsive, clients are forced to
 disconnect. To enable, add `pushClients: true` to all the steps and/or
 stages of the game sequence where you would like the logic to execute
 this feature. Read about [custom pushClients
-settings](PushClients-v5).
+settings](PushClients-v6).
 
 
 - **Clean up your code.** Make sure to remove all `debugger`
@@ -210,7 +210,7 @@ If you are running only one game on your nodeGame server, it is a good idea to r
 
 - **Edit server setting.** Inside the installation folder of nodeGame, find file `conf/servernode.js` and set `servernode.homePage = false` and `servernode.port = 80`.
 
-- **Check the player endpoint.** Locate the file where you establish the connection to the nodeGame server. This is usually `public/js/index.js`. Find the line containing the statement `node.connect` and make sure that the connect parameter matches the player endpoint of your game. The player endpoint is usually equal to the name of your game, but you can change it in the [channel settings](Channel-Configuration-v5). For instance, if your game name is `yourgame`, the connect line should be:
+- **Check the player endpoint.** Locate the file where you establish the connection to the nodeGame server. This is usually `public/js/index.js`. Find the line containing the statement `node.connect` and make sure that the connect parameter matches the player endpoint of your game. The player endpoint is usually equal to the name of your game, but you can change it in the [channel settings](Channel-Configuration-v6). For instance, if your game name is `yourgame`, the connect line should be:
 
     `node.connect('/yourgame');`
 
@@ -220,7 +220,7 @@ If you are running only one game on your nodeGame server, it is a good idea to r
 
     `node launcher.js --default yourgame`
 
-More launcher options [here](Launcher-v5).
+More launcher options [here](Launcher-v6).
 
 #### Keep Your Server Up and Running
 

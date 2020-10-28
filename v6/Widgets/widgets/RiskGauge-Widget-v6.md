@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/risk-gauge.png" alt="Illustration of the SVOGauge widget">
+  <img src="http://nodegame.org/images/wiki/v6/risk-gauge.png" alt="Illustration of the SVOGauge widget">
   <br>
   <figcaption>Measurament of risk preferences with the Holt and Laury
   method (only first 3 choices displayed).</figcaption>
@@ -20,14 +20,14 @@ elicitations methods available (gauges):
 href="https://www.aeaweb.org/articles?id=10.1257/000282802762024700"
 target="_blank">Holt and Laury (2005)</a>.
 
-- _"Bomb"_ (v5.12.0+): a decision on how many boxes to open, but one could be a bomb. Reference: <a href="https://link.springer.com/article/10.1007/s11166-013-9170-z" target="_blank">Crosetto and Filippin (2013)</a>.
+- _"Bomb"_ (v6.12.0+): a decision on how many boxes to open, but one could be a bomb. Reference: <a href="https://link.springer.com/article/10.1007/s11166-013-9170-z" target="_blank">Crosetto and Filippin (2013)</a>.
 
 
 ## Main Options
 
 ### Holt and Laury
 
-Options available from v5.6.2+:
+Options available from v6.6.2+:
 
 - **values**: array of values using to create the Holt and Laury
   lotteries. Default: [ 2, 1.6, 3.85, 0.1 ].
@@ -255,4 +255,4 @@ risk.getValues();
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/RiskGauge.js)
-- [List of Widgets](Widgets-v5)
+- [List of Widgets](Widgets-v6)

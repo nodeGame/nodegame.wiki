@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/end-screen-widget.jpeg" alt="Illustration of the EndScreen widget">
+  <img src="http://nodegame.org/images/wiki/v6/end-screen-widget.jpeg" alt="Illustration of the EndScreen widget">
 </figure>
 
 ## Introduction
@@ -86,9 +86,9 @@ stager.extendStep('end', {
 });
 ```
 
-The full options for the `gameRoom.computeBonus` are available [here](Server-API-v5).
+The full options for the `gameRoom.computeBonus` are available [here](Server-API-v6).
 
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/EndScreen.js)
-- [List of Widgets](Widgets-v5)
+- [List of Widgets](Widgets-v6)

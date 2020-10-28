@@ -3,7 +3,7 @@
 
 ## Illustration
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/custominput-group.png" alt="Illustration of the CustomInput type 'date' widget">
+  <img src="http://nodegame.org/images/wiki/v6/custominput-group.png" alt="Illustration of the CustomInput type 'date' widget">
   <br>
   <figcaption>CustomInputGroup used to measure preferences for social mobility.</figcaption>
 </figure>
@@ -11,7 +11,7 @@
 ## Introduction
 
 The CustomInputGroup widget groups together and handles multiple
-  [CustomInput](CustomInput-Widget-v5] widgets.
+  [CustomInput](CustomInput-Widget-v6] widgets.
   
 ## Main Options
 
@@ -31,7 +31,7 @@ The CustomInputGroup widget groups together and handles multiple
 - **oninput**: A callback called when any input is changed. It 
   It is executed after validation of the input, and receives three
   input parameters: the result of the input validation (see
-  [CustomInput](CustomInput-Widget-v5), a reference to the CustomInput
+  [CustomInput](CustomInput-Widget-v6), a reference to the CustomInput
   object, and a reference to this widget. 
   
 - **validation**: A validation callback for all inputs. By default, it
@@ -56,7 +56,7 @@ The CustomInputGroup widget groups together and handles multiple
 - **setValues(opts)** Sets the values of the form. Available options:
   
     - **items**: The array of values for each custom input (see
-  `setValues` options for [CustomInput](CustomInput-Widget-v5)).
+  `setValues` options for [CustomInput](CustomInput-Widget-v6)).
     - **textarea**: Value for the textarea.
         
     If not option is specified, a completely random value consistent with the
@@ -198,5 +198,5 @@ somo.getValues();
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/CustomInputGroup.js)
-- [Custom Input Widget](CustomInput-Widget-v5)
-- [List of Widgets](Widgets-v5)
+- [Custom Input Widget](CustomInput-Widget-v6)
+- [List of Widgets](Widgets-v6)

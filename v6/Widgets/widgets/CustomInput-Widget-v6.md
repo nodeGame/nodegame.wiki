@@ -3,11 +3,11 @@
 
 ## Illustration
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/custominput-date-widget.jpeg" alt="Illustration of the CustomInput type 'date' widget">
+  <img src="http://nodegame.org/images/wiki/v6/custominput-date-widget.jpeg" alt="Illustration of the CustomInput type 'date' widget">
   <br>
-    <img src="http://nodegame.org/images/wiki/v5/custominput-zip-widget.jpeg" alt="Illustration of the CustomInput type 'us_city_state_zip' widget">
+    <img src="http://nodegame.org/images/wiki/v6/custominput-zip-widget.jpeg" alt="Illustration of the CustomInput type 'us_city_state_zip' widget">
   <br>
-    <img src="http://nodegame.org/images/wiki/v5/custominput-list-widget.jpeg" alt="Illustration of the CustomInput type 'list' widget">
+    <img src="http://nodegame.org/images/wiki/v6/custominput-list-widget.jpeg" alt="Illustration of the CustomInput type 'list' widget">
   <br>
   <figcaption>CustomInput widgets formatting a date, a US city, state,
   and ZIP code, and a list of languages.</figcaption>
@@ -172,4 +172,4 @@ ageForm.getValues();
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/CustomInput.js)
-- [List of Widgets](Widgets-v5)
+- [List of Widgets](Widgets-v6)

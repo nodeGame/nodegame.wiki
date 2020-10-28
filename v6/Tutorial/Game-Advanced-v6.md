@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Game Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v5#directory_structure)
+- follows from: [Game Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v6#directory_structure)
 
 ## Directory Structure
 
@@ -24,7 +24,7 @@ Advanced:
 * **package.json**
 
 In this advanced guide we focus on the items in bold. The other items
-were covered in the [Game Basics](Game-Basics-v5) page.
+were covered in the [Game Basics](Game-Basics-v6) page.
 
 ### channel/ folder
 
@@ -38,13 +38,13 @@ experiment:
     http://localhost:8080/myexperiment/        
 
 For further details and configuration options read the
-[channel configuration](Channel-Configuration-v5) page.
+[channel configuration](Channel-Configuration-v6) page.
 
 ### auth/ folder
 
 This folder contains the authorization rules for the channel. The
 authorization is cookie-based and details and configuration are
-explained [here](Authorization-Rules-v5).
+explained [here](Authorization-Rules-v6).
 
 
 ### requirements/ folder
@@ -53,7 +53,7 @@ The files in this folder specify the technical requirements for
 accessing the channel. Some basic features of the browser are checked,
 as well as the connection speed. It is possible to specify custom
 requirements as well. Details and configuration are explained
-[here](Requirements-Checkings-v5).
+[here](Requirements-Checkings-v6).
 
 
 ### data/ folder
@@ -73,7 +73,7 @@ Templates are [jade](http://jade-lang.com/) files which define the
 structure of the page. Contexts contain the variables used to fill in
 the content of the templates.
 
-For a full guide about how to create views see the [Views](Views-v5)
+For a full guide about how to create views see the [Views](Views-v6)
 page.
 
 ### levels/ folder
@@ -85,7 +85,7 @@ first part where participants do not interact with each other, but
 they only answer some survey questions. Only in part 2, they would
 reach a waiting room and form groups for synchronous play. Using game levels may reduce the dropout rate in later parts where synchronous play is happening.  
 
-Read more about [levels](Levels-v5).
+Read more about [levels](Levels-v6).
 
 ### package.json
 
@@ -118,9 +118,9 @@ The property `card` inside package.json controls how the game is visualized in t
 
 ## Next
 
-* [Channel Configuration](Channel-Configuration-v5)
+* [Channel Configuration](Channel-Configuration-v6)
 
 ## Go Back to
 
 * [Home](Home)
-- [Game Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v5#directory_structure)
+- [Game Basics](https://github.com/nodeGame/nodegame/wiki/Game-Basics-v6#directory_structure)

@@ -3,7 +3,7 @@
 
 ## Illustration
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/LanguageSelector.png" alt="Illustration of the LanguageSelector widget.">
+  <img src="http://nodegame.org/images/wiki/v6/LanguageSelector.png" alt="Illustration of the LanguageSelector widget.">
   <br>
   <figcaption>Appearance of the LanguageSelector widget when two
   languages are available.</figcaption>
@@ -49,4 +49,4 @@ var moneyTalks = node.widgets.append('LanguageSelector', root);
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/LanguageSelector.js)
-- [List of Widgets](Widgets-v5)
+- [List of Widgets](Widgets-v6)

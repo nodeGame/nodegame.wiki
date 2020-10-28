@@ -1,6 +1,6 @@
 - status: complete
 - version: 5.x
-- follows from: [Client Types](Client-Types-v5)
+- follows from: [Client Types](Client-Types-v6)
 
 ## Default Step Properties
 
@@ -97,8 +97,8 @@ stager.extendStage('game', {
 
 ## Next
 
-[Step Callback Functions](Step-Callback-Functions-v5)
+[Step Callback Functions](Step-Callback-Functions-v6)
 
 ## See Also
 
-- The full [Stager API](Stager-API-v5)
+- The full [Stager API](Stager-API-v6)

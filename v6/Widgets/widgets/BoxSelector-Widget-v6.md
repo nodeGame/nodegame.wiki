@@ -3,9 +3,9 @@
 
 ## Illustration
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/box-selector-widget-closed.jpeg" alt="Illustration of the
+  <img src="http://nodegame.org/images/wiki/v6/box-selector-widget-closed.jpeg" alt="Illustration of the
   BoxSelector widget closed.">
-  <img src="http://nodegame.org/images/wiki/v5/box-selector-widget-opened.jpeg" alt="Illustration of the
+  <img src="http://nodegame.org/images/wiki/v6/box-selector-widget-opened.jpeg" alt="Illustration of the
   BoxSelector widget once clicked, displaying contained items.">
   <br>
   <figcaption>Appearance of the BoxSelector widget.</figcaption>
@@ -67,4 +67,4 @@ bs.addItem({ id: 3, text: 'Option 3' });
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/BoxSelector.js)
-- [List of Widgets](Widgets-v5)
+- [List of Widgets](Widgets-v6)

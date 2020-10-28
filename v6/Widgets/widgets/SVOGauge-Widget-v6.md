@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/v5/svo-gauge-widget.jpeg" alt="Illustration of the SVOGauge widget">
+  <img src="http://nodegame.org/images/wiki/v6/svo-gauge-widget.jpeg" alt="Illustration of the SVOGauge widget">
   <br>
   <figcaption>The SVOGauge measures the Social Value Orientation
   (S.V.O.).</figcaption>
@@ -68,4 +68,4 @@ svo.getValues();
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/SVOGauge.js)
-- [List of Widgets](Widgets-v5)
+- [List of Widgets](Widgets-v6)
