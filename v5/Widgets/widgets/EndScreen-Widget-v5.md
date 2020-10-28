@@ -101,8 +101,8 @@ stager.extendStep('end', {
             //
             // The values for  each column are extracted from the
             // client objects in the registry, property names are
-            // matched exactly. 
-            // 
+            // matched exactly.
+            //
             // nodeGame 5.8.0+
             // Furthermore, it is possible to
             // specify a different property name by passing an array,
@@ -125,7 +125,7 @@ stager.extendStep('end', {
             // fields are added:
             // [ 'disconnected', 'disconnectedStage' ].
             //
-            header: [ 
+            header: [
                 'id', [ 'type', 'clientType' ], 'win',
                 [ 'approve', item => !item.disconnected ]
             ],
@@ -192,13 +192,13 @@ stager.extendStep('end', {
             // printout and dump file.
             // Default: false
             addDisconnected: true,
-            
+
             // nodeGame 5.8.0+
             // If TRUE, it forces writing AMT columns into dump file,
             // if FALSE, it prevents it.
             // Default: undefined.
             amt: true
-            
+
         });
 
         // Do something with eventual incoming data from EndScreen.

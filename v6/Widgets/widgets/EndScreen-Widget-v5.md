@@ -42,50 +42,23 @@ game.
 *Inside player.js:*
 
 ```js
-// EndScreen in a Widget Step at the end of the game.
-stager.extendStep('end', {
-    donebutton: false,
-    frame: 'end.htm',
-    widget: {
-        name: 'EndScreen',
-        root: "body",
-        options: {
-            title: false, // Disable title for seamless Widget Step.
-            panel: false, // No border around.
-            showEmailForm: true,
-            showFeedbackForm: true,
-            email: {
-                texts: {
-                    label: 'Enter your email (optional):',
-                    errString: 'Please enter a valid email and retry'
-                }
-            },
-            feedback: { minLength: 50 }
-        }
-    }
+stager.extendStep('endgame', {
+    // Widget-step.
+    widget: 'EndScreen'
 });
 ```
 
 *Inside logic.js:*
 
 First, you need to keep track of earnings updating the `win` property
-of each client. Clients are stored in the channel's registry, and
-information is kept even after a disconnection.
+of each client in the registry.
 
 ```javascript
 // Let us assume that the player '1234' got a payoff of 10 this round
-var payoff = 10;
-var playerId = '1234';
-var client = channel.registry.getClient(playerId);
-// For nodeGame <= 5.6.1 you need to check if the win property is defined.
-if ('undefined' === typeof client.win) {
-    client.win = payoff;
-}
-else {
-    client.win += payoff;
-}
+let payoff = 10;
+let playerId = '1234';
+gameRoom.updateWin(playerId, payoff);
 ```
-
 At the end of the game, you can call the `computeBonus` method of the
 `gameRoom` object. This method will send the current value of the
 `win` property to the corresponding player and save a file with all
@@ -93,124 +66,27 @@ the values inside the data directory.
 
 ```js
 stager.extendStep('end', {
+    init: function() {
+
+        // Feedback.
+        memory.view('feedback').save('feedback.csv', {
+            header: [ 'timestamp', 'player', 'feedback' ],
+            keepUpdated: true
+        });
+
+        // Email.
+        memory.view('email').save('email.csv', {
+            header: [ 'timestamp', 'player', 'email' ],
+            keepUpdated: true
+        });
+    },
     cb: function() {
-        // All available options shown here.
-        gameRoom.computeBonus({
-
-            // The names of the columns in the dump file.
-            //
-            // The values for  each column are extracted from the
-            // client objects in the registry, property names are
-            // matched exactly. 
-            // 
-            // nodeGame 5.8.0+
-            // Furthermore, it is possible to
-            // specify a different property name by passing an array,
-            // instead of a string, where the first element is the
-            // name of the column in the dump file, and the second
-            // element is the name of the property in the client object.
-            // It is also possible to pass a function as second
-            // element, and in this case the return value is written
-            // to file.
-            //
-            // The default names included depend on other options.
-            // Default: [ 'id' 'type', 'bonus' ].
-            //
-            // If `amt` option is true or AMT information is found,
-            // the following fields are added:
-            // [ 'workerid', 'hitid', 'assignmentid', 'access',
-            //   'exit', 'approve', 'reject' ];
-            //
-            // If `addDisconnected` option is true, the following
-            // fields are added:
-            // [ 'disconnected', 'disconnectedStage' ].
-            //
-            header: [ 
-                'id', [ 'type', 'clientType' ], 'win',
-                [ 'approve', item => !item.disconnected ]
-            ],
-
-            // DEPRECATED 5.8.0+
-            // The name of the keys in the registry object from which
-            // the values for the dump file are taken.
-            // Default: equal to header.
-            //
-            headerKeys: [ 'id', 'clientType', 'WorkerId',
-                          'HITId', 'AssignmentId', 'ExitCode', 'win' ],
-
-            // If different from 1, the bonus is multiplied by the exchange
-            // rate, and a new property named (winProperty+'Raw') is added.
-            // Default: (settings.EXCHANGE_RATE || 1)
-            exchangeRate: 1,
-
-            // The name of the property holding the bonus.
-            // Default: 'win'
-            winProperty: 'win',
-
-            // The decimals included in the bonus (-1 = no rounding)
-            // Default: 2
-            winDecimals: 2,
-
-            // If a property is missing, this value is used instead.
-            // Default: 'NA'
-            missing: 'NA'
-
-            // If set, this callback can manipulate the bonus object
-            // before sending it.
-            // Default: undefined
-            cb: function(o) { o.win = o.win + 1 },
-
-            // If TRUE, sends the computed bonus to each client
-            // Default: true
-            say: true,
-
-            // If TRUE, writes a 'bonus.csv' file.
-            // Default: true
-            dump: true,
-
-            // If TRUE, it appends to an existing file (if found).
-            // Default: false
-            append: true,
-
-            // An optional callback function to filter out clients
-            // Default: undefined
-            filter: function(client) {
-                return true; // keeps the client (else skips it).
-            },
-
-            // An array of client objects to use instead of the clients
-            // in the registry.
-            // Default: undefined
-            clients: [ client1, client2 ]
-
-            // If TRUE, console.log each bonus object
-            // Default: false
-            print: true,
-
-            // nodeGame 5.7.0+
-            // If TRUE, currently diconnected players are added to the
-            // printout and dump file.
-            // Default: false
-            addDisconnected: true,
-            
-            // nodeGame 5.8.0+
-            // If TRUE, it forces writing AMT columns into dump file,
-            // if FALSE, it prevents it.
-            // Default: undefined.
-            amt: true
-            
-        });
-
-        // Do something with eventual incoming data from EndScreen.
-        node.on.data('email', function(msg) {
-           // Store msg to file.
-        });
-        node.on.data('feedback', function(msg) {
-           // Store msg to file.
-        });
+        gameRoom.computeBonus();
     }
 });
 ```
+
+The full options for the `gameRoom.computeBonus` are available [here](Server-API-v5).
 
 ## Links
 
