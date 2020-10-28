@@ -3,7 +3,7 @@
 
 ## Illustration
 
-![Illustration of the ChoiceTable widget](v6/assets/widgets/choice-table-widget.jpeg)
+![Illustration of the ChoiceTable widget](v6/assets/widgets/choice-table-widget.jpg)
 <br>
 The ChoiceTable widget can keep one or multiple options
 selected at the same.
