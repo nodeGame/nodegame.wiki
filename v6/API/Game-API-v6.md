@@ -6,7 +6,7 @@ The _Game API_ controls the flow of the game. It is a subset of the
 `node.game`. The most common methods and properties are described
 below.
 
-### Game properties
+## Game properties
 
 - `memory`<br>
    Where the game results are saved. It is a special
@@ -30,9 +30,9 @@ below.
    connected players changes. For more information see the page on
    [how to handle disconnections](Handling-Disconnections-v6).
 
-### Game methods
+## Game methods
 
-#### Fetching properties of the game sequence
+### Fetching properties of the game sequence
 
 - **Game.getProperty(name)**: Returns the requested step property from
     the game plot
@@ -40,7 +40,7 @@ below.
     the game plot.
 - **Game.getRound()** Returns the current round
 
-#### Get current/previous/next game-stage
+### Get current/previous/next game-stage
 
 - **Game.getCurrentGameStage()**: Return the GameStage that is
     currently being executed.
@@ -51,7 +51,7 @@ below.
 - **Game.compareCurrentStep(gameStage)**: compare the given game stage
     against current game stage.
 
-#### Identify game steps/stages
+### Identify game steps/stages
 
 - **Game.getStageId(stage)**: Returns the id of current stage, or of another user-specified stage.
 
@@ -116,13 +116,13 @@ below.
 - **Game.isWidgetStep**: Returns TRUE if current step is a widget step.
 
 
-#### Altering the game flow
+### Altering the game flow
 
 - **Game.pause()**: Pauses the game.
 - **Game.resume()**: Resumes the game.
 - **Game.stop()**: Stops the game.
 
-#### Checking the state of the game
+### Checking the state of the game
 
 - **Game.isReady()**: Returns TRUE, if game is fully initialized.
 - **Game.isPaused()**: Returns TRUE, if game is paused.
