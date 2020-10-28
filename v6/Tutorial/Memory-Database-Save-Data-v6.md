@@ -2,7 +2,7 @@
 - version: 6.x
 - follows from: [Memory Database](Memory-Database-Select-Queries-v6)
 
-### Saving Memory Database to a File
+### Saving the Memory Database to a File
 
 You can save the content of the memory database with the save and saveSync commands:
 
@@ -37,7 +37,7 @@ By default all the data is saved under `data/roomXXX/`, where XXX is the room nu
 
 ### CSV Files
 
-If you prefer to save a CSV (comma separated value) file, you can simply give
+If you prefer to save to a CSV (comma separated value) file, you can simply give
 the extension `.csv`.
 
 ```js
@@ -67,7 +67,7 @@ you will get:
 "A",1,1,1,"A","GO",1234,1587540763230
 ```
 
-Note that the "stage" property was generated the columns "stage", "step", and "round" and _not_ "stage.stage", "stage.step", and "stage.round" (like for property nestedData). This is because an **adapter** for the "stage" property is already preset to handle its nested values.
+Note that the "stage" object was decomposed into columns "stage", "step", and "round" and _not_ "stage.stage", "stage.step", and "stage.round" (like for property nestedData). This is because a default **adapter** for the "stage" property is already preset to handle its nested values.
 
 #### Using and Adapter for Deep Nested Objects
 
