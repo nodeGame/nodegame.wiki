@@ -3,10 +3,7 @@
 
 ## Illustration
 
-<figure>
-  <img src="http://nodegame.org/images/wiki/v6/back-button-widget.jpeg" alt="Illustration of the BackButton widget">
-  <br>
-</figure>
+[[assets/back-button-widget-jpeg|alt=Illustration of the BackButton widget]]
 
 ## Introduction
 
