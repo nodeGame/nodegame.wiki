@@ -21,7 +21,7 @@
     - role and partner automatically set,
     - default reconnect callback resends game messages from same step
 
-1. **Client Timer API reworked**: simpler and more powerful [API](Timer-API-v6) to create random events, including probabilistic events. Examples:
+1. **Client Timer API reworked**: simpler and more powerful [API](Timer-API-v6) to create random events, including probabilistic events. Example:
     ```js
     node.timer.random(3000, 6000).prob(0.2).done();
     ```
