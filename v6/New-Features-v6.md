@@ -6,16 +6,16 @@
 1. **Single-player template**: added a single-player [game template](Create-A-New-Game-v6) with one logic hosting all clients in a classic "Guess the Number" game.
 
 1. **Improved CSV support**: CSV files are [automatically updated](Memory-Database-Save-Data-v6) and new options to flatten items and group them before saving to file system. Example:
-```js
-memory.save('ultimatum.csv', {
-    // Merge items together.
-    flatten: true,
-    // One row per player..
-    flattenByGroup: 'player',
-    // Adds updates to same file for every round.
-    updatesOnly: true         
-});
-```
+    ```js
+    memory.save('ultimatum.csv', {
+        // Merge items together.
+        flatten: true,
+        // One row per player..
+        flattenByGroup: 'player',
+        // Adds updates to same file for every round.
+        updatesOnly: true         
+    });
+    ```
 
 1. **Improved reconnect support**: improved default [reconnection](Disconnection-and-Reconnections-v6) mechanism:
     - role and partner automatically set,
