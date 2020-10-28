@@ -3,12 +3,12 @@
 
 ## Illustration
 
-<figure>
-  <img src="http://nodegame.org/images/wiki/v6/choice-table-widget.jpg" alt="Illustration of the ChoiceTable widget">
-  <br>
-  <figcaption>The ChoiceTable widget can keep one or multiple options
-  selected at the same.</figcaption>
-</figure>
+![Illustration of the ChoiceTable widget](v6/assets/widgets/choice-table-widget.jpeg)
+<br>
+The ChoiceTable widget can keep one or multiple options
+selected at the same.
+<br>
+
 
 ## Introduction
 
