@@ -2,7 +2,7 @@
 - version: 6.x
 - follows from: [Memory Database](Memory-Database-Select-Queries-v6)
 
-## Saving Memory Database to a File
+### Saving Memory Database to a File
 
 You can save the content of the memory database with the save and saveSync commands:
 
@@ -35,7 +35,7 @@ node.game.memory
 
 By default all the data is saved under `data/roomXXX/`, where XXX is the room number.
 
-## CSV Files
+### CSV Files
 
 If you prefer to save a CSV (comma separated value) file, you can simply give
 the extension `.csv`.
@@ -69,7 +69,7 @@ you will get:
 
 Note that the "stage" property was generated the columns "stage", "step", and "round" and _not_ "stage.stage", "stage.step", and "stage.round" (like for property nestedData). This is because an **adapter** for the "stage" property is already preset to handle its nested values.
 
-### Using and Adapter for Deep Nested Objects
+#### Using and Adapter for Deep Nested Objects
 
 However, if your database has objects nested at deeper levels, such in the
 example below:
@@ -162,7 +162,7 @@ And you will get:
 "A",2,1,1,"B","NA","NA","NA","NA",1587540763231
 ```
 
-## Specify a custom header
+#### Specify a custom header
 
 ```js
 memory.ultimatum.save('ultimatum.csv', {
@@ -174,7 +174,7 @@ memory.ultimatum.save('ultimatum.csv', {
 });
 ```
 
-## Keeping Files Updated
+#### Keeping CSV Files Updated
 
 To automatically save to the file system every new entry added to the database (as well as views and hashes) use the `keepUpdated` flag.
 
@@ -210,7 +210,7 @@ db.feedback.save('feedback.csv', {
 });
 ```
 
-## Flatten Items to save
+#### Flatten Items to Save in CSV
 
 To save all the items of stage with multiple steps and multiple players with one row per participant in the CSV file, you can use the `flatten` flag.
 
@@ -250,13 +250,6 @@ stager.extendStep('ultimatum', {
     }    
 });
 ```
-
-## Learn more about the Memory Database
-
-Finally, the memory database is an instance of the
-[NDDB](https://github.com/nodeGame/NDDB) database and inherits all
-its methods.
-
 
 ## Next
 
