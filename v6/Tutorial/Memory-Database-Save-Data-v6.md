@@ -164,14 +164,17 @@ And you will get:
 "A",2,1,1,"B","NA","NA","NA","NA",1587540763231
 ```
 
-#### Specify a custom header
+#### Specifying a Custom Header
+
+You can save only a subset of the properties contained in the items in the database by specifying a custom header.
+
+In the example below all the properties not specified in the header will be ignored.
 
 ```js
 memory.ultimatum.save('ultimatum.csv', {
     // Specify header in advance.
     header: [
-        "session", "player", "stage.round",
-        "role", "partner", "offer", "response"
+        "player", "stage.round", "role", "partner", "offer", "response"
     ]
 });
 ```
