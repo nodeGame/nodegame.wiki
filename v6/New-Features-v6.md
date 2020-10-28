@@ -21,12 +21,15 @@
     - role and partner automatically set,
     - default reconnect callback resends game messages from same step
 
-1. **Client Timer API reworked**: simpler and more powerful [API](Timer-API-v6) to create random events, including probabilistic events such as: `node.timer.random(3000, 6000).prob(0.2).done()`.
+1. **Client Timer API reworked**: simpler and more powerful [API](Timer-API-v6) to create random events, including probabilistic events. Examples:
+    ```js
+    node.timer.random(3000, 6000).prob(0.2).done();
+    ```
 
 1. **New Game methods**: new [Game](Game-API-v6) methods to get references to current stage/step id and number and to compare it against other ids or game-stage objects: `isStep`, `isStage`, `isRound`, `isWidgetStep`, `getStepId`, `getStageId`.
 
 1. **Improved Widgets**: several improvements including:
-    - Auto-scroll into widgets requiring user's action,
+    - Auto-scroll into widgets requiring user action,
     - Required widgets which are still requiring user action can now block the node.done procedure also outside of widget-steps,
     - New method: `Widget.isActionRequired`,
     - New risk-elicitation widget: [Bomb](Widget-RiskGauge-v6) method.
