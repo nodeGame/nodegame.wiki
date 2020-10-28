@@ -53,9 +53,11 @@ below.
 
 ### Identify game steps/stages
 
-- **Game.getStageId(stage)**: Returns the id of current stage, or of another user-specified stage.
+- **Game.getStageId(stage)**
 
-    _object_ `stage` Optional. A GameStage object. Default: current game stage.
+    Returns the id of current stage, or of another user-specified stage.
+
+    `stage` {_object_}: Optional. A GameStage object. Default: current game stage.
 
     Returns _string|null_ The id of (current) stage, or NULL if not found
 
@@ -66,10 +68,12 @@ below.
     Returns _string|null_ The id of (current) step, or NULL if not found
 
 
-- **Game.isStage(stage, compareStage)**: Returns TRUE if current stage matches input parameter (steps and rounds are not considered).
+- **Game.isStage(stage, compareStage)**
 
-    _string|GameStage|number_ `stage` The name of the stage, its ordinal position in the game sequence, or its object representation. If string, the object is resolved with `GamePlot.normalizeGameStage`.<br>
-    _GameStage_ `compareStage` Optional. The stage to compare against. Default: current game stage.
+    Returns TRUE if current stage matches input parameter (steps and rounds are not considered).
+
+    `stage` {_string|GameStage|number_}: The name of the stage, its ordinal position in the game sequence, or its object representation. If string, the object is resolved with `GamePlot.normalizeGameStage`.<br>
+    `compareStage` {_GameStage_}: Optional. The stage to compare against. Default: current game stage.
 
     Returns _boolean_ TRUE if stage matches input parameter
 
@@ -100,9 +104,11 @@ below.
     node.game.isStep('results', { stage: 2, step: 1, round: 3 });
     ```
 
-- **Game.isRound(round)**: Returns TRUE if current step matches input parameter.
+- **Game.isRound(round)**
 
-    - GameStage|number_ `round` The round number or its object representation. If object, it is resolved with `GamePlot.normalizeGameStage`.
+    Returns TRUE if current step matches input parameter.
+
+    - `round` {_GameStage|number_} The round number or its object representation. If object, it is resolved with `GamePlot.normalizeGameStage`.
 
     Returns _boolean_ TRUE if stage matches input parameter
 
@@ -115,7 +121,9 @@ below.
     node.game.isRound({ stage: 2, step: 1, round: 3 });
     ```
 
-- **Game.isWidgetStep()**: Returns TRUE if current step is a widget step.
+- **Game.isWidgetStep()**
+
+    Returns TRUE if current step is a widget step.
 
 
 ### Altering the game flow
