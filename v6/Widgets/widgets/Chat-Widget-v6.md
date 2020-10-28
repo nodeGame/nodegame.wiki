@@ -2,13 +2,6 @@
  - version : 6.x
 
 ## Illustration
-<figure>
-  <img src="http://nodegame.org/images/wiki/v6/chat-widget-monitor.jpeg" alt="Illustration of the Chat widget in the monitor interface." width="300">
-  <img src="http://nodegame.org/images/wiki/v6/chat-widget-client.jpeg" alt="Illustration of the Chat widget from a player's perspective." width="300">
-
-  <br>
-  <figcaption>Appearance of the Chat widget.</figcaption>
-</figure>
 
 ![Illustration of the Chat widget in the monitor interface](v6/assets/widgets/chat-widget-monitor.jpeg)
 <br>
