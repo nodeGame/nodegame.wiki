@@ -3,11 +3,11 @@
 
 ## Illustration
 
-![Illustration of the BoxSelector widget closed](assets/box-selector-widget-closed.jpeg)
+![Illustration of the BoxSelector widget closed](v6/assets/widgets/box-selector-widget-closed.jpeg)
 <br>
 BoxSelector widget closed
 <br><br>
-![Illustration of the BoxSelector widget opened, showing available items](assets/box-selector-widget-opened.jpeg)
+![Illustration of the BoxSelector widget opened, showing available items](v6/assets/widgets/box-selector-widget-opened.jpeg)
 <br>
 BoxSelector widget opened, showing available items
 <br>
