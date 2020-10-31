@@ -37,7 +37,7 @@ node.on("TIMEUP", function() {
 });
 ```
 
-To change the default event use the `timeup` property.
+To change the default event, pass a configuration object with the `timeup` and `milliseconds` properties.
 
 ```js
 node.timer.create({
@@ -51,8 +51,7 @@ node.timer.create({
 .start();
 ```
 
-You can specify a recurrent timer that fires at periodic intervals specifying the `update` parameter.
-
+To create a recurrent timer that fires periodically, specify the `update` and `hooks` parameters.
 
 ```js
 var timer = node.timer.create({
@@ -84,7 +83,7 @@ var timer = node.timer.create({
         },
 
         // This event is fired every second.
-        'ONE_SECOND_PASSED',
+        'ONE_SECOND_PASSED'
     ]
 });
 // Timers do not start automatically.
@@ -96,7 +95,7 @@ node.on("ONE_SECOND_PASSED", function(timeLeft, timer) {
 });
 ```
 
-You can force a timeup early on with the method `doTimeUp`.
+You can force an early timeup with the method `doTimeUp`.
 
 ```js
 var timer = node.timer.create(10000);
@@ -126,21 +125,20 @@ node.timer.setTimeout(function() {
 }, 10000);
 ```
 
-Using the method from the Timer API instead of the native JS setTimeout brings about two advantages:
+Using the method from the Timer API instead of the native JS setTimeout has two advantages:
 
 - the timeout is automatically paused and resumed when the game is paused and resumed,
-- the timeout is tied to the step in which it is created and automatically disposed if the step is terminated earlier.
+- the timeout is tied to the step in which it is created and automatically disposed if the step is terminated earlier (see next section Timer validity).
 
 
 ### Timer validity
 
 Timers are valid only within the step in which they are created. This means that, regardless of whether the timer expired or not, the timer will be disposed when entering the next step.
 
-To change the default behavior and extend the life of a timer across steps use the `validity flag`. For instance:
+To change the default behavior and extend the life of a timer across steps use the `validity` flag.
 
 ```js
 node.timer.create({
-
     milliseconds: 10000,
     // Keeps the timer alive through all the steps of the current stage.
     validity: 'stage'
@@ -179,7 +177,7 @@ var timer2 = node.timer.getTimer('myName');
 timer2.name; // myName
 ```
 
-Alternatively, all timers can be found in the `node.game.timer.timers` collection.
+Alternatively, timers can be retrieved from the `node.game.timer.timers` collection.
 
 ### Destroying Timers
 
@@ -210,7 +208,7 @@ object.
 node.timer.getTimestamp('mytimestamp');
 ```
 
-To measure the time differences the following methods are available:
+To measure time differences the following methods are available:
 
 ```javascript
 // Time passed since a timestamp was defined.
@@ -263,8 +261,8 @@ node.timer.random(10000, 20000).emit('MY_EVENT');
 The default value of minWait is 1000 and maxWait is 5000, so the following code will randomly emit an event between 1 and 5 seconds.
 
 ```javascript
-// Or even shorter.
 node.timer.random().emit('MY_EVENT');
+// Or even shorter.
 node.timer.random.emit('MY_EVENT');
 ```
 
@@ -286,10 +284,9 @@ It's possible to add a probability that an event will fire, a function will be e
 node.timer.random(20000).prob(0.5).emit('MY_EVENT');
 ```
 
-If the probability of execute to fire the timer is not known in advance, a function can be specified as a parameter to `prob`.
+If the probability to fire is not known in advance, a function can be specified as a parameter to `prob`.
 
 ```js
-// With probability 0.5, the event is fired randomly in the next 20 seconds.
 node.timer.random(20000).prob(function() {
     // Condition probability on current score in the game (0-1).
     // Higher scores have lower probability to fire here.
@@ -301,7 +298,7 @@ node.timer.random(20000).prob(function() {
 
 ### Timer methods
 
-* `createTimer`
+* `createTimer`|`create`
 * `destroyTimer`
 * `destroyStepTimers`
 * `destroyStageTimers`
