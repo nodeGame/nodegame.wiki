@@ -17,7 +17,7 @@
     });
     ```
 
-1. **Improved reconnect support**: improved default [reconnection](Disconnection-and-Reconnections-v6) mechanism:
+1. **Improved reconnect support**: improved default [reconnection](Disconnections-and-Reconnections-v6) mechanism:
     - role and partner automatically set,
     - default reconnect callback resends game messages from same step.
 
