@@ -24,7 +24,7 @@ To create a new GameTimer use the method `createTimer` or its alias `create`.
 
 #### Examples
 
-Create a timer that will fire "TIMEUP" event after 10 seconds.
+Create a timer that will fire the default "TIMEUP" event after 10 seconds.
 
 ```js
 var timer = node.timer.create(10000);
@@ -35,6 +35,20 @@ timer.start();
 node.on("TIMEUP", function() {
     alert("Time is up!");
 });
+```
+
+To change the default event use the `timeup` property.
+
+```js
+node.timer.create({
+
+    // Timer expires after 10 seconds.
+    milliseconds: 10000,
+
+    // Event to fire or function to execute at timeup.
+    timeup: 'TIMER_DONE'
+})
+.start();
 ```
 
 You can specify a recurrent timer that fires at periodic intervals specifying the `update` parameter.
@@ -49,7 +63,7 @@ var timer = node.timer.create({
     // Every second the hooks are executed/fired.
     update: 1000,
 
-    // An array of events or functions.
+    // An array of events or functions to fire at every update.
     hooks: [
 
         // Update functions receive the number of milliseconds left and a
@@ -76,22 +90,11 @@ var timer = node.timer.create({
 // Timers do not start automatically.
 timer.start();
 
-// Anywhere in the game code you can listen to the "TIMEUP" event.
+// Anywhere in the game code you can listen to the "ONE_SECOND_PASSED" event.
 node.on("ONE_SECOND_PASSED", function(timeLeft, timer) {
     console.log((timeLeft/1000) + " seconds to go.");
 });
 ```
-
-To change the behavior of the timer when it expires use the `timeup` property.
-
-```js
-node.timer.create({
-    milliseconds: 10000,
-    timeup: 'TIMER_DONE' // Functions are accepted as well.
-})
-.start();
-```
-
 
 You can force a timeup early on with the method `doTimeUp`.
 
@@ -99,6 +102,7 @@ You can force a timeup early on with the method `doTimeUp`.
 var timer = node.timer.create(10000);
 // Timers do not start automatically.
 timer.start();
+// Expire the timer early.
 timer.doTimeUp();
 ```
 
