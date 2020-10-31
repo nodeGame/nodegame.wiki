@@ -10,15 +10,14 @@ is used to create new game timers, measure the time passed between two events, r
 
 ### Creating Timers
 
-The object `node.timer` is automatically instantiated whenever a
-nodegame-client object is created. It contains all the methods of the
-Timer API, and allows one to instantiate new GameTimer objects.
+The object `node.timer` contains all the methods of the
+Timer API and instantiates new `GameTimer` objects.
 
 A GameTimer is a configurable object to measure time lapses, time
 differences, and to fire events at a specific moment in
 time.
 
-GameTimers pause automatically whenever the game is paused, and
+GameTimers pause automatically whenever the game is paused and
 resume automatically when the game is resumed.
 
 To create a new GameTimer use the method `createTimer` or its alias `create`.
