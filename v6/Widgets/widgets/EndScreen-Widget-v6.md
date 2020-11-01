@@ -27,8 +27,15 @@ The email form and feedback form have client side data validation built in.
 
 ### Main texts options
 
-- **headerMessage**: A string to display as the heading of the end screen. Default: `'Thank You for Participating!'`
-- **message**: A string for the body of the end screen. Default: `'You have now completed this task and your data has been saved. Please go back to the Amazon Mechanical Turk web site and submit the HIT.'`
+- **message**: 'You have now completed this task and your data has been saved. Please go back to the Amazon Mechanical Turk web site and submit the HIT.'
+- **headerMessage**: 'Thank you for participating!',
+- **totalWin**: 'Your total win:',
+- **exitCode**: 'Your exit code:',
+- **errTotalWin**: 'Error: invalid total win.',
+- **errExitCode**: 'Error: invalid exit code.',
+- **copyButton**: 'Copy',
+- **exitCopyMsg**: 'Exit code copied to clipboard.',
+- **exitCopyError**: 'Failed to copy exit code. Please copy it manually.'
 
 ## Listeners
 
