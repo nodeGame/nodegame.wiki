@@ -19,7 +19,7 @@ You will get 50USD credit to spend during the first month and you will
 
 ## Create a nodeGame Droplet Using the Marketplace App
 
-After registered, you can create a new Digital Ocean server
+After having registered, you can create a new Digital Ocean server
    ("droplet") for nodeGame with just a few clicks using the
    Marketplace app. On the side menu on the right, under the Discover
    header, click on Marketplace, then type nodeGame in the search box.
