@@ -28,18 +28,18 @@ The email form and feedback form have client side data validation built in.
 ### Main texts options
 
 - **message**: You have now completed this task and your data has been saved. Please go back to the Amazon Mechanical Turk web site and submit the HIT.
-- **headerMessage**: Thank you for participating!,
-- **totalWin**: Your total win:,
-- **exitCode**: Your exit code:,
-- **errTotalWin**: Error: invalid total win.,
-- **errExitCode**: Error: invalid exit code.,
-- **copyButton**: Copy,
-- **exitCopyMsg**: Exit code copied to clipboard.,
+- **headerMessage**: Thank you for participating!
+- **totalWin**: Your total win:
+- **exitCode**: Your exit code:
+- **errTotalWin**: Error: invalid total win.
+- **errExitCode**: Error: invalid exit code.
+- **copyButton**: Copy
+- **exitCopyMsg**: Exit code copied to clipboard.
 - **exitCopyError**: Failed to copy exit code. Please copy it manually.
 
 ## Listeners
 
-- **WIN**: Expects an object with the `total` and `end` attributes, denoting the total amount won and the end code, respectively.
+- **WIN**: Expects an object with properties `total` and `exit`, denoting the total amount won and the exit code, respectively.
 
 ## Usecase
 
