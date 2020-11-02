@@ -2,7 +2,7 @@
 - version: 6.x
 
 The _Game API_ controls the flow of the game. It is a subset of the
-[Client API](Client-API-v5) and it is accessible through the object
+[Client API](Client-API-v6) and it is accessible through the object
 `node.game`. The most common methods and properties are described
 below.
 
@@ -11,11 +11,11 @@ below.
 - `memory`<br>
    Where the game results are saved. It is a special
    instance of the _NDDB_ database. For more information see the
-   [Memory-Database page](Memory-Database-v5) or the
+   [Memory-Database page](Memory-Database-v6) or the
    [NDDB home page](http://nodegame.github.com/NDDB/).
 - `playerList` | `pl`<br>
    The list of players currently connected. For more information see
-   [Player-List page](PlayerList-v5).
+   [Player-List page](PlayerList-v6).
 - `timer`<br>
    The default game timer containing how much time is left in current step.
 - `settings`<br>
@@ -24,11 +24,11 @@ below.
    The object containing the game sequence.
 - `pushManager`<br>
    The object responsible for making the game keep up with its
-   timer. For more information see the [push-manager page](Push-Manager-v5)
+   timer. For more information see the [push-manager page](Push-Manager-v6)
 - `sizeManager`<br>
    The object responsible for taking actions when the number of
    connected players changes. For more information see the page on
-   [how to handle disconnections](Handling-Disconnections-v5).
+   [how to handle disconnections](Handling-Disconnections-v6).
 
 ### Game methods
 
@@ -41,19 +41,11 @@ _mixed_ nf Optional. The return value in case the requested property is not foun
 
 Returns _mixed_ The value of the requested step property.
 
-Example:
-
-```js
-```
 
 - **Game.getCurrentStepObj()**: Returns the object representing the current game step. The returning object includes all the properties, such as:_id_, _cb_, _timer_, etc.
 
 Returns _object_ The game-step as defined in the stager.
 
-Example:
-
-```js
-```
 
 - **Game.getRound()** Returns the current/remaining/past/total round number in current stage.
 
@@ -66,10 +58,6 @@ _string_ mod Optional. Modifies the return value.
 
 Returns _number|null_ The requested information, or null if the number of rounds is not known (e.g. if the stage is a loop).
 
-Example:
-
-```js
-```
 
 #### Get current/previous/next game-stage
 
@@ -77,10 +65,6 @@ Example:
 
 Returns _GameStage_ The stage currently played.
 
-Example:
-
-```js
-```
 - **Game.getPreviousStep(delta)**: Returns the game-stage played delta steps ago.
 
 _number_ delta Optional. The number of past steps. Default 1.
@@ -96,10 +80,6 @@ Note: for backward compatibility, if this parameter is a boolean, it will be tre
 
 Returns _GameStage|null_ The game-stage played delta steps ago,null if an error occurred (e.g., a loop stage), or stage 0.0.0 for all deltas > steppable steps (i.e., previous of 0.0.0 is 0.0.0).
 
-Example:
-
-```js
-```
 
 - **Game.getNextStep(delta)**: Returns the game-stage that will be played in delta steps.
 
@@ -107,10 +87,6 @@ _number_ delta Optional. The number of future steps. Default 1.
 
 Returns _GameStage|null_ The game-stage that will be played in delta future steps, or null if none is found, or if the game sequence contains a loop in between.
 
-Example:
-
-```js
-```
 
 - **Game.compareCurrentStep(gameStage)**: Returns the relative order of a step with the current step.
 
@@ -118,10 +94,6 @@ _GameStage|string_ step The step to compare.
 
 Returns _number_ 0 if comparing step is the same as current step, -1 if current step is before comparing step, 1 if current step is after comparing step.
 
-Example:
-
-```js
-```
 
 #### Identify game steps/stages
 
@@ -131,10 +103,6 @@ _object_ stage Optional. A GameStage object. Default: current game stage.
 
 Returns _string|null_ The id of (current) stage, or NULL if not found.
 
-Example:
-
-```js
-```
 
 - **Game.getStepId(stage)**: Returns the id of current step, or of another user-specified stage.
 
@@ -142,10 +110,6 @@ _object_ stage Optional. A GameStage object. Default: current game stage.
 
 Returns _string|null_ The id of (current) step, or NULL if not found.
 
-Example:
-
-```js
-```
 
 - **Game.isStage(stage, compareStage)**: Returns TRUE if current stage matches input parameter (steps and rounds are not considered).
 
