@@ -2,9 +2,9 @@
  - version : 6.x
 
 ## Illustration
-<figure>
- ![Illustration of the CustomInput widget](v6/assets/widgets/custominput-list-widget.jpeg)
-</figure>
+
+![Illustration of the CustomInput widget](v6/assets/widgets/custominput-list-widget.jpeg)
+
 
 ## Introduction
 
