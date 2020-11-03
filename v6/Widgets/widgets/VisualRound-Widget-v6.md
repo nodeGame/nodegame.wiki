@@ -2,11 +2,10 @@
  - version : 6.x
 
 ## Illustration
-<figure>
-  <img src="http://nodegame.org/images/wiki/v6/VisualRound.png" alt="Illustration of the VisualRound widget">
+
+![Illustration of the VisualRound widget](v6/assets/widgets/VisualRound.png)
   <br>
   <figcaption>Appearance of the VisualRound widget when configured to count up the rounds and stages to their respective totals.</figcaption>
-</figure>
 
 ## Introduction
 
