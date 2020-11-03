@@ -3,7 +3,7 @@
 
 ## Illustration
 <figure>
- ![Illustration of the CustomInput widget](v6/assets/widgets/custom-input-widget.jpeg)
+ ![Illustration of the CustomInput widget](v6/assets/widgets/custominput-list-widget.jpeg)
 </figure>
 
 ## Introduction
