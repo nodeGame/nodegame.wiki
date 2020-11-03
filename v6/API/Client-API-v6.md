@@ -1,9 +1,7 @@
 - status: **NEEDS UPDATES**
 - version: 6.x
 
-## Introduction
-
-The _Client API_ library exports the `node` object. It contains methods to:
+The _Client API_ exports the `node` object. It contains methods to:
 
 - Setup the node instance.
 - Connect to a nodeGame server.
@@ -15,8 +13,6 @@ The _Client API_ library exports the `node` object. It contains methods to:
 - Define a game sequence.
 
 The _Client API_ is essentially the same in the browser and in Node.js. The browser API has the additional methods to manage the user interface.
-
-## API Summary
 
 ### Loading the API
 
@@ -36,28 +32,28 @@ const ngc  = require('nodegame-client');
 let node = ngc.getClient();
 ```
 
-### First-level properties and objects
+### API Overview
 
 A newly instantiated instance of the _Client API_ exposes the
 following properties and objects:
 
-- `node.game`<br>
-  The game being played. It is the most important object of the API, and it controls and executes all the stages and steps of the [game](Game-API-v6).
-- `node.widgets`<br>
+- **node.game**<br>
+  The game being played. It is the most important object of the API and it controls and executes all the stages and steps of the [game](Game-API-v6).
+- **node.widgets**<br>
   Creates and manages the [widgets](Widgets-v6).
-- `node.window`<br>
+- **node.window**<br>
   Manages the user interface. It is an alias to the [Window object](Window-API-v6).
-- `node.msg`<br>
+- **node.msg**<br>
   The msg generator to create custom [game messages](Game-Messages-v6).
-- `node.events`<br>
+- **node.events**<br>
   The event manager. Registers a executes [event listeners](Event-Listeners-v6).
-- `node.socket`<br>
+- **node.socket**<br>
   The connection socket to the server.
-- `node.player`<br>
+- **node.player**<br>
   The player information about the client.
-- `node.conf`<br>
+- **node.conf**<br>
   The configuration values used by setup functions.
-- `node.timer`<br>
+- **node.timer**<br>
   The timer object to create new timers and handle
   [timing events](Timer-API-v6).
 - `node.JSUS` <br>
