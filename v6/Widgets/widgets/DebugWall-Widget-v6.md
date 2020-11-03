@@ -3,7 +3,7 @@
 
 ## Illustration
 
-![Illustration of the DebugWall widget](v6/assets/widgets/degug-wall-widget.jpeg)
+![Illustration of the DebugWall widget](v6/assets/widgets/debug-wall-widget.jpeg)
 
   <br>
   <figcaption>Appearance of the DebugWall widget in the Monitor interface.</figcaption>
