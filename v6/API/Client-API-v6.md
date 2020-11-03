@@ -1,16 +1,7 @@
 - status: **NEEDS UPDATES**
 - version: 6.x
 
-The _Client API_ exports the `node` object. It contains methods to:
-
-- Setup the node instance.
-- Connect to a nodeGame server.
-- Create and exchange game messages.
-- Setup, start, pause, resume, and stop the execution of a game.
-- Log info, warn, and error messages.
-- Measure time between events.
-- Manipulate objects in the memory database.
-- Define a game sequence.
+The _Client API_ exports the `node` object.
 
 The _Client API_ is essentially the same in the browser and in Node.js. The browser API has the additional methods to manage the user interface.
 
@@ -37,12 +28,12 @@ let node = ngc.getClient();
 A newly instantiated instance of the _Client API_ exposes the
 following properties and objects:
 
-- **node.game**<br>
-  The game being played. It is the most important object of the API and it controls and executes all the stages and steps of the [game](Game-API-v6).
+- **[node.game](Game-API-v6)**<br>
+  The game being played. It is the most important object of the API and it controls and executes all the stages and steps of the [Game API](Game-API-v6).
 - **node.widgets**<br>
   Creates and manages the [widgets](Widgets-v6).
 - **node.window**<br>
-  Manages the user interface. It is an alias to the [Window object](Window-API-v6).
+  Manages the user interface (browser only). It is an alias to the [Window API](Window-API-v6).
 - **node.msg**<br>
   The msg generator to create custom [game messages](Game-Messages-v6).
 - **node.events**<br>
@@ -56,7 +47,7 @@ following properties and objects:
 - **node.timer**<br>
   The timer object to create new timers and handle
   [timing events](Timer-API-v6).
-- `node.JSUS` <br>
+- **node.JSUS** <br>
    Collection of helper functions from the [JSUS package](https://github.com/nodeGame/JSUS), including: randomization and sorting, Latin squares, parsing, and manipulating objects and arrays. Note: in the browser you
    can simply use the `J` reference.
 
