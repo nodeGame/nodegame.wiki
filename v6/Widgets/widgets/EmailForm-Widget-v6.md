@@ -3,9 +3,7 @@
 
 ## Illustration
 
-<figure>
-  <img src="http://nodegame.org/images/wiki/v6/email-widget.jpeg" alt="Illustration of the EmailForm widget">
-</figure>
+![Illustration of the EmailForm widget](v6/assets/widgets/email-widget.jpeg)
 
 ## Introduction
 
