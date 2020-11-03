@@ -208,7 +208,7 @@ below.
 
     - `param Optional` {_string_} A parameter to pass along the emitted events RESUMING and RESUMED.
 
- Example:
+    Example:
 
     ```js
 
