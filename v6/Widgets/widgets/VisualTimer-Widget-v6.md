@@ -3,7 +3,7 @@
 
 ## Illustration
 
-![Illustration of the VisualTimer widget](v6/assets/widgets/visul-stage-widget.jpeg)
+![Illustration of the VisualTimer widget](v6/assets/widgets/visual-stage-widget.jpeg)
   <br>
   <figcaption>Appearance of the VisualTimer widget before and after waiting has started.</figcaption>
 
