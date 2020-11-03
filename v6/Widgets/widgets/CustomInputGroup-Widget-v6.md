@@ -3,7 +3,7 @@
 
 ## Illustration
 <figure>
-  <img src="http://nodegame.org/images/wiki/v6/custominput-group.png" alt="Illustration of the CustomInput type 'date' widget">
+  ![Illustration of the CustomInputGroup widget](v6/assets/widgets/custominput-group.png)
   <br>
   <figcaption>CustomInputGroup used to measure preferences for social mobility.</figcaption>
 </figure>
