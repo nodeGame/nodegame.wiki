@@ -46,7 +46,7 @@ below.
 
 - **Game.getCurrentStepObj()**
 
-  Returns the object representing the current game step. The returning object includes all the properties, such as:_id_, _cb_, _timer_, etc.
+  Returns the object representing the current game step. The returning object includes all the properties, such as: _id_, _cb_, _timer_, etc.
 
   Returns {_object_} The game-step as defined in the stager.
 
