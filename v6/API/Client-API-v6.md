@@ -29,11 +29,11 @@ A newly instantiated instance of the _Client API_ exposes the
 following properties and objects:
 
 - **[node.game](Game-API-v6)**<br>
-  The game being played. It is the most important object of the API and it controls and executes all the stages and steps of the [Game API](Game-API-v6).
-- **node.widgets**<br>
-  Creates and manages the [widgets](Widgets-v6).
-- **node.window**<br>
-  Manages the user interface (browser only). It is an alias to the [Window API](Window-API-v6).
+  Controls and executes all the stages and steps of the game being played.
+- **[node.widgets](Widgets-v6)**<br>
+  Creates and manages the widgets.
+- **[node.window](Window-API-v6)**<br>
+  Manages the user interface (browser only).
 - **node.msg**<br>
   The msg generator to create custom [game messages](Game-Messages-v6).
 - **node.events**<br>
