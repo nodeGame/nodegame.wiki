@@ -48,7 +48,7 @@ below.
 
   Returns the object representing the current game step. The returning object includes all the properties, such as:_id_, _cb_, _timer_, etc.
 
- Returns {_object_} The game-step as defined in the stager.
+  Returns {_object_} The game-step as defined in the stager.
 
 - **Game.getRound()**
 
@@ -61,7 +61,7 @@ below.
     - 'remaining': number of rounds remaining (excluding current round)
     - 'past': number of rounds already past  (excluding current round)
 
- Returns {_number|null_} The requested information, or null if the number of rounds is not known (e.g. if the stage is a loop).
+  Returns {_number|null_} The requested information, or null if the number of rounds is not known (e.g. if the stage is a loop).
 
 #### Get current/previous/next game-stage
 
@@ -82,11 +82,11 @@ below.
         - acrossStages: if FALSE, if the previous step belongs to another stage, it returns NULL. Default: TRUE.
         - acrossRounds: if FALSE, if the previous step belongs to another round, it returns NULL. Default: TRUE.
         - noZeroStep: if TRUE, replaces return value 0.0.0 with NULL. Default: FALSE.
-        - execLoops If TRUE, loop and doLoop conditional functions are executed to determine the previous step. If FALSE, if a loop or doLoop is found, it returns NULL. Note! This option is evaluated only if no step is found in the cache. Default: TRUE.
+        - execLoops If TRUE, loop and doLoop conditional functions are executed to determine the previous step. If FALSE, if a loop or doLoop is found, it returns   NULL. Note! This option is evaluated only if no step is found in the cache. Default: TRUE.
 
     Note: for backward compatibility, if this parameter is a boolean, it will be treated as option execLoops.
 
-  Returns {_GameStage|null_} The game-stage played delta steps ago, null if an error occurred (e.g., a loop stage), or stage 0.0.0 for all deltas > steppable steps (i.e., previous of 0.0.0 is 0.0.0).
+   Returns {_GameStage|null_} The game-stage played delta steps ago, null if an error occurred (e.g., a loop stage), or stage 0.0.0 for all deltas > steppable  steps (i.e., previous of 0.0.0 is 0.0.0).
 
 - **Game.getNextStep(delta)**
 
@@ -94,7 +94,7 @@ below.
 
      - `delta Optional` {_number_ } The number of future steps. Default 1.
 
-  Returns {_GameStage|null_} The game-stage that will be played in delta future steps, or null if none is found, or if the game sequence contains a loop in between.
+   Returns {_GameStage|null_} The game-stage that will be played in delta future steps, or null if none is found, or if the game sequence contains a loop in  between.
 
 - **Game.compareCurrentStep(gameStage)**
 
@@ -138,7 +138,7 @@ below.
   ```js
   // Check if current stage is the 'ultimatum' stage.
   node.game.isStage('ultimatum');
- // Check if a given stage is the 'ultimatum' stage.
+  // Check if a given stage is the 'ultimatum' stage.
   node.game.isStage('ultimatum', { stage: 2, step: 1, round: 3 });
   ```
 
