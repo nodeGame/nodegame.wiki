@@ -2,11 +2,13 @@
  - version : 6.x
 
 ## Illustration
-<figure>
+
   ![Illustration of the CustomInputGroup widget](v6/assets/widgets/custominput-group.png)
+
+
   <br>
-  <figcaption>CustomInputGroup used to measure preferences for social mobility.</figcaption>
-</figure>
+ CustomInputGroup used to measure preferences for social mobility.</figcaption>
+ <br>
 
 ## Introduction
 
