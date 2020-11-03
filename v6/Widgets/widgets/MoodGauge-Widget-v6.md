@@ -3,11 +3,10 @@
 
 ## Illustration
 
-<figure>
   ![Illustration of the MoodGauge widget](v6/assets/widgets/mood-gauge-widget.jpeg)
   <br>
   <figcaption>The MoodGauge measures the mood of a participant.</figcaption>
-</figure>
+  <br>
 
 ## Introduction
 
