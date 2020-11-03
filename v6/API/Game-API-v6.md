@@ -34,7 +34,7 @@ below.
 
 #### Fetching properties of the game sequence
 
-- **Game.getProperty(name)**
+- **Game.getProperty(property, nf)**
 
     Returns the requested step property from the game plot.
 
@@ -54,7 +54,7 @@ below.
 
   Returns the current/remaining/past/total round number in current stage.
 
-  - `mod Optional` {_string_} Modifies the return value.
+  - `mod`{_string_} Optional. Modifies the return value.
 
     - 'current': current round number (default)
     - 'total': total number of rounds
