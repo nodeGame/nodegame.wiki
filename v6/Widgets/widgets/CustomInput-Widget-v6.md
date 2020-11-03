@@ -4,7 +4,7 @@
 ## Illustration
 
 ![Illustration of the CustomInput widget](v6/assets/widgets/custominput-date-widget.jpeg)
-![Illustration of the CustomInput widget](v6/assets/widgets/custominput-group-widget.png)
+![Illustration of the CustomInput widget](v6/assets/widgets/custominput-group.png)
 ![Illustration of the CustomInput widget](v6/assets/widgets/custominput-list-widget.jpeg)
 
 
