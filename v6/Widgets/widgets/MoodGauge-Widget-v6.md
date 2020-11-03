@@ -4,7 +4,7 @@
 ## Illustration
 
 <figure>
-  <img src="http://nodegame.org/images/wiki/v6/mood-gauge-widget.jpeg" alt="Illustration of the MoodGauge widget">
+  ![Illustration of the MoodGauge widget](v6/assets/widgets/mood-gauge-widget.jpeg)
   <br>
   <figcaption>The MoodGauge measures the mood of a participant.</figcaption>
 </figure>
