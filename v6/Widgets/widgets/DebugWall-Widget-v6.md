@@ -2,13 +2,12 @@
  - version : 6.x
 
 ## Illustration
-<figure>
-  <img src="http://nodegame.org/images/wiki/v6/debug-wall-widget.jpeg" alt="Illustration of the
-  DebugWall widget.">
+
+![Illustration of the DebugWall widget](v6/assets/widgets/debug-wall-widget.jpeg)
 
   <br>
   <figcaption>Appearance of the DebugWall widget in the Monitor interface.</figcaption>
-</figure>
+
 
 ## Introduction
 

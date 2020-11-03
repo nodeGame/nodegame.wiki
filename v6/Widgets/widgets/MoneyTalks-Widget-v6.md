@@ -3,9 +3,7 @@
 
 ## Illustration
 
-<figure>
-  <img src="http://nodegame.org/images/wiki/v6/money-talks-widget.jpeg" alt="Illustration of the MoneyTalks widget">
-</figure>
+![Illustration of the MoneyTalks widget](v6/assets/widgets/money-talks-widget.jpeg)
 
 ## Introduction
 

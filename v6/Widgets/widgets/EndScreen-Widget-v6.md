@@ -3,9 +3,7 @@
 
 ## Illustration
 
-<figure>
-  <img src="http://nodegame.org/images/wiki/v6/end-screen-widget.jpeg" alt="Illustration of the EndScreen widget">
-</figure>
+![Illustration of the EndScreen widget](v6/assets/widgets/end-screen-widget.jpeg)
 
 ## Introduction
 

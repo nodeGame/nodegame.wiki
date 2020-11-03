@@ -3,12 +3,11 @@
 
 ## Illustration
 
-<figure>
-  <img src="http://nodegame.org/images/wiki/v6/done-button-widget.jpeg" alt="Illustration of the DoneButton widget">
+![Illustration of the DoneButton widget](v6/assets/widgets/done-button-widget.jpeg)
   <br>
   <figcaption>The DoneButton is a customizable button to call for the end
   of a step.</figcaption>
-</figure>
+
 
 ## Introduction
 

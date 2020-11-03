@@ -3,11 +3,10 @@
 
 ## Illustration
 
-<figure>
-  <img width=500 src="http://nodegame.org/images/wiki/v6/slider-widget.png" alt="Illustration of the Slider widget">
+![Illustration of the Slider widget](v6/assets/widgets/slider-widget.png)
   <br>
-  <figcaption>The slider widget as a real-effort task (type=volume).</figcaption>
-</figure>
+ The slider widget as a real-effort task (type=volume).
+ <br>
 
 ## Introduction
 

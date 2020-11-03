@@ -3,12 +3,11 @@
 
 ## Illustration
 
-<figure>
-  <img src="http://nodegame.org/images/wiki/v6/svo-gauge-widget.jpeg" alt="Illustration of the SVOGauge widget">
+![Illustration of the SVOGauge widget](v6/assets/widgets/svo-gauge-widget.jpeg)
   <br>
   <figcaption>The SVOGauge measures the Social Value Orientation
   (S.V.O.).</figcaption>
-</figure>
+<br>
 
 ## Introduction
 

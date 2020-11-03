@@ -3,14 +3,8 @@
 
 ## Illustration
 
-<figure>
-  <img src="http://nodegame.org/images/wiki/v6/visualstage-table.png"
-  alt="Illustration of the VisualStage widget in 'table' mode">
-</figure>
-<figure>
-  <img src="http://nodegame.org/images/wiki/v6/visualstage-inline.png"
-  alt="Illustration of the VisualStage widget in 'inline' mode">
-</figure>
+![Illustration of the VisualStage widget](v6/assets/widgets/visualstage-table.png)
+![Illustration of the VisualStage widget](v6/assets/widgets/visualstage-inline.png)
 
 ## Introduction
 
