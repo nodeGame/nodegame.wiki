@@ -34,238 +34,280 @@ below.
 
 #### Fetching properties of the game sequence
 
-- **Game.getProperty(name)**: Returns the requested step property from the game plot.
+- **Game.getProperty(name)**
 
-_string_ property The name of the property.
-_mixed_ nf Optional. The return value in case the requested property is not found. Default: null.
+    Returns the requested step property from the game plot.
 
-Returns _mixed_ The value of the requested step property.
+    - `property` {_string_} The name of the property.
 
+    - `nf Optional` {_mixed_} The return value in case the requested property is not found. Default: null.
 
-- **Game.getCurrentStepObj()**: Returns the object representing the current game step. The returning object includes all the properties, such as:_id_, _cb_, _timer_, etc.
+  Returns {_mixed_} The value of the requested step property.
 
-Returns _object_ The game-step as defined in the stager.
+- **Game.getCurrentStepObj()**
 
+  Returns the object representing the current game step. The returning object includes all the properties, such as:_id_, _cb_, _timer_, etc.
 
-- **Game.getRound()** Returns the current/remaining/past/total round number in current stage.
+ Returns {_object_} The game-step as defined in the stager.
 
-_string_ mod Optional. Modifies the return value.
+- **Game.getRound()**
 
-- 'current': current round number (default)
-- 'total': total number of rounds
-- 'remaining': number of rounds remaining (excluding current round)
-- 'past': number of rounds already past  (excluding current round)
+  Returns the current/remaining/past/total round number in current stage.
 
-Returns _number|null_ The requested information, or null if the number of rounds is not known (e.g. if the stage is a loop).
+  - `mod Optional` {_string_} Modifies the return value.
 
+    - 'current': current round number (default)
+    - 'total': total number of rounds
+    - 'remaining': number of rounds remaining (excluding current round)
+    - 'past': number of rounds already past  (excluding current round)
+
+ Returns {_number|null_} The requested information, or null if the number of rounds is not known (e.g. if the stage is a loop).
 
 #### Get current/previous/next game-stage
 
-- **Game.getCurrentGameStage()**: Return the GameStage that is currently being executed. The return value is a reference to node.player.stage.
+- **Game.getCurrentGameStage()**
 
-Returns _GameStage_ The stage currently played.
+    Return the GameStage that is currently being executed. The return value is a reference to node.player.stage.
 
-- **Game.getPreviousStep(delta)**: Returns the game-stage played delta steps ago.
+    Returns {_GameStage_} The stage currently played.
 
-_number_ delta Optional. The number of past steps. Default 1.
+- **Game.getPreviousStep(delta)**
 
-_bolean|object_ opts Optional. A configuration object accepting the following options:
+    Returns the game-stage played delta steps ago.
 
-- acrossStages: if FALSE, if the previous step belongs to another stage, it returns NULL. Default: TRUE.
-- acrossRounds: if FALSE, if the previous step belongs to another round, it returns NULL. Default: TRUE.
-- noZeroStep: if TRUE, replaces return value 0.0.0 with NULL. Default: FALSE.
-- execLoops If TRUE, loop and doLoop conditional functions are executed to determine the previous step. If FALSE, if a loop or doLoop is found, it returns NULL. Note! This option is evaluated only if no step is found in the cache. Default: TRUE.
+     - `delta Optional` {_number_} The number of past steps. Default 1.
 
-Note: for backward compatibility, if this parameter is a boolean, it will be treated as option execLoops.
+     - `opts Optional` {_bolean|object_ } A configuration object accepting the following options:
 
-Returns _GameStage|null_ The game-stage played delta steps ago,null if an error occurred (e.g., a loop stage), or stage 0.0.0 for all deltas > steppable steps (i.e., previous of 0.0.0 is 0.0.0).
+        - acrossStages: if FALSE, if the previous step belongs to another stage, it returns NULL. Default: TRUE.
+        - acrossRounds: if FALSE, if the previous step belongs to another round, it returns NULL. Default: TRUE.
+        - noZeroStep: if TRUE, replaces return value 0.0.0 with NULL. Default: FALSE.
+        - execLoops If TRUE, loop and doLoop conditional functions are executed to determine the previous step. If FALSE, if a loop or doLoop is found, it returns NULL. Note! This option is evaluated only if no step is found in the cache. Default: TRUE.
 
+    Note: for backward compatibility, if this parameter is a boolean, it will be treated as option execLoops.
 
-- **Game.getNextStep(delta)**: Returns the game-stage that will be played in delta steps.
+  Returns {_GameStage|null_} The game-stage played delta steps ago, null if an error occurred (e.g., a loop stage), or stage 0.0.0 for all deltas > steppable steps (i.e., previous of 0.0.0 is 0.0.0).
 
-_number_ delta Optional. The number of future steps. Default 1.
+- **Game.getNextStep(delta)**
 
-Returns _GameStage|null_ The game-stage that will be played in delta future steps, or null if none is found, or if the game sequence contains a loop in between.
+    Returns the game-stage that will be played in delta steps.
 
+     - `delta Optional` {_number_ } The number of future steps. Default 1.
 
-- **Game.compareCurrentStep(gameStage)**: Returns the relative order of a step with the current step.
+  Returns {_GameStage|null_} The game-stage that will be played in delta future steps, or null if none is found, or if the game sequence contains a loop in between.
 
-_GameStage|string_ step The step to compare.
+- **Game.compareCurrentStep(gameStage)**
 
-Returns _number_ 0 if comparing step is the same as current step, -1 if current step is before comparing step, 1 if current step is after comparing step.
+    Returns the relative order of a step with the current step.
 
+    - `step` {_GameStage|string_} The step to compare.
+
+  Returns {_number_} 0 if comparing step is the same as current step, -1 if current step is before comparing step, 1 if current step is after comparing step.
 
 #### Identify game steps/stages
 
-- **Game.getStageId(stage)**: Returns the id of current stage, or of another user-specified stage.
+- **Game.getStageId(stage)**
 
-_object_ stage Optional. A GameStage object. Default: current game stage.
+    Returns the id of current stage, or of another user-specified stage.
 
-Returns _string|null_ The id of (current) stage, or NULL if not found.
+    - `stage Optional` {_object_} A GameStage object. Default: current game stage.
+
+  Returns {_string|null_} The id of (current) stage, or NULL if not found.
+
+- **Game.getStepId(stage)**
+
+    Returns the id of current step, or of another user-specified stage.
+
+     - `stage Optional` {_object_} A GameStage object. Default: current game stage.
+
+  Returns {_string|null_} The id of (current) step, or NULL if not found.
 
 
-- **Game.getStepId(stage)**: Returns the id of current step, or of another user-specified stage.
+- **Game.isStage(stage, compareStage)**
 
-_object_ stage Optional. A GameStage object. Default: current game stage.
+  Returns TRUE if current stage matches input parameter (steps and rounds are not considered).
 
-Returns _string|null_ The id of (current) step, or NULL if not found.
+    - `stage` {_string|GameStage|number_} The name of the stage, its ordinal position in the game sequence, or its object representation. If string, the object is resolved with `GamePlot.normalizeGameStage`.
 
+    - `compareStage` {_GameStage_}: Optional. The stage to compare against. Default: current game stage.
 
-- **Game.isStage(stage, compareStage)**: Returns TRUE if current stage matches input parameter (steps and rounds are not considered).
+  Returns {_boolean_} TRUE if stage matches input parameter.
 
-_string|GameStage|number_ stage The name of the stage, its ordinal position in the game sequence, or its object representation. If string, the object is resolved with `GamePlot.normalizeGameStage`.
-_GameStage_ compareStage Optional. The stage to compare against. Default: current game stage.
+  Example:
 
-Returns _boolean_ TRUE if stage matches input parameter.
+  ```js
+  // Check if current stage is the 'ultimatum' stage.
+  node.game.isStage('ultimatum');
+ // Check if a given stage is the 'ultimatum' stage.
+  node.game.isStage('ultimatum', { stage: 2, step: 1, round: 3 });
+  ```
 
-Example:
+- **Game.isStep(step, compareStage)**
 
-```js
-// Check if current stage is the 'ultimatum' stage.
-node.game.isStage('ultimatum');
-// Check if a given stage is the 'ultimatum' stage.
-node.game.isStage('ultimatum', { stage: 2, step: 1, round: 3 });
-```
+   Returns TRUE if current step matches input parameter (rounds are not considered).
 
-- **Game.isStep(step, compareStage)**: Returns TRUE if current step matches input parameter (rounds are not considered).
+   - `step` {_string|GameStage|number_} The name of the stage, its ordinal position in the game sequence, or its object representation. If string, the object is resolved with `GamePlot.normalizeGameStage`.
 
-_string|GameStage|number_ step The name of the stage, its ordinal position in the game sequence, or its object representation. If string, the object is resolved with `GamePlot.normalizeGameStage`.
-_GameStage_ compareStage Optional. The stage to compare against. Default: current game stage.
+   - `compareStage` {_GameStage_} Optional. The stage to compare against. Default: current game stage.
 
-Returns _boolean_ TRUE if stage matches input parameter
+  Returns {_boolean_} TRUE if stage matches input parameter
 
-Example:
+  Example:
 
-```js
-// Check if current step in current stage is the 'results' step.
-node.game.isStep('results');
-// Check if a given stage is the 'results' step.
-node.game.isStep('results', { stage: 2, step: 1, round: 3 });
-```
+  ```js
+  // Check if current step in current stage is the 'results' step.
+  node.game.isStep('results');
+  // Check if a given stage is the 'results' step.
+  node.game.isStep('results', { stage: 2, step: 1, round: 3 });
+  ```
 
-- **Game.isRound(round)**: Returns TRUE if current step matches input parameter.
+- **Game.isRound(round)**
 
-_GameStage|number_ round The round number or its object representation. If object, it is resolved with `GamePlot.normalizeGameStage`.
+  Returns TRUE if current step matches input parameter.
 
-Returns _boolean_ TRUE if stage matches input parameter
+  - `round` {_GameStage|number_} The round number or its object representation. If object, it is resolved with `GamePlot.normalizeGameStage`.
 
-Example:
+  Returns {_boolean_} TRUE if stage matches input parameter
 
-```js
-// Check if game is currently in round 3.
-node.game.isRound(3);
-// Check if game is currently in round 3.
-node.game.isRound({ stage: 2, step: 1, round: 3 });
-```
+  Example:
 
-- **Game.isWidgetStep**: Returns TRUE if current step is a widget step.
+  ```js
+  // Check if game is currently in round 3.
+  node.game.isRound(3);
+  // Check if game is currently in round 3.
+  node.game.isRound({ stage: 2, step: 1, round: 3 });
+  ```
 
-Returns _boolean_ TRUE if current step is a widget step.
+- **Game.isWidgetStep**
 
-Example:
+    Returns TRUE if current step is a widget step.
 
-```js
+    Returns {_boolean_} TRUE if current step is a widget step.
 
-```
+    Example:
+
+    ```js
+
+    ```
 
 #### Altering the game flow
 
-- **Game.pause()**: Pauses the game. Returns TRUE if the game is paused.
+- **Game.pause()**
 
-Example:
+    Pauses the game. Returns TRUE if the game is paused.
 
-```js
+    Example:
 
-```
+    ```js
 
-- **Game.resume()**: Resumes the game from pause.
+    ```
 
-_string_ param Optional. A parameter to pass along the emitted events RESUMING and RESUMED.
+- **Game.resume()**
 
-Example:
+    Resumes the game from pause.
 
-```js
+    - `param Optional` {_string_} A parameter to pass along the emitted events RESUMING and RESUMED.
 
-```
+ Example:
 
-- **Game.stop()**: Stops the current game. Clears timers, event handlers, local memory, and window frame (if any). Does **not** clear _node.env_ variables and any node.player extra property.
+    ```js
+
+    ```
+
+- **Game.stop()**
+
+    Stops the current game. Clears timers, event handlers, local memory, and window frame (if any). Does **not** clear _node.env_ variables and any node.player extra property.
 
    GameStage is set to 0.0.0 and server is notified.
 
-Example:
+   Example:
 
-```js
+   ```js
 
-```
+   ```
 
 #### Checking the state of the game
 
-- **Game.isReady()**: Returns TRUE if a game is set and interactive.
+- **Game.isReady()**
+
+    Returns TRUE if a game is set and interactive.
 
     A game is ready unless a stage or step is currently being loaded or DONE procedure has been started, i.e. between the stage levels: PLAYING and GETTING_DONE.
 
     If a game is paused, it is also NOT ready.
 
-Example:
+    Example:
 
-```js
+    ```js
 
-```
-- **Game.isPaused()**: Returns TRUE, if game is paused.
+    ```
+- **Game.isPaused()**
 
-Example:
+    Returns TRUE, if game is paused.
 
-```js
+    Example:
 
-```
-- **Game.isGameover()**: Returns TRUE, if gameover was called and state level set.
+    ```js
 
-Returns _boolean_ TRUE if is game over.
+    ```
+- **Game.isGameover()**
 
-Example:
+    Returns TRUE, if gameover was called and state level set.
 
-```js
+    Returns {_boolean_} TRUE if is game over.
 
-```
-- **Game.isStoppable()**: Returns TRUE, if Game.stop can be called.
+    Example:
 
-Returns _boolean_ TRUE if the game can be stopped.
+    ```js
 
-Example:
+    ```
+- **Game.isStoppable()**
 
-```js
+    Returns TRUE, if Game.stop can be called.
 
-```
+    Returns {_boolean_} TRUE if the game can be stopped.
 
-- **Game.isPausable()**: Returns TRUE, if Game.pause can be called.
+    Example:
 
-Returns _boolean_ TRUE if the game can be paused.
+    ```js
 
-Example:
+    ```
 
-```js
+- **Game.isPausable()**
 
-```
+    Returns TRUE, if Game.pause can be called.
 
-- **Game.isResumable()**: Returns TRUE, if Game.resume can be called.
+    Returns {_boolean_} TRUE if the game can be paused.
 
-Returns _boolean_ TRUE if the game can be resumed.
+    Example:
 
-Example:
+    ```js
 
-```js
+    ```
 
-```
+- **Game.isResumable()**
 
-- **Game.isSteppable()**: Returns TRUE, if Game.step and Game.gotoStep can be called.
+    Returns TRUE, if Game.resume can be called.
 
-Returns _boolean_ TRUE if the game can be stepped.
+    Returns {_boolean_} TRUE if the game can be resumed.
 
-Example:
+    Example:
 
-```js
+    ```js
 
-```
+    ```
+
+- **Game.isSteppable()**
+
+    Returns TRUE, if Game.step and Game.gotoStep can be called.
+
+    Returns {_boolean_} TRUE if the game can be stepped.
+
+    Example:
+
+    ```js
+
+    ```
 
 ## Sources
 
