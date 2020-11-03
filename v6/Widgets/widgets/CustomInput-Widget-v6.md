@@ -6,7 +6,9 @@
 ![Illustration of the CustomInput widget](v6/assets/widgets/custominput-date-widget.jpeg)
 ![Illustration of the CustomInput widget](v6/assets/widgets/custominput-zip-widget.jpeg)
 ![Illustration of the CustomInput widget](v6/assets/widgets/custominput-list-widget.jpeg)
-
+<br>
+CustomInput widgets formatting a date, a US city, state, and ZIP code, and a list of languages.
+<br>
 
 ## Introduction
 
