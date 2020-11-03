@@ -2,13 +2,10 @@
  - version : 6.x
 
 ## Illustration
-<figure>
-  <img src="http://nodegame.org/images/wiki/v6/VisualTimer.png" alt="Illustration of the VisualTimer widget when timing.">
-  <img src="http://nodegame.org/images/wiki/v6/VisualTimerWaiting.png" alt="Illustration of the VisualTimer widget when waiting.">
 
+![Illustration of the VisualTimer widget](v6/assets/widgets/visul-stage-widget.jpeg)
   <br>
   <figcaption>Appearance of the VisualTimer widget before and after waiting has started.</figcaption>
-</figure>
 
 
 ## Introduction
