@@ -3,11 +3,11 @@
 
 ## Illustration
 
-![Illustration of the RiskGauge widget](v6/assets/widgets/risk-gauge-widget.jpeg)
+![Illustration of the RiskGauge widget](v6/assets/widgets/risk-gauge-widget.png)
   <br>
   <figcaption>Measurament of risk preferences with the Holt and Laury
   method (only first 3 choices displayed).</figcaption>
- <br>
+
 ## Introduction
 
 The RiskGauge measures
