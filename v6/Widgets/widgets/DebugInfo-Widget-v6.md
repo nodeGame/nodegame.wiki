@@ -3,9 +3,7 @@
 
 ## Illustration
 
-<figure>
-  <img src="http://nodegame.org/images/wiki/v6/debug-info-widget.jpeg" alt="Illustration of the DebugInfo widget">
-</figure>
+![Illustration of the DebugInfo widget](v6/assets/widgets/debug-info-widget.jpeg)
 
 ## Introduction
 
