@@ -9,8 +9,8 @@ The _Client API_ exports the `node` object, which is essentially the same in Nod
   Controls and executes all the stages and steps of the game being played.
 - **[node.widgets](Widgets-v6)**<br>
   Creates and manages the widgets.
-- **[node.window](Window-API-v6)**<br>
-  Manages the user interface (browser only).
+- **[node.window](Window-API-v6)**(browser only)<br>
+  Manages the user interface. Browser alias: `W`.
 - **node.msg**<br>
   The msg generator to create custom [game messages](Game-Messages-v6).
 - **node.events**<br>
@@ -25,8 +25,7 @@ The _Client API_ exports the `node` object, which is essentially the same in Nod
   The timer object to create new timers and handle
   [timing events](Timer-API-v6).
 - **node.JSUS** <br>
-   Collection of helper functions from the [JSUS package](https://github.com/nodeGame/JSUS), including: randomization and sorting, Latin squares, parsing, and manipulating objects and arrays. Note: in the browser you
-   can simply use the `J` reference.
+   Collection of helper functions from the [JSUS package](https://github.com/nodeGame/JSUS), including: randomization and sorting, Latin squares, parsing, and manipulating objects and arrays. Browser alias: `J`.
 
 
 ### Connecting to a server
