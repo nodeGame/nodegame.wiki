@@ -9,23 +9,22 @@ The _Client API_ exports the `node` object, which is essentially the same in Nod
   Controls and executes all the stages and steps of the game being played.
 - **[node.widgets](Widgets-v6)**<br>
   Creates and manages the widgets.
-- **[node.window](Window-API-v6)**(browser only)<br>
+- **[node.window](Window-API-v6)** _(browser only)_<br>
   Manages the user interface. Browser alias: `W`.
+- **[node.timer](Timer-API-v6)**<br>
+  Creates new timers and random events.
 - **node.msg**<br>
   The msg generator to create custom [game messages](Game-Messages-v6).
 - **node.events**<br>
-  The event manager. Registers a executes [event listeners](Event-Listeners-v6).
+  Registers and executes [event listeners](Event-Listeners-v6).
 - **node.socket**<br>
-  The connection socket to the server.
-- **node.player**<br>
-  The player information about the client.
+  Handles the connection with the server.
+- **node.player** _(may change in future versions)_<br>
+  Contains information about the client.
 - **node.conf**<br>
-  The configuration values used by setup functions.
-- **node.timer**<br>
-  The timer object to create new timers and handle
-  [timing events](Timer-API-v6).
+  Contains the configuration values used by setup functions.
 - **node.JSUS** <br>
-   Collection of helper functions from the [JSUS package](https://github.com/nodeGame/JSUS), including: randomization and sorting, Latin squares, parsing, and manipulating objects and arrays. Browser alias: `J`.
+   Collection of helper functions from the [JSUS package](https://github.com/nodeGame/JSUS) including: randomization and sorting, Latin squares, parsing, manipulating objects and arrays, etc. Browser alias: `J`.
 
 
 ### Connecting to a server
