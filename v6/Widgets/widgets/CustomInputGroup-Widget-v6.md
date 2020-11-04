@@ -11,7 +11,7 @@
 ## Introduction
 
 The CustomInputGroup widget groups together and handles multiple
-  [CustomInput](CustomInput-Widget-v6] widgets.
+  [CustomInput](CustomInput-Widget-v6) widgets.
 
 ## Main Options
 
