@@ -34,13 +34,13 @@ below.
 
 #### Fetching properties of the game sequence
 
-- **Game.getProperty(name)**
+- **Game.getProperty(property, nf)**
 
     Returns the requested step property from the game plot.
 
     - `property` {_string_} The name of the property.
 
-    - `nf Optional` {_mixed_} The return value in case the requested property is not found. Default: null.
+    - `nf` {_mixed_} Optional. The return value in case the requested property is not found. Default: null.
 
   Returns {_mixed_} The value of the requested step property.
 
@@ -50,11 +50,11 @@ below.
 
   Returns {_object_} The game-step as defined in the stager.
 
-- **Game.getRound()**
+- **Game.getRound(mod)**
 
   Returns the current/remaining/past/total round number in current stage.
 
-  - `mod Optional` {_string_} Modifies the return value.
+  - `mod` {_string_} Optional. Modifies the return value.
 
     - 'current': current round number (default)
     - 'total': total number of rounds
@@ -71,13 +71,13 @@ below.
 
     Returns {_GameStage_} The stage currently played.
 
-- **Game.getPreviousStep(delta)**
+- **Game.getPreviousStep(delta, opts)**
 
     Returns the game-stage played delta steps ago.
 
-     - `delta Optional` {_number_} The number of past steps. Default 1.
+     - `delta` {_number_} Optional. The number of past steps. Default 1.
 
-     - `opts Optional` {_bolean|object_ } A configuration object accepting the following options:
+     - `opts` {_bolean|object_ } Optional. A configuration object accepting the following options:
 
         - acrossStages: if FALSE, if the previous step belongs to another stage, it returns NULL. Default: TRUE.
         - acrossRounds: if FALSE, if the previous step belongs to another round, it returns NULL. Default: TRUE.
@@ -92,11 +92,11 @@ below.
 
     Returns the game-stage that will be played in delta steps.
 
-     - `delta Optional` {_number_ } The number of future steps. Default 1.
+     - `delta` {_number_ } Optional. The number of future steps. Default 1.
 
    Returns {_GameStage|null_} The game-stage that will be played in delta future steps, or null if none is found, or if the game sequence contains a loop in  between.
 
-- **Game.compareCurrentStep(gameStage)**
+- **Game.compareCurrentStep(step)**
 
     Returns the relative order of a step with the current step.
 
@@ -110,7 +110,7 @@ below.
 
     Returns the id of current stage, or of another user-specified stage.
 
-    - `stage Optional` {_object_} A GameStage object. Default: current game stage.
+    - `stage` {_object_} Optional. A GameStage object. Default: current game stage.
 
   Returns {_string|null_} The id of (current) stage, or NULL if not found.
 
@@ -118,7 +118,7 @@ below.
 
     Returns the id of current step, or of another user-specified stage.
 
-     - `stage Optional` {_object_} A GameStage object. Default: current game stage.
+     - `stage` {_object_} Optional. A GameStage object. Default: current game stage.
 
   Returns {_string|null_} The id of (current) step, or NULL if not found.
 
@@ -202,11 +202,11 @@ below.
 
     ```
 
-- **Game.resume()**
+- **Game.resume(param)**
 
     Resumes the game from pause.
 
-    - `param Optional` {_string_} A parameter to pass along the emitted events RESUMING and RESUMED.
+    - `param` {_string_} Optional. A parameter to pass along the emitted events RESUMING and RESUMED.
 
     Example:
 
