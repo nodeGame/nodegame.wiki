@@ -1,32 +1,9 @@
 - status: **NEEDS UPDATES**
 - version: 6.x
 
-The _Client API_ exports the `node` object.
-
-The _Client API_ is essentially the same in the browser and in Node.js. The browser API has the additional methods to manage the user interface.
-
-### Loading the API
-
-In the browser:
-
-```html
-// Add socket.io for communication.
-<script src="/socket.io/socket.io.js"></script>
-// Load the full library.
-<script src="/javascript/nodegame-full.js" charset="utf-8"></script>
-```
-
-In Node.js:
-
-```javascript
-const ngc  = require('nodegame-client');
-let node = ngc.getClient();
-```
+The _Client API_ exports the `node` object, which is essentially the same in Node.js and in the browser.
 
 ### API Overview
-
-A newly instantiated instance of the _Client API_ exposes the
-following properties and objects:
 
 - **[node.game](Game-API-v6)**<br>
   Controls and executes all the stages and steps of the game being played.
@@ -283,6 +260,25 @@ privileges.  They allow to setup, and execute commands on remote
 - `node.redirect(url, who)`<br>
   redirects a remote client to the specified URL.
   If the client is a bot the message will be ignored.
+
+
+### Loading the API
+
+In the browser:
+
+```html
+// Add socket.io for communication.
+<script src="/socket.io/socket.io.js"></script>
+// Load the full library.
+<script src="/javascript/nodegame-full.js" charset="utf-8"></script>
+```
+
+In Node.js:
+
+```javascript
+const ngc  = require('nodegame-client');
+let node = ngc.getClient();
+```
 
 ## Additional Client API pages
 
