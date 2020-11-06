@@ -92,7 +92,7 @@ stager.extendStage('game', {
 });
 ```
 
-**Important!** The `init` and `exit` properties behave differently than other properties: they are **not** inherited by each step inside the stage. This means that, for instance, the `init` property of the stage is executed only once at the beginning of the stage, regardless of how many rounds and steps the stage has got.  
+**Important!** The `init` and `exit` properties behave differently from other properties: they are **not** inherited by each step inside the stage. This means that, for instance, the `init` property of the stage is executed only once at the beginning of the stage, regardless of how many rounds and steps the stage has got.  
 
 
 ## Next
