@@ -51,9 +51,9 @@ where the input parameters mean:
 * **settings**: the game variables associated with the chosen
 treatment (as in `game.settings.js`)
 * **stager**: a stager object initialized with the sequence from
-    `game.stages`,
+    `game.stages`
 * **setup**: the nodeGame setup (as in `game.setup.js`)
-* **gameRoom**: a reference to the game room object.
+* **gameRoom**: a reference to the game room object
 
 
 
