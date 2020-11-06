@@ -45,7 +45,7 @@ The done callback receives the same input parameters of `node.done` and can modi
  });
  ```
 
-### Frame property validity.
+### Frame property validity
 
 By default, a frame is reloaded only between consecutive stages, or consecutive
 rounds. This means that within the same stage, subsequent steps will continue
