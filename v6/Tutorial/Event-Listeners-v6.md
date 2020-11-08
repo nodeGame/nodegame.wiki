@@ -12,7 +12,7 @@ occurs. There exists two types of events:
 - **incoming**: they are triggered by an incoming message from the
     server. The generated event is in the form of
     'in.[target].[action]', where [target] and [action] are properties
-    of the incoming [game message](Game-Message-v6). They listener
+    of the incoming[Game Messages](Game-Messages-v6). They listener
     function receive as parameter the game message sent from the
     server.
 
