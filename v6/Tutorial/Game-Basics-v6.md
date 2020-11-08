@@ -65,7 +65,7 @@ Technical note! The return value of this file is _not_ sent to all connected cli
 
 This folder contains the implementation of the sequence for different
 client types. Each client type goes through the same sequence, but can
-execute completely different code.
+execute completely with different code.
 
 You can have as many client types as you wish for, but at least two
 are mandatory: the `player` client type and the `logic` client type.
