@@ -116,7 +116,7 @@ node.on.data('WIN', function(msg) {
 If a player takes multiple decision in the same step (e.g., in a real-time
 game), `node.set` can be used to record all of these.
 
-Replace step 2. of Example 2. with:
+Replace step 2. of Example 1. with:
 
 ```javascript
 node.set({ USER_INPUT: value});
