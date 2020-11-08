@@ -1,6 +1,6 @@
 - status: complete
 - version: 6.x
-- follows from: [Matching: Roles and Partners](Matching-Roles-Partners-v6)
+- follows from: [Data Exchange Examples](Data-Exchange-Examples-v6)
 
 ## Overview
 
