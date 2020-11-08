@@ -99,7 +99,7 @@ For instance, adding a `lib/` folder inside `public/` will overshadow the nodeGa
 
 #### Views
 
-If you wish to create HTML pages dynamically, for example go customize
+If you wish to create HTML pages dynamically, for example to customize
 the language of each page, you may use [views](Views-v6), which are explained in the advanced guide.
 
 ### The waitroom/ folder
