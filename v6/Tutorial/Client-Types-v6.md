@@ -72,7 +72,7 @@ For this purpose, the following APIs are available:
 - `stager.extendStep`: adds a property to a step,
 - `stager.extendStage`: adds a property to a stage,
 - `stager.setDefaultProperty`: adds a property for the whole game,
-- `stager.setOnInit`: adds a function executed before the game starts
+- `stager.setOnInit`: adds a function executed before the game starts,
 - `stager.setOnGameover`: adds a function executed after the game ends.
 
 
