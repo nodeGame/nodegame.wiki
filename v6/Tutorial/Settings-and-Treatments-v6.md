@@ -99,7 +99,7 @@ Each treatment inherits all the variable defined outside the `treatments` object
 **Note!** In the final settings object:
 
 - the treatment name is stored under a variable named `treatmentName`,
-- the value of game variables defined both inside and outside the treatment object (here: `COINS`) is always equal the value inside the treatments object.
+- the value of game variables defined both inside and outside the treatment object (here: `COINS`) is always equal to the value inside the treatments object.
 
 
 #### The standard treatment
