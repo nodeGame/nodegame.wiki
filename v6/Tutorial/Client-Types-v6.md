@@ -4,7 +4,7 @@
 
 ## Overview
 
-Client types implement the [game sequence](Game-Sequence-v6)). Each client type can be radically different depending on what its purpose is (player, bot, phantom, or logic).
+Client types implement the [game sequence](Game-Sequence-v6). Each client type can be radically different depending on what its purpose is (player, bot, phantom, or logic).
 
 Two client types are mandatory: _player_ and _logic_.
 
