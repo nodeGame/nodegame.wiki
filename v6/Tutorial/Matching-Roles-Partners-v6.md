@@ -1,6 +1,6 @@
 - status: complete
 - version: 6.x
-- follows from: [Step Callback Functions](Step-Callback-Functions-v6)
+- follows from: [Matching: Roles and Partners](Matching-Roles-Partners-v6)
 
 ## Overview
 
