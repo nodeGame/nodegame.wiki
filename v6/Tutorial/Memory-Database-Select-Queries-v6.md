@@ -114,7 +114,7 @@ Hashes and views provide convenient access to collections of items already inser
 
 - **View**: A sub-database which contains semantically coherent items. _Example_: a database with all items from the player with id "A".
 
-- **Hash**: An automatic way to dynamically create views based on incoming data, when the criteria for subsetting the database are not known in advance. An hash function takes an item from the database an returns an alphanumeric id, that is a "hash". _Example_: you normally do not know the id of players in advance (it is randomly assigned), but you want to create a new view for every new id.
+- **Hash**: An automatic way to dynamically create views based on incoming data, when the criteria for subsetting the database are not known in advance. A hash function takes an item from the database and returns an alphanumeric id, that is a "hash". _Example_: you normally do not know the id of players in advance (it is randomly assigned), but you want to create a new view for every new id.
 
 
 There are three predefined sub-databases inside the memory database:
