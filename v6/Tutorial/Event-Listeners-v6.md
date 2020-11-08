@@ -36,7 +36,7 @@ node.on.data('foo', function(msg) {
 
 ## The Hierarchy of Event Listeners
 
-The level in which an event listener is registered determine how long
+The level in which an event listener is registered determines how long
 it will stay active.
 
 1. **nodeGame**: some event listeners are registered by nodeGame
