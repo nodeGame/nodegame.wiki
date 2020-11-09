@@ -4,7 +4,7 @@
 
 ## Overview
 
-Client types implement the [game sequence](Game-Sequence). Each client type can be radically different depending on what its purpose is (player, bot, phantom, or logic).
+Client types implement the [game sequence](Game-Sequence-v6). Each client type can be radically different depending on what its purpose is (player, bot, phantom, or logic).
 
 Two client types are mandatory: _player_ and _logic_.
 
@@ -51,9 +51,9 @@ where the input parameters mean:
 * **settings**: the game variables associated with the chosen
 treatment (as in `game.settings.js`)
 * **stager**: a stager object initialized with the sequence from
-    `game.stages`,
+    `game.stages`
 * **setup**: the nodeGame setup (as in `game.setup.js`)
-* **gameRoom**: a reference to the game room object.
+* **gameRoom**: a reference to the game room object
 
 
 
@@ -72,7 +72,7 @@ For this purpose, the following APIs are available:
 - `stager.extendStep`: adds a property to a step,
 - `stager.extendStage`: adds a property to a stage,
 - `stager.setDefaultProperty`: adds a property for the whole game,
-- `stager.setOnInit`: adds a function executed before the game starts
+- `stager.setOnInit`: adds a function executed before the game starts,
 - `stager.setOnGameover`: adds a function executed after the game ends.
 
 

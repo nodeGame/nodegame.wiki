@@ -1,6 +1,6 @@
 - status: complete
 - version: 6.x
-- follows from: [Step Callback Functions](Step-Callback-Functions-v6)
+- follows from: [Matching: Roles and Partners](Matching-Roles-Partners-v6)
 
 The player list is a special object containing the list of all the
 clients _currently connected_ to a game room. It is accessible as a property of the `node.game` object.
@@ -124,7 +124,7 @@ if (node.game.pl.exist('some-player-id') {
 
 The player list object is an instance of the
 [NDDB](https://github.com/nodeGame/NDDB) database, so all the NDDB
-methods are available to the player list ast well.
+methods are available to the player list as well.
 
 ## Next
 

@@ -9,7 +9,7 @@ The memory database is an instance of the [NDDB](https://github.com/nodeGame/NDD
 
 ### Adding Items to the Memory Database
 
-There are three way of inserting data in the memory database.
+There are three ways of inserting data in the memory database.
 
 #### node.done (client-side)
 

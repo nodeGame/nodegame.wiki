@@ -99,7 +99,7 @@ Each treatment inherits all the variable defined outside the `treatments` object
 **Note!** In the final settings object:
 
 - the treatment name is stored under a variable named `treatmentName`,
-- the value of game variables defined both inside and outside the treatment object (here: `COINS`) is always equal the value inside the treatments object.
+- the value of game variables defined both inside and outside the treatment object (here: `COINS`) is always equal to the value inside the treatments object.
 
 
 #### The standard treatment
@@ -124,9 +124,9 @@ some names are reserved for special purposes. For example,
 ### Assigning a treatment to a game room
 
 When a new game starts, the [waiting room](Waiting-Room-v6) selects
-and assigns a treatment among those available. This can be either done automatically, or users can be choose a treatment themselves as shown below.
+and assigns a treatment among those available. This can be either done automatically, or users can choose a treatment themselves as shown below.
 
-![Illustration of the Waiting Room](v6/assets/tutorial/Illustration of the treatment before change widget.png)
+![Illustration of the Waiting Room](v6/assets/tutorial/markdown-img-paste-20200813212056132.png)
 
 #### Where to find the settings object
 

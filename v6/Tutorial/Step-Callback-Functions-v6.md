@@ -1,6 +1,6 @@
 - status: complete
 - version: 6.x
-- follows from: [Client Types](Client-Types-v6)
+- follows from: [Default Step Properties](Default-Step-Properties-v6)
 
 ## Overview
 

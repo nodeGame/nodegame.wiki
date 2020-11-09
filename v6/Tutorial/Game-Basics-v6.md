@@ -65,7 +65,7 @@ Technical note! The return value of this file is _not_ sent to all connected cli
 
 This folder contains the implementation of the sequence for different
 client types. Each client type goes through the same sequence, but can
-execute completely different code.
+execute completely with different code.
 
 You can have as many client types as you wish for, but at least two
 are mandatory: the `player` client type and the `logic` client type.
@@ -99,7 +99,7 @@ For instance, adding a `lib/` folder inside `public/` will overshadow the nodeGa
 
 #### Views
 
-If you wish to create HTML pages dynamically, for example go customize
+If you wish to create HTML pages dynamically, for example to customize
 the language of each page, you may use [views](Views-v6), which are explained in the advanced guide.
 
 ### The waitroom/ folder
