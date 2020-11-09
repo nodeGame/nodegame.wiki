@@ -109,7 +109,7 @@ stage, and 100 in any other step.
 
 Event listeners are functions that are executed when a given event takes place (for instance a mouse click).
 
-nodeGame event listeners are registered with the `node.on` api, you can check some examples [here](Data-Exchange-Examples).
+nodeGame event listeners are registered with the `node.on` api, you can check some examples [here](Data-Exchange-Examples-v6).
 
 Event listeners follow the same inheritance rule of step properties. That is, event listeners registered inside the init (or callback) function of a
 stage / step are valid only for the duration of the stage / step. To
