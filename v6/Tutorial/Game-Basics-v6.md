@@ -77,7 +77,7 @@ The `logic` client type is executed on the server and handles
 operation like matching of players, computing the bonus, etc.
 
 Each client type must be saved in its own file that determines also
-the name of the client type, that is the `player` client type is saved
+the name of the client type, for example the `player` client type is saved
 in the `player.js` file.
 
 For more details, refer to the [client types page](Client-Types-v6).
