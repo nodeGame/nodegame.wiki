@@ -63,7 +63,7 @@ memory
 // All items with a property 'value' between 0 and 5.
 memory
     .select('value', '>', 0)
-    .or('value', '<', 5)
+    .and('value', '<', 5)
     // Consider also the '<>' operator for the same result.
     .fetch();
 
