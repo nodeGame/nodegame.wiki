@@ -4,7 +4,7 @@
 
 The waiting room is the component responsible for dispatching new
 games when certain criteria are met. It is highly configurable, and
-its settings are stored in file `waitroom/waitroom.js`.
+its settings are stored in file `waitroom/waitroom.settings.js`.
 
 ### Basic Options
 
