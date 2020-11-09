@@ -3,7 +3,7 @@
 
 ## New features in nodeGame 6.x
 
-1. **Single-player template**: added a single-player [game template](Create-A-New-Game-v6) with one logic hosting all clients in a classic "Guess the Number" game.
+1. **Single-player template**: added a single-player [game template](Create-New-Game-v6) with one logic hosting all clients in a classic "Guess the Number" game.
 
 1. **Improved CSV support**: CSV files are [automatically updated](Memory-Database-Save-Data-v6) and new options to flatten items and group them before saving to file system. Example:
     ```js
