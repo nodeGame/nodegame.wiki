@@ -245,11 +245,11 @@ Other useful API methods include:
 
 ## Sources
 
-* [Ultimatum Game - Logic Client Type](https://github.com/nodeGame/ultimatum/blob/roles/game/client_types/logic.js)
-* [Ultimatum Game - Player Client Type](https://github.com/nodeGame/ultimatum/blob/roles/game/client_types/player.js)
-* [MatcherManager](https://github.com/nodeGame/nodegame-client/blob/roles/lib/matcher/MatcherManager.js)
-* [Matcher](https://github.com/nodeGame/nodegame-client/blob/roles/lib/matcher/Matcher.js)
-* [Roler](https://github.com/nodeGame/nodegame-client/blob/roles/lib/matcher/Roler.js)
+* [Ultimatum Game - Logic Client Type](https://github.com/nodeGame/ultimatum/blob/master/game/client_types/logic.js)
+* [Ultimatum Game - Player Client Type](https://github.com/nodeGame/ultimatum/blob/master/game/client_types/player.js)
+* [MatcherManager](https://github.com/nodeGame/nodegame-client/blob/master/lib/matcher/MatcherManager.js)
+* [Matcher](https://github.com/nodeGame/nodegame-client/blob/master/lib/matcher/Matcher.js)
+* [Roler](https://github.com/nodeGame/nodegame-client/blob/master/lib/matcher/Roler.js)
 
 ## Next Topics
 
