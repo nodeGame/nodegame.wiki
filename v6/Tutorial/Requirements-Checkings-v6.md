@@ -1,6 +1,6 @@
 - status: complete
 - version: 6.x
-- follows from: [Waiting Room](Waiting-Room-v6)
+- follows from: [Channel Configuration](Channel-Configuration-v6)
     
 The requirements room is the component responsible for checking the
 technical suitability of an incoming client to play the game.
