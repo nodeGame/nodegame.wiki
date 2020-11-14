@@ -111,7 +111,7 @@ An example of configuration object follows in which the player and admin servers
        *
        * Set of custom options applying only to player server
        *
-       * If string, it will be interpreted as the name oof the server
+       * If string, it will be interpreted as the name of the server
        * endpoint for socket.io player connections.
        *
        * If object, the endpoint must be specified in the _endpoint_ property.
@@ -125,7 +125,7 @@ An example of configuration object follows in which the player and admin servers
        *
        * Set of custom options applying only to admin server
        *
-       * If string, it will be interpreted as the name oof the server
+       * If string, it will be interpreted as the name of the server
        * endpoint for socket.io admin connections.
        *
        * If object, the endpoint must be specified in the _endpoint_ property.
