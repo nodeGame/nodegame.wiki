@@ -4,7 +4,7 @@
 
 ## Directory Structure
 
-When you create a new game with the nodegame-generator utility the
+When you create a new game with the nodegame-generator utility, the
 game folder will contain the following sub-folders and files:
 
 Basic:
