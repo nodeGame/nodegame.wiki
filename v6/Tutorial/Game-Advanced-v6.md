@@ -78,7 +78,7 @@ page.
 
 ### levels/ folder
 
-Game levels divide an the experiment in independent parts,
+Game levels divide an experiment in independent parts,
 each of which can have a separate waiting room and separate
 synchronization rules. For example, an experiment could start with a
 first part where participants do not interact with each other, but
