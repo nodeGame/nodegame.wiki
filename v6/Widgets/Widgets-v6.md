@@ -35,7 +35,7 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
     manage multiple choice tables.
 - [Choice Manager](ChoiceManager-Widget-v6): groups together and
     manage multiple choice-type widgets.
-- [Custom Input](CustomInput-Widget-v6): a custom text input form with automatic
+- [Custom Input](CustomInput-Widget-v6): a custom text input form with automatic.
 - [Custom Input Group](CustomInputGroup-Widget-v6): groups together and
   manage multiple custom inputs.
 - [Feedback](Feedback-Widget-v6): a free text textarea form with character and
