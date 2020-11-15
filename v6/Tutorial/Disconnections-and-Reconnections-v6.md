@@ -138,7 +138,7 @@ following properties have a special meaning:
     frame loaded, no callback executed like in `willBeDone`).
 
 Finally, if the _reconnect_ callback returns FALSE, then the
-reconnection procedure is ended immediately and the client disposed.
+reconnection procedure is ended immediately and the client is disposed.
 
 ##### Example
 
