@@ -13,7 +13,7 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
 ### Game Utilities
 
 - [Visual Timer](VisualTimer-Widget-v6): displays a countdown-timer.
-- [Visual Round](VisualRound-Widget-v6): displays a the count of rounds,
+- [Visual Round](VisualRound-Widget-v6): displays a count of rounds,
     stages, and steps.
 - [Done Button](DoneButton-Widget-v6): displays a configurable button
     that calls `node.done`.
