@@ -76,7 +76,7 @@ performance in older browser. To log errors and warnings set: `setup.verbosity =
 0` (assuming that the name of the returning variable is `setup`).
 
 
-- **Setup the User Interface (UI) of the browser.** Depending if you
+- **Setup the User Interface (UI) of the browser.** Depending on if you
 are running the game in the lab or online the recommended settings
 differ. Generally, it is not recommended to restrict the browser's features for
 online games. In the lab, ideally you should try to run the browser in
