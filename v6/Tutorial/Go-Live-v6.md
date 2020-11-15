@@ -32,7 +32,7 @@ the actual game name. Alternatively, you can set the channel of the game as the
 "default" channel, and in such a case no name will appear at all (beware: when
 you specify a default channel, other games might no longer be reachable). Notice
 that the name of the pages and treatments are never displayed in the address
-bar, so you don't have to worry about those. To add one or more aliases edit the
+bar, so you don't have to worry about those. To add one or more aliases, edit the
 file and type the name of the aliases inside the `alias` field. Alternatively you can run your game as default (see below).
 
 - **Enable reconnection.** When reconnection is on, clients that disconnects and
