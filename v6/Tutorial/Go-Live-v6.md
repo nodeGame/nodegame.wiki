@@ -35,8 +35,8 @@ that the name of the pages and treatments are never displayed in the address
 bar, so you don't have to worry about those. To add one or more aliases, edit the
 file and type the name of the aliases inside the `alias` field. Alternatively you can run your game as default (see below).
 
-- **Enable reconnection.** When reconnection is on, clients that disconnects and
-then reconnects are put back into their old game room (instead of the waiting
+- **Enable reconnection.** When reconnection is on, clients that disconnect and
+then reconnect are put back into their old game room (instead of the waiting
 room). To enable reconnection set `enableReconnections` equal to true. Depending
 on the design of your game, you might have to write a custom [reconnection
 handler](Handling-Disconnections-v6). Reconnection also requires authorization
