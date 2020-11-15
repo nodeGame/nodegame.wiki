@@ -42,10 +42,10 @@ the following options are available to control:
 
 **Buttons in the header**
 
-  - `closable`: if TRUE a button is added in th header to close (destroy) the
+  - `closable`: if TRUE a button is added in the header to close (destroy) the
     widget.
 
-  - `collapsible`: if TRUE a button is added in th header to collapse/uncollapse
+  - `collapsible`: if TRUE a button is added in the header to collapse/uncollapse
     the widget.
        
   
