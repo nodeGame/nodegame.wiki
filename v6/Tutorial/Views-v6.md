@@ -71,7 +71,7 @@ module.exports = function(settings, headers) {
 
 ## Templating rules
 
-When a client requests the uri:
+When a client requests the url:
 
 `http://myserver/mygame/mypage.html` 
 
