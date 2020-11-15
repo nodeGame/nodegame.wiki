@@ -26,7 +26,7 @@ Reconnections can be enabled/disabled in file
     - parameter `enabledReconnections` is FALSE.
     - parameter `sameStepReconnectionOnly` is TRUE, and the
     client's stage and the logic's stage are different.
-    - the room in which the client was before disconnecting
+    - the room in which the client was before the
       disconnection is no longer existing.
 
 ### Size-Handlers
