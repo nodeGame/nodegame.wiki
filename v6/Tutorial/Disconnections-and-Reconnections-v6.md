@@ -5,7 +5,7 @@
 ## Available Methods for Handling Disconnections
 
 In every online experiment, deciding how to handle disconnections
-(i.e., dropouts) is key. nodeGame offers a standard solution and many customization options.
+(i.e., dropouts) is a key. nodeGame offers a standard solution and many customization options.
 
 <a name="channel"></a>
 ### Channel Reconnection Options
