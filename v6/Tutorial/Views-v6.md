@@ -1,6 +1,6 @@
 - status: complete
 - version: 6.x
-- follows from: [Push Manager](Push-Clients-v6)
+- follows from: [Push Manager](PushClients-v6)
 
 ## Overview
 
