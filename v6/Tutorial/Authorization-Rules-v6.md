@@ -197,7 +197,8 @@ only the callback is provided, then it is applied to both 'player' and
 ```js
 module.exports = function(auth) {
 
-  // The first parameter 'player' indicates that these authorization settings   // apply only to players (i.e., no logics).
+  // The first parameter 'player' indicates that these authorization settings   
+  // apply only to players (i.e., no logics).
   auth.authorization('player', function(channel, info) {
     // TRUE, means client is authorized.
     return true;
