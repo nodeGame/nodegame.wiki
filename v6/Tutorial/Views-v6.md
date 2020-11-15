@@ -5,7 +5,7 @@
 ## Overview
 
 nodeGame serves all the static files for the browser from the
-`public/` folder of a a game directory. 
+`public/` folder of a game directory. 
 
 However, it is possible to dynamically create HTML pages by adding
  files inside the `views/` folder.
