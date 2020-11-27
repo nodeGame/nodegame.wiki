@@ -123,7 +123,7 @@ the very least, the languageInfo file must contain the following data:
 ```
 
 Such information will be collected and can be queried by connected
-clients. For example, the [Language Selector](LanguageSelector-Widget)
+clients. For example, the [Language Selector](LanguageSelector-Widget-v6)
 widget automatically displays all the languages available for a game
 and allows to select one from a list.
   
