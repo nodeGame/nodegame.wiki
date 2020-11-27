@@ -1,6 +1,6 @@
 - status: complete
 - version: 6.x
-- follows from: [Widgets](Widgets-v6)
+- follows from: [Widgets List](Widgets-List-v6)
 
 ## Loading Widgets
 
