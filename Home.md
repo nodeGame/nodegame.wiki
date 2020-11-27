@@ -44,7 +44,7 @@
 
   _Widgets_:
 
-  - [Widgets List](Widgets-v6)
+  - [Widgets List](Widgets-List-v6)
   - [Widgets Operations](Widgets-Operations-v6)
   - [Widgets Options](Widgets-Options-v6)
   - [Widgets Methods](Widgets-Methods-v6)
