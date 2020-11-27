@@ -37,7 +37,7 @@
   - [Levels](Levels-v6)
   - [Automated Players](Automated-Players-v6)
   - [Disconnections and Reconnections](Disconnections-and-Reconnections-v6)
-  - [Push Manager](PushClients-v6)
+  - [PushManager](PushClients-v6)
   - [Views](Views-v6)
   - [Logging](Logging-v6)
   - [Go Live](Go-Live-v6)
