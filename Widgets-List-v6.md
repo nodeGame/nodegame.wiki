@@ -38,7 +38,7 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
 - [Custom Input](CustomInput-Widget-v6): a custom text input form with automatic.
 - [Custom Input Group](CustomInputGroup-Widget-v6): groups together and
   manage multiple custom inputs.
-- [Feedback](Feedback-Widget-v6): a free text textarea form with character and
+- [Feedback](Feedback-Widget-v6): a text-area form with character and
     word counting and other features.
 - [Slider](Slider-Widget-v6): a slider widget.
 
