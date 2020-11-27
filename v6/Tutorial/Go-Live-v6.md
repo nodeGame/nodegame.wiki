@@ -39,7 +39,7 @@ file and type the name of the aliases inside the `alias` field. Alternatively yo
 then reconnect are put back into their old game room (instead of the waiting
 room). To enable reconnection set `enableReconnections` equal to true. Depending
 on the design of your game, you might have to write a custom [reconnection
-handler](Handling-Disconnections-v6). Reconnection also requires authorization
+handler](Disconnections-and-Reconnections-v6). Reconnection also requires authorization
 to be enabled and properly configured (see below).
 
 - **Disable Channel Query Parameters.** Channel query parameters (also called
