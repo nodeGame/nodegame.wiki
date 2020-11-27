@@ -199,7 +199,7 @@ API](Server-API-v6).
 
 ## Next
 
-* [Push Manager](PushClients-v6)
+* [PushManager](PushClients-v6)
 
 ## Go Back to
 
