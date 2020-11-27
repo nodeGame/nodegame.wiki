@@ -164,7 +164,7 @@ only the callback is provided, then it is applied to both 'player' and
 'admin' servers.
 
 
-* **authorization**: This function must return true to authorize the
+* **authorization**: This function must return TRUE to authorize the
     connection. It accepts as input parameters: a reference to the
     channel object, and an object containing information about the
     newly connecting client:
