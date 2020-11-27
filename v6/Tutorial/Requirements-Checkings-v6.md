@@ -10,6 +10,9 @@ The following files are available:
 * requirements.settings.js
 * requirements.js
 
+**Note**
+requirements.room.js.sample is the sample for another file which is not described in the wiki. It is for an advanced configuration, which completely overwrites the behavior of the requirement room.
+
 ## File: requirements.settings.js 
 
 Firstly, you need to enable the
