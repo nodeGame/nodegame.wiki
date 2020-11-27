@@ -74,7 +74,7 @@ node.widget.append('NewWidget', root, {
 
 ## Next
 
-- [Go back to the widgets list](Widgets-v6)
+- [Go back to the widgets list](Widgets-Lists-v6)
 
 ## Additional Resources
 
