@@ -8,6 +8,9 @@ experiments. Rules are defined in the folder `auth/`, in files:
 * _auth.settings.js_: contains the main authorization settings;
 * _auth.js_: contains extra settings for advanced setups.
 
+**Note**:
+The file auth.codes.js.sample allows to change completely how codes are loaded. If you open it, you will see that it checks which option is selected, then loads the codes.
+
 ## File: auth.settings.js
 
 To enable authorization for your channel set:
