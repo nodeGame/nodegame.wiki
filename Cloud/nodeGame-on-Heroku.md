@@ -52,7 +52,7 @@
 7. Push your code to heroku.
 
     ```
-    git push heroku master
+    git push heroku
     ```
     
 8. Ensure that at least one instance of your Heroku app is running.
