@@ -189,8 +189,12 @@ server-side validation of the input value.
 **Client-Side (player.js).**
 
 ```javascript
+var parsedValues = 1234; // Some user-defined value.
 node.get('validateInput', function(data) {
-    if (data.valid) node.done({USER_INPUT: parsedValue });
+    // If server validates input call node.done().
+    if (data.valid) {
+        node.done({ USER_INPUT: parsedValue });
+    }
 },
 'SERVER',
 {
@@ -225,6 +229,7 @@ node.on('get.validateInput', function(msg) {
 });
 ```
 
+Note: the server must implement a synchronous reply to the incoming GET message.
 
 ## Next Topics
 
