@@ -93,7 +93,7 @@ module.exports = {
 "id","ExitCode"
 "SECRET","MY_EXIT_CODE"
 ```
-Note: `id` is the only mandatory field here: `AccessCode` is not used in this example, and `ExitCode` may be sent separately to the participants.
+Note: `id` is the only mandatory field here, `ExitCode` is already set in `auth.js`.
 
 You may review the [authorization settings](Authorization-Rules-v6) wiki page for further information.
 
