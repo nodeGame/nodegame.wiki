@@ -90,8 +90,8 @@ module.exports = {
 7. Open the local authorization codes file (in this example `prolific.codes.csv`) and add an entry with the `SECRET` and `MY_EXIT_CODE` strings that you have previously setup on the Prolific interface.
 
 ```js
-"id","AccessCode","ExitCode"
-"SECRET","not_used","MY_EXIT_CODE"
+"id","ExitCode"
+"SECRET","MY_EXIT_CODE"
 ```
 Note: `id` is the only mandatory field here: `AccessCode` is not used in this example, and `ExitCode` may be sent separately to the participants.
 
