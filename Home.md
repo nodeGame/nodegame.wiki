@@ -91,10 +91,11 @@
   - [Using Nginx as Reverse Proxy](nodeGame-with-Nginx)
   - [Setting up SSL (https://)](HTTPS)
 
-## Amazon Mechanical Turk (AMT)
+## Recruiting Participants
 
-  - [Setup your Experiment](nodeGame-Mturk-v6)
-  - [Literature](AMT)
+  - [Amazon Mechanical MTurk](nodeGame-Mturk-v6)
+  - [Literature on MTurk](AMT)
+  - [Prolific](nodeGame-Prolific-v6)
 
 ## Additional Resources
 
