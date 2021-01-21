@@ -8,13 +8,13 @@ platform for recruiting experimental participants. If you use this [referral lin
 ## Setup the Prolific study
 
 After you created your
-[Prolific account](https://www.prolific.co/?ref=QPSZ0PSR), follow the these steps:
+[Prolific account](https://www.prolific.co/?ref=QPSZ0PSR), follow these steps:
 
 ### Prolific Interface
 
 1. Create a "New Study" using the web interface and start fill in the forms as needed by your study.
 
-2. When you reach the "Study Link" section, enter the address of the nodeGame server with authorization enabled and using the format as in the picture below:
+2. When you reach the "Study Link" section, select the "URL parameters" option and enter the address of the nodeGame server using the format as in the picture below:
 
 ![Illustration of the Study Link section on Prolific](v6/assets/prolific_study_link.png)
 
@@ -24,18 +24,18 @@ More extensively, in the link:
 https://yourserver.com/auth/SECRET/?PROLIFIC_PID={{%PROLIFIC_PID%}}&STUDY_ID={{%STUDY_ID%}}&SESSION_ID={{%SESSION_ID%}}
 ```
 
-- `SECRET` is a valid local ID that prevents unauthorized access to the server, and that will setup in the next steps.
+- `SECRET` is a valid local ID that prevents unauthorized access to the server, and that we will setup in the next steps.
 - what follows `?` is added automatically by Prolific.
 
 Note: the link above assumes you are running your game as "default."
 
-3. In the "Study Completion" section, note down select "copy and paste option" and copy the "Exit Code" provided by Prolific (in this example `MY_EXIT_CODE`).
+3. In the "Study Completion" section, select the "copy and paste" option and note down the "Exit Code" provided by Prolific (in this example `MY_EXIT_CODE`).
 
 ![Illustration of the Study Link section on Prolific](v6/assets/prolific_exit_code.png)
 
-4. Fill in all forms and save your study.
+4. Fill in all the remaining forms and save your study.
 
-### nodeGame configuration
+### nodeGame Configuration
 
 5. In the `auth/` folder of your game, setup the `auth.js` as follows:
 
@@ -71,7 +71,7 @@ module.exports = function(auth) {
 };
 ```
 
-6. Enable authorization is enabled in file `auth.settings.js` in folder `auth/`, and set `mode` equal to `local`.
+6. Enable authorization in file `auth.settings.js` in folder `auth/`, and set `mode` equals to `local`.
 
 ```js
 module.exports = {
@@ -100,11 +100,10 @@ You may review the [authorization settings](Authorization-Rules-v6) wiki page fo
 
 ## Running the HIT
 
-Make sure that your nodeGame server is up and running and properly
-configured. Follow this [checklist](Go-Live-v6) to make sure you got all the
-details right.
+Make sure that your nodeGame server is up and running and [properly configured](Go-Live-v6).
 
-Use the "Preview" button on Prolific to test if your game can be reached properly from Prolific.
+Use the "Preview" button on Prolific to test if your game can be reached properly from Prolific. If everything is in order, you are good to launch your study!
+
 
 ## Go Back to
 
