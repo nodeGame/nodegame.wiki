@@ -1,19 +1,17 @@
 - status: complete
 - version: 6.x
 
-[Prolific.co)](https://www.prolific.co/?ref=QPSZ0PSR) is an online
-platform for recruiting experimental participants. If you use the referral link above you will get $150 USD to run their first study if you top up within 30 days.
+[Prolific.co](https://www.prolific.co/?ref=QPSZ0PSR) is an online
+platform for recruiting experimental participants. If you use this [referral link](https://www.prolific.co/?ref=QPSZ0PSR) you will get $150 USD to run your first study if you top up within 30 days.
 
 
-## Preparation
+## Setup the Prolific study
 
-The experimenter needs a
-[Prolific account](https://www.prolific.co/?ref=QPSZ0PSR).
-
-
-1. Create a "New Study" using the web interface and start fill in the forms uy
+After you created your
+[Prolific account](https://www.prolific.co/?ref=QPSZ0PSR), follow the these steps:
 
 
+1. Create a "New Study" using the web interface and start fill in the forms as needed by your study.
 
 2. When you reach the section "Study Link" section, enter the address of the nodeGame server with authorization enabled and using the format as in the picture below:
 
