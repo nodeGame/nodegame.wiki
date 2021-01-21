@@ -32,14 +32,14 @@ the actual game name. Alternatively, you can set the channel of the game as the
 "default" channel, and in such a case no name will appear at all (beware: when
 you specify a default channel, other games might no longer be reachable). Notice
 that the name of the pages and treatments are never displayed in the address
-bar, so you don't have to worry about those. To add one or more aliases edit the
+bar, so you don't have to worry about those. To add one or more aliases, edit the
 file and type the name of the aliases inside the `alias` field. Alternatively you can run your game as default (see below).
 
-- **Enable reconnection.** When reconnection is on, clients that disconnects and
-then reconnects are put back into their old game room (instead of the waiting
+- **Enable reconnection.** When reconnection is on, clients that disconnect and
+then reconnect are put back into their old game room (instead of the waiting
 room). To enable reconnection set `enableReconnections` equal to true. Depending
 on the design of your game, you might have to write a custom [reconnection
-handler](Handling-Disconnections-v6). Reconnection also requires authorization
+handler](Disconnections-and-Reconnections-v6). Reconnection also requires authorization
 to be enabled and properly configured (see below).
 
 - **Disable Channel Query Parameters.** Channel query parameters (also called
@@ -76,7 +76,7 @@ performance in older browser. To log errors and warnings set: `setup.verbosity =
 0` (assuming that the name of the returning variable is `setup`).
 
 
-- **Setup the User Interface (UI) of the browser.** Depending if you
+- **Setup the User Interface (UI) of the browser.** Depending on if you
 are running the game in the lab or online the recommended settings
 differ. Generally, it is not recommended to restrict the browser's features for
 online games. In the lab, ideally you should try to run the browser in

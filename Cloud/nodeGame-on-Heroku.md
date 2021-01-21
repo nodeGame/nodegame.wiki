@@ -52,7 +52,7 @@
 7. Push your code to heroku.
 
     ```
-    git push heroku master
+    git push heroku
     ```
     
 8. Ensure that at least one instance of your Heroku app is running.
@@ -71,3 +71,20 @@
     ```
     heroku logs
     ```
+
+### Updating the instance
+
+If your game/s installed as submodule/s got updated, you need to pull each of them manually:
+
+   ```
+   cd games/mygame
+   git pull
+   ```
+
+Then, commit changes and push to Heroku:
+
+   ```
+   git add -u
+   git commit -m "games updated"
+   git push heroku
+   ```

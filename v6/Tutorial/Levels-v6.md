@@ -19,7 +19,7 @@ Then, inside the new level directory, add a `game/` folder, and optionally a `wa
 
 The order of the levels must be specified manually. The game begins by running the code inside the `game/` folder; this is the default level. Then, clients must be moved to the next level manually.
 
-### Code Example to move clients to a levels
+### Code Example to move clients to another levels
 
 A client finishing the default level could be moved to a next level named `part2` with the following code.
 

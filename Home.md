@@ -37,14 +37,14 @@
   - [Levels](Levels-v6)
   - [Automated Players](Automated-Players-v6)
   - [Disconnections and Reconnections](Disconnections-and-Reconnections-v6)
-  - [Push Manager](Push-Clients-v6)
+  - [PushManager](PushClients-v6)
   - [Views](Views-v6)
   - [Logging](Logging-v6)
   - [Go Live](Go-Live-v6)
 
   _Widgets_:
 
-  - [Widgets List](Widgets-v6)
+  - [Widgets List](Widgets-List-v6)
   - [Widgets Operations](Widgets-Operations-v6)
   - [Widgets Options](Widgets-Options-v6)
   - [Widgets Methods](Widgets-Methods-v6)

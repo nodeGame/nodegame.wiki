@@ -1,6 +1,6 @@
 - status: complete
 - version: 6.x
-- follows from: [Waiting Room](Waiting-Room-v6)
+- follows from: [Channel Configuration](Channel-Configuration-v6)
     
 The requirements room is the component responsible for checking the
 technical suitability of an incoming client to play the game.
@@ -9,6 +9,9 @@ The following files are available:
 
 * requirements.settings.js
 * requirements.js
+
+**Note**:
+The file _requirements.room.js.sample_ is the sample for another file which is not described in the wiki. It is for an advanced configuration, which completely overwrites the behavior of the requirement room.
 
 ## File: requirements.settings.js 
 

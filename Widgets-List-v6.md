@@ -13,7 +13,7 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
 ### Game Utilities
 
 - [Visual Timer](VisualTimer-Widget-v6): displays a countdown-timer.
-- [Visual Round](VisualRound-Widget-v6): displays a the count of rounds,
+- [Visual Round](VisualRound-Widget-v6): displays a count of rounds,
     stages, and steps.
 - [Done Button](DoneButton-Widget-v6): displays a configurable button
     that calls `node.done`.
@@ -35,10 +35,10 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
     manage multiple choice tables.
 - [Choice Manager](ChoiceManager-Widget-v6): groups together and
     manage multiple choice-type widgets.
-- [Custom Input](CustomInput-Widget-v6): a custom text input form with automatic
+- [Custom Input](CustomInput-Widget-v6): a custom text input form with automatic.
 - [Custom Input Group](CustomInputGroup-Widget-v6): groups together and
   manage multiple custom inputs.
-- [Feedback](Feedback-Widget-v6): a free text textarea form with character and
+- [Feedback](Feedback-Widget-v6): a text-area form with character and
     word counting and other features.
 - [Slider](Slider-Widget-v6): a slider widget.
 

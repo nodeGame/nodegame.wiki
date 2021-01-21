@@ -8,6 +8,9 @@ experiments. Rules are defined in the folder `auth/`, in files:
 * _auth.settings.js_: contains the main authorization settings;
 * _auth.js_: contains extra settings for advanced setups.
 
+**Note**:
+The file _auth.codes.js.sample_ allows to change completely how codes are loaded. If you open it, you will see that it checks which option is selected, then loads the codes.
+
 ## File: auth.settings.js
 
 To enable authorization for your channel set:
@@ -161,7 +164,7 @@ only the callback is provided, then it is applied to both 'player' and
 'admin' servers.
 
 
-* **authorization**: This function must return true to authorize the
+* **authorization**: This function must return TRUE to authorize the
     connection. It accepts as input parameters: a reference to the
     channel object, and an object containing information about the
     newly connecting client:
@@ -197,7 +200,8 @@ only the callback is provided, then it is applied to both 'player' and
 ```js
 module.exports = function(auth) {
 
-  // The first parameter 'player' indicates that these authorization settings   // apply only to players (i.e., no logics).
+  // The first parameter 'player' indicates that these authorization settings   
+  // apply only to players (i.e., no logics).
   auth.authorization('player', function(channel, info) {
     // TRUE, means client is authorized.
     return true;

@@ -1,11 +1,11 @@
 - status: complete
 - version: 6.x
-- follows from: [Push Manager](Push-Clients-v6)
+- follows from: [PushManager](PushClients-v6)
 
 ## Overview
 
 nodeGame serves all the static files for the browser from the
-`public/` folder of a a game directory. 
+`public/` folder of a game directory. 
 
 However, it is possible to dynamically create HTML pages by adding
  files inside the `views/` folder.
@@ -71,7 +71,7 @@ module.exports = function(settings, headers) {
 
 ## Templating rules
 
-When a client requests the uri:
+When a client requests the url:
 
 `http://myserver/mygame/mypage.html` 
 
@@ -123,7 +123,7 @@ the very least, the languageInfo file must contain the following data:
 ```
 
 Such information will be collected and can be queried by connected
-clients. For example, the [Language Selector](LanguageSelector-Widget)
+clients. For example, the [Language Selector](LanguageSelector-Widget-v6)
 widget automatically displays all the languages available for a game
 and allows to select one from a list.
   
@@ -135,7 +135,7 @@ Next: [Logging](Logging-v6)
 
 * [ultimatum game views/ folder](https://github.com/nodeGame/ultimatum/tree/master/views)
 * [nodegame-server HTTP configuration file](https://github.com/nodeGame/nodegame-server/blob/master/conf/http.js)
-* [nodegame-server Page-Manager file](https://github.com/nodeGame/nodegame-server/blob/master/lib/PageManager.js)
+* [nodegame-server ResourceManager file](https://github.com/nodeGame/nodegame-server/blob/master/lib/ResourceManager.js)
 
 
 

@@ -5,7 +5,7 @@
 ## Available Methods for Handling Disconnections
 
 In every online experiment, deciding how to handle disconnections
-(i.e., dropouts) is key. nodeGame offers a standard solution and many customization options.
+(i.e., dropouts) is a key. nodeGame offers a standard solution and many customization options.
 
 <a name="channel"></a>
 ### Channel Reconnection Options
@@ -26,7 +26,7 @@ Reconnections can be enabled/disabled in file
     - parameter `enabledReconnections` is FALSE.
     - parameter `sameStepReconnectionOnly` is TRUE, and the
     client's stage and the logic's stage are different.
-    - the room in which the client was before disconnecting
+    - the room in which the client was before the
       disconnection is no longer existing.
 
 ### Size-Handlers
@@ -138,7 +138,7 @@ following properties have a special meaning:
     frame loaded, no callback executed like in `willBeDone`).
 
 Finally, if the _reconnect_ callback returns FALSE, then the
-reconnection procedure is ended immediately and the client disposed.
+reconnection procedure is ended immediately and the client is disposed.
 
 ##### Example
 
@@ -199,7 +199,7 @@ API](Server-API-v6).
 
 ## Next
 
-* [Push Manager](PushClients-v6)
+* [PushManager](PushClients-v6)
 
 ## Go Back to
 

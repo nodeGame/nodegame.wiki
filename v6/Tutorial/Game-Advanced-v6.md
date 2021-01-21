@@ -4,7 +4,7 @@
 
 ## Directory Structure
 
-When you create a new game with the nodegame-generator utility the
+When you create a new game with the nodegame-generator utility, the
 game folder will contain the following sub-folders and files:
 
 Basic:
@@ -78,7 +78,7 @@ page.
 
 ### levels/ folder
 
-Game levels divide an the experiment in independent parts,
+Game levels divide an experiment in independent parts,
 each of which can have a separate waiting room and separate
 synchronization rules. For example, an experiment could start with a
 first part where participants do not interact with each other, but
@@ -111,7 +111,7 @@ https://www.npmjs.com/) for packaging the game as a publishable module.
 The property `card` inside package.json controls how the game is visualized in the home page of nodeGame. All card settings are optional:
 
 - `name`: another name instead of the game name,
-- `description`: anothe text instead of the package description,
+- `description`: another text instead of the package description,
 - `icon`: the name of the icon as found in the [Materialize website](http://materializecss.com/icons.html)
 - `wiki`: a url to a wikipedia entry
 - `publication`: a url to publication

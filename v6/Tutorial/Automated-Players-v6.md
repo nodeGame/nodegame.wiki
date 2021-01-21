@@ -92,7 +92,7 @@ possible to simulate game events, such as disconnections and timeups.
 
 Automated players can be launched from the monitor interface, via the
 [server API](Server-API-v6), or by specifying the client type as a
-query parameter in the uri in the address bar of the browser, e.g:
+query parameter in the url in the address bar of the browser, e.g:
 
 ```
 http://localhost:8080/?clientType=autoplay
