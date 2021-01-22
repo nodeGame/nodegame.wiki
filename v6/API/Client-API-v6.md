@@ -44,20 +44,22 @@ The _Client API_ exports the `node` object, which is essentially the same in Nod
 
 ### Emitting and catching events locally
 
-- `node.on('KEY', callback)`<br>
-  Registers an event-handler callback that will be executed _each time_ the
-  event 'KEY' is emitted.
+- `node.on('KEY', callback, label)`<br>
+  Registers an event-listener callback that will be executed _each time_ the
+  event 'KEY' is emitted. The label parameter is optional and can be used to remove the event listener directly with `node.off`.
  - `node.once('KEY', callback)`<br>
-  Registers an event handler callback that will be executed only the first
-  time the event 'KEY' is triggered.
+  Registers an event-listener callback that will be executed _only the first
+  time_ the event 'KEY' is emitted.
 - `node.emit('KEY', params)`<br>
-  Emits the event 'KEY' locally synchronously. 
+  Emits the event 'KEY' locally synchronousl and executes all registered callbacks listening for the event 'KEY'; accepts any number of additional parameters.
 - `node.emitAsync('KEY', params)`<br>
-  Emits the event 'KEY' locally asynchronusly.
-  Accepts any number of additional parameters.
-  All registered event handlers on 'KEY' will be executed.
-- `node.off('KEY', callback)`<br>
-  Removes all event handlers for event 'KEY', or just the specified callback.
+  Asynchronus version of node.emit.
+- `node.off('KEY', listener)`<br>
+  Removes all event handlers for event 'KEY', or just the specified listener. The parameter `listener` can be 
+     - A reference to the function registered with `node.on`,
+     - The name of the function (may fail on older browsers)
+     - The label associated to the listener, if any is specified with `node.on`.
+     
 
  _Important!_
 The emit method by itself does **NOT** send data to other players or the
