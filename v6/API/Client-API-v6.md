@@ -47,17 +47,21 @@ The _Client API_ exports the `node` object, which is essentially the same in Nod
 - `node.on('KEY', callback, label)`<br>
   Registers an event-listener callback that will be executed _each time_ the
   event 'KEY' is emitted. The label parameter is optional and can be used to remove the event listener directly with `node.off`.
+
  - `node.once('KEY', callback)`<br>
   Registers an event-listener callback that will be executed _only the first
   time_ the event 'KEY' is emitted.
+
 - `node.emit('KEY', params)`<br>
-  Emits the event 'KEY' locally synchronousl and executes all registered callbacks listening for the event 'KEY'; accepts any number of additional parameters.
+  Synchronously executes all registered listeners for the event 'KEY'; accepts any number of additional parameters.
+
 - `node.emitAsync('KEY', params)`<br>
-  Asynchronus version of node.emit.
+  Asynchronous version of node.emit.
+
 - `node.off('KEY', listener)`<br>
-  Removes all event handlers for event 'KEY', or just the specified listener. The parameter `listener` can be 
+  Removes all listeners for the event 'KEY', or just the specified listener. The parameter `listener` can be 
      - A reference to the function registered with `node.on`,
-     - The name of the function (may fail on older browsers)
+     - The name of the function (may fail on older browsers),
      - The label associated to the listener, if any is specified with `node.on`.
      
 
