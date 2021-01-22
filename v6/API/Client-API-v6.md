@@ -71,7 +71,7 @@ Registers a new event local event listener that increments a local variable with
 var localData = 1;
 node.on('INCREMENT_DATA', function(increment) {
     // Update a local variable.
-    localData += data;
+    localData += increment;
     // Return a value to the emit function.
     return localData;
 });
@@ -85,7 +85,7 @@ In case there are more than one event listeners registered, they are executed in
 var localData = 1;
 node.on('INCREMENT_DATA', function(increment) {
     // Update a local variable.
-    localData += data;
+    localData += increment;
     // Return a value to the emit function.
     return localData;
 });
@@ -96,9 +96,13 @@ node.once('INCREMENT_DATA', function(increment) {
     return localData;
 });
 
-// First call, two event listeners registered.
+// First emit.
+// Triggers two event listeners, and removes the one registered with node.once
+// The return value of each triggered event listener is returned in an array.
 node.emit('INCREMENT_DATA', 1); // returns [2, 3].
-// Second call, after one event listener is removed.
+
+// Second emit.
+Triggers only one event listener and returns one value.
 node.emit('INCREMENT_DATA', 1); // returns 4.
 ```
 
