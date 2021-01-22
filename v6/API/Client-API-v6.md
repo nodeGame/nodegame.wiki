@@ -51,7 +51,9 @@ The _Client API_ exports the `node` object, which is essentially the same in Nod
   Registers an event handler callback that will be executed only the first
   time the event 'KEY' is triggered.
 - `node.emit('KEY', params)`<br>
-  Emits the event 'KEY' locally.
+  Emits the event 'KEY' locally synchronously. 
+- `node.emitAsync('KEY', params)`<br>
+  Emits the event 'KEY' locally asynchronusly.
   Accepts any number of additional parameters.
   All registered event handlers on 'KEY' will be executed.
 - `node.off('KEY', callback)`<br>
