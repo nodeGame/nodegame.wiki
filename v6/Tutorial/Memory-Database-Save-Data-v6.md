@@ -217,7 +217,7 @@ db.feedback.save('feedback.csv', {
 
 #### Flatten Items to Save in CSV
 
-To save all the items of stage with multiple steps and multiple players with one row per participant in the CSV file, you can use the `flatten` flag.
+To save all the items of a stage with multiple steps and multiple players with one row per participant in the CSV file, you can use the `flatten` flag.
 
 ```js
 
