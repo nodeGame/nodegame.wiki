@@ -246,7 +246,7 @@ stager.extendStep('ultimatum', {
             // Merge items together.
             flatten: true,
 
-            // One row per player..
+            // One row per player.
             flattenByGroup: 'player',
 
             // Adds updates to same file for every round.
