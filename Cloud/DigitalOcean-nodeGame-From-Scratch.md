@@ -112,7 +112,7 @@ decide to go for the SSH key please follow [this guide](DigitalOcean-SSH-Key).
 
 1. Install Nginx with the command `apt install nginx`.
 
-1. Copy the setup file for nginx from this [address](https://raw.githubusercontent.com/nodeGame/nodegame-digitalocean/master/etc/nginx/sites-enabled/default) and save it under the location: `/etc/nginx/sites-enabled/default`.
+1. Copy this [Nginx setup file](https://raw.githubusercontent.com/nodeGame/nodegame-digitalocean/master/etc/nginx/sites-enabled/default) and save it under the location: `/etc/nginx/sites-enabled/default`.
 
 1. Restart Nginx with the command: `systemctl restart nginx`.
 
