@@ -52,12 +52,12 @@ stage
      // Assuming we are in stage 1.1.1, and there are 5 stages in total,
      // and the current stage has 2 steps and 1 round.
      {
-     totRound: 1,
-     totStep: 2,
-     totStage: 5,
-     curStep: 1,
-     curStage: 1,
-     curRound: 1
+         totRound: 1,
+         totStep: 2,
+         totStage: 5,
+         curStep: 1,
+         curStage: 1,
+         curRound: 1
      }
      ```
 
