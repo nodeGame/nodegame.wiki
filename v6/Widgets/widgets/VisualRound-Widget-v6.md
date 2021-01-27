@@ -39,7 +39,7 @@ rounds
 - `oldStageId`:
 When (re)starting in `flexibleMode`, sets the id of the current
 stage
-- `displayModeNames`:
+- `displayMode`:
 Array of strings which determines the display style(s) of the widget
 
 ### Display Modes
