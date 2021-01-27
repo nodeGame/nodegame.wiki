@@ -20,6 +20,9 @@ VisualRound provides a constructor which accepts an options object.
 ### Options
 
 The options object can have the following attributes:
+
+- `displayMode`:
+Array of strings which determines the display style(s) of the widget
 - `stageOffset`:
 The value for current stage is reduced by `stageOffset`
 - `totStageOffset`:
@@ -39,8 +42,6 @@ rounds
 - `oldStageId`:
 When (re)starting in `flexibleMode`, sets the id of the current
 stage
-- `displayMode`:
-Array of strings which determines the display style(s) of the widget
 
 ### Display Modes
 
