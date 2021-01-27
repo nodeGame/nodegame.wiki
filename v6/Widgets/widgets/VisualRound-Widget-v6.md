@@ -22,7 +22,7 @@ VisualRound provides a constructor which accepts an options object.
 The options object can have the following attributes:
 
 - `displayMode`:
-Array of strings which determines the display style(s) of the widget
+Array of strings which determines the information displayed (see next section for details)
 - `stageOffset`:
 The value for current stage is reduced by `stageOffset`
 - `totStageOffset`:
@@ -45,7 +45,7 @@ stage
 
 ### Display Modes
 
-The following strings are valid strings for the `displayModeNames` array:
+Available modes for the `displayMode` array:
 
 - `COUNT_UP_STAGES`: Displays only current stage number.
 - `COUNT_UP_ROUNDS`: Displays only current round number.
