@@ -43,6 +43,42 @@ rounds
 When (re)starting in `flexibleMode`, sets the id of the current
 stage
 
+### Options available in development version
+
+- `preprocess`: a function that alters information about
+     steps, rounds and stages before they are displayed; its context of execution
+     is the current widget and it receives the following object to modify:
+     ```js
+     // Assuming we are in stage 1.1.1, and there are 5 stages in total,
+     // and the current stage has 2 steps and 1 round.
+     {
+     totRound: 1,
+     totStep: 2,
+     totStage: 5,
+     curStep: 1,
+     curStage: 1,
+     curRound: 1
+     }
+     ```
+
+    For instance, to remove the second step of stage "tutorial" from the count:
+    ```js
+    this.visualRound = node.widgets.append('VisualRound', header, {
+            displayModeNames: [
+                'COUNT_UP_STEPS_TO_TOTAL',
+                'COUNT_UP_STAGES_TO_TOTAL'
+            ],
+            preprocess: function(info) {
+                if (node.game.isStage('tutorial')) {
+                    info.totStep--;
+                    if (info.curStep > 1) {
+                        info.curStep--;
+                    }
+                }
+            }
+        });
+   ```
+
 ### Display Modes
 
 Available modes for the `displayMode` array:
