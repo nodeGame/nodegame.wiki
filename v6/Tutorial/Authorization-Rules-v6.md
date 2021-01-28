@@ -171,11 +171,12 @@ only the callback is provided, then it is applied to both 'player' and
 
 ```javascript
 {
-   headers: Info about connections
-   cookies: Cookies passed on connections
-   room: The requested room for connection, null otherwise
-   clientId: If specified by the signed token, null otherwise
-   clientType: The client type: e.g. 'player', 'bot', ...
+   headers:            Info about connection.
+   query:              Query string parameters.
+   cookies:            Cookies.
+   room:               The requested room, null otherwise
+   clientId:           If specified by the signed token, null otherwise
+   clientType:         The client type: e.g. 'player', 'bot', ...
    validSessionCookie: TRUE if the channel session is matched
 }
 ```
@@ -203,20 +204,29 @@ module.exports = function(auth) {
   // The first parameter 'player' indicates that these authorization settings   
   // apply only to players (i.e., no logics).
   auth.authorization('player', function(channel, info) {
+    // Authorize clients only with ther "USER_ID" set in the query string.
+    if (!info.query.USER_ID) return false;
     // TRUE, means client is authorized.
     return true;
   });
 
-  // Applies to players only.
+  // Applies only to players (i.e., no logics).
+  // Must return a valid client ID (string) or undefined to
+  // assign an id automatically.
   auth.clientIdGenerator('player', function(channel, info) {
-    // Returns a valid client ID (string) or undefined to default to
-    // assign an id automatically.
-    return;
+    // Use the query string ID in nodeGame.
+    return info.query.USER_ID;
   });
 
   // This applies to all clients (players and logics)
   auth.clientObjDecorator(function(clientObj, info) {
       if (info.headers) clientObj.userAgent = info.headers['user-agent'];
+
+      // Grab Query String info, e.g. study and session ID, when provided.
+      if (info.query.STUDY_ID) {
+          clientObj.STUDY = info.query.STUDY_ID;
+          clientObj.SESSION = info.query.SESSION_ID;
+      }
   });
 ```
 
