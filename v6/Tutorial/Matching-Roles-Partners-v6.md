@@ -39,7 +39,7 @@ stager.extendStep('step1_bidder', {
         // If roles are not specified, only partner matching takes place.
         roles: [ 'BIDDER', 'RESPONDENT', 'SOLO' ],
 
-        // The available matching algorithms: 'random' or 'roundrobin'.
+        // The available matching algorithms: 'random_pairs' or 'roundrobin'.
         // Each player is matched with a partner and is assigned a role.
         match: 'roundrobin',
 
