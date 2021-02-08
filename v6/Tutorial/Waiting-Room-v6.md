@@ -60,10 +60,10 @@ same option in a different way. Available modes:
 values are any valid argument to `Date` constructor, for example:
 `December 24, 2016 23:59:59`, or `new Date().getTime() + 30000`,
 
-* **DISPATCH\_TO\_SAME\_ROOM**: (boolean) If TRUE, every new group will be
-  added to the same game room -- the one created first. Default,
-  FALSE. Notice the game must support adding players while it is
-  running.
+* **DISPATCH\_TO\_SAME\_ROOM**: (boolean) If TRUE, every new group of players will be
+  added to the same game room -- one per each treatment as returned by `CHOSEN_TREATMENT`. Default,
+  FALSE. Notice: game should be a single-player task, or it must support adding new 
+  players while it is running.
 
 * **DISCONNECT\_IF\_NOT\_SELECTED**: (boolean) If TRUE, it disconnects
   all clients not selected for a dispatch. (Default: FALSE)
