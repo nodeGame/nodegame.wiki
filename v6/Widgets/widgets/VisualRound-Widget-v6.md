@@ -42,10 +42,7 @@ rounds
 - `oldStageId`:
 When (re)starting in `flexibleMode`, sets the id of the current
 stage
-
-### Options available in development version
-
-- `preprocess`: a function that alters information about
+- `preprocess` (v6.1.1+): a function that alters information about
      steps, rounds and stages before they are displayed; its context of execution
      is the current widget and it receives the following object to modify:
      ```js
