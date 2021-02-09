@@ -194,6 +194,8 @@ ageForm.getValues();
 ### Example with custom value different from display.
 
 ```js
+var root = W.getElementById('root');
+
 var socialMediaForm = node.widgets.append('ChoiceTable', root, {
     id: 'socialmedia',
     mainText: 'How much time do you spend on social media?',
@@ -220,7 +222,7 @@ ageForm.getValues();
 ### Example with onclick listener
 
 ```js
-
+var root = W.getElementById('root');
 
 var militaryForm = node.widgets.append('ChoiceTable', root, {
     id: 'military',
