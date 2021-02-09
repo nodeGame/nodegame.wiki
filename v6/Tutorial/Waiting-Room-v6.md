@@ -47,7 +47,7 @@ same option in a different way. Available modes:
         //                the last created room as loaded in the data folder).
         // - groupIdx: zero-based group index within same dispatch
         //             (when POOL_SIZE > GROUP_SIZE).
-        // - dispatchCounter: total number of dispatch calls (a dispatch can
+        // - (v6.2+) dispatchCounter: total number of dispatch calls (a dispatch can
         //                    send players to an existing room, so it may
         //                    differ from roomCounter).
 
@@ -55,7 +55,7 @@ same option in a different way. Available modes:
   }
   ```
 
-* **ROTATION_OFFSET**: (integer > 0) Offsets the rotation when `CHOSEN_TREATMENT` is equal to "treatment_rotate" (Default: 0).
+* (v6.2+) **ROTATION_OFFSET**: (integer > 0) Offsets the rotation when `CHOSEN_TREATMENT` is equal to "treatment_rotate" (Default: 0).
 
 * **MAX\_WAIT\_TIME**: (integer|undefined) The maximum number of
   milliseconds a player is allowed to wait in the waiting room. If
