@@ -55,7 +55,7 @@ same option in a different way. Available modes:
   }
   ```
 
-* **ROTATION_OFFSET**: (integer > 0) Offsets the rotation when `CHOSEN_TREATMENT` is equal to "treatment_rotate" (default: 0).
+* **ROTATION_OFFSET**: (integer > 0) Offsets the rotation when `CHOSEN_TREATMENT` is equal to "treatment_rotate" (Default: 0).
 
 * **MAX\_WAIT\_TIME**: (integer|undefined) The maximum number of
   milliseconds a player is allowed to wait in the waiting room. If
@@ -229,7 +229,7 @@ their still responsive.
 * **logicPath**: (string) The path to a custom implementation of the
   wait room logic.
 
-* **NOTIFY_INTERVAL**: (integer > 0) The number of milliseconds to wait to updates to connected clients (default: 200).
+* **NOTIFY_INTERVAL**: (integer > 0) The number of milliseconds to wait to updates to connected clients (Default: 200).
 
 ## Next
 
