@@ -244,6 +244,7 @@ var militaryForm = node.widgets.append('ChoiceTable', root, {
         }
         // Make sure the height of the mainframe is right.
         W.adjustFrameHeight();
+    }
 });
 
 var militaryBranch = node.widgets.append('ChoiceTable', root, {
