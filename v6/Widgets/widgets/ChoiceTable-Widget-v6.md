@@ -229,6 +229,11 @@ var militaryForm = node.widgets.append('ChoiceTable', root, {
     mainText: 'Have you served in the military?',
     choices: [ 'Yes', 'No' ],
     onclick: function(value, removed, td) {
+        // Inputs:
+        // value: integer position of the choice in the choices array.
+        // removed: TRUE, if user has clicked on a selected cell, so selection is removed.
+        // td: The HTML <td> element clicked.
+
         // Shows the additional form if the user clicks "Yes"
         // and the click has not removed a previous selection.
         if (value === 0 && !removed) {
