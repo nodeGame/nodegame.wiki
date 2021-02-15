@@ -147,7 +147,7 @@ var root = W.getElementById('root');
 
 var ageForm = node.widgets.append('CustomInput', root, {
     id: 'age',
-    mainText: 'What is your age group?',
+    mainText: 'What is your age?',
     type: 'int',
     min: 0,
     max: 120,
