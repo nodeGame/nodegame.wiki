@@ -28,6 +28,9 @@ The CustomInput widget displays, formats and validate different types of open-en
        err: 'An error string, if value does not validate.'
     }
     ```
+- (Dev) **userValidation**: an additional validation executed after the default validation 
+    function and only if no error was raised. Takes as input the return
+    value from the default validation function which can be modified accordingly.
 
 - **validationSpeed**: how quickly the current value of the input form is
     validated after a keystroke.
@@ -194,8 +197,8 @@ var validation = function(value) {
 // Development feature!
 // Notice! the validation function completely replaces 
 // the original validation for the input type, so it is often 
-// more convenient to use the userValidation option, a function 
-// that is executed only if the default validation does not fail.
+// more convenient to use the userValidation option, a function
+// executed only if the default validation for the type does not fail.
 
 var userValidation = function(res) {
     res.value.split(" ").forEach(function(t) {
