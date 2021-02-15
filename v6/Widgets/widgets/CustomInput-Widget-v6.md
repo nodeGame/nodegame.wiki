@@ -143,6 +143,7 @@ The return value is an object containing the following properties:
 ## Usecase
 
 ```js
+// Element with id "root" must exist.
 var root = W.getElementById('root');
 
 var ageForm = node.widgets.append('CustomInput', root, {
@@ -164,6 +165,61 @@ ageForm.getValues();
 //     timeBegin: 2555,
 //     timeEnd: 2957
 // };
+```
+
+### Custom validation function
+
+A custom validation that prevents some words to be used in the input.
+
+```js
+
+// Element with id "root" must exist.
+var root = W.getElementById('root');
+
+var validation = function(value) {
+    var res;
+    res = { value: value };
+    if (value.trim() === '' && this.requiredChoice) {
+        res.err = this.getText('emptyErr');
+        return res;
+    }
+    // Custom validation (only reports about last word).
+    value.split(" ").forEach(function(t) {
+        if (J.isInArray(t, ["word1", "word2", "word3"])) {
+            res.err = 'You have used a forbidden word: ' + t;
+        }
+    });
+    return res;
+};
+
+// Development feature!
+// Notice! the validation function completely replaces 
+// the original validation for the input type, so it is often 
+// more convenient to use the userValidation function, which
+// is executed only if the default validation does not fail.
+
+var userValidation = function(res) {
+    res.value.split(" ").forEach(function(t) {
+        if (J.isInArray(t, ["word1", "word2", "word3"])) {
+            res.err = 'You have used a forbidden word: ' + t;
+        }
+    });
+};
+
+var forbiddenWords = node.widgets.append('CustomInput', root, {
+    id: 'secretWords',
+    mainText: 'Tell me the secret words, but do not use the forbidden words!',
+    type: 'text',
+    requiredChoice: true,
+    // validation: validation,
+    userValidation: userValidation // development feature.
+});
+
+
+
+
+
+
 ```
 
 ## Links
