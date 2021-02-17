@@ -112,7 +112,7 @@ some names are reserved for special purposes. For example,
  * **TIMER**: an object containing the values (in milliseconds) for the
    timers of steps named after the properties of the TIMER object. For instance,
    when a step named `"myStep"` begins, then a new timer is
-   instantiated with the duration (and options) contained in `TIMER["myStep"]` (if any is defined).     
+   instantiated with the duration (and options) contained in `TIMER["myStep"]` (if defined).     
  * **WAIT\_TIME**: the waiting time (in seconds) for a disconnected player
    to reconnect.
  * **WAIT\_TIME\_TEXT**: the text displayed to other players while waiting
