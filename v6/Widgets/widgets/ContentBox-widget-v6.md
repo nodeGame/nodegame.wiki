@@ -34,7 +34,7 @@ None.
             name: 'ContentBox',
             options: {
                 mainText: 'You have now finished Part 1.',
-                hint: 'Relax a bit before Part 2'
+                hint: 'Relax a bit before Part 2',
                 className: 'centered'
             }
         }
