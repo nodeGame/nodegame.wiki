@@ -122,12 +122,13 @@ stager.setOnInit(function() {
 
 Property: **backbutton**.
 
-If FALSE, the button is disabled. 
-If string, it is the text of the button.
-If object, it may contains the following properties:
+If FALSE, the button is disabled.
 
-    - **text**: sets the text on the button.
-    - **enableOnPlaying**: if FALSE a previously disabled button won't be re-enabled
+If string, it is the text of the button.
+
+If object, it may contains the following properties:
+- **text**: sets the text on the button.
+- **enableOnPlaying**: if FALSE a previously disabled button won't be re-enabled
       with a new step. Default: TRUE.
 
 ## Usecase
