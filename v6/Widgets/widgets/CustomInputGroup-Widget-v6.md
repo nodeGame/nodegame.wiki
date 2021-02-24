@@ -82,10 +82,11 @@ The return value is an object containing the following properties:
 ## Usecase
 
 ```js
-var root = W.getElementById('root');
+// Element with ID "container" must exist on page.
+var root = W.getElementById('container');
 
 var somo = node.widgets.append('CustomInputGroup', root, {
-    id: id + '_widget',
+    id: 'social_mobility',
     panel: false,
     orientation: 'H',
     mainText: 'What is the likelihood ' +
