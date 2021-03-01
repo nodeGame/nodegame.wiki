@@ -503,21 +503,23 @@ which the position parameter applies. For example:
 // Place this block of stages at position > 0.
 stager.stageBlock('>0');
 
-stager.stage('stage_1');
+stager.stage('stage_1')
 
-// This step can at any position within stage 1.
-stager.step('step_1', '*');
+    // This step can at any position within stage 1.
+    .step('step_1', '*');
 
 // This block of steps must be at position 0 within stage 1.
-stager.stepBlock('Step Block ');
-stager.step('step_2');
-stager.step('step_3');
+// Notice that blocks can optionally be given an id (first param).
+stager.stepBlock('Step Block 1', '0')
+
+    .step('step_2');
+    .step('step_3');
 
 // This block of steps must be at position 1.
-// Notice that blocks can optionally be given an id.
 stager.stepBlock('Step Block 2', '1');
-stager.step('step_4');
-stager.step('step_5');
+    
+    .step('step_4');
+    .step('step_5');
 
 // Place this block of stages anywhere in the sequence.
 stager.stageBlock('*');
@@ -526,15 +528,17 @@ stager.stageBlock('*');
 stager.stage('stage_2', '0..1');
 
 stager.stage('stage_3', '2');
-stager.step('step_3_1', '*');
-stager.step('step_3_2', '*');
+
+    .step('step_3_1', '*');
+    .step('step_3_2', '*');
 
 stager.stage('stage_4', '*');                        
 ```
 
-would create the sequence (among others): `stage 4`, `stage 2`, `step
-  3.2`, `step 3.1`, `step 1.2`, `step 1.3`, `step 1.4`, `step 1.5`,
-  `step 1.1`.
+would create the sequence (among others): 
+
+- `stage_4`, `stage_2`, `step_3_2`, `step_3_1`, `step_1_2`, `step_1_3`, `step_1_4`, `step_1_5`,
+  `step_1_1`.
 
 
 ### Setting the Game Plot on Clients
