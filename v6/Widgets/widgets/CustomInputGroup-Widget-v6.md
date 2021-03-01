@@ -35,7 +35,7 @@ The CustomInputGroup widget groups together and handles multiple
   object, and a reference to this widget.
 
 - **validation**: A validation callback for all inputs. By default, it
-  is called when `getValues` is executed, but not ony input change. It
+  is called when `getValues` is executed, but not on input change. It
   receives three input parameters: an object containing the widget's
   current values (as in `getValues`), an object containing the current
   values of each input, and a reference to this widget.
@@ -82,10 +82,11 @@ The return value is an object containing the following properties:
 ## Usecase
 
 ```js
-var root = W.getElementById('root');
+// Element with ID "container" must exist on page.
+var root = W.getElementById('container');
 
 var somo = node.widgets.append('CustomInputGroup', root, {
-    id: id + '_widget',
+    id: 'social_mobility',
     panel: false,
     orientation: 'H',
     mainText: 'What is the likelihood ' +

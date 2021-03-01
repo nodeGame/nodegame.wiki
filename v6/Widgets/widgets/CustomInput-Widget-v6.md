@@ -28,6 +28,9 @@ The CustomInput widget displays, formats and validate different types of open-en
        err: 'An error string, if value does not validate.'
     }
     ```
+- (Dev) **userValidation**: an additional validation executed after the default validation 
+    function and only if no error was raised. Takes as input the return
+    value from the default validation function which can be modified accordingly.
 
 - **validationSpeed**: how quickly the current value of the input form is
     validated after a keystroke.
@@ -143,11 +146,12 @@ The return value is an object containing the following properties:
 ## Usecase
 
 ```js
+// Element with id "root" must exist.
 var root = W.getElementById('root');
 
 var ageForm = node.widgets.append('CustomInput', root, {
     id: 'age',
-    mainText: 'What is your age group?',
+    mainText: 'What is your age?',
     type: 'int',
     min: 0,
     max: 120,
@@ -164,6 +168,54 @@ ageForm.getValues();
 //     timeBegin: 2555,
 //     timeEnd: 2957
 // };
+```
+
+### Custom validation function
+
+A custom validation that prevents some words to be used in the input.
+
+```js
+// Element with id "root" must exist.
+var root = W.getElementById('root');
+
+var validation = function(value) {
+    var res;
+    res = { value: value };
+    if (value.trim() === '' && this.requiredChoice) {
+        res.err = this.getText('emptyErr');
+        return res;
+    }
+    // Custom validation (only reports about last word).
+    value.split(" ").forEach(function(t) {
+        if (J.inArray(t, ["word1", "word2", "word3"])) {
+            res.err = 'You have used a forbidden word: ' + t;
+        }
+    });
+    return res;
+};
+
+// Development feature!
+// Notice! the validation function completely replaces 
+// the original validation for the input type, so it is often 
+// more convenient to use the userValidation option, a function
+// executed only if the default validation for the type does not fail.
+
+var userValidation = function(res) {
+    res.value.split(" ").forEach(function(t) {
+        if (J.inArray(t, ["word1", "word2", "word3"])) {
+            res.err = 'You have used a forbidden word: ' + t;
+        }
+    });
+};
+
+var forbiddenWords = node.widgets.append('CustomInput', root, {
+    id: 'secretWords',
+    mainText: 'Tell me the secret words, but do not use the forbidden words!',
+    type: 'text',
+    requiredChoice: true,
+    // validation: validation,
+    userValidation: userValidation // development feature.
+});
 ```
 
 ## Links

@@ -33,16 +33,29 @@ same option in a different way. Available modes:
   until conditions for creating new game room are met again.
 
 * **CHOSEN\_TREATMENT**: (string|function|undefined) The name of the treatment
-  that will be chosen for the game rooms. If undefined or equal to
-  `treatment_random` a random treatment is chosen. If equal to
-  `treatment_rotate` treatments are sequentially assigned to new game rooms. If
-  function, it must return the name of the chosen treatment. For example:
+  to assign to a new game room or one of the following values:
+ 
+  - "treatment_random": a random treatment is chosen.
+  - "treatment_rotate": treatments are sequentially assigned to new game rooms (see `ROTATION_OFFSET`). 
+  - Undefined defaults to `treatment_random`. 
+  - A function that returns the name of the chosen treatment:
 
   ```javascript
-  function(treatments, roomCounter) {
-      return treatments[roomCounter % treatments.length];
+  function(treatments, roomCounter, groupIdx, dispatchCounter) {
+        // - treatments: array of available treatments.
+        // - roomCounter: total number of room created (it is initialized to
+        //                the last created room as loaded in the data folder).
+        // - groupIdx: zero-based group index within same dispatch
+        //             (when POOL_SIZE > GROUP_SIZE).
+        // - (v6.2+) dispatchCounter: total number of dispatch calls (a dispatch can
+        //                    send players to an existing room, so it may
+        //                    differ from roomCounter).
+
+      return treatments[dispatchCounter % treatments.length];
   }
   ```
+
+* (v6.2+) **ROTATION_OFFSET**: (integer > 0) Offsets the rotation when `CHOSEN_TREATMENT` is equal to "treatment_rotate" (Default: 0).
 
 * **MAX\_WAIT\_TIME**: (integer|undefined) The maximum number of
   milliseconds a player is allowed to wait in the waiting room. If
@@ -216,6 +229,7 @@ their still responsive.
 * **logicPath**: (string) The path to a custom implementation of the
   wait room logic.
 
+* **NOTIFY_INTERVAL**: (integer > 0) The number of milliseconds to wait to updates to connected clients (Default: 200).
 
 ## Next
 

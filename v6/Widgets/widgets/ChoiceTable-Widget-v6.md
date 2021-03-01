@@ -189,9 +189,12 @@ ageForm.getValues();
 //     nClicks: 2,
 //     time: 2555
 // };
+```
 
+### Example with custom value different from display.
 
-// Example with custom value different from display.
+```js
+var root = W.getElementById('root');
 
 var socialMediaForm = node.widgets.append('ChoiceTable', root, {
     id: 'socialmedia',
@@ -214,6 +217,43 @@ ageForm.getValues();
 //     nClicks: 1,
 //     time: 1000
 // };
+```
+
+### Example with onclick listener
+
+```js
+var root = W.getElementById('root');
+
+var militaryForm = node.widgets.append('ChoiceTable', root, {
+    id: 'military',
+    mainText: 'Have you served in the military?',
+    choices: [ 'Yes', 'No' ],
+    onclick: function(value, removed, td) {
+        // Inputs:
+        // value: integer position of the choice in the choices array.
+        // removed: TRUE, if user has clicked on a selected cell, so selection is removed.
+        // td: The HTML <td> element clicked.
+
+        // Shows the additional form if the user clicks "Yes"
+        // and the click has not removed a previous selection.
+        if (value === 0 && !removed) {
+            militaryBranch.show();
+        }
+        else {
+            militaryBranch.hide();
+        }
+        // Make sure the height of the mainframe is right.
+        W.adjustFrameHeight();
+    }
+});
+
+var militaryBranch = node.widgets.append('ChoiceTable', root, {
+    id: 'militarybranch',
+    mainText: 'In which military branch were/are you?',
+    choices: [ 'Army', 'Air Force', 'Navy', 'Marine Corps', 'Coast Guard' ],
+    requiredChoice: false,
+    hidden: true
+});
 
 ```
 

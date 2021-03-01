@@ -63,11 +63,9 @@ Each treatment is an object nested inside the `treatments` object.
 
 #### The settings object
 
-Each treatment inherits all the variable defined outside the `treatments` object, while variables defined inside the `treatments` object are available only to a specific treatment. So the final settings object for the  "rich_treatment" treatment will be:
+Each treatment inherits all the variable defined outside of the `treatments` object, while variables defined inside the `treatments` object are available only to a specific treatment. In our example, the final settings object for the "rich_treatment" treatment will be:
 
 ```js
-
-// Name of the treatment.
 {
 
     EXCHANGE_RATE: 0.0001,
@@ -111,14 +109,13 @@ If no treatment is defined, all game variables are grouped together under a trea
 Game developers can define as many game variables as needed, however
 some names are reserved for special purposes. For example,
 
- * **TIMER**: an object containing the values (in milliseconds) of the
-   timers of each step. If a step with the same of one of the
-   properties of the TIMER object is found, then a new timer is
-   instantiated with the duration (or options) containing in the TIMER
-   object.     
+ * **TIMER**: an object containing the values (in milliseconds) for the
+   timers of steps named after the properties of the TIMER object. For instance,
+   when a step named `"myStep"` begins, then a new timer is
+   instantiated with the duration (and options) contained in `TIMER["myStep"]` (if defined).     
  * **WAIT\_TIME**: the waiting time (in seconds) for a disconnected player
    to reconnect.
- * **WAIT\_TIME\_TEXT**: the text display to other players while waiting
+ * **WAIT\_TIME\_TEXT**: the text displayed to other players while waiting
    for a player to reconnect.
 
 ### Assigning a treatment to a game room

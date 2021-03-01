@@ -12,18 +12,18 @@ back.
 
 The button is automatically disabled for all steps in which the user
 is not allowed to go back, such as the initial step, or the first step
-of a every new stage if setting `acrossStages` is false.
+of a every new stage if option `acrossStages` is false.
 
-### Setup
+### Setup: Synchronization Rules
 
 _Important!_ The BackButton should be used only in single-player
 stages and when the logic isn't pushing stage updates. That is, you
 need to change the default [synchronization rules](Synchronization-v6)
-to set the logic as either _observer_ or _follower_.
+of the logic to be either an _observer_ or a _follower_.
 
 #### Logic as Observer
 
-The player is free to move back and forth the steps, while the logic
+The player is free to move back and forth through the steps, while the logic
 always remains at stage 1.1.1.
 
 This configuration is useful when there are none or just a few
@@ -108,9 +108,9 @@ stager.setOnInit(function() {
 
 - **button**: A reference to an existing HTML button, or undefined to
   create a new one.
-- **id**: The id of the button, or undefined to equal to 'backbutton'.
+- **id**: The id of the button, if false no id is set, if undefined id is 'backbutton'.
 - **className**: The name of class for the button, or an array of class
-  names, or undefined for the bootstrap classes 'btn btn-lg btn-primary'.
+  names, or undefined for the bootstrap classes 'btn btn-lg btn-secondary'.
 - **text**: The text to display on the button, or undefined for 'I am
   done'.
 - **acrossStages**: If TRUE, the back button may go back to a previous
@@ -120,15 +120,16 @@ stager.setOnInit(function() {
 
 ## Step properties
 
-Whenever a new step is played the `backbutton` property of the new
-step is evaluated. If FALSE, the button is disabled. If it is an
-object it may contains the following properties:
+Property: **backbutton**.
 
+If FALSE, the button is disabled.
+
+If string, it is the text of the button.
+
+If object, it may contains the following properties:
 - **text**: sets the text on the button.
 - **enableOnPlaying**: if FALSE a previously disabled button won't be re-enabled
-  with a new step. Default: TRUE.
-
-If the property is of type string, it is considered the text of the button.
+      with a new step. Default: TRUE.
 
 ## Usecase
 
