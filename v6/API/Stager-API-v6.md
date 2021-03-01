@@ -526,7 +526,7 @@ stager.stage('stage_3', '2');
     .step('step_3_1', '*');
     .step('step_3_2', '*');
 
-stager.stage('stage_4', '*');                        
+stager.stage('stage_4', '*');
 ```
 
 would create the sequence (among others):
