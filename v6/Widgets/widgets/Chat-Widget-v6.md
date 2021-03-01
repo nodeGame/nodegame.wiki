@@ -22,22 +22,32 @@ participants.
 ## Main Options
 
  - **receiverOnly**: If TRUE, no message can be sent, only received.
+
  - **chatEvent**: The event to fire when sending/receiving a message. Default:
      'CHAT'
+
  - **useSubmitButton**: If TRUE, a submit button is added, otherwise
-      messages are sent by pressing ENTER. Default: TRUE on mobile devices
- - **useSubmitEnter**: If TRUE, pressing ENTER sends a msg. Default: TRUE
- - **storeMsgs**: If TRUE, a copy of every message is stored in a local db
+      messages are sent by pressing ENTER. Default: TRUE on mobile devices.
+
+ - **useSubmitEnter**: If TRUE, pressing ENTER sends a msg. Default: TRUE.
+
+ - **storeMsgs**: If TRUE, a copy of every message is stored in a local db.
+
  - **participants**: An array containing the ids of participants (cannot
       be empty); alternatively, the array may contain objects specifying incoming, outgoing, and display id for messages (see usecase below).
+
  - **initialMsg**: An object containing the initial message to be displayed as
       soon as the chat is opened (see usecase below).
+
  - **uncollapseOnMsg**: If TRUE, a minimized chat will automatically
       open when receiving a msg. Default: FALSE.
+
  - **printStartTime**: If TRUE, the initial time of the chat is
       printed at the beginning of the chat. Default: FALSE.
+
  - **printNames**: If TRUE, the names of the participants of the chat
       is printed at the beginning of the chat. Default: FALSE.
+
  - **showIsTyping**: If TRUE, a notification will appear when another   
       participant is typing. Default: TRUE.
 
