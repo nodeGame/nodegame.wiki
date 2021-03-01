@@ -17,16 +17,14 @@ matters! For example:
 ```javascript
 stager.stage('stage 1');
 
-stager.step('step 1.1');
-stager.step('step 1.2');
+stager.step('step_1');
+stager.step('step_2');
 ```
 
 create a sequence of one stage with id `stage 1` that contains two steps
-with id `step 1.1` and `step 1.2`.
+with id `step_1` and `step_2`.
 
-When the game will run `step 1.1` will be execute first, and `step
-1.2` second. In this example `stage 1` is just a container for the two
-steps.
+When the game runs, it executes `step_1` first, and `step_2` second. In this example `stage 1` is just a container for the two steps.
 
 #### Repeating a stage
 
@@ -36,14 +34,15 @@ example:
 ```javascript
 stager.repeatStage('stage 1', 3);
 
-stager.step('step 1.1');
-stager.step('step 1.2');
+stager.step('step_1');
+stager.step('step_2');
 ```
 
 will repeat `stage 1` 3 times, leading to the following game sequence:
-`step 1.1`, `step 1.2`, `step 1.1`, `step 1.2`, `step 1.1`, `step
-1.2`.
 
+- `step_1`, `step_2`, `step_1`, `step_2`, `step_1`, `step_2`.
+
+#### Adding more stages
 
 To add more stages just use the `stage` or `repeatStage` multiple
 times. For example:
@@ -53,18 +52,19 @@ stager.stage('stage 1')
 
 stager.repeatStage('stage 2', 3);
 
-stager.step('step 2.1');
-stager.step('step 2.2');
+stager.step('step2_1');
+stager.step('step2_2');
 
 stager.stage('stage 3');
 ```
 
-leads to the following game sequence: `stage 1`, `step 2.1`, `step
-2.2`, `step 2.1`, `step 2.2`, `step 2.1`, `step 2.2`, and `stage 3`.
+leads to the following game sequence:
 
-Notice that no step was explicitely added to `stage 1` and `stage 3`. In this
-case, a default step named with the same name of the containing stage is added
-automatically.
+- `stage 1`, `step2_1`, `step2_2`, `step2_1`, `step2_2`, `step2_1`, `step2_2`,  `stage 3`.
+
+##### Default steps
+
+In the last example, no step was explicitly added to `stage 1` and `stage 3`. In fact, a default step named with the same name of the containing stage is added automatically.
 
 
 #### Specifying a stage object directly
@@ -80,7 +80,7 @@ stager.stage({
 
 adds a new stage with id `mystage` containing steps `step1`, `step2`,
 `step3` into the sequence. The stage id must be unique. Any step that
-is not found in the stager is automatically create with a default
+is not found in the stager is automatically created with a default
 callback.
 
 
@@ -108,8 +108,7 @@ stager.doLoopStage('stage 2', function() {
 ```
 
 The loop callback is executed with `node.game` as context. In the above example
-the variable `LOOP_ENDED` must be created and set it to true in the logic file to
-end the loop. For example:
+the variable `LOOP_ENDED` must be created and set it to true in the logic file to end the loop. For example:
 
 ```javascript
 
@@ -132,8 +131,8 @@ stager.stage('stage 1')
 
 stager.repeatStage('stage 2', 3);
 
-stager.step('step 2.1');
-stager.step('step 2.2');
+stager.step('step2_1');
+stager.step('step2_2');
 
 stager.stage('stage 3');
 
@@ -141,11 +140,9 @@ stager.gameover();
 
 ```
 
-After the last stage is done, the gameover call will set the stage of the game
-to GAME_OVER, and it won't be possible to step back or forth into the game,
-unless re-initialized.
+After the last stage is done, the game state is set to `GAME_OVER`, and it is not possible to step back and forth through the game, unless it is re-initialized.
 
-The call to game over triggers the `onGameOver` callback, if one has been
+Game over triggers the `onGameOver` callback, if one has been
 defined by the user (see Section "Init and GameOver").
 
 
@@ -173,7 +170,6 @@ stager.next('something_in_betwen');
 // Now add an alias.
 stager.next('game AS game2');
 ```
-
 
 Important! All steps of the aliased stage need to be added _before_ the alias,
 see this [issue](https://github.com/nodeGame/nodegame/issues/58).
@@ -217,14 +213,12 @@ stager.repeatStage('stage3', 2);
 ### Step Properties
 
 When a step is executed it exposes a set of properties to its callback function
-and to other nodeGame's components.
-
-All step properties are optional, but one: the step callback function (`cb`).
+and to other nodeGame components. All step properties are optional.
 
 
 #### Step callback functions
 
-Each step must be associated to a callback function. This can be specified in
+The step property callback (`cb`) is a function that handles user interaction in the step. It can be specified in
 three ways: _before_, _after_, or at the time of _insertion_ into the games
 sequence, as shown in the examples below.
 
@@ -236,8 +230,8 @@ stager.extendStep('stage 1', {
    cb: function() { console.log('Hello! I am the step contained in stage 1!'); }
 });
 
-stager.extendStep('step 2.1', {
-   cb: function() { console.log('Hi! I am step 2.1'); }
+stager.extendStep('step2_1', {
+   cb: function() { console.log('Hi! I am step2_1'); }
 });
 ```
 
@@ -250,8 +244,8 @@ stager.stage({
 });
 
 stager.step({
-    id: 'step 2.2',
-    cb: function() { console.log('Hi! I am step 2.2'); }
+    id: 'step2_2',
+    cb: function() { console.log('Hi! I am step2_2'); }
 });
 ```
 
@@ -264,8 +258,8 @@ stager.createStage({
 });
 
 stager.createStep({
-    id: 'step 2.2',
-    cb: function() { console.log('Hi! I am step 2.2'); }
+    id: 'step2_2',
+    cb: function() { console.log('Hi! I am step2_2'); }
 });
 
 // Must follow something like:
@@ -315,7 +309,7 @@ Here is the list of standard nodeGame properties and their explanation:
 * `globals`: object <br>
    Defines properties that will be available at run-time under
    `node.game.globals`.
-   
+
 * `frame`: string|object <br> An HTML resource to load in the
    frame. Available only if nodeGame client is executed in the
    browser. See the `loadFrame` method of the
@@ -355,20 +349,20 @@ stager.setDefaultProperty('timer', 30000);
 // Stage defining a minPlayer property valid for all nested steps.
 stager.createStage({
     id: 'stage1',
-    cb: [ 'step 1.1', 'step 1.2', 'step 1.3' ],
+    cb: [ 'step_1', 'step_2', 'step_3' ],
     minPlayers: [ 4, function() { console.log('Not enough players!') } ]
 });
 
 // Step overwriting the timer and minPlayers properties with own values.
 stager.step({
-    id: 'step 1.3',
-    cb: function() { console.log('I am step 1.3'); },
+    id: 'step_3',
+    cb: function() { console.log('I am step_3'); },
     minPlayers: undefined,
     timer: 3000
 });
 ```
 
-defines a stage with 3 nested steps. 
+defines a stage with 3 nested steps.
 
 
 ### Init and Gameover
@@ -436,10 +430,10 @@ be thrown.
 ### Blocks and Positions
 
 To have a finer control on the game sequence, it is possible to specify
- the _positions_ that stages and steps are allowed to take (0-indexed). 
+ the _positions_ that stages and steps are allowed to take (0-indexed).
 
 When a position is specified the order in which stages and steps are
- inserted might lose importance. 
+ inserted might lose importance.
 
 #### Step positions
 
@@ -455,14 +449,14 @@ stager.step('step_3', '*');
 ```
 
 defines a sequence of one stage with three steps, one of which is
-fixed in position 1 (positions are zero-indexed), and the other 
+fixed in position 1 (positions are zero-indexed), and the other
 two can assume a variable
-position. 
+position.
 
 When the game runs it will follow a variable game sequence which will
-alternate between two possibilities: 
+alternate between two possibilities:
 
-- `step_1`, `step_2`, `step_3`, 
+- `step_1`, `step_2`, `step_3`,
 - `step_3`, `step_2`, `step_1`.
 
 #### Stage positions
@@ -486,7 +480,7 @@ stager.stage('stage_2');
 stager.repeatStage('stage_3', 2, '*');
 ```
 
-leads to one of the two sequences: 
+leads to one of the two sequences:
 
 - `stage_3`, `stage_2`, `step_1`, `step_2`, `step_3`,
 - `stage_3`, `stage_2`, `step_3`, `step_2`, `step_1`  (note the steps 1 and 3
@@ -517,7 +511,7 @@ stager.stage('stage_1')
 
     // This block of steps must be at position 1.
     .stepBlock('Step Block 2', '1')
-    
+
         .step('step_4');
         .step('step_5');
 
@@ -535,7 +529,7 @@ stager.stage('stage_3', '2');
 stager.stage('stage_4', '*');                        
 ```
 
-would create the sequence (among others): 
+would create the sequence (among others):
 
 - `stage_4`, `stage_2`, `step_3_2`, `step_3_1`, `step_1_2`, `step_1_3`, `step_1_4`, `step_1_5`,
   `step_1_1`.
