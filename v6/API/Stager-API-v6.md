@@ -508,18 +508,18 @@ stager.stage('stage_1')
     // This step can at any position within stage 1.
     .step('step_1', '*');
 
-// This block of steps must be at position 0 within stage 1.
-// Notice that blocks can optionally be given an id (first param).
-stager.stepBlock('Step Block 1', '0')
+    // This block of steps must be at position 0 within stage 1.
+    // Notice that blocks can optionally be given an id (first param).
+    stager.stepBlock('Step Block 1', '0')
 
-    .step('step_2');
-    .step('step_3');
+        .step('step_2');
+        .step('step_3');
 
-// This block of steps must be at position 1.
-stager.stepBlock('Step Block 2', '1');
+    // This block of steps must be at position 1.
+    stager.stepBlock('Step Block 2', '1');
     
-    .step('step_4');
-    .step('step_5');
+        .step('step_4');
+        .step('step_5');
 
 // Place this block of stages anywhere in the sequence.
 stager.stageBlock('*');
