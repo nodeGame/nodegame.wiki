@@ -436,10 +436,11 @@ be thrown.
 
 ### Blocks and Positions
 
-It is possible to have more control on the game sequence specifying
- the _positions_ that stages and steps are allowed to take. When a
- position is specified the order in which stages and steps are
- inserted might lose importance For example:
+To have a finer control on the game sequence, it is possible to specify
+ the _positions_ that stages and steps are allowed to take (0-indexed). 
+
+When a position is specified the order in which stages and steps are
+ inserted might lose importance. For example:
 
 ```javascript
 
