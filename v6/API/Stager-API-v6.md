@@ -433,32 +433,39 @@ be thrown.
 ## Advanced Commands
 
 
-
 ### Blocks and Positions
 
 To have a finer control on the game sequence, it is possible to specify
  the _positions_ that stages and steps are allowed to take (0-indexed). 
 
 When a position is specified the order in which stages and steps are
- inserted might lose importance. For example:
+ inserted might lose importance. 
+
+#### Step positions
+
 
 ```javascript
 
-stager.stage('stage 1');
+stager.stage('stage_1');
 
 // * means take any available position.
-stager.step('step 1.1', '*');
-stager.step('step 1.2', '1');
-stager.step('step 1.3', '*');
+stager.step('step_1', '*');
+stager.step('step_2', '1');
+stager.step('step_3', '*');
 ```
 
 defines a sequence of one stage with three steps, one of which is
-fixed in position 1, and the other two can assume a variable
+fixed in position 1 (positions are zero-indexed), and the other 
+two can assume a variable
 position. 
 
 When the game runs it will follow a variable game sequence which will
-alternate between two possibilities: `step 1.1`, `step 1.2`, `step
-1.3`, and `step 1.3`, `step 1.2`, `step 1.1`.
+alternate between two possibilities: 
+
+- `step_1`, `step_2`, `step_3`, 
+- `step_3`, `step_2`, `step_1`.
+
+#### Stage positions
 
 Positions can be specified for stages as well, and the position
 parameter is always the last one. Position can be specified as an
@@ -466,22 +473,23 @@ expression which will be evaluated.
 
 ```javascript
 // Place stage 1 after position 0.
-stager.stage('stage 1', '>0');
+stager.stage('stage_1', '>0');
 
-stager.step('step 1.1', '*');
-stager.step('step 1.2', '1');
-stager.step('step 1.3', '*');
+stager.step('step_1', '*');
+stager.step('step_2', '1');
+stager.step('step_3', '*');
 
 // When no position is specified, the order
 // of insertion into the sequence counts.
-stager.stage('stage 2');
+stager.stage('stage_2');
 
-stager.repeatStage('stage 3', 2, '*');
+stager.repeatStage('stage_3', 2, '*');
 ```
 
-leads to the sequence: `stage 3`, `stage 2`, `step 1.1`, `step 1.2`,
-`step 1.3`, or `stage 3`, `stage 2`, `step 1.1`, `step 1.2`, `step
-1.3`, `step 1.3`, `step 1.2`, `step 1.1` (note the steps 1.1 and 1.3
+leads to one of the two sequences: 
+
+- `stage_3`, `stage_2`, `step_1`, `step_2`, `step_3`,
+- `stage_3`, `stage_2`, `step_3`, `step_2`, `step_1`  (note the steps 1 and 3
 are switched).
 
 
@@ -495,33 +503,33 @@ which the position parameter applies. For example:
 // Place this block of stages at position > 0.
 stager.stageBlock('>0');
 
-stager.stage('stage 1');
+stager.stage('stage_1');
 
 // This step can at any position within stage 1.
-stager.step('step 1.1', '*');
+stager.step('step_1', '*');
 
 // This block of steps must be at position 0 within stage 1.
-stager.stepBlock('0');
-stager.step('step 1.2');
-stager.step('step 1.3');
+stager.stepBlock('Step Block ');
+stager.step('step_2');
+stager.step('step_3');
 
 // This block of steps must be at position 1.
 // Notice that blocks can optionally be given an id.
 stager.stepBlock('Step Block 2', '1');
-stager.step('step 1.4');
-stager.step('step 1.5');
+stager.step('step_4');
+stager.step('step_5');
 
 // Place this block of stages anywhere in the sequence.
 stager.stageBlock('*');
 
 // Place at position 0 or 1.
-stager.stage('stage 2', '0..1');
+stager.stage('stage_2', '0..1');
 
-stager.stage('stage 3', '2');
-stager.step('step 3.1', '*');
-stager.step('step 3.2', '*');
+stager.stage('stage_3', '2');
+stager.step('step_3_1', '*');
+stager.step('step_3_2', '*');
 
-stager.stage('stage 4', '*');                        
+stager.stage('stage_4', '*');                        
 ```
 
 would create the sequence (among others): `stage 4`, `stage 2`, `step
