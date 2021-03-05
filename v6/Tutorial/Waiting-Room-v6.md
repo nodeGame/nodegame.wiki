@@ -289,7 +289,7 @@ To dispatch, open the Monitor interface, select the waiting room in the Clients 
 
 Underneath the Clients pane, the Waiting Room tile will show up; if you have enough participants connected, select a treatment from the dropdown menu and click on "Dispatch Now". 
 
-Optionally, you can adjust the texts of participants not selected by the dispatch using these `TEXTS` option:
+Optionally, you can adjust the texts of participants not selected by the dispatch using these `TEXTS` options:
 
 ```js
     TEXTS: {
