@@ -92,7 +92,7 @@ values are any valid argument to `Date` constructor, for example:
      dropdown menu is added to the interface. (Default: FALSE)
 
 
-### Events Options
+### Events
 
 All callbacks receive as first parameter the waiting room object itself.
 
@@ -230,6 +230,72 @@ their still responsive.
   wait room logic.
 
 * **NOTIFY_INTERVAL**: (integer > 0) The number of milliseconds to wait to updates to connected clients (Default: 200).
+
+### Examples
+
+#### Dynamically Changing Settings
+
+Listening to the waiting room events allows for dynamically changing the waiting room settings. For instance it is possible to rotate the group size of dispatches or to make it treatment-dependent.
+
+##### Automatic Rotation of Group Size:
+
+This solution is ideal for online experiments, where everything is automized.
+
+```js
+EXECUTION_MODE: 'WAIT_FOR_N_PLAYERS',
+
+GROUP_SIZE: 1,
+
+// Here the waiting room starts new treatments sequentially
+// with group size 1,2,3,1,2,3....
+ON_DISPATCHED: function(waitRoom, dispatchParam) {
+        // Note: the rotation starts after the first dispatch.
+        // GROUP_SIZE should be equal to 1 in the main settings.
+        let sizes = [ 1, 2, 3 ];
+        let newSizeIdx = waitRoom.numberOfDispatches % sizes.length;
+        let newSize = sizes[newSizeIdx];
+        this.GROUP_SIZE = newSize;
+        this.POOL_SIZE = newSize;
+    },
+```
+
+#### Manual dispatch through interface with treatment-dependent group size.
+
+```js
+EXECUTION_MODE: 'WAIT_FOR_DISPATCH',
+
+// Here we adjust the group size based on the treatment.
+ON_DISPATCH: function(waitRoom, dispatchParam) {
+        // Treatment chosen by waiting room.
+        let t = dispatchParam.chosenTreatment;
+
+        // Use the treatment variable to control the group size.
+        if (t === 'no_group') dispatchParam.groupSize = 1;
+        else if (t === 'small_group') dispatchParam.groupSize = 4;
+        else if (t === 'large_group') dispatchParam.groupSize = 6;
+
+        // Only one group dispatched at the time
+        // (if not set, as many groups as possible will be dispatched).
+        dispatchParam.numberOfGames = 1;
+
+        // Print updated dispatch parameters.
+        console.log(dispatchParam);
+},
+```
+
+To dispatch, open the Monitor interface, select the waiting room in the Clients pane at the center of the screen. 
+
+Underneath the Waiting Room tile will show up. If you have enough participants connected, select a treatment, and click on Dispatch Now. 
+
+Optionally, you can adjust the texts of participants not selected by the dispatch using these TEXTS option:
+
+```js
+    TEXTS: {
+        tooManyPlayers: 'Please be patient.',
+        notSelectedClosed: 'Sorry, you will play next time',
+        notSelectedOpen: 'Please wait you will play soon',
+    }
+```
 
 ## Next
 
