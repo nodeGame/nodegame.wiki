@@ -235,7 +235,7 @@ their still responsive.
 
 #### Dynamically Changing Settings
 
-Listening to the waiting room events allows for dynamically changing the waiting room settings. For instance it is possible to rotate the group size of dispatches or to make it treatment-dependent.
+Listening to the waiting room events allows for dynamically changing the waiting room settings. For instance, it is possible to rotate the group size of dispatches or to make the group size treatment-dependent.
 
 ##### Automatic Rotation of Group Size:
 
