@@ -239,7 +239,7 @@ Listening to the waiting room events allows for dynamically changing the waiting
 
 ##### Automatic Rotation of Group Size:
 
-This solution is ideal for online experiments, where everything is automized.
+This solution is ideal for online experiments because everything is automatized.
 
 ```js
 EXECUTION_MODE: 'WAIT_FOR_N_PLAYERS',
@@ -260,6 +260,8 @@ ON_DISPATCHED: function(waitRoom, dispatchParam) {
 ```
 
 #### Manual dispatch through interface with treatment-dependent group size.
+
+Ideal for Lab experiments and testing.
 
 ```js
 EXECUTION_MODE: 'WAIT_FOR_DISPATCH',
@@ -285,9 +287,9 @@ ON_DISPATCH: function(waitRoom, dispatchParam) {
 
 To dispatch, open the Monitor interface, select the waiting room in the Clients pane at the center of the screen. 
 
-Underneath the Waiting Room tile will show up. If you have enough participants connected, select a treatment, and click on Dispatch Now. 
+Underneath the Clients pane, the Waiting Room tile will show up; if you have enough participants connected, select a treatment from the dropdown menu and click on "Dispatch Now". 
 
-Optionally, you can adjust the texts of participants not selected by the dispatch using these TEXTS option:
+Optionally, you can adjust the texts of participants not selected by the dispatch using these `TEXTS` option:
 
 ```js
     TEXTS: {
