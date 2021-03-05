@@ -259,7 +259,7 @@ ON_DISPATCHED: function(waitRoom, dispatchParam) {
     },
 ```
 
-#### Manual dispatch through interface with treatment-dependent group size.
+#### Manual dispatch through the monitor interface with treatment-dependent group size.
 
 Ideal for Lab experiments and testing.
 
