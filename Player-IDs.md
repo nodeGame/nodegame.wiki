@@ -1,0 +1,74 @@
+To exchange messages between players or between a logic and a player, it is necessary to know the id of the recipient of the message.
+
+### Own ID
+
+The own id is available under:
+
+```js
+node.player.id
+```
+
+### ID of Other Players in Game Room
+
+By default, the list of players' objects is available only to the logic and stored in [node.game.pl](PlayerList-v6).
+
+To get the IDs of other players there are several possibilities.
+
+#### Replying to an incoming message
+
+Every incoming message contains the ID of the sender under `msg.from`.
+
+```js
+node.on.data('INCOMING_MSG', function(msg) {
+    var idOfSender = msg.from;
+    // Reply "Thanks".
+    node.say('THANKS', ifOfSender);
+});
+```
+
+Note: to send a message to the logic, the alias "SERVER" can be used as a recipient's id.
+
+#### Matcher API
+
+Currently the [Matcher API](Matcher-API-v6) supports only matching players in pairs. The ID of a player's partner is stored under:
+
+```js
+node.game.partner
+```
+
+#### Enabling onConnect notifications for players
+
+Adjust the [channel](Channel-Configuration-v6) configuration to notify players of each others connections.  
+
+```js
+notify: {
+
+        // When a player connects / disconnects.
+        onConnect: true,
+}
+```
+
+The list of players will then be available under [node.game.pl](PlayerList-v6), as in logic.
+
+This setting is safe in lab experiments, but it should be used with caution in online experiments.
+
+#### Custom Sharing of IDs
+
+This is the most flexible option for sharing the IDs, but requires some code on both logic and players.
+
+```js
+
+// Get the ids of all players.
+let ids = node.game.pl.id.getAllKeys(); 
+ids.forEach(function(idx, i) {
+    // Send the other ids to each player.
+    node.say('PARTNERS', idx, ids.slice(0,i).concat(ids.slice(i+1));
+});
+```
+
+```js
+// player.code
+node.on.data('PARTNERS', function(msg) {
+    node.game.partners = msg.data;
+});
+```
