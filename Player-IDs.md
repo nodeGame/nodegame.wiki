@@ -12,7 +12,7 @@ node.player.id
 
 By default, the list of players' objects is available only to the logic and stored in [node.game.pl](PlayerList-v6).
 
-To get the IDs of other players there are several possibilities.
+If players need to get the IDs of other players in the same game room, there are the following possibilities.
 
 #### Replying to an incoming message
 
