@@ -30,7 +30,7 @@ Note: to send a message to the logic, the alias "SERVER" can be used as a recipi
 
 #### Matcher API
 
-Currently the [Matcher API](Matcher-API-v6) supports only matching players in pairs. The ID of a player's partner is stored under:
+Use the [Matcher API](Matcher-API-v6) to share the ID of a partner (currently the API supports only matching players in pairs). The ID of a player's partner is stored under:
 
 ```js
 node.game.partner
