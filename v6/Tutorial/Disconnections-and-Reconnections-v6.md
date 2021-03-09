@@ -113,9 +113,9 @@ following properties have a special meaning:
 
 * **plot**: an object whose properties will replace the step
     properties of current step. It is prefilled with the following properties:
-        - "timer": the time left in current step,
-        - "role": the role of the client in current step (if any),
-        - "partner": the partner of the client in current step (if any).
+    - "timer": the time left in current step,
+    - "role": the role of the client in current step (if any),
+    - "partner": the partner of the client in current step (if any).
 
 * **cb**: a function called in the reconnecting client to prepare it for  
     resuming the game. It receives the _reconOptions_ object
