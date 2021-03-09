@@ -1,4 +1,4 @@
-To exchange messages between players or between a logic and a player, it is necessary to know the id of the recipient of the message.
+To exchange messages between players or between a logic and a player, it is necessary to know the id of the recipient of a message.
 
 ### Own ID
 
