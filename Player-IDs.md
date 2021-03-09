@@ -8,7 +8,7 @@ The own id is available under:
 node.player.id
 ```
 
-### ID of Other Players in Game Room
+### ID of Other Players in a Game Room
 
 By default, the list of players' objects is available only to the logic and stored in [node.game.pl](PlayerList-v6).
 
