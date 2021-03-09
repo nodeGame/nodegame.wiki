@@ -22,7 +22,7 @@ Every incoming message contains the ID of the sender under `msg.from`.
 node.on.data('INCOMING_MSG', function(msg) {
     var idOfSender = msg.from;
     // Reply "Thanks".
-    node.say('THANKS', ifOfSender);
+    node.say('THANKS', idOfSender);
 });
 ```
 
