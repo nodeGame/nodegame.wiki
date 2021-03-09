@@ -56,8 +56,8 @@ This setting is safe in lab experiments, but it should be used with caution in o
 
 This is the most flexible option for sharing the IDs, but requires some code on both logic and players.
 
+**logic**
 ```js
-
 // Get the ids of all players.
 let ids = node.game.pl.id.getAllKeys(); 
 ids.forEach(function(idx, i) {
@@ -66,9 +66,10 @@ ids.forEach(function(idx, i) {
 });
 ```
 
+**player**
 ```js
-// player.code
 node.on.data('PARTNERS', function(msg) {
+    // Store a reference to the ids for later use.
     node.game.partners = msg.data;
 });
 ```
