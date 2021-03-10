@@ -1,3 +1,7 @@
+- status: complete
+- version: 6.x
+- follows from: [Data Exchange Examples](Data-Exchange-Examples-v6)
+
 To exchange messages between players or between a logic and a player, it is necessary to know the id of the recipient of a message.
 
 ### Own ID
@@ -73,3 +77,7 @@ node.on.data('PARTNERS', function(msg) {
     node.game.partners = msg.data;
 });
 ```
+
+## Next
+
+* [Memory Database](Memory-Database-v6)
