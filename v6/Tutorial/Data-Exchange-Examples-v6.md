@@ -67,7 +67,7 @@ node.say('USER_INPUT', 'SERVER', parsedValue);
 
 **Server-Side (logic.js).**
 
-3. Declare an event-listener on incoming data labeled "USER_INPUT" and save it
+3. Declare an event-listener on incoming messages with label "USER_INPUT"; the listener manipulates the incoming data and saves it
    into the channel's registry.
 
 ```javascript
@@ -87,8 +87,8 @@ function storeData(msg) {
 node.on.data('USER_INPUT', storeData);
 ```
 
-4. At the end of the game, you want to notify all connected players of
-their total win.
+4. At the end of the game, all connected players are notified of
+their total winnings.
 
 ```javascript
 // Loop through all connected players.
