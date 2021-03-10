@@ -169,7 +169,8 @@ node.done({ USER_INPUT: value});
 
 **Server-Side (logic.js).**
 
-Replace step 3. of Example 1. with:
+To listen to items inserted in the memory database, one can implement the 'insert' listener. For instance, the following code can replace
+step 3. of Example 1:
 
 ```javascript
 node.game.memory.on('insert', function(item) {
