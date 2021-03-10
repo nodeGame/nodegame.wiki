@@ -93,7 +93,7 @@ their total winnings.
 ```javascript
 // Loop through all connected players.
 node.game.pl.each(function(player) {
-    // Get the value saved in the registry, and send it.
+    // Get the value saved in the registry and send it.
     var cumulativeWin = channel.registry.getClient(player.id).win;
     node.say('WIN', player.id, cumulativeWin);
 });
