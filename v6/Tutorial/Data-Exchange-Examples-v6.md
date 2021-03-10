@@ -25,7 +25,7 @@ and two functions to handle receiving data:
 To learn how to exchange data, let us assume the following use case:
 
 - a player makes a decision by typing a numeric value into an input form,
-- the value is validated, and sent to the server,
+- the value is validated and sent to the server,
 - the server manipulates the value and stores it to compute the final payoff of
   the player,
 - the server sends the final payoffs to all players.
