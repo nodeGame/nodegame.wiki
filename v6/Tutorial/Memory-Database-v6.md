@@ -1,6 +1,6 @@
 - status: complete
 - version: 6.x
-- follows from: [PlayerList](PlayerList-v6)
+- follows from: [Player IDs](Player-IDs-v6)
 
 The memory database is available under `node.game.memory` of
 the logic [client type](Client-Types-v6).
