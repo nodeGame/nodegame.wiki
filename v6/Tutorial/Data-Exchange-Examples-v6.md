@@ -146,10 +146,10 @@ check for duplicates.
 
 ### Example 3: node.done
 
-Let us assume now that after the user typed its decision into the input form,
-the step ends (no more actions in the same step). You can then submit the user's
-value together with the end-of-step command: `node.done`. As compared to Example
-1., this solution has the advantage of storing the data in the memory database
+If there are no more actions to be taken in a step, the step is over and the game should advance.
+The end-of-step command is `node.done`, and it can also be used to send data to server (as in `node.set`).
+
+Compared to Example 1., sending data with `node.done` has the advantage of automatically storing the data in the memory database
 with timestamps and duration; moreover, it makes it easier to save all results
 at the end of the game (see point 6 below).
 
