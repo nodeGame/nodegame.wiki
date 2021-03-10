@@ -128,7 +128,7 @@ methods are available to the player list as well.
 
 ## Next
 
-* [Memory Database](Memory-Database-v6)
+* [Player IDs](Player-IDs-v6)
 
 ## Sources
 
