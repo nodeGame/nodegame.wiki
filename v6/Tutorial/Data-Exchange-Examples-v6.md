@@ -165,8 +165,7 @@ node.done({ USER_INPUT: value});
 
 #### Explanation
 
-`node.done` takes a variable number of input parameters, and each
-of them is considered as an independent call to `node.set`.
+`node.done` takes one input parameter, which is sent to the server with a call to `node.set`.
 
 **Server-Side (logic.js).**
 
