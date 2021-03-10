@@ -1,6 +1,8 @@
 - status: complete
 - version: 6.x
-- follows from: [Data Exchange Examples](Data-Exchange-Examples-v6)
+- follows from: [Player List](PlayerList-v6)
+
+## Overview
 
 To exchange messages between players or between a logic and a player, it is necessary to know the id of the recipient of a message.
 
