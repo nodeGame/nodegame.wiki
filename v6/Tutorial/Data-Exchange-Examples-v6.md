@@ -134,6 +134,12 @@ node.set({ USER_INPUT: value});
 - (Optional) The text property of the message (if set, you can define
   `node.on.data` listeners).
 
+Example including optional input parameters:
+
+```javascript
+node.set({ USER_INPUT: value}, 'SERVER', 'decision');
+```
+
 Important! The content of each set message is added to the database, there is no
 check for duplicates.
 
