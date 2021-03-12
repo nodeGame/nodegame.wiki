@@ -83,6 +83,7 @@ The hook is a function executed at every update (default: every second).
 ```js
 // Element must exist.
 var startsIn = W.getElementById('game-starts-in');
+// We access the nested Timer object and add a hook.
 node.game.visualTimer.gameTimer.addHook({
    hook: function() {
        startsIn.innerHTML = 'Game starts in ' + Math.floor(this.timeLeft/1000) + ' seconds';
@@ -95,4 +96,5 @@ node.game.visualTimer.gameTimer.addHook({
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/VisualTimer.js)
+- [Source Code for Timer](https://github.com/nodeGame/nodegame-client/blob/master/lib/code/Timer.js)
 - [List of Widgets](Widgets-v6)
