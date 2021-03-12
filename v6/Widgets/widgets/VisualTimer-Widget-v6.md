@@ -69,9 +69,27 @@ how it reacts.
 
 ## Usecase
 
+### Create the widget
+
 ```js
 var root = W.getHeader() || document.body;
-var visualTimer = node.widgets.append('VisualTimer', root);
+node.game.visualTimer = node.widgets.append('VisualTimer', root);
+```
+
+### Add a hook to the timer to display the timer in an additional location
+
+The hook is a function executed at every update (default: every second).
+
+```js
+// Element must exist.
+var startsIn = W.getElementById('game-starts-in');
+visualTimer.gameTimer.addHook({
+   hook: function() {
+       startsIn.innerHTML = 'Game starts in ' + Math.floor(this.timeLeft/1000) + ' seconds';
+   },
+   ctx: node.game.visualTimer.gameTimer,
+   name: 'extraTimer'
+});
 ```
 
 ## Links
