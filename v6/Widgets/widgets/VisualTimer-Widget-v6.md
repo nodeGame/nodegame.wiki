@@ -83,7 +83,7 @@ The hook is a function executed at every update (default: every second).
 ```js
 // Element must exist.
 var startsIn = W.getElementById('game-starts-in');
-visualTimer.gameTimer.addHook({
+node.game.visualTimer.gameTimer.addHook({
    hook: function() {
        startsIn.innerHTML = 'Game starts in ' + Math.floor(this.timeLeft/1000) + ' seconds';
    },
