@@ -92,6 +92,11 @@ node.game.visualTimer.gameTimer.addHook({
    name: 'extraTimer'
 });
 ```
+To remove the hook:
+
+```js
+node.game.visualTimer.gameTimer.removeHook('extraTimer');
+```
 
 ## Links
 
