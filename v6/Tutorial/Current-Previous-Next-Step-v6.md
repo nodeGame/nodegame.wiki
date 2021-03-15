@@ -2,8 +2,6 @@
 - version: 6.x
 - follows from: [Player IDs](Player-IDs-v6)
 
-**PAGE UNDER CONSTRUCTION**
-
 Here is a short primer about the main methods of the [Game API](Game-API-v6) to navigate the game sequence.
 
 ### Info about Current Step
