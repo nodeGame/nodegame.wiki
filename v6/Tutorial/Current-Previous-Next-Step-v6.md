@@ -95,7 +95,7 @@ node.game.gotoStep('endgame');
 // Go to a step named "step2" within stage "questionnaire".
 node.game.gotoStep('questionnaire.step2');
 // Equivalent notation, assuming "questionnaire is stage number 4.
-node.game.gotoSteo('4.2.1');
+node.game.gotoStep('4.2.1');
 ```
 
 
