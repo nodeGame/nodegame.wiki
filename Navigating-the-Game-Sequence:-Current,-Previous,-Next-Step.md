@@ -58,8 +58,6 @@ if (node.game.isStep('instructions_part1')) {
 
 #### Numeric comparisons 
 
-The methods `isStage` and `isStep` accept additional parameters
-
 ```js
 if (node.game.isStage(1)) {
     console.log('You are in the first stage of the game.');
