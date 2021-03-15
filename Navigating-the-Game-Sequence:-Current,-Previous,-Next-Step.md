@@ -28,7 +28,7 @@ console.log('This is round: ' + node.game.getRound());
 ```
 ### ID of stage and step
 
-The human-readable name of a step or a stage can be easily be obtained:
+The _human-readable_ id of a step or a stage can be easily obtained:
 ```js
 var stageId = node.game.getStageId(); // Example output: 'instructions'
 var stepId = node.game.getStepId();   // Example output: 'instructions_part1'
