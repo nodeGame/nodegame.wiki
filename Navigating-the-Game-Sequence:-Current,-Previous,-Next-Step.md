@@ -15,7 +15,7 @@ The GameStage object is a wrapper class containing _numeric_ info about stage, s
 ```js
 var gameStage = node.game.getCurrentGameStage(); 
 // Output:
-// GameStage{
+// GameStage {
 //    stage: 1,
 //    step: 1,
 //    round: 1
