@@ -34,7 +34,7 @@ stager.step('results');
 ```
 
 
-At this point, The game sequence is still empty, and it must be
+At this point, the game sequence is still empty, and it must be
 implemented in a [client type](Client-Types-v6).
 
     
