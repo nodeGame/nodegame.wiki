@@ -14,7 +14,7 @@ The GameStage object is a wrapper class containing _numeric_ info about stage, s
 
 ```js
 var gameStage = node.game.getCurrentGameStage(); 
-// Output:
+// Example output:
 // GameStage {
 //    stage: 1,
 //    step:  1,
@@ -30,8 +30,8 @@ console.log('This is round: ' + gameStage.getRound());
 
 The human-readable name of a step or a stage can be easily be obtained:
 ```js
-var stageId = node.game.getStageId();
-var stepId = node.game.getStepId();
+var stageId = node.game.getStageId(); // Example output: 'instructions'
+var stepId = node.game.getStepId();   // Example output: 'instructions_part1'
 ```
 It is possible to write conditional code based on the id of the stage/step.
 
