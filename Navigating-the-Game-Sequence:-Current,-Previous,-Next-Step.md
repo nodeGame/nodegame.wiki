@@ -46,7 +46,7 @@ if (stepId === 'instructions_part1') {
 ```
 Or more compact:
 
-```
+```js
 if (node.game.isStage('instructions')) {
     console.log('You are in the instructions.');
 }
@@ -56,54 +56,53 @@ if (node.game.isStep('instructions_part1')) {
 }
 ```
 
-A similar command exists for the round:
-
-```js
-if (node.game.isRound(1)) {
-    console.log('You are in the round of the game.');
-}
-```
-
-#### Additional use 
+#### Numeric comparisons 
 
 The methods `isStage` and `isStep` accept additional parameters
-```
+
+```js
 if (node.game.isStage(1)) {
     console.log('You are in the first stage of the game.');
 }
 
 if (node.game.isStep(2)) {
-    console.log('You are in the second step of current stage.');
+    console.log('You are in the second step of the current stage.');
+}
+
+```js
+if (node.game.isRound(1)) {
+    console.log('You are in the first round of the current stage.');
 }
 ```
 
-### Previous Step
-getPreviousStep();
-getNextStep()
 
-### Going to a step
+### Previous and Next Step
 
-
-```
-node.game.gotoStep(
+You can get the GameStage object of a previous step:
+```js
+var previousStep = node.game.getPreviousStep();
+var twoStepsAgo =  node.game.getPreviousStep(2);
 ```
 
+or the next step:
+```js
+var nextStep = node.game.getNextStep();
+```
 
-A configuration object accepting
-     *   the following options:
-     *
-     *      - acrossStages: if FALSE, if the previous step belongs to another
-     *          stage, it returns NULL. Default: TRUE.
-     *      - acrossRounds: if FALSE, if the previous step belongs to another
-     *          round, it returns NULL. Default: TRUE.
-     *      - noZeroStep: if TRUE, replaces return value 0.0.0 with NULL.
-     *          Default: FALSE.
-     *      - execLoops If TRUE, loop and doLoop conditional functions are
-     *          executed to determine the previous step. If FALSE, if a loop
-     *          or doLoop is found, it returns NULL. Note! This option is
-     *          evaluated only if no step is found in the cache. Default: TRUE
+### Going to a specific step
 
-compareCurrentStep
+You can force the game to go to any step in the game sequence:
+
+```js
+// Go the a stage with id "endgame".
+node.game.gotoStep('endgame');
+
+// Go to a step named "step2" within stage "questionnaire".
+node.game.gotoStep('questionnaire.step2');
+// Equivalent notation, assuming "questionnaire is stage number 4.
+node.game.gotoSteo('4.2.1');
+```
+
 
 
 ## Next
