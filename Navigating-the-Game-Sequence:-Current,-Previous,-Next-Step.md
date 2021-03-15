@@ -93,7 +93,7 @@ var nextStep = node.game.getNextStep();
 You can force the game to go to any step in the game sequence:
 
 ```js
-// Go the a stage with id "endgame".
+// Go the a stage with id "endgame" (for instance if another player disconnected).
 node.game.gotoStep('endgame');
 
 // Go to a step named "step2" within stage "questionnaire".
