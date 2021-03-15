@@ -24,7 +24,7 @@ var gameStage = node.game.getCurrentGameStage();
 console.log('This is round: ' + gameStage.round);
 
 // Or the shorthand version:
-console.log('This is round: ' + gameStage.getRound());
+console.log('This is round: ' + node.game.getRound());
 ```
 ### ID of stage and step
 
