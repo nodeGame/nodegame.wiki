@@ -9,16 +9,18 @@ Here is a short primer about the main methods of the [full API](Game-API-v6) to 
 ### Info about Current Step
 
 #### GameStage object
+
+The GameStage object is a wrapper class containing _numeric_ info stage, step, and round.
+
 ```js
 var gameStage = node.game.getCurrentGameStage(); 
+// Output:
 // GameStage{
-    stage: 1,
-    step: 1,
-    round: 1
-}
-```
+//    stage: 1,
+//    step: 1,
+//    round: 1
+// }
 
-From the a game 
 console.log('This is round: ' + gameStage.round);
 
 // Or the shorthand version:
@@ -26,10 +28,14 @@ console.log('This is round: ' + gameStage.getRound());
 ```
 ### ID of stage and step
 
+The human-readable name of a step or a stage can be easily be obtained:
 ```js
 var stageId = node.game.getStageId();
 var stepId = node.game.getStepId();
+```
+It is possible to write conditional code based on the id of the stage/step.
 
+```js
 if (stageId === 'instructions') {
     console.log('You are in the instructions.');
 }
@@ -38,7 +44,7 @@ if (stepId === 'instructions_part1') {
     console.log('You are in the first page of the instructions.');
 }
 ```
-Can be written more compact:
+Or more compact:
 
 ```
 if (node.game.isStage('instructions')) {
@@ -53,19 +59,34 @@ if (node.game.isStep('instructions_part1')) {
 A similar command exists for the round:
 
 ```js
-node.game.isRound();
+if (node.game.isRound(1)) {
+    console.log('You are in the round of the game.');
+}
 ```
 
+#### Additional use 
 
+The methods `isStage` and `isStep` accept additional parameters
+```
+if (node.game.isStage(1)) {
+    console.log('You are in the first stage of the game.');
+}
+
+if (node.game.isStep(2)) {
+    console.log('You are in the second step of current stage.');
+}
+```
 
 ### Previous Step
 getPreviousStep();
 getNextStep()
 
-###
+### Going to a step
 
-gotoStep
 
+```
+node.game.gotoStep(
+```
 
 
 A configuration object accepting
