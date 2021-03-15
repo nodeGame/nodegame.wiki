@@ -69,7 +69,6 @@ if (node.game.isStep(2)) {
     console.log('You are in the second step of the current stage.');
 }
 
-```js
 if (node.game.isRound(1)) {
     console.log('You are in the first round of the current stage.');
 }
