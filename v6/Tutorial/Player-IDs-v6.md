@@ -82,4 +82,4 @@ node.on.data('PARTNERS', function(msg) {
 
 ## Next
 
-* [Memory Database](Memory-Database-v6)
+* [Current, Previous, Next Step](Current-Previous-Next-Step-v6)
