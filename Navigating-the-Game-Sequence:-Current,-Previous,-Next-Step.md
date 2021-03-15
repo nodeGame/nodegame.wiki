@@ -4,7 +4,7 @@
 
 **PAGE UNDER CONSTRUCTION**
 
-Here is a short primer about the main methods to navigate the game sequence. Here is the [full API](Game-API-v6)
+Here is a short primer about the main methods of the [full API](Game-API-v6) to navigate the game sequence.
 
 ### Info about Current Step
 
