@@ -10,7 +10,7 @@ Here is a short primer about the main methods of the [Game API](Game-API-v6) to 
 
 #### GameStage object
 
-The GameStage object is a wrapper class containing _numeric_ info stage, step, and round.
+The GameStage object is a wrapper class containing _numeric_ info about stage, step, and round.
 
 ```js
 var gameStage = node.game.getCurrentGameStage(); 
