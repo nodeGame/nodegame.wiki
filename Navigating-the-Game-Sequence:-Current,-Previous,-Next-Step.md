@@ -17,7 +17,7 @@ var gameStage = node.game.getCurrentGameStage();
 // Output:
 // GameStage {
 //    stage: 1,
-//    step: 1,
+//    step:  1,
 //    round: 1
 // }
 
