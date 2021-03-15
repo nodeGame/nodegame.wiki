@@ -115,4 +115,4 @@ from `public/index.htm`:
 
 ## Next
 
-- [Learn about the texts object](Widgets-Language-v6)
+- [Learn about how to customize the texts of a widget](Widgets-Language-v6)
