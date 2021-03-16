@@ -25,8 +25,20 @@ selectable choice.
     first element is the value (string or number), and the second one
     is the display (string, number or HTML element). However, if a
     custom `renderer` function is defined there are no restriction on
-    the format of choices. As of nodeGame v6.6.4+, choices can also
-    contain objects of the type: `{ value: 'x', display: 'y' }`.
+    the format of choices. Example:
+    
+    ```js
+    [
+    // Equivalent string/number representations.
+    '1',
+    1,
+    
+    // Equivalent object/array representations.
+    { value: 'other', display: 'Do not know / other' },
+    // Array representation.
+    { 'other', 'Do not know / other' }
+    ]
+    ```
 
 - **requiredChoice**: how many choices must selected (TRUE=1); this is
     a lower bound, an higher number of select choices is allowed, as
