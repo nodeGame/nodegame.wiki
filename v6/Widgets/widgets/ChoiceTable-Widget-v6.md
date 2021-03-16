@@ -33,7 +33,7 @@ selectable choice.
         '1', 1,
         // Equivalent object/array representations.
         { value: 'other', display: 'Do not know / other' },
-        { 'other', 'Do not know / other' }
+        [ 'other', 'Do not know / other' ]
     ]
     ```
 
