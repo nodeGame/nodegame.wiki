@@ -21,7 +21,7 @@ selectable choice.
     horizontal ('H').
 
 - **choices**: the array of available choices. It may contain elements
-    of type: string, number, HTML element, or array. If array, the
+    of type: string, number, HTML element, array, or object. If array, the
     first element is the value (string or number), and the second one
     is the display (string, number or HTML element). However, if a
     custom `renderer` function is defined there are no restriction on
