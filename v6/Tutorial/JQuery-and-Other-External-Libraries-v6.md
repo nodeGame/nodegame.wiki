@@ -28,7 +28,7 @@ window.onload = function() {
 
 Two solutions are available.
 
-**Solution 1: Using the event/emit pattern in nodeGame**
+**Solution 1: Use the event/emit pattern in nodeGame**
 
 Inside the iframe:
 
@@ -57,7 +57,7 @@ _Comment_: with `node.emit`, you exchange _local_ information, for instance from
 `node.on` creates an event listener that is bound to the **step** in
 which it is created (for details see the [Event Listeners page](Event-Listeners-v6)).
 
-If the same HTML page is shared across multiple steps or repeated across rounds, it may get cached by HTTP server or the browser. If the page is cached, the script inside the page may not be reloaded at each
+If the same HTML page is shared across multiple steps or repeated across rounds, it may get cached by the HTTP server or the browser. If the page is cached, the script inside the page may not be reloaded at each
 new step, and therefore the event listener will not be added again.
 
 To avoid this problem, you can register the event listener on a higher
@@ -87,7 +87,7 @@ window.onload = function() {
 </script>
 ```
 
-**Solution 2**
+**Solution 2: Access the iframe's window**
 
 If the functions you need to access are defined as properties of the
 window object of the iframe (as in the code snippet at the end of
@@ -101,11 +101,13 @@ var frameWindow = W.getFrameWindow();
 frameWindow.mySettingsCb(...);
 ```
 
-### Loading consideration.
+### Loading Libraries at the Parent Level.
 
-If you make extensive usage of an external library, say jQuery, it may be more convenient to load it from the index.htm file in the public folder of your game. In this way, it will be available to all frames of the game without reloading it.
+If your game makes extensive usage of an external library, it might be best to load it from the index.htm file of the public/ folder. In this way, it will be available to all frames of the game without reloading it.
 
-You can access it as you access any library of the parent window.
+Consider the following example for jQuery.
+
+Inside the iframe, you can access jQuery loading in the parent window using the parent keyword.
 
 ```js
 <script>
@@ -116,6 +118,14 @@ window.onload = function() {
 </script>
 ```
 
+In the parent window (for instance, in player.js) you will be able to access jQuery directly. You may create new elements and popups, but you will not have direct access to the iframe elements. For this you need to use the `contents` method.
+
+```js
+// To locate a div with ID "instructions".
+var doc = W.getFrameDocument();
+ jQuery(doc).contents().find('#instructions')
+ ```
+More details in the [jQuery doc](https://api.jquery.com/contents/).
 
 ## Next
 
