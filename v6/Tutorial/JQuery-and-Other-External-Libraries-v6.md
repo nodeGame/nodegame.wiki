@@ -122,6 +122,6 @@ In the parent window (for instance, in player.js) you will be able to access jQu
 ```js
 // To locate a div with ID "instructions".
 var doc = W.getFrameDocument();
-$(doc).contents().find('#instructions')
+$(doc).contents().find('#instructions');
  ```
 More details in the [jQuery doc](https://api.jquery.com/contents/).
