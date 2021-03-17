@@ -28,9 +28,7 @@ window.onload = function() {
 
 Two solutions are available.
 
-**Solution 1**
-
-Using the event/emit pattern in nodeGame.
+**Solution 1: Using the event/emit pattern in nodeGame**
 
 Inside the iframe:
 
