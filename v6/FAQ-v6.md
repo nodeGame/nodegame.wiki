@@ -41,25 +41,25 @@ changes are working?](#q_see_changes)
 
 NodeGame is a free, open source JavaScript/HTML5 framework for
 conducting synchronous experiments online and in the lab directly in
-the browser window. 
+the browser window.
 
 It is specifically designed to support behavioral research along three
 dimensions:
 
  - larger group sizes,
  - real-time (but also discrete time) experiments,
- - batches of simultaneous experiments. 
- 
+ - batches of simultaneous experiments.
+
 nodeGame has a modular source code, and defines an API (Application
 Programming Interface) through which experimenters can create new
-strategic environments and configure the platform. 
+strategic environments and configure the platform.
 
 <a name="q_strength_weak"></a>
 2. **What are nodeGame's strengths and weaknesses?**
 
 NodeGame is particularly suited for performing synchronous
 interactive behavioral economics experiments online or in the
-laboratory. 
+laboratory.
 
 nodeGame is designed to scale up to hundreds of simultaneous
 players, and each new release is carefully tested to meet the
@@ -106,7 +106,7 @@ understand how to create HTML pages.
 
 Knowing [Node.JS](https://nodejs.org/en/) specific syntax will help
 you to extend the platform or to create more complex games, but it is
-not a requirement. 
+not a requirement.
 
 To create rich user interfaces, user-interface frameworks such as
 [jQuery](https://jquery.com/) or [Bootstrap](http://getbootstrap.com/)
@@ -124,7 +124,7 @@ JavaScript, it might take 2-3 days to understand the
 framework. Once a developer is familiar with the framework, it
 usually takes a couple of days to come with a testable prototype of
 a game/experiment.
-   
+
 <a name="q_howmuch"></a>
 4. **How much do I need to code for running a game/experiment?**
 
@@ -160,10 +160,10 @@ The following might be coded by the developer:
 
 - What actions to take when a disconnected player
   disconnects/reconnects
-  
+
 
 <a name="q_nutshellgame"></a>
-5. **In a nutshell, how do I implement a game in nodeGame?** 
+5. **In a nutshell, how do I implement a game in nodeGame?**
 
 You can start off using the
 [generator](https://github.com/nodeGame/nodegame-generator) module
@@ -176,7 +176,7 @@ node nodegame create-game MYGAME
 ```
 
 Follow the instructions on screen and enter the information required
-after prompted (folder path, default author name, default email). 
+after prompted (folder path, default author name, default email).
 
 _Note_: MYGAME is the name of the project, which can be customized. A
 folder named MYGAME will be created inside `nodegame/games/` with all
@@ -193,9 +193,9 @@ depends on the step the experiment is in. What a player (and the
 server) can do in each step is determined by the code inside:
 
 ```
-stager.extendStep('name-of-step', { 
+stager.extendStep('name-of-step', {
  // CODE HERE
-)}; 
+)};
 ```
 
 For browsers (clients), steps are defined in file _player.js_, inside
@@ -210,7 +210,7 @@ inside the same folder as before.
 
 <a name="q_xcrun"></a>
 1. **I tried to install nodeGame, but I got an xcrun error, what can I
-do?** 
+do?**
 
 This error can occur if you are using Max OS X El Capitan or
 Sierra and git is not properly installed.
@@ -219,7 +219,7 @@ First, check if you have [git](https://git-scm.com/) installed. Then,
 in a Terminal window, try running:
 
 ```
-git --version 
+git --version
 ```
 
 If you get something like:
@@ -281,16 +281,16 @@ node.on.data('remote_event', function(msg) {
        $ ulimit -n 2048
 
    More information and solutions available here:
-   
+
    - http://blog.loadimpact.com/2013/03/19/know-your-node-js/
    - http://tgriff3.com/post/44864365776/fixing-error-emfile-too-many-open-files-in-node-js
    - http://stackoverflow.com/questions/8965606/node-and-error-emfile-too-many-open-files
-   
+
 <a name="q_iframe"></a>
 3. **How can I get the address of the page currently loaded in the
 iframe?**
 
-Open the browser's javascript console and type: 
+Open the browser's javascript console and type:
 
 ```
 W.getFrameWindow().location.href
@@ -313,14 +313,14 @@ you should open a Terminal, go into the nodegame folder and type the
 following:
 
 ```
-node launcher 
+node launcher
 ```
 
-You should see something like 
+You should see something like
 
 ```
 Requirements room created: ultimatum
-Requirements room created: name-of-your-experiment 
+Requirements room created: name-of-your-experiment
 ```
 
 _Note_: there will be a room for each experiment in the
@@ -341,121 +341,7 @@ effects by refreshing the browser without restarting nodegame.
 5. **How do I integrate libraries such as JQuery and Raphael.js in
 nodeGame?**
 
-Sometimes you need to load a special library in a particular step of
-your game, for example
-[Raphael.js](http://dmitrybaranovskiy.github.io/raphael/) or
-[JQuery](https://jquery.com/). Frame loading in nodeGame makes use of
-[iframes](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe),
-therefore such libraries are normally not immediately accessible from
-the `player.js` [client type](Client-Types-v6). Two solutions are available.
-
-**Solution 1**
-
-You could implement communication between the IFRAME and player.js
-emitting events in nodeGame. So, inside the html iframe you should add
-something like:
-
-```javascript
-<script>
-window.onload = function() {
-    var node = parent.node;
-    node.on('mySettings', function(settings) {
-        // HERE YOUR JavaScript + Raphael.js CODE
-    });
-}
-</script>
-```
-
-Inside your `player.js` file you can send information to Raphael
-using:
-
-```javascript
-node.emit('mySettings', MESSAGE);
-```
-
-_Comment_: You exchange _local_ information from the `player.js` to
-the script in the html page (and vice versa) using `node.emit`. You
-exchange _remote_ information from the logic to a player using
-`node.say`:
-
-```javascript
-node.say('event', player_id, message);
-```
-
-and from the player to the logic using:
-
-```javascript
-node.say('event');
-// or
-node.say('event', 'SERVER', message);
-```
-
-_Multi-steps stages_
-
-`node.on` creates an event listener that is bound to the **step** in
-which it is created (for details see the
-[Event Listeners page](Event-Listeners-v6)). So after the step is
-finished, it is destroyed. If the HTTP server (or the browser) caches
-the HTML page, the script inside the page will not be reloaded at each
-new step, and therefore the event listener is not readded upon
-starting the new step.
-
-To avoid this problem, you can register the event listener on a higher
-level. Instead of `node.on(...)` you use `node.events.stage.on(...)`,
-and it will stay active for all the steps of the same stage. Now you
-just need to pay attention that, in case the page is reloaded in some
-browser, the script is not executed twice, and so the listener is also
-added twice. See the code snippet below:
-
-```javascript
-<script>
-window.onload = function() {
-    var node = parent.node;
-    
-    // If the page is not cached, we exit 
-    // to not add the event-listener twice.
-    if ('undefined' !== typeof window.mySettingsCb) return;
-
-    window.mySettingsCb = function(settings) {
-        // HERE YOUR JavaScript + Raphael.js CODE
-    };
-
-    // This event listener is register on a higher level,
-    // and will stay active for all the steps in the same stage.
-    node.events.stage.on('mySettings', window.mySettingsCb);
-}
-</script>
-```
-
-**Solution 2**
-
-If the functions you need to access are defined as properties of the
-window object of the IFRAME (as in the code snippet at the end of
-Solution 1), you can invoke them directly from `player.js`.
-
-```javascript
-var frameWindow = W.getFrameWindow(); 
-frameWindow.mySettingsCb(...);
-```
-
-<a name="q_globalvariables"></a>
-6. **How do I define a global variable?**
-
-If you want to create global variables, you can include them in the
-[game.settings.js](Game-Basics-v6) file. 
-
-To access the content of a global variable defined in
-game.settings.js, say `myGlobalVariable`, you can do the following:
-
-- inside `logic.js`, you refer to the variable as
-`settings.myGlobalVariable`;
-- inside `player.js`, you can access it via
-`node.game.settings.myGlobalVariable`.
-
-_Important_: once the settings are sent to the clients, modifications
-to global variables (both in player and in logic) are not propagated
-and remain local.
-
+Please refer to [this page](JQuery-and-Other-External-Libraries-v6).
 
 <a name="q_debug"></a>
 7. **How do I debug nodeGame?**
@@ -491,7 +377,7 @@ To debug _server-side_ errors:
       empty errors on your game, or if a file is missing, etc;
     - `clients.log`: the console.log output of any bot/phantom.js
       client used on the server.
-      
+
 <a name="q_secret"></a>
 8. **I enabled authorization and I got this error: `GameLoader.loadAuthDir: channel "XXX": auth is enabled, but file "channel.credentials.js"/"channel.secret.js" not found. Check the channel/ directory.` What can I do?**
 
