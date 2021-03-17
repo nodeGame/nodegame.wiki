@@ -30,8 +30,7 @@ Two solutions are available.
 
 **Solution 1**
 
-You could implement communication between the iframe and node
-emitting events in nodeGame.
+Using the event/emit pattern in nodeGame.
 
 Inside the iframe:
 
