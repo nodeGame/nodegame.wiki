@@ -6,7 +6,7 @@
 
 If you need to integrate an external library in your game, like [JQuery](https://jquery.com/), you need to understand how frames are loaded.
 
-nodeGame loads every new page in a dedicated [iframe](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe). To keep the connection with the server alive during page loads, the node instance lives at a higher level, outside of the iframe. This means that libraries loaded inside the iframe are normally not directly accessible from
+nodeGame loads every new page in a dedicated [iframe](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe). To keep the connection with the server alive during page loads, the node instance lives at a higher level, outside of the iframe. This means that libraries loaded inside the iframe are normally not immediately accessible from
 the `player.js` [client type](Client-Types-v6). Likewise, the node object (as well as other libraries loaded outside of the iframe) is not immediately accessible from scripts loaded inside the frame.
 
 ### Accessing node from inside the frame
@@ -101,7 +101,7 @@ var frameWindow = W.getFrameWindow();
 frameWindow.mySettingsCb(...);
 ```
 
-### Loading Libraries at the Parent Level.
+### Loading Libraries at the Parent Level
 
 If your game makes extensive usage of an external library, it might be best to load it from the index.htm file of the public/ folder. In this way, it will be available to all frames of the game without reloading it.
 
@@ -123,7 +123,7 @@ In the parent window (for instance, in player.js) you will be able to access jQu
 ```js
 // To locate a div with ID "instructions".
 var doc = W.getFrameDocument();
- jQuery(doc).contents().find('#instructions')
+$(doc).contents().find('#instructions')
  ```
 More details in the [jQuery doc](https://api.jquery.com/contents/).
 
