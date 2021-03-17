@@ -1,6 +1,5 @@
 - status: complete
 - version: 6.x
-- follows from: [Player List](PlayerList-v6)
 
 ## Overview
 
@@ -126,7 +125,3 @@ var doc = W.getFrameDocument();
 $(doc).contents().find('#instructions')
  ```
 More details in the [jQuery doc](https://api.jquery.com/contents/).
-
-## Next
-
-* [Current, Previous, Next Step](Current-Previous-Next-Step-v6)
