@@ -1,6 +1,6 @@
 ## nodeGame v6 User Manual
 
-**Happy News!!** Version 6 released 10/29/2020. 
+**Happy News!!** Version 6 released 10/29/2020.
 
   _Migration to 6.x:_
 
@@ -69,6 +69,7 @@
   - [Launcher Options](Launcher-v6)
   - [Info Query](Info-Query-v6)
   - [Synchronization](Synchronization-v6)
+  - [Integrating jQuery and Other External Libraries](JQuery-and-Other-External-Libraries-v6)
   - [List of nodeGame Events](Events-v6)
   - [Game Messages](Game-Messages-v6)
   - [Connection Options](Connect-to-Server-v6)
