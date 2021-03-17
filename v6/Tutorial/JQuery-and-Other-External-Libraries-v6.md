@@ -6,7 +6,7 @@
 
 If you need to integrate an external library in your game, like [JQuery](https://jquery.com/), you need to understand how frames are loaded.
 
-nodeGame loads every new page in a dedicated [iframe](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe). To keep the connection with the server alive during page loads, the node instance lives at a higher level, outside of the iframe. This means that libraries loaded inside the iframe are normally not immediately accessible from
+nodeGame loads every new page in a dedicated [iframe](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe). To keep the connection with the server alive during page loads, the node instance lives at a higher level, outside of the iframe. This means that libraries loaded inside the iframe are normally not directly accessible from
 the `player.js` [client type](Client-Types-v6). Likewise, the node object (as well as other libraries loaded outside of the iframe) is not immediately accessible from scripts loaded inside the frame.
 
 ### Accessing node from inside the frame
