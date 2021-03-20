@@ -71,7 +71,7 @@ All widgets implement a set of standard methods:
 ### Emitting and catching events
 
 - **on**: Registers an event listener for the widget.
-- **off**: Removes and event listener for the widget.
+- **off**: Removes an event listener from the widget.
 - **emit**: Emits an event within the widget; only the following predefined events can
   be emitted:
   - 'hidden',
@@ -83,6 +83,7 @@ All widgets implement a set of standard methods:
   - 'destroyed',
   - 'highlighted',
   - 'unhighlighted'
+
   Other custom events can be emitted with [node.emit](Event-Listeners-v6).
 
 ## Next
