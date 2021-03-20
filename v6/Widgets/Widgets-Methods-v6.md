@@ -72,8 +72,18 @@ All widgets implement a set of standard methods:
 
 - **on**: Registers an event listener for the widget.
 - **off**: Removes and event listener for the widget.
-- **emit**: Emits an event within the widget (only previously defined events can
-  be emitted).
+- **emit**: Emits an event within the widget; only the following predefined events can
+  be emitted:
+      - 'hidden',
+      - 'shown',
+      - 'collapsed',
+      - 'uncollapsed',
+      - 'disabled',
+      - 'enabled',
+      - 'destroyed',
+      - 'highlighted',
+      - 'unhighlighted'
+  Other custom events can be emitted with [node.emit](Event-Listeners-v6).
 
 ## Next
 
