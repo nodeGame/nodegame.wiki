@@ -82,7 +82,7 @@ All widgets implement a set of standard methods:
   - 'enabled',
   - 'destroyed',
   - 'highlighted',
-  - 'unhighlighted'
+  - 'unhighlighted'.
 
   Other custom events can be emitted with [node.emit](Event-Listeners-v6).
 
