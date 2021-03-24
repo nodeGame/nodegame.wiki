@@ -108,7 +108,7 @@ constructor.
  * current and total stage numbers minus one.
  */
 var root = W.getElementById('myRoot');
-var visualRounds = node.widgets.append('VisualRound', root, {
+var visualRound = node.widgets.append('VisualRound', root, {
     displayModeNames: ['COUNT_UP_STAGES_TO_TOTAL'], 
     stageOffset: 1
 });
@@ -116,7 +116,7 @@ var visualRounds = node.widgets.append('VisualRound', root, {
 // ...
 
 // Start displaying round information as well.
-visualRounds.setDisplayMode(['COUNT_UP_STAGES_TO_TOTAL',
+visualRound.setDisplayMode(['COUNT_UP_STAGES_TO_TOTAL',
                              'COUNT_UP_ROUNDS_TO_TOTAL']);
 ```
 
