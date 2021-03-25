@@ -156,6 +156,19 @@ stager.extendStep('game', {
 });
 ```
 
+## Simulating Reconnections
+
+To test the if your reconnections are working correctly, you can simulate disconnections and reconnections inserting the following code in any step of `player.js`. 
+
+```js
+node.socket.disconnect();
+node.game.stop();
+node.timer.random(2000, 4000).exec(function() {
+    node.socket.reconnect();
+});
+```
+To conditionally execute disconnections, see how to create [random events](Timer-API-v6#random-events) with the Timer API.
+
 ## What Happens When a Client Attempts to Reconnect
 
 When a client reconnects after a disconnection the following steps are
