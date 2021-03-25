@@ -167,7 +167,7 @@ node.timer.random(2000, 4000).exec(function() {
     node.socket.reconnect();
 });
 ```
-To conditionally execute disconnections, see how to create [random events](Timer-API-v6#random-events) with the Timer API.
+To conditionally execute disconnections, see how to create [probabilistic events](Timer-API-v6#probabilistic-events) with the Timer API.
 
 ## What Happens When a Client Attempts to Reconnect
 
