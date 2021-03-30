@@ -26,8 +26,8 @@ of the game sequence. For example:
 
 ```javascript
 
-var ngc = require('nodegame-client');
-var stepRules = ngc.stepRules;
+const ngc = require('nodegame-client');
+const stepRules = ngc.stepRules;
 
 // stager definition ...
 
