@@ -1,4 +1,4 @@
-- status: complete
+- status: complete (_in refactor, it may change in next release_)
 - version: 6.x
 
 ## Overview
@@ -68,16 +68,15 @@ all connected players.
 
 * **OTHERS_SYNC_STEP**: waits for all players to finish the
 current step.
-* **OTHERS_SYNC_STAGE**: waits for all players to finish the current stage. **IN REFACTOR: you still need to break stage, see example below**.
+* **OTHERS_SYNC_STAGE**: waits for all players to finish the current stage. __Note: API IN REFACTOR: you still need to break stage, see example below__.
 
 **Advanced step rules for decentralized synchronization**
 
 When the logic is not pushing stage updates, and the clients receive their own player list objects.
 
-* **SYNC_STEP**: waits for all players (including the to have terminated the
+* **SYNC_STEP**: waits for all players (including the client itself) to have terminated the
 current step.
-* **SYNC_STAGE**: advances freely trough the steps of the same stage,
-but waits before entering a new stage (including the client itself).
+* **SYNC_STAGE**: waits for all players (including the client itself) to have terminated the last step of current stage.
 
 
 #### Custom step-rules
@@ -140,9 +139,36 @@ DISPATCH_TO_SAME_ROOM: true
 
 ### Example: Single/concurrent game play in one stage only.
 
+Say you have a stage with three steps:
+
+In player.js:
+
+```js
+    stager.extendStep('step1', {
+        stepRule: stepRules.SOLO,
+    });
+
+    stager.extendStep('step2', {
+        stepRule: stepRules.SOLO,
+    });
+
+    stager.extendStep('step3', {
+        stepRule: stepRules.WAIT,
+    });
+```
 
 
+In logic.js
 
+```js
+    stager.extendStep('step1', {
+        stepRule: stepRules.OTHERS_SYNC_STAGE,
+        cb: function() {
+            // Prevents to go to next step, instead goes to next stage.
+            node.game.breakStage(true);
+        }
+    });
+```
 ## Sources
 
 - [stepRules.js](https://github.com/nodeGame/nodegame-client/blob/master/lib/modules/stepRules.js)
