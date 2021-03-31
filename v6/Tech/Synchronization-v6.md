@@ -5,19 +5,18 @@
 
 Synchronization is achieved by the division of the game sequence into
 stages and steps, and by deciding which _step-rule_ applying for each
-of them.  Different step-rules can be applied at each step, giving a
+of them. Different step-rules can be applied at each step, giving a
 powerful tool to achieve synchronization among connected clients.
 
 ### Step-rules
 
 A step-rule is a function specifying the condition for entering into
-the next game stage or step. For example, a step-rule might make a
-player wait for all others to finish the same step, and another could
-make it step forward freely until the next synchronization checkpoint.
+the next step. For example, a step-rule may force a 
+player to wait for all others to finish the same step, while another one could
+allow a player to step forward freely until the next synchronization checkpoint.
 
-Step-rules are evaluated whenever a certain type of event is emitted,
-for example: `node.done()` is called, or when the client receives a
-state update by another player, or if explicitly requested to do so.
+Step-rules are triggered by certain events, such as `node.done()`, or when 
+the client receives a state update by another player, or if explicitly requested to do so.
 
 #### Applying step rules
 
@@ -29,14 +28,14 @@ of the game sequence. For example:
 const ngc = require('nodegame-client');
 const stepRules = ngc.stepRules;
 
-// stager definition ...
+// Stager definition.
 
 stager.extendStep('mystep', {
     stepRule: stepRules.WAIT
 });
 ```
 
-will make a client wait for an explicit command to step from the
+will force a client to wait for an explicit command to step from the
 server. This is the default step-rule for players in all steps, and
 does not need to be specified.
 
@@ -45,33 +44,47 @@ is called you should specify the _SOLO_ step-rule.
 
 ```javascript
 
-// stager definition ...
+// Stager definition.
 
 stager.extendStep('mystep', {
     stepRule: stepRules.SOLO
 });
 ```
 
-The default step-rule of the logic is _SYNC_STEP_, that is waiting for
+The default step-rule of the logic is _OTHERS_SYNC_STEP_, that is waiting for
 all the connected players to have finished the current step; when this
 happens the logic steps and sends the message to synchronously step to
 all connected players.
 
 #### Default Step Rules
 
-* `WAIT` waits for a message to step.
-* `SOLO` advances freely through the steps, regardless of other
+**Player step rules**
+
+* **WAIT**: waits for a message from server to step.
+* **SOLO**: advances freely through the steps, regardless of other
   connected players.
-* `SYNC_STEP` waits for all the players to have terminated the
+
+**Logic step rules**
+
+* **OTHERS_SYNC_STEP**: waits for all players to finish the
 current step.
-* `SYNC_STAGE` advances freely trough the steps of the same stage,
-but waits before entering a new stage.
+* **OTHERS_SYNC_STAGE**: waits for all players to finish the current stage. **IN REFACTOR: you still need to break stage, see example below**.
+
+**Advanced step rules for decentralized synchronization**
+
+When the logic is not pushing stage updates, and the clients receive their own player list objects.
+
+* **SYNC_STEP**: waits for all players (including the to have terminated the
+current step.
+* **SYNC_STAGE**: advances freely trough the steps of the same stage,
+but waits before entering a new stage (including the client itself).
+
 
 #### Custom step-rules
 
-A step-rule function must return TRUE to make the client enter the
+A step-rule function must return TRUE to make the client enter the next
 step, or FALSE to make the client wait. It accept four input
-parameters that could be useful for checking conditions:
+parameters:
 
 * step _{object}_ The current game step
 * stageLevel _{number}_ The current stage level (100 = DONE)
@@ -90,6 +103,7 @@ function myStepRule(step, myStageLevel, pl, game) {
 
 returns TRUE only if the client itself and all other connected players
 are `DONE`.
+
 
 ### Example: Single/concurrent game play
 
@@ -123,6 +137,10 @@ Sometimes in single-player games, you may want to create just one logic for all 
 ```js
 DISPATCH_TO_SAME_ROOM: true
 ```
+
+### Example: Single/concurrent game play in one stage only.
+
+
 
 
 ## Sources
