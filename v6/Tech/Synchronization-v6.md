@@ -3,7 +3,7 @@
 
 ## Overview
 
-By default, the players are waiting for a message to step from the logic, 
+By default, players are waiting for a message to step from the logic, 
 which is orchestrating the synchronization by centrally bookkeeping the 
 state of the game. 
 
