@@ -109,7 +109,9 @@ returns TRUE only if the client itself and all other connected players
 are `DONE`.
 
 
-### Example: Single/concurrent game play
+### Examples
+
+#### Single/concurrent game play
 
 To create a game in which players play independently from each other (for instance a labeling task), simply add the line below to both `player.js` and `logic.js`:
 
@@ -142,7 +144,7 @@ Sometimes in single-player games, you may want to create just one logic for all 
 DISPATCH_TO_SAME_ROOM: true
 ```
 
-### Example: Single/concurrent game play in one stage only.
+#### Single/concurrent game play in one stage only.
 
 Say you have a stage with three steps:
 
@@ -175,9 +177,9 @@ In logic.js
     });
 ```
 
-### Example: Decentralized synchronization
+#### Decentralized synchronization
 
-In logic.js, disable sychronization and set default step rule to _SOLO_.
+In logic.js, disable synchronization and set default step rule to _SOLO_.
 
 ```js
    const ngc = require('nodegame-client');
@@ -188,8 +190,8 @@ In logic.js, disable sychronization and set default step rule to _SOLO_.
    stager.setDefaultStepRule(stepRules.SOLO);
 ```
 
-In [channel/channel.settings.js](Channel-Configuration-v6), update the notify 
-settings to alert players of connections and change of state of other players.
+In [channel/channel.settings.js](Channel-Configuration-v6), update 
+settings to notify players of connections and change of state by other players.
 
 ```
     notify: {
