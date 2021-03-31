@@ -65,22 +65,20 @@ all connected players.
 
 (_in refactor, it may change in next release._)
 
-**Player step rules**
+**General rules**
+
+These rules can be always applied to any client:
 
 * **WAIT**: waits for a message from server to step.
 * **SOLO**: advances freely through the steps, regardless of other
   connected players.
 
-**Logic step rules**
+**Rules that require knowledge of the state of the game**
 
-* **OTHERS_SYNC_STEP**: waits for all players to finish the
-current step.
+These rules can be always applied to the logic, or to players if the channel is configured to send player updates (see example below).
+
+* **OTHERS_SYNC_STEP**: waits for all players to finish the current step.
 * **OTHERS_SYNC_STAGE**: waits for all players to finish the current stage. _Note: you still need to break stage, see example below_.
-
-**Step rules for decentralized synchronization**
-
-When the logic is not pushing stage updates, and the clients receive their own player list objects.
-
 * **SYNC_STEP**: waits for all players (including the client itself) to have terminated the
 current step.
 * **SYNC_STAGE**: waits for all players (including the client itself) to have terminated the last step of current stage.
