@@ -67,7 +67,7 @@ all connected players.
 
 **General rules**
 
-These rules can be always applied to any client:
+These rules can be applied to any client:
 
 * **WAIT**: waits for a message from server to step.
 * **SOLO**: advances freely through the steps, regardless of other
