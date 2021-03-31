@@ -58,6 +58,8 @@ all connected players.
 
 #### Default Step Rules
 
+(_in refactor, it may change in next release._)
+
 **Player step rules**
 
 * **WAIT**: waits for a message from server to step.
@@ -68,9 +70,9 @@ all connected players.
 
 * **OTHERS_SYNC_STEP**: waits for all players to finish the
 current step.
-* **OTHERS_SYNC_STAGE**: waits for all players to finish the current stage. __Note: API IN REFACTOR: you still need to break stage, see example below__.
+* **OTHERS_SYNC_STAGE**: waits for all players to finish the current stage. _Note: you still need to break stage, see example below_.
 
-**Advanced step rules for decentralized synchronization**
+**Step rules for decentralized synchronization**
 
 When the logic is not pushing stage updates, and the clients receive their own player list objects.
 
@@ -169,6 +171,50 @@ In logic.js
         }
     });
 ```
+
+### Example: Decentralized synchronization
+
+In logic.js, disable sychronization and set default step rule to _SOLO_.
+
+```js
+   const ngc = require('nodegame-client');
+   const stepRules = ngc.stepRules;
+   
+   stager.setDefaultProperty('syncStepping', false);
+
+   stager.setDefaultStepRule(stepRules.SOLO);
+```
+
+In [channel/channel.settings.js](Channel-Configuration-v6), update the notify 
+settings to alert players of connections and change of state of other players.
+
+```
+    notify: {
+
+        // When a player connects / disconnects.
+        onConnect: true,
+
+        // When a player changes a stage / step.
+        onStageUpdate: true,
+
+        // When the 'LOADED' stageLevel is fired (useful to sync players)
+        onStageLoadedUpdate: true,
+
+        // When any change of stageLevel happens (e.g. INIT, CALLBACK_EXECUTED)
+        // Notice: generates a lot of overhead of messages.
+        onStageLevelUpdate: false,
+
+    }
+```
+In player.js, pick the relevant step rules for each step/stage:
+
+```js
+   const ngc = require('nodegame-client');
+   const stepRules = ngc.stepRules;
+   
+   stager.setDefaultStepRule(stepRules.SYNC_STEP);
+```
+
 ## Sources
 
 - [stepRules.js](https://github.com/nodeGame/nodegame-client/blob/master/lib/modules/stepRules.js)
