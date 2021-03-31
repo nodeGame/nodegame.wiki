@@ -36,7 +36,7 @@ stager.extendStep('mystep', {
 ```
 
 will force a client to wait for an explicit command to step from the
-server. This is the default step-rule for players in all steps, and
+server. This is the default step-rule for players in all steps and it
 does not need to be specified.
 
 If you would like the players to step automatically when `node.done()`
