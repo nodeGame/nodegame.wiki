@@ -75,7 +75,7 @@ These rules can be applied to any client:
 
 **Rules that require knowledge of the state of the game**
 
-These rules can be always applied to the logic, or to players if the channel is configured to send player updates (see example below).
+These rules can be applied to the logic, or to players if the channel is configured to send player updates (see example below).
 
 * **OTHERS_SYNC_STEP**: waits for all players to finish the current step.
 * **OTHERS_SYNC_STAGE**: waits for all players to finish the current stage. _Note: you still need to break stage, see example below_.
