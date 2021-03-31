@@ -3,10 +3,15 @@
 
 ## Overview
 
-Synchronization is achieved by the division of the game sequence into
-stages and steps, and by deciding which _step-rule_ applying for each
-of them. Different step-rules can be applied at each step, giving a
-powerful tool to achieve synchronization among connected clients.
+By default, the players are waiting for a message to step from the logic, 
+which is orchestrating the synchronization by centrally bookkeeping the 
+state of the game. 
+
+However, it is possible to alter this behavior for the entire game or 
+for individual stages and steps, by applying a _step-rule_. Different 
+step-rules can be applied at each step, giving a powerful tool to 
+achieve synchronization among connected clients.
+
 
 ### Step-rules
 
