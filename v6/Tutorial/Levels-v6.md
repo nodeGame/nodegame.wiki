@@ -50,6 +50,24 @@ node.on.data('level_done', function(msg) {
 
 Levels in the `levels/` folder inherit all the settings and treatments from the default level (inside the top-level `game/` folder). In addition, they can also add new settings and treatments or extend existing ones by specifying an own `game.settings.js` inside the level's `game/` directory.
 
+## Storing Data to Be Accessible Across Levels
+
+Player data can be stored in the channel registry (you need to know the [player id](Player-IDs-v6)), while other game-related data can be stored directly in the channel object. 
+
+**Player data**
+```js
+let client = channel.registry.getClient(playerId);
+client.userName = 'XXX';
+
+// Alternatively.
+channel.registry.updateClient(playerId, { userName: 'XXX' });
+ ```
+
+**Game data**
+```js
+channel.highScore = 1000;
+```
+
 ## Next
 
 * [Automated Players](Automated-Players-v6)
