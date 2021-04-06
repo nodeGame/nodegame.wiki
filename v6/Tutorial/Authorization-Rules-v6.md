@@ -120,15 +120,15 @@ If authorization is enabled, players and monitor must connect through
 a special address. Assuming your experiment runs on your local machine
 and it is called _myexperiment_, the address for the players is:
 
-    http://localhost:8080/myexperiment/monitor/auth/id/password
+   http://localhost:8080/myexperiment/auth/id/password
+
 
 (id and password is loaded/created by the `mode` parameter; password
 can be omitted, see "Codes format" below).
 
 The monitor address is:
 
-    http://localhost:8080/myexperiment/auth/id/password
-
+    http://localhost:8080/myexperiment/monitor/auth/id/password
 
 (where id and password are as specified in file
 [channel.credentials.js](https://github.com/nodeGame/nodegame/wiki/Channel-Configuration-v6#file-channelcredentialsjs)).
