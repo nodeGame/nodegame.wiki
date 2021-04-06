@@ -14,7 +14,7 @@ The own id is available under:
 node.player.id
 ```
 
-### ID of Other Players in a Game Room
+### ID of Players in a Game Room
 
 By default, the list of players' objects is available only to the logic and stored in [node.game.pl](PlayerList-v6).
 
@@ -33,6 +33,27 @@ node.on.data('INCOMING_MSG', function(msg) {
 ```
 
 Note: to send a message to the logic, the alias "SERVER" can be used as a recipient's id.
+
+#### Listening to Connections and Reconnections
+
+New players connecting to a game room will trigger a "PCONNECT" event on the logic.
+
+```js
+node.on.pconnect(function(player) {
+    var idOfConnectingClient = player.id;
+    console.log('Somebody connected: ', idOfConnectingClient);
+});
+```
+_Note_: players that are placed in a room at creation will not trigger the "PCONNECT" event.
+
+Players reconnecting to the same room after a disconnection will trigger the "PRECONNECT" event.
+
+```js
+node.on.pconnect(function(player) {
+    var idOfReconnectingClient = player.id;
+    console.log('Somebody reconnected: ', idOfReconnectingClient);
+});
+```
 
 #### Matcher API
 
