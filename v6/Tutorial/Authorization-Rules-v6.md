@@ -35,7 +35,7 @@ Then, specify the authorization `mode`:
    4. **remote**: fetches the authorization codes from a remote URI.
                  The only supported protocol at the moment is the
                  [DeSciL](http://www.descil.ethz.ch) protocol. **This
-                 option is temporarily disabled**
+                 option is currently disabled.**
 
    5. **custom**: the `customCb` property will be executed in order to
                  get the authorization codes. The input parameters
