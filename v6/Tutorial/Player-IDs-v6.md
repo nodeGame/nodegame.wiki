@@ -49,7 +49,7 @@ _Note_: players that are placed in a room at creation will not trigger the "PCON
 Players reconnecting to the same room after a disconnection will trigger the "PRECONNECT" event.
 
 ```js
-node.on.pconnect(function(player) {
+node.on.preconnect(function(player) {
     var idOfReconnectingClient = player.id;
     console.log('Somebody reconnected: ', idOfReconnectingClient);
 });
