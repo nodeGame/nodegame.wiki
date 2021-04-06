@@ -34,7 +34,7 @@ node.on.data('INCOMING_MSG', function(msg) {
 
 Note: to send a message to the logic, the alias "SERVER" can be used as a recipient's id.
 
-#### Listening to Connections and Reconnections
+#### Listening to Connections, Reconnections, Disconnections
 
 New players connecting to a game room will trigger a "PCONNECT" event on the logic.
 
@@ -46,9 +46,15 @@ node.on.pconnect(function(player) {
 ```
 _Note_: players that are placed in a room at creation will not trigger the "PCONNECT" event.
 
-Players reconnecting to the same room after a disconnection will trigger the "PRECONNECT" event.
+Similarly, to fetch the id of disconnecting and reconnecting players, you may listen to the 
+"PDISCONNECT" and "PRECONNECT" events.
 
 ```js
+node.on.pdisconnect(function(player) {
+    var idOfDisconnectedClient = player.id;
+    console.log('Somebody disconnected: ', idOfDisconnectedClient);
+});
+
 node.on.preconnect(function(player) {
     var idOfReconnectingClient = player.id;
     console.log('Somebody reconnected: ', idOfReconnectingClient);
