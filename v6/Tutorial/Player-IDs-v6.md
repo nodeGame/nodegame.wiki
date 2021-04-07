@@ -111,6 +111,19 @@ node.on.preconnect(function(player) {
 });
 ```
 
+#### Access All IDs through the Channel Registry
+
+The logic has access to the channel registry.
+
+```js
+// IDs of all clients (logics, monitors, bots, players) ever connected to any room in the the channel.
+channel.registry.getIds();
+
+// IDs of all players (bots and players) ever connected to any room in the channel. 
+channel.registry.player.getAllKeys();
+```
+
+
 ## Next
 
 * [Current, Previous, Next Step](Current-Previous-Next-Step-v6)
