@@ -46,7 +46,7 @@ node.on.pconnect(function(player) {
 ```
 _Note_: players that are placed in a room at creation will not trigger the "PCONNECT" event.
 
-Similarly, to fetch the id of disconnecting and reconnecting players, you may listen to the 
+Similarly, the id of disconnecting and reconnecting players is available through the
 "PDISCONNECT" and "PRECONNECT" events.
 
 ```js
