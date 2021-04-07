@@ -120,7 +120,7 @@ If authorization is enabled, players and monitor must connect through
 a special address. Assuming your experiment runs on your local machine
 and it is called _myexperiment_, the address for the players is:
 
-   http://localhost:8080/myexperiment/auth/id/password
+    http://localhost:8080/myexperiment/auth/id/password
 
 
 (id and password is loaded/created by the `mode` parameter; password
