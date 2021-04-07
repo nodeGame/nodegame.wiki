@@ -120,7 +120,7 @@ The logic has access to the channel registry.
 channel.registry.getIds();
 
 // IDs of all players (bots and players) ever connected to any room in the channel. 
-channel.registry.player.getAllKeys();
+channel.registry.clients.player.getAllKeys();
 ```
 
 
