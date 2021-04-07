@@ -16,7 +16,7 @@ node.player.id
 
 ### ID of Players in a Game Room
 
-By default, the list of players' objects is available only to the logic and stored in [node.game.pl](PlayerList-v6).
+By default, the list of players' objects is available only to the logic and stored in a [PlayerList](PlayerList-v6) object under: ``node.game.pl``.
 
 If players need to get the IDs of other players in the same game room, there are the following possibilities.
 
@@ -34,32 +34,7 @@ node.on.data('INCOMING_MSG', function(msg) {
 
 Note: to send a message to the logic, the alias "SERVER" can be used as a recipient's id.
 
-#### Listening to Connections, Reconnections, Disconnections
 
-New players connecting to a game room will trigger a "PCONNECT" event on the logic.
-
-```js
-node.on.pconnect(function(player) {
-    var idOfConnectingClient = player.id;
-    console.log('Somebody connected: ', idOfConnectingClient);
-});
-```
-_Note_: players that are placed in a room at creation will not trigger the "PCONNECT" event.
-
-Similarly, the id of disconnecting and reconnecting players is available through the
-"PDISCONNECT" and "PRECONNECT" events.
-
-```js
-node.on.pdisconnect(function(player) {
-    var idOfDisconnectedClient = player.id;
-    console.log('Somebody disconnected: ', idOfDisconnectedClient);
-});
-
-node.on.preconnect(function(player) {
-    var idOfReconnectingClient = player.id;
-    console.log('Somebody reconnected: ', idOfReconnectingClient);
-});
-```
 
 #### Matcher API
 
@@ -104,6 +79,35 @@ ids.forEach(function(idx, i) {
 node.on.data('PARTNERS', function(msg) {
     // Store a reference to the ids for later use.
     node.game.partners = msg.data;
+});
+```
+
+### Additional Methods to Get Player IDs
+
+#### Listening to Connections, Reconnections, Disconnections
+
+New players connecting to a game room will trigger a "PCONNECT" event on the logic.
+
+```js
+node.on.pconnect(function(player) {
+    var idOfConnectingClient = player.id;
+    console.log('Somebody connected: ', idOfConnectingClient);
+});
+```
+_Note_: players that are placed in a room at creation will not trigger the "PCONNECT" event.
+
+Similarly, the id of disconnecting and reconnecting players is available through the
+"PDISCONNECT" and "PRECONNECT" events.
+
+```js
+node.on.pdisconnect(function(player) {
+    var idOfDisconnectedClient = player.id;
+    console.log('Somebody disconnected: ', idOfDisconnectedClient);
+});
+
+node.on.preconnect(function(player) {
+    var idOfReconnectingClient = player.id;
+    console.log('Somebody reconnected: ', idOfReconnectingClient);
 });
 ```
 
