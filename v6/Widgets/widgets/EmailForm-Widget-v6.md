@@ -24,7 +24,8 @@ validation.
 ### Main Texts Options
 
 - **label**: 'Enter your email:'
-- **errString**: 'Not a valid email address, please correct it and submit it again.'    
+- **errString**: 'Not a valid email address, please correct it and submit it again.',
+- _dev_ **sent**: 'Sent!'
 
 ## Main methods
 
