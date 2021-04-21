@@ -12,8 +12,14 @@ validation.
 
 ## Main Options
 
-- **onsubmit**: Options passed to `getValues` when the submit button is pressed.
-    Default: `{ feedbackOnly: true, say: true, updateUI: true }`
+- **onsubmit**: Options passed to `getValues` when the submit button is pressed. Default:
+```
+{ 
+    emailOnly: true, 
+    say: true, 
+    updateUI: true 
+}
+```
 
 ### Main Texts Options
 
