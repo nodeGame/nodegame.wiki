@@ -21,6 +21,7 @@ validation.
     updateUI: true 
 }
 ```
+- **setMsg**: If TRUE, a SET message (automatically stored in the memory database of the logic) is sent. Default: a SAY message (requires a custom event listener on the recipient).
 
 ### Main Texts Options
 
