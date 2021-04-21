@@ -16,7 +16,7 @@ validation.
 ```
 { 
     emailOnly: true, 
-    say: true, 
+    send: true, 
     updateUI: true 
 }
 ```
@@ -29,7 +29,7 @@ validation.
 
 ## Main methods
 
-**getValues(opts)**:
+**getValues(options)**: Returns the value held by the form. Configuration options:
 
 - emailOnly:   If TRUE, returns just the email (default: FALSE),
 - verify:      If TRUE, check if the email is valid (default: TRUE),
