@@ -12,6 +12,7 @@ validation.
 
 ## Main Options
 
+- **email**: Initial email set in the form.
 - **onsubmit**: Options passed to `getValues` when the submit button is pressed. Default:
 ```
 { 
