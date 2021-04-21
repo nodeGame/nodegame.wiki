@@ -12,7 +12,8 @@ validation.
 
 ## Main Options
 
-- **email**: Initial email set in the form.
+- **email**: An initial email set in the form.
+- **showSubmitBtn**: If TRUE, a submit button is added below the form. Default: TRUE. (_dev_ version)
 - **onsubmit**: Options passed to `getValues` when the submit button is pressed. Default:
 ```
 { 
