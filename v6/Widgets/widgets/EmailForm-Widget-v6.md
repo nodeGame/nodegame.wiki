@@ -67,7 +67,19 @@ None.
 var root = document.body;
 var emailForm = node.widgets.append('EmailForm', root);
 
+emailForm.getValues({ emailOnly: true }); 
+// Returns:
+// { value: some.email@email.com }
+
+emailForm.getValues(); 
+// Returns:
+// { 
+//     values: some.email@email.com,
+//     time:   123144354324,
+//     attempts: [ 'not-an-email.com', 'again-not-an-email' ]
+// }
 ```
+
 
 ## Links
 
