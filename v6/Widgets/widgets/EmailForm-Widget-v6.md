@@ -34,20 +34,19 @@ validation.
 
 **getValues(options)**: Returns the value held by the form. Configuration options:
 
-- **emailOnly**:   If TRUE, returns just the email (default: FALSE),
-- **verify**:      If TRUE, check if the email is valid (default: TRUE),
-- **reset**:       If TRUTHY and the email is valid, then it resets
-         the email value before returning (default: FALSE),
-- **markAttempt**: If TRUE, getting the value counts as an attempt
-         (default: TRUE),
+- **emailOnly**:   If TRUE, returns just the email (see usecase). Default: FALSE.
+- **verify**:      If TRUE, check if the email is valid. Default: TRUE.
+- **reset**:       If TRUE, it resets after reading it. Default: FALSE.
+- **markAttempt**: If TRUE, wrong emails are added to the attempts array 
+                   and returned (see usecase). Default: TRUE.
 - **updateUI**:    If TRUE, the UI (form, input, button) is updated.
-                    Default: FALSE.
+                   Default: FALSE.
 - **highlight**:   If TRUE, if email is not the valid, widget is
-                    is highlighted. Default: (updateUI || FALSE).
+                   is highlighted. Default: (updateUI || FALSE).
 - **send**:        If TRUE, and the email is valid, then it sends
-                    a data or set msg. Default: FALSE.
-- **sendAnyway**:  If TRUE, it sends a data or set msg regardless of
-                    the validity of the email. Default: FALSE.
+                   a SAY or SET msg (see option setMsg). Default: FALSE.
+- **sendAnyway**:  If TRUE, it sends a msg regardless of
+                   the validity of the email. Default: FALSE.
 - **say**:         same as send, but deprecated.
 - **sayAnyway**:   same as sendAnyway, but deprecated
 
