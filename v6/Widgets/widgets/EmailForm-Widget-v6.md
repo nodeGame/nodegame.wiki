@@ -34,7 +34,7 @@ validation.
 
 **getValues(options)**: Returns the value held by the form. Configuration options:
 
-- **emailOnly:   If TRUE, returns just the email (default: FALSE),
+- **emailOnly**:   If TRUE, returns just the email (default: FALSE),
 - **verify**:      If TRUE, check if the email is valid (default: TRUE),
 - **reset**:       If TRUTHY and the email is valid, then it resets
          the email value before returning (default: FALSE),
