@@ -68,7 +68,7 @@
 
   - [Launcher Options](Launcher-v6)
   - [Info Query](Info-Query-v6)
-  - [Synchronization](Synchronization-v6)
+  - [Synchronization: Single vs Multi Player](Synchronization-v6)
   - [Integrating jQuery and Other External Libraries](JQuery-and-Other-External-Libraries-v6)
   - [List of nodeGame Events](Events-v6)
   - [Game Messages](Game-Messages-v6)
