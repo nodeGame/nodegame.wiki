@@ -39,7 +39,9 @@
   - [Levels](Levels-v6)
   - [Automated Players](Automated-Players-v6)
   - [Disconnections and Reconnections](Disconnections-and-Reconnections-v6)
+  - [Size Handlers](Size-Handlers-v6)
   - [PushManager](PushClients-v6)
+  - [Reconnect Callback](Reconnect-Callback-v6)
   - [Views](Views-v6)
   - [Logging](Logging-v6)
   - [Go Live](Go-Live-v6)
@@ -68,7 +70,7 @@
 
   - [Launcher Options](Launcher-v6)
   - [Info Query](Info-Query-v6)
-  - [Synchronization: Single vs Multi Player](Synchronization-v6)
+  - [Synchronization](Synchronization-v6)
   - [Integrating jQuery and Other External Libraries](JQuery-and-Other-External-Libraries-v6)
   - [List of nodeGame Events](Events-v6)
   - [Game Messages](Game-Messages-v6)

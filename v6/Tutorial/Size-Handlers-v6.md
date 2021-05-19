@@ -1,0 +1,101 @@
+- status: complete
+- version: 6.x
+- follows from: [Disconnections and Reconnections](Disconnections-and-Reconnections-v6)
+
+## Size-Handlers
+
+Size-handlers are fired when a change in the size of the
+[player-list](PlayerList-v6) takes place. There are three types of
+size-handlers:
+
+* **minPlayers**: fired when a player disconnects.
+
+* **maxPlayers**: fired when a player connects or reconnects.
+
+* **exactPlayers**: fired when a player
+  connects/disconnects/reconnects. _Important_: it cannot be defined
+  if either `minPlayers` or `maxPlayers` is set.
+
+All the size-handlers follow the same syntax. Their value can be a
+number (_threshold_), or an array containing up to three elements
+ordered as follows:
+
+1. _threshold_: the desired value of min/max/exact connected players.
+
+2. _threshold\_cb_: a callback executed when the specified the number of connected players is larger or smaller than the threshold (e.g., less than minPlayers, or more than maxPlayers, or different from exactPlayers).
+
+3. _recovery\_cb_: a callback executed after that _threshold\_cb_ was fired once and the number of connected players is correct again.
+
+### Example
+
+Size-handler are defined in the logic and they may be added to individual
+[step properties](https://github.com/nodeGame/nodegame/wiki/Client-Types-v6#step-properties) or to the whole game.
+
+```js
+    // In logic.js
+
+    let opts = [
+        // Game must have at least 4 players.
+        4,
+
+        // If less than 4 player after timeout, to the questionnaire step.
+        function() {
+            node.game.gotoStep('questionnaire');
+        },
+
+        // If the game was temporarily less than 4 players and
+        // then it returned to 4 players before the timeout expired.
+        function() {
+            // Do something.
+        }
+    ];
+
+    // Size-handler for all steps in the game.
+    stager.setDefaultProperty('minPlayers', opts);
+
+    // Or size-handler for a specific step.
+    stager.extendStep('mystep', {
+        minPlayers: opts
+    });
+```
+
+### Default behavior when a size handler is set.
+
+When a min|max|exact threshold is hit, the following steps are taken:
+
+1. The game is paused (default: for 30 seconds).
+
+2. A message is displayed informing all connected clients of the
+situation.
+
+3. If the correct number of players is not restored in time, the game
+is resumed normally.
+
+4. Otherwise, if a _threshold\_cb_ was defined, it is executed. Here,
+the game developer could terminate the game, replace the player with a
+bot or do nothing.
+
+5. If the correct number of connected players is restored after
+_threshold\_cb_ is executed once, then the _recovery\_cb_ is executed
+(if one is defined).
+
+#### Customize default behavior
+
+It is possible to customize the default waiting time, and text
+displayed while the game is paused in file `game/game.settings.js` by
+defining the following variables:
+
+* **WAIT\_TIME**: The amount of seconds to wait for a player to
+reconnect. Default 30.
+
+* **WAIT\_TIME\_TEXT**: The text to display when on screen to the
+    other players.
+
+
+## Next
+
+* [PushManager](PushClients-v6)
+
+## Go Back to
+
+* [Home](Home)

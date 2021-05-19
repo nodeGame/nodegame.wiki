@@ -1,6 +1,7 @@
 - status: complete
 - version: 6.x
-- follows from: [Disconnections and Reconnections](Disconnections-and-Reconnections-v6)
+- follows from: [Size Handlers](Size-Handlers-v6)
+
 
 ## How to Enable the Push Manager
 
@@ -10,7 +11,7 @@ sequence to go to the next step.
 To enable, in the logic client type, add the property `pushClients`
 to the steps and stages that require this feature, like in the example below:
 
-```javascript
+```js
 // In logic.js
 
 // Enable pushClients with default settings.
@@ -53,7 +54,7 @@ disconnected.
 
 ## Next
 
-* [Learn about how to dynamically create pages and views](Views-v6)
+- The [Reconnect Callback](Reconnect-Callback-v6)
 
 ## Sources
 
