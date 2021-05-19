@@ -11,6 +11,8 @@ To enable this feature, in the logic client type, add the property `pushClients`
 to the steps and stages that require this feature, like in the example below:
 
 ```javascript
+// In logic.js
+
 // Enable pushClients with default settings.
 stager.extendStep('step_with_default_push', {
     pushClients: true,
@@ -25,9 +27,8 @@ stager.extendStep('step_with_custom_push', {
 });
 ```
 
-Also make sure that those steps have a timer property either in the
-`TIMER` object in [game.settings.js](Settings-and-Treatments-v6) or directly in
-the steps.
+_Note:_ Make sure that the step with `pushClient` enable has a timer either in the
+`TIMER` object in [game.settings.js](Settings-and-Treatments-v6) or directly as a step property.
 
 ### How does it work
 
