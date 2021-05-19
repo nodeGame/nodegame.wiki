@@ -108,7 +108,7 @@ The following [step properties](https://github.com/nodeGame/nodegame/wiki/Client
 
 ## Sources
 
-- GameRoom code for [onWrongNumOfPlayers and onCorrectPlayerNum](https://github.com/nodeGame/nodegame-server/blob/master/lib/rooms/GameRoom.js) step properties.
+- GameRoom code for [onWrongNumOfPlayers](https://github.com/nodeGame/nodegame-server/blob/master/lib/rooms/GameRoom.js) and [onCorrectPlayerNum](https://github.com/nodeGame/nodegame-server/blob/master/lib/rooms/GameRoom.js) step properties.
 
 ## Next
 
