@@ -20,7 +20,7 @@ stager.extendStep('step_with_custom_push', {
     pushClients: {
         offset: 20000, // Default: 5000
         reply:   5000, // Default: 2000
-        check:   2000 // Default: 2000
+        check:   2000  // Default: 2000
 });
 ```
 
@@ -32,7 +32,7 @@ the steps.
 
 1. When the step timer expires, if there are still clients that have
 not yet finished the current step (stageLevel equals to DONE), then the
-push manager will start a timer of duration `offsetWaitTime`.
+push manager will start a timer of duration `offset`.
 
 2. At the end of this timer, clients that are not yet DONE (or that
 have not stepped forward) will be pinged.
@@ -41,11 +41,11 @@ have not stepped forward) will be pinged.
 timeup function, and then try to step forward.
 
 4. The reply to the ping must arrive to the logic before
-`replyWaitTime` milliseconds, otherwise the client will be
+`reply` milliseconds, otherwise the client will be
 disconnected.
 
 5. If a reply is received in time, then another timer is started of
-duration `checkPushWaitTime`, after which it will be checked if the
+duration `checkPush`, after which it will be checked if the
 client has successfully stepped forward. If not, the client will be
 disconnected.
 
