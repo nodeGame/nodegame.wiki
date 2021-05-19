@@ -16,6 +16,8 @@ size-handlers:
   connects/disconnects/reconnects. _Important_: it cannot be defined
   if either `minPlayers` or `maxPlayers` is set.
 
+### Syntax
+
 All the size-handlers follow the same syntax. Their value can be a
 number (_threshold_), or an array containing up to three elements
 ordered as follows:
@@ -29,7 +31,7 @@ ordered as follows:
 
 3. _recovery\_cb_: a callback executed after that _threshold\_cb_ was fired once and the number of connected players is correct again.
 
-### Example
+#### Example
 
 Size-handler are defined in the logic and they may be added to individual
 [step properties](https://github.com/nodeGame/nodegame/wiki/Client-Types-v6#step-properties) or to the whole game.
