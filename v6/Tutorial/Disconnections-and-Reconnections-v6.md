@@ -9,7 +9,8 @@ In every online experiment, deciding how to handle disconnections
 The first thing is to decide whether reconnections are enabled in the channel.
 
 <a name="channel"></a>
-### Channel Reconnection Options
+
+### Enabling/Disabling Reconnections
 
 Reconnections are enabled/disabled in file `channel/channel.settings.js`:
 
@@ -29,15 +30,15 @@ Reconnections are enabled/disabled in file `channel/channel.settings.js`:
     - the room in which the client was before the
       disconnection is no longer existing.
 
-### Fine-grained Handlers
+### Reconnections Enabled
 
-When the developer requires more control over what happens
+If reconnections are enabled, the following methods, described in details in the next pages, are available:
 
 - [Size handlers](Size-Handlers-v6): triggered when the number of connected players changes.
 - [Push Manager](PushManager-v6): force clients to go the next step, else disconnects them.
 - [Reconnect Callback](Reconnect-Callback-v6): initialize reconnecting clients.
 
-These methods are described in details in separate pages, but below is an overview of how interact when a client attempts to reconnect.
+Below is an overview of how they interact when a client attempts to reconnect.
 
 #### What Happens When a Client Attempts to Reconnect in Detail
 
