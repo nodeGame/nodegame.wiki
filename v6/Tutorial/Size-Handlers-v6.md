@@ -94,7 +94,7 @@ reconnect. Default 30.
 
 ## Next
 
-* [PushManager](PushClients-v6)
+* [PushManager](PushManager-v6)
 
 ## Go Back to
 

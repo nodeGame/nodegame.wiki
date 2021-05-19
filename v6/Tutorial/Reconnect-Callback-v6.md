@@ -1,6 +1,6 @@
 - status: complete
 - version: 6.x
-- follows from: [PushManager](PushClients-v6)
+- follows from: [PushManager](PushManager-v6)
 
 ### The Reconnect Callback
 
