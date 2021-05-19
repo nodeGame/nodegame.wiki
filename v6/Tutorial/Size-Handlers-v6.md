@@ -19,21 +19,21 @@ size-handlers:
 ### Syntax
 
 All the size-handlers follow the same syntax. Their value can be a
-number (_threshold_), or an array containing up to three elements
+number|string (the threshold), or an array containing up to three elements
 ordered as follows:
 
-1. _threshold_: an integer for the desired min/max/exact number of connected players. Wildcards accepted:
+1. **threshold**: an integer for the desired min/max/exact number of connected players. Wildcards accepted:
 
    - `@`: the current number of players in the player list (minimum 1),
    - `*`: any change in the number of players will trigger the threshold callback.
 
-2. _threshold\_cb_: a callback executed when the specified the number of connected players is larger or smaller than the threshold (e.g., less than minPlayers, or more than maxPlayers, or different from exactPlayers).
+2. **threshold\_cb**: a callback executed when the specified the number of connected players is larger or smaller than the threshold (e.g., less than minPlayers, or more than maxPlayers, or different from exactPlayers) for a period of time longer than a timeout (see below).
 
-3. _recovery\_cb_: a callback executed after that _threshold\_cb_ was fired once and the number of connected players is correct again.
+3. **recovery\_cb**: a callback executed after that _threshold\_cb_ timeout was initiated, but the number of connected players returned correct again in time. If the
 
 #### Example
 
-Size-handler are defined in the logic and they may be added to individual
+Size-handler are generally defined in the logic and they may be added to individual
 [step properties](https://github.com/nodeGame/nodegame/wiki/Client-Types-v6#step-properties) or to the whole game.
 
 ```js
@@ -51,8 +51,8 @@ Size-handler are defined in the logic and they may be added to individual
         // If the game was temporarily less than 4 players and
         // then it returned to 4 players before the timeout expired.
         function(player) {
-            // Do something.
-
+            // Mark reconnection in time (optional).
+            player.reconnectedInTime = true;
         }
     ];
 
