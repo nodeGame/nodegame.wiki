@@ -14,7 +14,7 @@ The first thing is to decide whether reconnections are enabled in the channel.
 
 Reconnections are enabled/disabled in file `channel/channel.settings.js`:
 
-* **enabledReconnections**: If TRUE, reconnections are enabled
+* **enableReconnections**: If TRUE, reconnections are enabled
     (default TRUE).
 
 * **sameStepReconnectionOnly**: If TRUE, reconnections are enabled
