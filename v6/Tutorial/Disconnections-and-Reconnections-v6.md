@@ -55,6 +55,27 @@ ordered as follows:
 
 3. _recovery\_cb_: a callback executed after that _threshold\_cb_ was fired once and the number of connected players is correct again.
 
+```js
+    // In logic.js
+
+    // Size-handler for all steps.
+    stager.setDefaultProperty('minPlayers', [
+        // Game must have at least 4 players.
+        4, 
+        
+        // If less than 4 player after timeout, to the questionnaire step.
+        function() {
+            node.game.gotoStep('questionnaire'); 
+        },
+        
+        // If the game was temporarily less than 4 players and
+        // then it returned to 4 players before the timeout expired.
+        function() { 
+            // Do something.
+        } 
+    ]);
+```
+
 #### Default behavior when a size handler is set.
 
 When a min|max|exact threshold is hit, the following steps are taken:
