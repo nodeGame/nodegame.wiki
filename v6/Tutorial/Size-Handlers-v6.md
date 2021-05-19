@@ -5,7 +5,7 @@
 ## Size-Handlers
 
 Size-handlers are fired when a change in the size of the
-[player-list](PlayerList-v6) takes place. There are three types of
+[player list](PlayerList-v6) takes place. There are three types of
 size-handlers:
 
 * **minPlayers**: fired when a player disconnects.
@@ -20,7 +20,10 @@ All the size-handlers follow the same syntax. Their value can be a
 number (_threshold_), or an array containing up to three elements
 ordered as follows:
 
-1. _threshold_: the desired value of min/max/exact connected players.
+1. _threshold_: an integer for the desired min/max/exact number of connected players. Wildcards accepted:
+
+   - `@`: the current number of players in the player list (minimum 1),
+   - `*`: any change in the number of players will trigger the threshold callback.
 
 2. _threshold\_cb_: a callback executed when the specified the number of connected players is larger or smaller than the threshold (e.g., less than minPlayers, or more than maxPlayers, or different from exactPlayers).
 
@@ -38,15 +41,16 @@ Size-handler are defined in the logic and they may be added to individual
         // Game must have at least 4 players.
         4,
 
-        // If less than 4 player after timeout, to the questionnaire step.
-        function() {
+        // If less than 4 player after timeout, go to the questionnaire step.
+        function(player) {
             node.game.gotoStep('questionnaire');
         },
 
         // If the game was temporarily less than 4 players and
         // then it returned to 4 players before the timeout expired.
-        function() {
+        function(player) {
             // Do something.
+
         }
     ];
 
@@ -91,6 +95,18 @@ reconnect. Default 30.
 * **WAIT\_TIME\_TEXT**: The text to display when on screen to the
     other players.
 
+#### Override size-handler behavior
+
+The following [step properties](https://github.com/nodeGame/nodegame/wiki/Client-Types-v6#step-properties) determine the behavior of all size handlers:
+
+- **onWrongNumOfPlayers**: callback executed when the number of players is not correct: pauses the game, alert connected players, and start the timer for the threshold callback.
+
+- **onCorrectNumOfPlayers**: callback executed when the number of players is correct again: resumes the game, alert connected players, clear the threshold timer, executes the recovery callback.
+
+
+## Sources
+
+- [onWrongNumOfPlayers and onCorrectPlayerNum](https://github.com/nodeGame/nodegame-server/blob/master/lib/rooms/GameRoom.js)
 
 ## Next
 
