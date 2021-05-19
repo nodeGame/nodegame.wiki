@@ -15,6 +15,7 @@ to the steps and stages that require this feature, like in the example below:
 stager.extendStep('step_with_default_push', {
     pushClients: true,
 });
+
 // Or with custom settings.
 stager.extendStep('step_with_custom_push', {
     pushClients: {
