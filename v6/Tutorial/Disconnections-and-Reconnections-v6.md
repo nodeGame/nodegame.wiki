@@ -24,7 +24,7 @@ Reconnections are enabled/disabled in file `channel/channel.settings.js`:
     are treated as new connections (default FALSE). A reconnection
     can fail for any reason, but in particular, if:
     - parameter `enabledReconnections` is FALSE,
-    - parameter `sameStepReconnectionOnly` is TRUE, and the
+    - parameter `sameStepReconnectionOnly` is TRUE and the
     client's stage and the logic's stage are different.
     - the room in which the client was before the
       disconnection is no longer existing.
