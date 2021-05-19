@@ -7,7 +7,7 @@
 The push manager "pushes" clients that are lagging behind in the game
 sequence to go to the next step.
 
-To enable this feature, in the logic client type, add the property `pushClients`
+To enable, in the logic client type, add the property `pushClients`
 to the steps and stages that require this feature, like in the example below:
 
 ```javascript
