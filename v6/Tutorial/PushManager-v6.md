@@ -27,7 +27,7 @@ stager.extendStep('step_with_custom_push', {
 });
 ```
 
-_Note:_ Make sure that the step with `pushClient` enable has a timer either in the
+_Note:_ Make sure that the steps with `pushClient` enabled have a timer set either in the
 `TIMER` object in [game.settings.js](Settings-and-Treatments-v6) or directly as a step property.
 
 ### How does it work
