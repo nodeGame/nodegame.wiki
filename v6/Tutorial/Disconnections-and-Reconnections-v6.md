@@ -62,7 +62,7 @@ English.
 
 4. The client is initialized, but the game is not started yet.
 
-5. If a _[reconnect](#reconnect)_ step property is set in the logic,
+5. If a [reconnect](Reconnect-Callback-v6) step property is set in the logic,
 it is executed. If it returns FALSE, the client is disposed.
 
 6. The reconnection options, as prepared by the _reconnect_ callback
@@ -73,8 +73,7 @@ any modification to the plot object.
 step of in which the disconnection had happened, or the current
 logic's step, whichever is more ahead in the game sequence.
 
-8. If any size-handler is defined, it is evaluated. If the number of
-players is still not correct, the reconnecting client is immediately
+8. If any [size-handler](Size-Handler-v6) is defined, it is evaluated. If the number of players is still not correct, the reconnecting client is immediately
 paused.
 
 
