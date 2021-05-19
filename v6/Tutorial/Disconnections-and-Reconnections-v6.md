@@ -49,7 +49,7 @@ taken:
 1. The game room in which the player was at the moment of
 disconnection is looked up. If no longer existing, the client is
 either disposed or treated as a new connection, depending on the
-[channel settings](#channel).
+[channel settings](#channel) described above.
 
 2. The stage in which the player disconnected and the current logic's
 stage are compared. If `sameStepReconnectionOnly` is enabled in the
