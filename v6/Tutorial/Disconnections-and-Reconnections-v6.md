@@ -2,7 +2,6 @@
 - version: 6.x
 - follows from: [Automated Players](Automated-Players-v6)
 
-## Available Methods for Handling Disconnections
 
 In every online experiment, deciding how to handle disconnections
 (i.e., dropouts) is a key. nodeGame offers a standard solution and many customization options.
