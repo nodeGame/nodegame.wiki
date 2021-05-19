@@ -32,11 +32,13 @@ Reconnections are enabled/disabled in file `channel/channel.settings.js`:
 
 ### Reconnections Enabled
 
-If reconnections are enabled, the following methods, described in details in the next pages, are available:
+If reconnections are enabled, the following methods are available:
 
-- [Size handlers](Size-Handlers-v6): triggered when the number of connected players changes.
+- [Size handlers](Size-Handlers-v6): pauses the game and take custom actions when the number of connected players changes,  
 - [Push Manager](PushManager-v6): force clients to go the next step, else disconnects them.
 - [Reconnect Callback](Reconnect-Callback-v6): initialize reconnecting clients.
+
+Each method is described in details in the next pages.
 
 Below is an overview of how they interact when a client attempts to reconnect.
 
