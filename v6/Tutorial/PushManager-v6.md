@@ -25,8 +25,8 @@ stager.extendStep('step_with_custom_push', {
 ```
 
 Also make sure that those steps have a timer property (either in the
-[TIMER](Game-Basics-v6) object in `game.settings.js` or directly in
-the steps).
+`TIMER` object in [game.settings.js](Settings-and-Treatments-v6) or directly in
+the steps.
 
 ### How does it work
 
