@@ -3,8 +3,7 @@
 - follows from: [Automated Players](Automated-Players-v6)
 
 
-In every online experiment, deciding how to handle disconnections
-(i.e., dropouts) is a key. nodeGame offers a standard solution and many customization options.
+Handling disconnections (i.e., dropouts) correctly is key. nodeGame offers a standard solution and many customization options.
 
 The first thing is to decide whether reconnections are enabled in the channel.
 
