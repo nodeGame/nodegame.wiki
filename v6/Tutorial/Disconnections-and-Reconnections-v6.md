@@ -66,8 +66,6 @@ logic's step, whichever is more ahead in the game sequence.
 players is still not correct, the reconnecting client is immediately
 paused.
 
-### Fine-grained handlers
-
 
 ### Simulating Reconnections
 
@@ -82,14 +80,22 @@ node.timer.random(2000, 4000).exec(function() {
 ```
 To conditionally execute disconnections, see how to create [probabilistic events](Timer-API-v6#probabilistic-events) with the Timer API.
 
-## Replacing Disconnected Players with Bots.
+
+### Replacing Disconnected Players with Bots.
 
 To replace a disconnected player with a bot refer to the [Server
 API](Server-API-v6).
 
+
+### Fine-grained handlers
+
+- Size handlers are triggered when the number of connected players changes.
+- The push manager can
+- Reconnect callbacks can customize
+
 ## Next
 
-* [PushManager](PushClients-v6)
+* [Size Handlers](Size-Handlers-v6)
 
 ## Go Back to
 
