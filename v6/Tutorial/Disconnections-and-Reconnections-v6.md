@@ -98,7 +98,7 @@ API](Server-API-v6).
 
 ### DisconnectBox Widget
 
-The widget (DisconnectBox)[DisconnectBox-Widget-v6] can handle disconnections and reconnections directly on the browser.
+The widget [DisconnectBox](DisconnectBox-Widget-v6) can handle disconnections and reconnections directly on the browser.
 
 
 ## Next
