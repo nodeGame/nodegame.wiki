@@ -96,6 +96,10 @@ To conditionally execute disconnections, see how to create [probabilistic events
 To replace a disconnected player with a bot refer to the [Server
 API](Server-API-v6).
 
+### DisconnectBox Widget
+
+The widget (DisconnectBox)[DisconnectBox-Widget-v6] can handle disconnections and reconnections directly on the browser.
+
 
 ## Next
 
