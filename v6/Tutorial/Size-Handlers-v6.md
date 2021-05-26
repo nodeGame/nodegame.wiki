@@ -29,7 +29,7 @@ ordered as follows:
 
 2. **threshold\_cb**: a callback executed when the specified the number of connected players is larger or smaller than the threshold (e.g., less than minPlayers, or more than maxPlayers, or different from exactPlayers) for a period of time longer than a timeout (see below).
 
-3. **recovery\_cb**: a callback executed after that _threshold\_cb_ timeout was initiated, but the number of connected players returned correct again in time. If the
+3. **recovery\_cb**: a callback executed after that _threshold\_cb_ timeout was initiated, but the number of connected players returned correct again in time. If this function is executed, then _threshold\_cb_ is not executed and vice versa.
 
 [dfm: That last sentence is incomplete. Was there something important that needed to be added?]
 
