@@ -30,6 +30,7 @@ ordered as follows:
 2. **threshold\_cb**: a callback executed when the specified the number of connected players is larger or smaller than the threshold (e.g., less than minPlayers, or more than maxPlayers, or different from exactPlayers) for a period of time longer than a timeout (see below).
 
 3. **recovery\_cb**: a callback executed after that _threshold\_cb_ timeout was initiated, but the number of connected players returned correct again in time. If the
+[dfm: That last sentence is incomplete. Was there something important that needed to be added?]
 
 #### Example
 
@@ -44,6 +45,8 @@ Size-handler are generally defined in the logic and they may be added to individ
         4,
 
         // If less than 4 player after timeout, go to the questionnaire step.
+        // [dfm: This example seems to imply the function is passed a player object. I believe
+        //  it is actually passed a message object, whose data slot is a player.]
         function(player) {
             node.game.gotoStep('questionnaire');
         },
