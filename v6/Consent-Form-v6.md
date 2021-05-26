@@ -58,7 +58,7 @@ Consent Form Here -->` with your own consent form.
 
 ## Consent Forms
 
-Below you can find two informed consent templates for university and
+Below you can find three informed consent templates for university and
 corporate research. Just replace the text in curly brackets with the
 information which is relevant for you.
 
@@ -303,6 +303,137 @@ records. On behalf of {COMPANY}, we thank you for your contribution and
 look forward to your research session.
 </p>
 ```
+
+### UVA Consent Form Template
+
+```html
+  <h3 style="text-align: center;">Informed Consent Agreement</h3>
+
+      <p>
+         <strong>Study Title:</strong> {EXP_TITLE}
+      </p>
+
+      <p>
+         <strong>Please read this consent agreement carefully before you decide
+         to participate in the study.</strong>
+      </p>
+
+      <p>
+         <strong>Purpose of the research study:</strong> {EXP_PURPOSE}
+      </p>
+
+      <p>
+         <strong>What you will do in the study:</strong> {EXP_DESCR}.
+         If you become uncomfortable at any point, you may quit the survey.
+      </p>
+
+      <p>
+         <strong>Time required:</strong> The study will require about
+         <em><span id="time"></span> minutes</em> of your time.
+      </p>
+
+      <p>
+         <strong>Risks:</strong>
+         There are no anticipated risks in this study.
+      </p>
+
+      <p>
+         <strong>Benefits:</strong>  There are no direct benefits to you for
+         participating in this research study.
+         {EXP_BENEFITS}
+      </p>
+
+      <p>
+         <strong>Confidentiality:</strong>
+         The information that you give in the study will be handled confidentially.
+         You will have the option of providing your email to be contacted
+         in case of a followup study, but it will not be linked to your survey
+         responses. No other information that could be used to identify
+         you will be collected or linked to the data.
+      </p>
+
+      <p>
+         <strong>Voluntary participation:</strong>
+         Your participation in the study is completely voluntary.
+      </p>
+
+      <p>
+         <strong>Right to withdraw from the study:</strong> You have the right to
+         withdraw from the study at any time without penalty. Because the data
+         are not connected to your identity, you cannot withdraw after you submit
+         your data.
+      </p>
+
+      <p>
+        <strong>How to withdraw from the study:</strong> If you want to withdraw
+        from the study, you may close your internet browser. There is no penalty
+        for withdrawing, but you will not receive the payment for the study.
+      </p>
+
+      <p>
+        <strong>Payment:</strong> You will receive a payment of
+        <em>$<span id="money"></span> {CURRENCY}</em> for participating in the study.
+      </p>
+
+      <p>
+        <strong>Using data beyond this study:</strong>
+        <br><br>
+        The researcher would like to make the information collected in this study
+        available to other researchers after the study is completed. The researcher
+        will remove any identifying information (such as your name,
+        contact information, etc.) connected to the information you provide.
+        Examples of other studies include meta-analyses of similar studies that
+        aggregate information from multiple participants from a broad range of
+        studies. Researchers of future studies will not ask your permission for
+        each new study and will not have access to your name and other information
+        that could potentially identify you, nor will they attempt to do so.
+      </p>
+
+      <p>
+        <strong>If you have questions about the study, contact:</strong>
+        {EXPERIMENTER_EMAIL}
+      </p>
+
+      <p>
+        <strong>To obtain more information about the study, ask questions about
+        the research procedures, express concerns about your participation,
+        or report illness, injury or other problems, please contact:</strong>
+        <br><br>
+        Tonya R. Moon, Ph.D.<br>
+        Chair, Institutional Review Board for the Social and Behavioral Sciences<br>
+        One Morton Dr Suite 500<br>
+        University of Virginia, P.O. Box 800392<br>
+        Charlottesville, VA 22908-0392<br>
+        Telephone: (434) 924-5999<br>
+        Email: <a href="mailto:irbsbshelp@virginia.edu"
+        target='_blank'> irbsbshelp@virginia.edu</a> <br>
+        Website: <a href="https://research.virginia.edu/irb-sbs"
+        target='_blank'>
+        https://research.virginia.edu/irb-sbs </a> <br>
+        Website for Research Participants: <a href="https://research.virginia.edu/research-participants"
+        target='_blank'>
+        https://research.virginia.edu/research-participants </a>
+        <br><br>
+        UVA IRB-SBS
+      </p>
+
+      <p>
+        <strong>Agreement:</strong>
+        <br>
+        I agree to participate in the research study described above.
+      </p>
+
+      <p>
+        <strong>Signature:</strong>
+        Check the button below to indicate agreement.
+      </p>
+
+      <p>
+        If you need a copy of this consent form, you may print a copy of this
+        page for your records.
+      </p>
+```
+
 
 ### Explanations of Variables to Replace
 
