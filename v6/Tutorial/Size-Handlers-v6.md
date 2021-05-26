@@ -44,14 +44,18 @@ Size-handler are generally defined in the logic and they may be added to individ
         4,
 
         // If less than 4 player after timeout, go to the questionnaire step.
-        // [dfm: This example seems to imply the function is passed a player object. I believe
-        //  it is actually passed a message object, whose data slot is a player.]
+        // Note: in current stable branch 6.3.0, this function incorrectly receives
+        // a game msg, and the player object is available under the property data.
+        // Fixed in master.
         function(player) {
             node.game.gotoStep('questionnaire');
         },
 
         // If the game was temporarily less than 4 players and
         // then it returned to 4 players before the timeout expired.
+        // Note: in current stable branch 6.3.0, this function incorrectly receives
+        // a game msg, and the player object is available under the property data.
+        // Fixed in master.
         function(player) {
             // Mark reconnection in time (optional).
             player.reconnectedInTime = true;
