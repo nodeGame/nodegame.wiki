@@ -40,7 +40,7 @@
   - [Automated Players](Automated-Players-v6)
   - [Disconnections and Reconnections: Intro](Disconnections-and-Reconnections-v6)
   - [Disconnections and Reconnections: Size Handlers](Size-Handlers-v6)
-  - [Disconnections and Reconnections: PushManager](PushClients-v6)
+  - [Disconnections and Reconnections: PushManager](PushManager-v6)
   - [Disconnections and Reconnections: Reconnect Callback](Reconnect-Callback-v6)
   - [Views](Views-v6)
   - [Logging](Logging-v6)
