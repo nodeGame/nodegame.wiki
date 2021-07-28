@@ -65,7 +65,7 @@ If the reconnecting client is expecting to access a value stored in a previous s
 stager.extendStep('game', {
     reconnect: function(player, reconOpts) {
         reconOpts.counter = 100;
-        reconOpts.cb: function(reconOpts) {
+        reconOpts.cb = function(reconOpts) {
             node.game.counter = reconOpts.counter;
         };
     }
