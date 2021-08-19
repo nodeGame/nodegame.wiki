@@ -114,8 +114,8 @@ node.on.data('WIN', function(msg) {
 
 ### Example 2: node.set
 
-If a player takes multiple decision in the same step (e.g., in a real-time
-game), `node.set` can be used to record all of these.
+If a player takes multiple decisions within the same step (e.g., in a real-time
+game), `node.set` can be used to record each of these.
 
 Replace step 2. of Example 1. with:
 
