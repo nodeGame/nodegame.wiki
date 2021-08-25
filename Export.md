@@ -4,7 +4,7 @@ This is a preview of a feature that will be available in v7.
 
 ### Command-line
 
-Executable under `bin/nodegame` (same file to create a new game).
+Executable is `nodegame-vX/bin/nodegame` (same file to create a new game).
 
 - **export-data**: Exports data from a game.
 ```
