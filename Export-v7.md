@@ -64,4 +64,5 @@ Options:
 
 ### Monitor interface
 
-The same options of the command-line commands are available also via the monitor interface.
+The Server tab offers an "Export" tile to triggers the export routine (in a child process).
+The same options of the command-line commands can be specified in the textarea under the Export button.
