@@ -4,6 +4,8 @@ This is a preview of a feature that will be available in v7.
 
 ### Command-line
 
+Executable under `bin/nodegame` (same file to create a new game).
+
 - **export-data**: Exports data from a game.
 ```
 Usage: nodegame export-data [options] <game>
@@ -59,3 +61,7 @@ Options:
   -v, --verbose                       verbose output
   -h, --help                          display help for command
 ```
+
+### Monitor interface
+
+The same options of the command-line commands are available also via the monitor interface.
