@@ -49,7 +49,7 @@ Options:
   -i, --in-format <format>            the import format (json,ndjson,csv)
   -d, --on-duplicated-names <action>  action to take if a file with same name exists in export directory (rename|append|err)
   -t, --throw                         throws errors (default continues to next file)
-  -g, --game <game>                   export logs only for this game
+  -G, --game <game>                   export logs only for this game
   -d, --done-only                     exports only "done" messages
   -c, --clean-up                      cleanup logs before export
   -m , --msg-type <type>              messages to export (incoming|outgoing|all)
