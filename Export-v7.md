@@ -11,24 +11,25 @@ Executable is `nodegame-vX/bin/nodegame` (same file to create a new game).
 Usage: nodegame export-data [options] <game>
 
 Options:
-  -g, --games-dir <dir>               log directory (default log)
-  -e, --export-dir <dir>              export directory (default export)
-  -E, --create-export-sub-dir         create sub-directory inside export directory
+      --games-dir <dir>               log directory (default log)
+      --export-dir <dir>              export directory (default export)
+      --create-export-sub-dir         create sub-directory inside export directory
   -r, --recursive                     recursively search for files
-  -f, --files <files>                 comma separated list of files/patterns
-  -F, --files-add <files>             comma separated list of files/patterns to add to defaults
-  -o, --out-format <format>           the export format (json,ndjson,csv)
-  -i, --in-format <format>            the import format (json,ndjson,csv)
-  -d, --on-duplicated-names <action>  action to take if a file with same name exists in export directory (rename|append|err)
+      --files <files>                 comma separated list of files/patterns
+      --files-add <files>             comma separated list of files/patterns to add to defaults
+      --out-format <format>           the export format (json,ndjson,csv)
+      --in-format <format>            the import format (json,ndjson,csv)
+      --on-duplicated-names <action>  action to take if a file with same name exists in export directory (rename|append|err)
   -t, --throw                         throws errors (default continues to next file)
-  -r, --rooms <rooms>                 room/s to export
-  -f, --from-room <room>              export from room (included)
-  -t, --to-room <room>                export up to room (included)
-    , --out-csv-flatten [group]       merges all items [by group] before export
-    , --out-csv-header <header>       header for export csv files (comma separeted values)
-    , --out-csv-no-header             no header in export csv files
-    , --in-csv-header <header>        header for import csv files (comma separeted values)
-    , --in-csv-no-header              no header in import csv files
+      --rooms <rooms>                 room/s to export
+      --from-room <room>              export from room (included)
+      --to-room <room>                export up to room (included)
+      --out-csv-flatten [group]       merges all items [by group] before export
+      --out-csv-header <header>       header for export csv files (comma separeted values)
+      --out-csv-no-header             no header in export csv files
+      --out-csv-obj-level <level>     level of nested objects to expand before export
+      --in-csv-header <header>        header for import csv files (comma separeted values)
+      --in-csv-no-header              no header in import csv files
   -v, --verbose                       verbose output
   -h, --help                          display help for command
 ```
@@ -38,26 +39,29 @@ Options:
 ```
 Usage: nodegame export-logs [options]
 
+Exports logs from nodeGame server
+
 Options:
-  -g, --games-dir <dir>               log directory (default log)
-  -e, --export-dir <dir>              export directory (default export)
-  -E, --create-export-sub-dir         create sub-directory inside export directory
+      --games-dir <dir>               log directory (default log)
+      --export-dir <dir>              export directory (default export)
+      --create-export-sub-dir         create sub-directory inside export directory
   -r, --recursive                     recursively search for files
-  -f, --files <files>                 comma separated list of files/patterns
-  -F, --files-add <files>             comma separated list of files/patterns to add to defaults
-  -o, --out-format <format>           the export format (json,ndjson,csv)
-  -i, --in-format <format>            the import format (json,ndjson,csv)
-  -d, --on-duplicated-names <action>  action to take if a file with same name exists in export directory (rename|append|err)
+      --files <files>                 comma separated list of files/patterns
+      --files-add <files>             comma separated list of files/patterns to add to defaults
+      --out-format <format>           the export format (json,ndjson,csv)
+      --in-format <format>            the import format (json,ndjson,csv)
+      --on-duplicated-names <action>  action to take if a file with same name exists in export directory (rename|append|err)
   -t, --throw                         throws errors (default continues to next file)
-  -G, --game <game>                   export logs only for this game
-  -d, --done-only                     exports only "done" messages
-  -c, --clean-up                      cleanup logs before export
-  -m , --msg-type <type>              messages to export (incoming|outgoing|all)
-     , --out-csv-flatten [group]      merges all items [by group] before export
-     , --out-csv-header <header>      header for export csv files (comma separeted values)
-     , --out-csv-no-header            no header in export csv files
-     , --in-csv-header <header>       header for import csv files (comma separeted values)
-     , --in-csv-no-header             no header in import csv files
+      --game <game>                   export logs only for this game
+      --set-msg-only                  exports only "set" messages (e.g., "done" msgs)
+      --clean-up                      cleanup logs before export
+      --msg-type <type>               messages to export (incoming|outgoing|all)
+      --out-csv-flatten [group]       merges all items [by group] before export
+      --out-csv-header <header>       header for export csv files (comma separeted values)
+      --out-csv-no-header             no header in export csv files
+      --out-csv-obj-level <level>     level of nested objects to expand before export
+      --in-csv-header <header>        header for import csv files (comma separeted values)
+      --in-csv-no-header              no header in import csv files
   -v, --verbose                       verbose output
   -h, --help                          display help for command
 ```
