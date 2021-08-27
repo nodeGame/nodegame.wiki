@@ -1,6 +1,6 @@
 ## nodeGame v6 User Manual
 
-**Happy News!!** Version 6 released 10/29/2020.
+**News!!** 8/27/2021 Version 7 alpha available on @dev install.
 
   _Migration to 6.x:_
 
