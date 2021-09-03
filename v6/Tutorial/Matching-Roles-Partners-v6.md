@@ -71,12 +71,36 @@ stager.extendStep('step1_bidder', {
 
         // If TRUE, a player can be matched with others of the same role.
         // Default: false
-        canMatchSameRole: false
+        canMatchSameRole: false,
+
+        // Advanced options.
+        ////////////////////
+
+        // Callback that assigns ids to positions
+        // 
+        // An assigner callback must take as input an array of ids,
+        // reorder them according to some criteria, and return it.
+        // The order of the items in the returned array will be used to
+        // match the numbers in the `matches` array.
+        assignerCb: function(arrayIds) {
+            // Randomly shuffle ids for random role assignments.
+            const J = require('JSUS').JSUS;
+            return J.shuffle(arrayIds);
+        },
 
         // Overwrites the number of requested matches. Default:
         // one for every possible combination, but no more
         // than the total number of rounds in the game stage.
-        // rounds: 2
+        // Useful if you plan to change/remove the matching
+        // after a few rounds within the same stage.
+        rounds: 2,
+
+        // Default id assigned to matches that do not resolve to a valid id. 
+        // Default: 'bot'
+        missingId: 'miss',
+
+        // Default id assigned to complete matches in case partner is missing.
+        bye: -1
     }
 });
 ```
