@@ -83,9 +83,12 @@ stager.extendStep('step1_bidder', {
         // The order of the items in the returned array will be used to
         // match the numbers in the `matches` array.
         assignerCb: function(arrayIds) {
-            // Randomly shuffle ids for random role assignments.
-            const J = require('JSUS').JSUS;
-            return J.shuffle(arrayIds);
+            // Switches around roles for a specific ID.
+            if (arrayIds[0] === 'X') {
+                arrayIds[0] = arrayIds[1];
+                arrayIds[1] = 'X';
+            }
+            return arrayIds;
         },
 
         // Overwrites the number of requested matches. Default:
@@ -94,10 +97,6 @@ stager.extendStep('step1_bidder', {
         // Useful if you plan to change/remove the matching
         // after a few rounds within the same stage.
         rounds: 2,
-
-        // Default id assigned to matches that do not resolve to a valid id. 
-        // Default: 'bot'
-        missingId: 'miss',
 
         // Default id assigned to complete matches in case partner is missing.
         bye: -1
