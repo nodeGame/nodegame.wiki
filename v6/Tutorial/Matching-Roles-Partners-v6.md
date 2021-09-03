@@ -91,11 +91,13 @@ node.game.role = 'ROLE_NAME';
 node.game.partner = 'PARTNER_ID';
 ```
 
-The player client type must now implement the roles in the
-corresponding game step. Roles are nested inside the `roles` object,
-where the name of the properties must match the names of the
-roles. All the properties inside a role define/overwrite current step
-properties.
+The player client type must implement the roles in the
+corresponding game step. 
+
+Roles are nested inside the `roles` object,
+inside which the names of the properties must match the names of the
+roles. All the properties inside a role overwrite other step
+properties defined outside a role.
 
 ```javascript
 stager.extendStep('step1_bidder', {
