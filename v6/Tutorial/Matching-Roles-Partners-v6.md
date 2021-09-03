@@ -4,9 +4,8 @@
 
 ## Overview
 
-Sometimes, the same [client type](Client-Types-v6) in the same step
-should behave differently depending on the _role_ that each player
-assumes in that particular game step.
+Sometimes the same [client type](Client-Types-v6) in the same step
+shall behave differently, according to a predefined set of _roles_. 
 
 For example, in an <a
 href="https://en.wikipedia.org/wiki/Ultimatum_game"
@@ -14,10 +13,10 @@ target="_blank">ultimatum game</a>, players are paired together, and
 in the same step one player is making an offer (role = 'BIDDER') and
 the other one is waiting to receive it (role = 'RESPONDENT').
 
-It is possible to define roles and to automatically assign them (_only
-matching in pairs is currently supported_) by adding properties to
+It is possible to define roles and to automatically assign them by adding properties to
 game steps using the [stager API](Stager-API-v6), as explained in the
-code examples below.
+code examples below (_Note: only
+matching in pairs is currently supported_).
 
 
 ### Logic code
