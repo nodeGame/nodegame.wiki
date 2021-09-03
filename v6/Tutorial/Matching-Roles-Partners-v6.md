@@ -87,7 +87,7 @@ By default, the role and the partner are automatically sent to each
 client, and stored under the following locations:
 
 ```javascript
-node.game.role = 'ROLE1';
+node.game.role = 'ROLE_NAME';
 node.game.partner = 'PARTNER_ID';
 ```
 
