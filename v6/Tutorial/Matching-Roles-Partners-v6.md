@@ -203,8 +203,8 @@ stager.extendStep('step1_bidder', {
 });
 ```
 
-The method `matcher.getMatches()` can automatically format its return
-values according to the value of the first input parameter:
+The method `matcher.getMatches(<mod>, <round>)` can automatically format its return
+values depending on the value of `mod`:
 
  - **'ARRAY'** (default):
 
