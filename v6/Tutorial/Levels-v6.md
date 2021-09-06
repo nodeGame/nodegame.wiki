@@ -35,13 +35,14 @@ level).
 
 ```javascript
 node.on.data('level_done', function(msg) {
-    var levelName = 'part2';
-    var roomName = 'part2WaitRoom';
+    // currentRoom is optional, avoid lookup.
+    let currentRoom; // let currentRoom = gameRoom.name; 
+    let levelName = 'part2';
     // Move client to the next level.
     // (async so that it finishes all current step operations).
     setTimeout(function() {
         console.log('moving client to next level: ', msg.from);
-        channel.moveClientToGameLevel(msg.from, levelName, roomName);
+        channel.moveClientToGameLevel(msg.from, levelName, currentRoom);
     }, 100);
 });
 ```
