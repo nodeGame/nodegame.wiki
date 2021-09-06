@@ -47,7 +47,7 @@ The logic can manually add items to the database. Each item must contain a `play
 // Logic.
 memory.add({
     player: 'B',
-    stage: { stage 2, step: 1, round 1},
+    stage: { stage: 2, step: 1, round: 1},
     value: 3
 });
 memory.size(); // 5 (4 items from previous examples, and 1 new one).
