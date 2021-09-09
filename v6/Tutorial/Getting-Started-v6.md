@@ -55,7 +55,7 @@
 - Install nodeGame v4: `node nodegame-installer.js @v4`
 - Install nodeGame v3: `node nodegame-installer.js @v3`
 
-_Note_: If you are using Windows PowerShell V2+, @ is also the Splat operator. So, you need to modify the command slightly to escape Splat operator:
+_Note_: If you are using Windows PowerShell V2+, @ is also the Splat operator. So, you need to modify the command slightly to escape it:
 
 ``node nodegame-installer `@dev``  
 
