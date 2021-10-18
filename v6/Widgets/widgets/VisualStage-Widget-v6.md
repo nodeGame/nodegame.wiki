@@ -15,21 +15,30 @@ The name of a step is the value of the step property `name`, or if not found the
 
 ## Main Options
 
-- **displayMode**: how the step names are displayed: 'inline' or
-'table'. Default: 'inline'.
+- **displayMode**: how the step names are displayed: 'inline' or 'table'. Default: 'inline'.
+
 - **current**: if TRUE, the name of the current step is displayed. Default: TRUE.
+
 - **next**: if TRUE, the name of the next step is displayed. Default: TRUE.
+
 - **previous**: if TRUE, the name of the previous step is displayed. Default: TRUE.
+
 - **rounds**: if TRUE, round numbers are displayed after the step name, but only
   if the stage has more than 1 step.
 - **order**: the order in which current, next, and previous step names are
   displayed. Default: [ 'current', 'next', 'previous' ] for displayMode 'table',
   and [ 'previous', 'current', 'next' ] for displayMode 'inline'.
+
 - **capitalize**: If TRUE, the name of the step is capitalize (applies to every
   word in the step name). Default: TRUE.
- - **replaceUnderscore**: If TRUE, underscores in the name of the step are replaced with spaces. Default: TRUE. (from _v6.10.1_+)
+
+- **replaceUnderscore**: If TRUE, underscores in the name of the step are replaced with spaces. Default: TRUE. (from _v6.10.1_+)
+
+- **showRounds**: If TRUE, round number is appended after the name of the step in repeat stages. Default: TRUE.
+
 - **preprocess**: An optional callback transforming the name of the step before
   displaying it. It is applied _after_ the round count is added. Example:
+
   ```javascript
   function preprocess(name, mod, round) {
      // name is the name of the step.
