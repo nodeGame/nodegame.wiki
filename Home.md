@@ -1,6 +1,8 @@
 ## nodeGame v6 User Manual
 
-**News!!** 8/27/2021 Version 7 alpha available on @dev install.
+**News!!** 8/27/2021 Version 7 alpha available on @dev install 
+
+Update: If after installing v7 you get "TypeError: Cannot read property 'printf' of undefined", run npm install inside the nodegame folder.
 
   _Migration to 6.x:_
 
