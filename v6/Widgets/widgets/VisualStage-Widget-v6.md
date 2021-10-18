@@ -34,7 +34,7 @@ The name of a step is the value of the step property `name`, or if not found the
 
 - **replaceUnderscore**: If TRUE, underscores in the name of the step are replaced with spaces. Default: TRUE. (from _v6.10.1_+)
 
-- **showRounds**: If TRUE, round number is appended after the name of the step in repeat stages. Default: TRUE.
+- **addRound**: If TRUE, round number is appended after the name of the step in repeat stages. Default: TRUE. (v7)
 
 - **preprocess**: An optional callback transforming the name of the step before
   displaying it. It is applied _after_ the round count is added. Example:
