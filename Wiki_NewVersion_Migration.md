@@ -12,6 +12,7 @@ Assuming we are migrating from v5 to v6.
 
 ```bash
 # Replace all instances of vx with vy inside files.
+# Important! Inside v6/ otherwise git indexes are corrupted.
 find . -type f -not -path "./images/*" -exec sed -i 's/v5/v6/g' {} +
 
 ## Double checks images are fine.
