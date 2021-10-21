@@ -11,12 +11,18 @@ Assuming we are migrating from v5 to v6.
 - Inside v6 executes the following commands:
 
 ```bash
+## TODO check assets/ folder
+
 # Replace all instances of vx with vy inside files.
 # Important! Inside v6/ otherwise git indexes are corrupted.
 find . -type f -not -path "./images/*" -exec sed -i 's/v5/v6/g' {} +
 
+## This replaces also
+find . -type f -not -path "./images/*" -exec sed -i 's/6./7./g' {} +
+
 ## Double checks images are fine.
 
+## Does not work?
 ## Replace all instances of v5 with v6 in file names.
 find . -name '*v5.md' -type f -exec bash -c 'git mv "$1" "${1/v5/v6}"' -- {} \;
 ```
