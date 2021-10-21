@@ -1,5 +1,5 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 - follows from: [Player IDs](Player-IDs-v7)
 
 Here is a short primer about the main methods of the [Game API](Game-API-v7) to navigate the game sequence.

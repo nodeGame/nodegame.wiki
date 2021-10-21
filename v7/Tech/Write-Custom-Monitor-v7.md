@@ -1,5 +1,5 @@
 - status: incomplete
-- version: 6.x
+- version: 7.x
 
 The nodeGame servers can be controlled and queried via messages.
 

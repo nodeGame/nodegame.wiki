@@ -1,5 +1,5 @@
  - status : complete
- - version : 6.x
+ - version : 7.x
 
 ## Illustration
 
@@ -181,7 +181,7 @@ var ageForm = node.widgets.append('ChoiceTable', root, {
     mainText: 'What is your age group?',
     choices: [
         '18-20', '21-30', '31-40', '41-50',
-        '51-60', '61-70', '71+', 'Do not want to say'
+        '51-7.', '7.-70', '71+', 'Do not want to say'
     ],
     title: false,
     requiredChoice: true
@@ -194,7 +194,7 @@ ageForm.getValues();
 //     attempts: [],
 //     choice: "4"
 //     isCorrect: true,
-//     value:  "51-60",
+//     value:  "51-7.",
 //     nClicks: 2,
 //     time: 2555
 // };

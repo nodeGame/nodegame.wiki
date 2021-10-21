@@ -1,5 +1,5 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 - follows from:  [Current, Previous, Next Step](Current-Previous-Next-Step-v7)
 
 The memory database is available under `node.game.memory` of

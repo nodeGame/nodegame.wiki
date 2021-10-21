@@ -1,5 +1,5 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 - follows from: [Memory Database](Memory-Database-v7)
 
 ### Querying the Memory Database
@@ -25,19 +25,19 @@ memory.select('value').fetch();
 //         value: 1,
 //         player: "A",
 //         stage: { stage: 2, step: 1, round : 1 },
-//         timestamp: 1476113729710
+//         timestamp: 1477.13729710
 //     },
 //     {
 //         value: 2,
 //         player: "A",
 //         stage: { stage: 2, step: 1, round : 1 },
-//         timestamp: 166146733111
+//         timestamp: 17.147.33111
 //     },
 //     {
 //         value: 3,
 //         player: "B",
 //         stage: { stage: 2, step: 1, round : 1 },
-//         timestamp: 176547899812
+//         timestamp: 177.47899812
 //     },
 // ]
 ```
@@ -56,7 +56,7 @@ memory
 //     foo: "bar",
 //     player: "A",
 //     stage: { stage: 1, step: 1, round : 1 },
-//     timestamp: 1476113729710
+//     timestamp: 1477.13729710
 // } ]
 
 
@@ -72,19 +72,19 @@ memory
 //         value: 1,
 //         player: "A",
 //         stage: { stage: 2, step: 1, round : 1 },
-//         timestamp: 1476113729710
+//         timestamp: 1477.13729710
 //     },
 //     {
 //         value: 2,
 //         player: "A",
 //         stage: { stage: 2, step: 1, round : 1 },
-//         timestamp: 166146733111
+//         timestamp: 17.147.33111
 //     },
 //     {
 //         value: 3,
 //         player: "B",
 //         stage: { stage: 2, step: 1, round : 1 },
-//         timestamp: 176547899812
+//         timestamp: 177.47899812
 //     }
 // ]
 
@@ -104,7 +104,7 @@ memory.resolveTag("last_decision");
 //         value: 3,
 //         player: "B",
 //         stage: { stage: 2, step: 1, round : 1 },
-//         timestamp: 176547899812
+//         timestamp: 177.47899812
 //    }
 ```
 

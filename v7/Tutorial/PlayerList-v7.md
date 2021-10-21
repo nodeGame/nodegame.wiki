@@ -1,5 +1,5 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 - follows from: [Matching: Roles and Partners](Matching-Roles-Partners-v7)
 
 The player list is a special object containing the list of all the

@@ -1,5 +1,5 @@
  - status : complete
- - version : 6.x
+ - version : 7.x
 
 ## Illustration
 
@@ -42,7 +42,7 @@ var svo = node.widgets.append('SVOGauge', root);
 svo.getValues();
 // Object {
 //     id: "svo_slider"
-//     items: { 
+//     items: {
 //         "1": {
 //             id: "1",
 //             group: "svo_slider",

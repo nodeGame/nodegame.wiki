@@ -1,7 +1,7 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 
-## New features in nodeGame 6.x
+## New features in nodeGame 7.x
 
 1. **Single-player template**: added a single-player [game template](Create-New-Game-v7) with one logic hosting all clients in a classic "Guess the Number" game.
 
@@ -23,7 +23,7 @@
 
 1. **Client Timer API reworked**: simpler and more powerful [API](Timer-API-v7) to create random events, including probabilistic events. Example:
     ```js
-    node.timer.random(3000, 6000).prob(0.2).done();
+    node.timer.random(3000, 7000).prob(0.2).done();
     ```
 
 1. **New Game methods**: new [Game](Game-API-v7) methods to get references to current stage/step id and number and to compare it against other ids or game-stage objects: `isStep`, `isStage`, `isRound`, `isWidgetStep`, `getStepId`, `getStageId`.

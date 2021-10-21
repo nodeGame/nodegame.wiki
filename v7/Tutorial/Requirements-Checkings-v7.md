@@ -1,7 +1,7 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 - follows from: [Channel Configuration](Channel-Configuration-v7)
-    
+
 The requirements room is the component responsible for checking the
 technical suitability of an incoming client to play the game.
 
@@ -13,7 +13,7 @@ The following files are available:
 **Note**:
 The file _requirements.room.js.sample_ is the sample for another file which is not described in the wiki. It is for an advanced configuration, which completely overwrites the behavior of the requirement room.
 
-## File: requirements.settings.js 
+## File: requirements.settings.js
 
 Firstly, you need to enable the
 
@@ -23,8 +23,8 @@ Firstly, you need to enable the
 
 * **speedTest**: If set, client must exchange messages with server
     "quickly enough", as defined by the settings. For example:
-        
-    ```javascript 
+
+    ```javascript
     speedTest = {
         messages: 10,
         time: 1000
@@ -33,7 +33,7 @@ Firstly, you need to enable the
 
 * **viewportSize**: If set, client must have a resolution between the
     min and max specified. For example:
-     
+
     ```javascript
     viewportSize = {
         minX: 1366,
@@ -42,10 +42,10 @@ Firstly, you need to enable the
         maxY: 7680
     };
     ```
-    
+
 * **browserDetect**: Checks the browser and device of incoming
     connection. Available options:
-    
+
      - parser: (optional) a function that will parse the userAgent.
          Default:
          [ua-parser-js](https://github.com/faisalman/ua-parser-js)
@@ -54,7 +54,7 @@ Firstly, you need to enable the
         { success: true/false, errors: undefined|array of strings }
 
      Example:
-     
+
      ```javascript
      browserDetect = {
          cb: function(ua, params) {
@@ -77,9 +77,9 @@ Firstly, you need to enable the
      cookies. Accepted values:
         - 'persistent': cookies must persist across session,
         - 'session': cookies must be set within same session.
-     
+
 * **ES6Support**: If TRUE, client must support JavaScript ES6 syntax.
-     
+
 * **nextRoom**: If set, clients that pass the requirements are moved
      to this room. Default: the waiting room.
 
@@ -89,14 +89,14 @@ Firstly, you need to enable the
 * **logicPath**: Path to a custom requirements room logic.
 
 
-## File requirements.js 
+## File requirements.js
 
 This file is optional and it allows the game developer to add custom
 requirements. This file must export a function that takes as input two
 parameters:
 
  - the `requirements` object, and
- - the requirements settings, as defined in requirements.settings.js 
+ - the requirements settings, as defined in requirements.settings.js
 
 The `requirements` object exposes the following methods:
 
@@ -108,24 +108,24 @@ The `requirements` object exposes the following methods:
 
     The requirement callback can also return asynchronously, by
     calling the _result_ function passed as first input parameter
-    
+
   - `.onFailure(function)`: adds a callback function which will be
     executed on the client machine if at least one test fails.
-    
+
   - `.onSuccess(function)`: adds a callback function which will be
     executed on the client machine if at least no test fails.
- 
+
  - `.onComplete(function)`: adds a callback function which will be
     executed after all tests have been executed, regardless of the
     result.
-  
+
   - `setMaxExecutionTime(number)`: sets the maximum execution time for
     all tests.
-    
+
 ## Next
 
 * [Authorization Rules](Authorization-Rules-v7)
 
-## Go Back to 
+## Go Back to
 
 * [Home](Home)

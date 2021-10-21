@@ -1,5 +1,5 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 
 [Prolific.co](https://www.prolific.co/?ref=QPSZ0PSR) is an online
 platform for recruiting experimental participants. If you use this [referral link](https://www.prolific.co/?ref=QPSZ0PSR) you will get $150 USD to run your first study if you top up within 30 days.
@@ -71,7 +71,7 @@ module.exports = function(auth) {
 };
 ```
 
-6. Enable authorization in file `auth.settings.js` in folder `auth/`, and set `mode` equals to `local`.
+7. Enable authorization in file `auth.settings.js` in folder `auth/`, and set `mode` equals to `local`.
 
 ```js
 module.exports = {

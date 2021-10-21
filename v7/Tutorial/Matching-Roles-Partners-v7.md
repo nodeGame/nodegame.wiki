@@ -1,5 +1,5 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 - follows from: [Data Exchange Examples](Data-Exchange-Examples-v7)
 
 ## Overview

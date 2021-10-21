@@ -1,5 +1,5 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 - follows from: [Widget-Steps](Widget-Steps-v7)
 
 New widgets are created by registering a class to the widgets

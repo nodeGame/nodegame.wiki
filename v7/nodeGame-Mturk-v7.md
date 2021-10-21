@@ -1,5 +1,5 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 
 [Amazon Mechanical Turk (AMT)](http://mturk.com) is a major online
 platform for recruiting experimental participants. nodeGame currently

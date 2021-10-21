@@ -1,5 +1,5 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 - follows from: [Settings and Treatments](Settings-and-Treatments-v7)
 
 In the following sections, several JavaScript examples will be provided. To try out these examples, you will need a text editor to edit the files on your computer. We recommend the [Atom](https://atom.io/) editor and this guide shows you how to [configure it](https://nodegame.org/data/courses/oe/pdf/Appendix_oe_configure_atom.pdf) properly.
@@ -48,7 +48,7 @@ node launcher.js
 
  Then open the browser and you should be able to see the changes as below:
 
- ![Illustration of the Waiting Room](v7/assets/tutorial/markdown-img-paste-20200827163508441.png)
+ ![Illustration of the Waiting Room](v7/assets/tutorial/markdown-img-paste-2020082717.508441.png)
 
 
 ### More on Settings and Treatments

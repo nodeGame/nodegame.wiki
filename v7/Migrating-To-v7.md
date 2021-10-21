@@ -1,7 +1,7 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 
-## Migrating to nodeGame 6.0
+## Migrating to nodeGame 7.0
 
 ### Potentially breaking backward compatibility:
 

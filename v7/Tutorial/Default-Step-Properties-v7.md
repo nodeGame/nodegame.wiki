@@ -1,5 +1,5 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 - follows from: [Client Types](Client-Types-v7)
 
 ## Default Step Properties

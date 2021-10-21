@@ -1,5 +1,5 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 - follows from: [Disconnections and Reconnections](Disconnections-and-Reconnections-v7)
 
 ## Size-Handlers
@@ -44,7 +44,7 @@ Size-handler are generally defined in the logic and they may be added to individ
         4,
 
         // If less than 4 player after timeout, go to the questionnaire step.
-        // Note: in current stable branch 6.3.0, this function incorrectly receives
+        // Note: in current stable branch 7.3.0, this function incorrectly receives
         // a game msg, and the player object is available under the property data.
         // Fixed in master.
         function(player) {
@@ -53,7 +53,7 @@ Size-handler are generally defined in the logic and they may be added to individ
 
         // If the game was temporarily less than 4 players and
         // then it returned to 4 players before the timeout expired.
-        // Note: in current stable branch 6.3.0, this function incorrectly receives
+        // Note: in current stable branch 7.3.0, this function incorrectly receives
         // a game msg, and the player object is available under the property data.
         // Fixed in master.
         function(player) {

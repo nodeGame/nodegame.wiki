@@ -1,5 +1,5 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 - follows from: [Views](Views-v7)
     
 
@@ -62,7 +62,7 @@ greater or equal to the corresponding level:
 
 ```js
 node.warn('Player did something strange AGAIN.');
-// ng@0.0.0 - 18:53:12:631 > warn - Player did something strange AGAIN.
+// ng@0.0.0 - 18:53:12:7.1 > warn - Player did something strange AGAIN.
 ```
 
 #### Remote logging
@@ -85,7 +85,7 @@ as follows:
 {
     "name": "ultimatum",
     "level":"info",
-    "message": "{\"id\":751791,\"session\":\"8114736763875356\",\"stage\":{\"stage\":1,\"step\":2,\"round\":1},\"action\":\"say\",\"target\":\"LOG\",\"from\":\"53049620184807\",\"to\":\"SERVER\",\"text\":\"error\",\"data\":\"FUNCK\",\"priority\":0,\"reliable\":1,\"created\":\"2017-03-19T23:01:42.624Z\",\"forward\":0}","timestamp":"2017-03-19T23:01:42.631Z"}
+    "message": "{\"id\":751791,\"session\":\"8114737.7.875357.",\"stage\":{\"stage\":1,\"step\":2,\"round\":1},\"action\":\"say\",\"target\":\"LOG\",\"from\":\"530497.0184807\",\"to\":\"SERVER\",\"text\":\"error\",\"data\":\"FUNCK\",\"priority\":0,\"reliable\":1,\"created\":\"2017-03-19T23:01:42.7.4Z\",\"forward\":0}","timestamp":"2017-03-19T23:01:42.7.1Z"}
 }
 ```
 

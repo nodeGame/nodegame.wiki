@@ -1,5 +1,5 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 - follows from: [Event Listeners](Event-Listeners-v7)
 
 The waiting room is the component responsible for dispatching new
@@ -34,10 +34,10 @@ same option in a different way. Available modes:
 
 * **CHOSEN\_TREATMENT**: (string|function|undefined) The name of the treatment
   to assign to a new game room or one of the following values:
- 
+
   - "treatment_random": a random treatment is chosen.
-  - "treatment_rotate": treatments are sequentially assigned to new game rooms (see `ROTATION_OFFSET`). 
-  - Undefined defaults to `treatment_random`. 
+  - "treatment_rotate": treatments are sequentially assigned to new game rooms (see `ROTATION_OFFSET`).
+  - Undefined defaults to `treatment_random`.
   - A function that returns the name of the chosen treatment:
 
   ```javascript
@@ -75,7 +75,7 @@ values are any valid argument to `Date` constructor, for example:
 
 * **DISPATCH\_TO\_SAME\_ROOM**: (boolean) If TRUE, every new group of players will be
   added to the same game room -- one per each treatment as returned by `CHOSEN_TREATMENT`. Default,
-  FALSE. Notice: game should be a single-player task, or it must support adding new 
+  FALSE. Notice: game should be a single-player task, or it must support adding new
   players while it is running.
 
 * **DISCONNECT\_IF\_NOT\_SELECTED**: (boolean) If TRUE, it disconnects
@@ -285,9 +285,9 @@ ON_DISPATCH: function(waitRoom, dispatchParam) {
 },
 ```
 
-To dispatch, open the Monitor interface, select the waiting room in the Clients pane at the center of the screen. 
+To dispatch, open the Monitor interface, select the waiting room in the Clients pane at the center of the screen.
 
-Underneath the Clients pane, the Waiting Room tile will show up; if you have enough participants connected, select a treatment from the dropdown menu and click on "Dispatch Now". 
+Underneath the Clients pane, the Waiting Room tile will show up; if you have enough participants connected, select a treatment from the dropdown menu and click on "Dispatch Now".
 
 Optionally, you can adjust the texts of participants not selected by the dispatch using these `TEXTS` options:
 

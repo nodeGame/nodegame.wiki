@@ -1,5 +1,5 @@
 - status: complete (_in refactor, it may change in next release_)
-- version: 6.x
+- version: 7.x
 
 ## Overview
 

@@ -1,5 +1,5 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 
 
 The node launcher script comes in with a number of options as listed here:
@@ -27,17 +27,6 @@ Options:
   -s, --ssl [path-to-ssl-dir]  Starts the server with SSL encryption
   -f, --default [channel]      Sets the default channel
   -P, --port [port]            Sets the port of the server
-
-  ## Options for Phantoms.
-
-  -p, --phantoms <channel>     Connect phantoms to the specified channel
-  -n, --nClients <n>           Sets the number of clients phantoms to connect (default: 4)
-  -t, --clientType <t>         Sets the client type of connecting phantoms (default: autoplay)
-  -T, --runTests               Run tests after all phantoms are game-over (overwrites settings.js in test/)
-  -k, --killServer             Kill server after all phantoms are game-over
-  -a, --auth [option]          Phantoms auth options. Values: new(default)|createNew|nextAvailable|next|code|id:code&pwd:password|file:path/to/file.
-  -w, --wait [milliseconds]    Waits before connecting the next phantom. Default: 1000
-  -h, --help                   output usage information
 ```
 
 ### Examples
@@ -48,23 +37,6 @@ Makes the game available on port 8081 (`http://localhost:8081/mygame/`);
 
 ```js
 node launcher -P 8081
-```
-
-#### Phantoms
-
-Phantoms are headless browsers playing the game (note: you need an `autoplay` or `phantom` client type enabled in the client_types directory of your game).
-
-- Connect 6 phantoms to the channel named 'foo'.
-
-```javascript
-node launcher -p foo -n 6
-```
-
-- Connect 6 phantoms to the channel named 'foo' where authorization is
-enabled.
-
-```javascript
-node launcher -p foo -n 6 -a
 ```
 
 #### Rebuild

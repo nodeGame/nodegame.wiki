@@ -1,5 +1,5 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 - follows from: [Widgets Methods](Widgets-Methods-v7)
 
 Widgets-steps are a particular type of

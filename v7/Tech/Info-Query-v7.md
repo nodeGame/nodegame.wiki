@@ -1,5 +1,5 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 
 
 The Info Query allows for the extraction of information about the state of the server via a REST API call.

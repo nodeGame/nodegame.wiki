@@ -1,5 +1,5 @@
  - status : complete
- - version : 6.x
+ - version : 7.x
 
 ## Illustration
 
@@ -20,7 +20,7 @@ target="_blank">Thompson (2007)</a>.
 
 - **emotions**: is an array that specifies the emotions to test
     instead of the default ones.
-    
+
 ## Return Value
 
 The return value is an object containing an entry for each of the

@@ -1,5 +1,5 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 
 The _Game API_ controls the flow of the game. It is a subset of the
 [Client API](Client-API-v7) and it is accessible through the object

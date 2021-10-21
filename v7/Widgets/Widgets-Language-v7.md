@@ -1,5 +1,5 @@
 - status: complete
-- version: 6.x
+- version: 7.x
 - follows from: [Create a New Widget](Create-New-Widget-v7)
 
 All the text displayed to the user should be parametrized: instead of hardcoding it, make use of the `texts` object to store all your text strings.

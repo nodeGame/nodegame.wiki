@@ -1,5 +1,5 @@
 - status: **NEEDS UPDATES**
-- version: 6.x
+- version: 7.x
 
 The _Client API_ exports the `node` object, which is essentially the same in Node.js and in the browser.
 
