@@ -1,55 +1,45 @@
 - status: complete
 - version: 7.x
 
-## New features in nodeGame 7.x
+## Main New features in nodeGame 7.x
 
-1. **Single-player template**: added a single-player [game template](Create-New-Game-v7) with one logic hosting all clients in a classic "Guess the Number" game.
+1. **Conditional Game Sequences**: game sequence is decided by the game room, allowing different sequences in different treatments. For example:
 
-1. **Improved CSV support**: CSV files are [automatically updated](Memory-Database-Save-Data-v7) and new options to flatten items and group them before saving to file system. Example:
     ```js
-    memory.save('ultimatum.csv', {
-        // Merge items together.
-        flatten: true,
-        // One row per player..
-        flattenByGroup: 'player',
-        // Adds updates to same file for every round.
-        updatesOnly: true         
-    });
+    // Skip
+    stager.step('control');
+    if (treatmentName === 'XYZ') stager.step('treatment');
+    stager.step('survey');
     ```
 
-1. **Improved reconnect support**: improved default [reconnection](Disconnections-and-Reconnections-v7) mechanism:
-    - role and partner automatically set,
-    - default reconnect callback resends game messages from same step.
+1. **Authorization mode "External"**: for ids provided by a [third party](Authorization-Rules-v7) upon connection.
 
-1. **Client Timer API reworked**: simpler and more powerful [API](Timer-API-v7) to create random events, including probabilistic events. Example:
-    ```js
-    node.timer.random(3000, 7000).prob(0.2).done();
-    ```
+1. **Waiting Room Features**: new treatment mode [treatment_latin_square](Waiting-Room-v7) and new option "EXTERNAL_DISPATCH" to dispatch participants to a third-party server.
 
-1. **New Game methods**: new [Game](Game-API-v7) methods to get references to current stage/step id and number and to compare it against other ids or game-stage objects: `isStep`, `isStage`, `isRound`, `isWidgetStep`, `getStepId`, `getStageId`.
+1. **Improved Memory Database**: new [database](Memory-Database-Save-Data-v7) method to save data and operations automatically: `stream`, `journal`. Support for loading and exporting entire directories and for the NDJSON format.
 
-1. **Improved Widgets**: several improvements including:
-    - Auto-scroll into widgets requiring user action,
-    - Required widgets which are still requiring user action can now block the node.done procedure also outside of widget-steps,
-    - New method: `Widget.isActionRequired`,
-    - New risk-elicitation widget: [Bomb](Widget-RiskGauge-v7) method.
+1. **New Design Survey Widgets**: rounded corners and more space around choices and questions, while keeping the elegant black-and-white style.
 
-1. **Server improvements**:
-    - Port can be specified via command-line.
-    - GameRoom [API](Server-API-v7) extended with new method `updateWin` and more options available for method `computeBonus`.
-    - Channels can be disabled in [channel.settings.js](Channel-Configuration-v7) file.
+1. **Improved Widgets**: several improvements and three new widgets: [Consent](Consent-Widget-v7), [SDO (Social Dominance Orientation)](SDO-Widget-v7), and [GroupMalleability](GroupMalleability-Widget-v7).
+
+1. **Server improvements**: several fixes and improvements, among which:
+    - GameRoom [API](Server-API-v7) `computeBonus` offers new options, including a "Prolific" export.
+    - Improved logging output.
+
+
+1. **New stager methods**: to split [step definitions](Stager-API-v7) across different files and share variables with them: `require`, `share`.
+
+1. **Overhauled Monitor Interface**: improved design and new "Export" features: export logs, and free selection with tree-view of data from game room.
 
 1. **Miscellaneous:**
-    - Role, partner, and session automatically added to every database entry.
-    - Window: auto-scroll up when loading a new frame.
-    - Errors messages from clients are automatically printed to console.
+    - Partial support for Bootstrap 5.
 
 
 ## Contributors
 
 - Stefano Balietti <ste@nodegame.org>
 
-Special thanks to Arjen Stolk for bug reporting and features discussion.
+Special thanks to Arjen Stolk, John Jensenius III, Don Morrison, and TVGG for bug reporting and features discussion.
 
 ## Next Topics
 
