@@ -25,7 +25,7 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
 - [Visual Stage](VisualStage-Widget-v7): displays current, previous and
     next stage of the game.
 - [End Screen](EndScreen-Widget-v7): displays end of game information.
-- [Email Form](EmailForm-Widget-v7): input form for email with validation.
+- [Consent](Consent-Widget-v7): displays a consent form.
 
 ### Survey
 
@@ -41,15 +41,15 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
 - [Feedback](Feedback-Widget-v7): a text-area form with character and
     word counting and other features.
 - [Slider](Slider-Widget-v7): a slider widget.
+- [Email Form](EmailForm-Widget-v7): input form for email with validation.
 
 ### Measurements
 
-- [Mood Gauge](MoodGauge-Widget-v7): displays an interface to measure
-    mood.
-- [SVO Gauge](SVOGauge-Widget-v7): displays an interface to measure
-    Social Value Orientation (S.V.O.).
-- [Risk Gauge](RiskGauge-Widget-v7): displays an interface to measure
-    risk preferences.
+- [Mood Gauge](MoodGauge-Widget-v7): measures mood.
+- [SVO Gauge](SVOGauge-Widget-v7): measures Social Value Orientation (S.V.O.).
+- [Risk Gauge](RiskGauge-Widget-v7): measures risk preferences.
+- [SDO](SDO-Widget-v7): measures Social Dominance Orientation (S.D.O).
+- [GroupMalleability](GroupMalleability-Widget-v7): measures perceptions of group membership' malleability.
 
 ### General utilities
 
