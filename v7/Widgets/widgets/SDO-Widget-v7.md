@@ -3,8 +3,8 @@
 
 ## Illustration
 
-<!-- ![Illustration of the SDO widget](v7/assets/widgets/sdo-widget.jpeg) -->
-Todo.
+![Illustration of the SDO widget](v7/assets/widgets/SDO.png)
+
 
 ## Introduction
 
@@ -31,9 +31,27 @@ Cambridge: Cambridge University Press.
 ## Usecase
 
 ```js
-// Creates a new SDO widget and and appends it inside the header.
-var header = W.getHeader();
-var sdo = node.widgets.append('SDO', header, { scale: 'SDO16' });
+
+// Option 1: Manual append in page.
+
+// Append a new SDO widget to an element ID "root" (must exist).
+// The optional scale 'SDA16' is selected.
+// A reference is returned and stored in variable sdo.
+var sdo = node.widgets.append('SDO', 'root', { scale: 'SDO16' });
+
+// Get current values.
+sdo.getValues();
+
+// Option 2: Widget Step.
+
+// The optional scale 'SDA16' is selected.
+
+stager.extendStep('gm', {
+    widget: 'SDO',
+    options: {
+        scale: 'SDO16'
+    }
+});
 
 ```
 

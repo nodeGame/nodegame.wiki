@@ -3,39 +3,44 @@
 
 ## Illustration
 
-<!-- ![Illustration of the GroupMalleability widget](v7/assets/widgets/sdo-widget.jpeg) -->
-Todo.
+![Illustration of the GroupMalleability widget](v7/assets/widgets/GroupMalleability.png)
 
 ## Introduction
 
-The GroupMalleability is a set of questions aimed at measuring the preference of a person for groups and hierarchies.
-
-TODO.
+The GroupMalleability is a set of questions aimed at measuring beliefs about groups' construct within the context of perceptions of group malleability.
 
 ### References
 
 - <a
-href="https://pubmed.ncbi.nlm.nih.gov/26479362/" target="_blank">Ho et al. (2015).</a> "The nature of social dominance orientation:
-Theorizing and measuring preferences for intergroup inequality
-using the new GroupMalleability₇ scale".
-Journal of Personality and Social Psychology. 109 (6): 1003–1028.
+href="https://www.science.org/doi/10.1126/science.1202925" target="_blank">Halpering et al. (2011).</a> "Promoting the Middle East Peace Process by Changing Beliefs About Group Malleability". Science, Vol. 333, Issue 6050 pp. 1767-1769
 
-- <a
-href="https://www.semanticscholar.org/paper/Social-Dominance%3A-An-Intergroup-Theory-of-Social-Sidanius-Pratto/a6580c11678bc2a2cfe711348eb9c0edfe484fc0" target="_blank">Sidanius and Pratto (1999)<a/>. Social Dominance: An Intergroup
-Theory of Social Hierarchy and Oppression.
-Cambridge: Cambridge University Press.
 
 ## Main Options
 
-- **scale**: The type of questions to ask. Values: 'GroupMalleability7', 'GroupMalleability16', 'GroupMalleability7s' (default).
-- **choices** An array of numeric choices. Default (1,2,3,4,5,6,7).
+All options ava
+
+- **choices**: An array of numeric choices. Default (1,2,3,4,5,6,7).
+- **header**: The header to be passed to the Choice Table.
 
 ## Usecase
 
 ```js
-// Creates a new GroupMalleability widget and and appends it inside the header.
-var header = W.getHeader();
-var sdo = node.widgets.append('GroupMalleability', header, { scale: 'GroupMalleability16' });
+
+// Option 1: Manual append in page.
+
+// Appends a new GroupMalleability widget to an element with ID "root" (must exist);
+// A reference is returned and stored in variable gm.
+var gm = node.widgets.append('GroupMalleability', 'root');
+
+// Get current values.
+sdo.getValues();
+
+
+// Option 2: Widget Step.
+
+stager.extendStep('gm', {
+    widget: 'GroupMalleability'
+});
 
 ```
 
