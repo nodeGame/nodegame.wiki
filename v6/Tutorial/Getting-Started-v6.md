@@ -42,7 +42,7 @@
 
 ## Install nodeGame stable
 
-- Download the <a href="https://nodegame.org/nodegame-installer.js" download>nodeGame installer</a>
+- Download the [nodeGame installer](https://nodegame.org/nodegame-installer.js) (right-click, save as)
 - Open a terminal and navigate to the folder where you downloaded the installer
 - Install nodeGame v6 with the command: `node nodegame-installer.js`
 - Follow instructions on screen
