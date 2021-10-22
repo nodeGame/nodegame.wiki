@@ -6,15 +6,9 @@
 
 Game developers can define their step properties (as many as needed), but some names are reserved by nodeGame. The most important reserved properties are:
 
-* `done`: function <br>
-   Performs a final checking before stepping. The function will be
-   executed when `node.done()` is called, and if it returns `TRUE`,
-   the step-rule will be invoked, otherwise the stepping process is halted.
 
 * `frame`: string|object <br>
-  An HTML resource to load in the frame.
-  Available only if nodeGame client is executed in the
-  browser. See the `loadFrame` method of the [Window API](Window-API-v7).
+   An HTML resource to load in the frame (browser-only). By default, all steps within the same stage re-use the same frame loaded at step 1 of the stage, unless otherwise speecified. the frame is reloaded only between stages, or consecutive rounds. For specific options, see the `loadFrame` method of the [Window API](Window-API-v7).
 
 * `init`: function <br>
    Defines an initialization function executed before each stage /
@@ -34,6 +28,7 @@ Game developers can define their step properties (as many as needed), but some n
    Defines the condition for the client to enter into the next step / stage.
    If the function returns `TRUE`, the next stage in the game-sequence will
    be executed.
+
 
 ### Further Explanations and Examples
 
@@ -68,11 +63,7 @@ The done callback receives the same input parameters of `node.done` and can modi
  });
  ```
 
-#### Frame property
 
-By default, a frame is reloaded only between consecutive stages, or consecutive
-rounds. This means that within the same stage, subsequent steps will continue
-using the same frame loaded at step 1 of the stage.
 
 #### Init and Exit callbacks
 
