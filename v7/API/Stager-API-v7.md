@@ -7,11 +7,18 @@
 
 The stager defines the game sequence using blocks, stages, and steps.
 
+0: "clear"
+4: "addStep"
+5: "createStep"
+6: "addStage"
+7: "createStage"
+8: "cloneStep"
+9: "cloneStage"
+
+
 ### Quick Start
 
-Assuming you have access to a Stager object named `stager`, you can
-build the game sequence by adding stages, steps and blocks to the
-stager sequentially. Important: the order in which you add them
+Assuming you have access to a Stager object named `stager` (e.g., in file `game.stages.js`), you can build the game sequence by adding stages, steps and blocks to the stager sequentially. Important: the order in which you add them
 matters! For example:
 
 ```javascript
@@ -48,7 +55,7 @@ To add more stages just use the `stage` or `repeatStage` multiple
 times. For example:
 
 ```javascript
-stager.stage('stage 1')
+stager.stage('stage 1');
 
 stager.repeatStage('stage 2', 3);
 
@@ -66,43 +73,31 @@ leads to the following game sequence:
 
 In the last example, no step was explicitly added to `stage 1` and `stage 3`. In fact, a default step named with the same name of the containing stage is added automatically.
 
-
-#### Specifying a stage object directly
-
-It is possible to specify the stage and its steps in one command. For example:
-
-```javascript
-stager.stage({
-    id: 'mystage',
-    steps: [ 'step1', 'step2', 'step3' ]
-});
-```
-
-adds a new stage with id `mystage` containing steps `step1`, `step2`,
-`step3` into the sequence. The stage id must be unique. Any step that
-is not found in the stager is automatically created with a default
-callback.
-
-
 #### Looping a stage
 
 When you want to repeat stage, but you do not know in advance how many times,
-you can specify a loop or a doLoop:
+you can specify a `loop` or a `doLoop`:
 
 ```javascript
 
 // Evaluates condition **before** entering the stage,
-// the whole stage can be skipped if the condition is already false.
+// the whole stage can be skipped if the condition is false.
 stager.loopStage('stage 2', function() {
    // Returns true for executing one more iteration of the loop.
-   return !this.LOOP_ENDED;
+
+   // In this example, the game has a custom variable totEarnings,
+   // and we want to terminate the stage if it has reached 1000.
+   return node.game.totEarnings < 1000;
 });
 
 
 // doLoop executes the stage at least once, then it behaves like loop.
 stager.doLoopStage('stage 2', function() {
-   // Returns true for executing one more iteration of the loop.
-   return !this.LOOP_ENDED;
+    // Returns true for executing one more iteration of the loop.
+
+    // In this example, the game has a custom variable totEarnings,
+    // and we want to terminate the stage if it has reached 1000.
+    return node.game.totEarnings < 1000;
 });
 
 ```
@@ -118,6 +113,78 @@ stager.extendStep('stage 2', {
         if (TOTAL_PLAYER_PAYOFF > 100) this.LOOP_ENDED = true;
     }
 });
+```
+
+#### Command Aliases
+
+The following commands are aliases, and can be used interchangeably:
+
+- `.stage`       -> `.next`
+- `.repeatStage` -> `.repeat`
+- `.loopStage`   -> `.loop`
+- `.doLoopStage` -> `.doLoop`
+
+
+#### Chaining
+
+The stager commands return the stager itself, so it is possible to chain methods
+together for a more compact script. The following snippets are equivalent:
+
+```javascript
+stager.next('stage1').next('stage2').repeat('stage3', 2);
+
+// is equivalent to:
+
+stager.next('stage1');
+stager.next('stage2');
+stager.repeat('stage3', 2);
+
+// is equivalent to:
+
+stager.stage('stage1').stage('stage2').repeatStage('stage3', 2)
+
+// is equivalent to:
+
+stager.stage('stage1');
+stager.stage('stage2');
+stager.repeatStage('stage3', 2);
+```
+
+#### Splitting stage definitions across files.
+
+To better organize your code you may use the methods `require` and `share`.
+
+```js
+
+const SCALE = [
+    [ 'No', 'Not a problem<br/>at all' ],
+    [ 'Small', 'A small<br/>problem' ],
+    [ 'Problem', 'A problem' ],
+    [ 'Serious', 'A serious problem' ],
+    [ 'Very Serious', 'A very serious problem' ]
+];
+
+const MIN = 10;
+const MAX = 100;
+
+stager.share({ SCALE, MIN, MAX });
+
+// Split questions in two files.
+stager.require('includes/initial_questions.js');
+stager.require('includes/additional_questions.js');
+```
+Each required file receives an object containing all shared variables, some defined by the user and a few defaults.
+
+```js
+// File includes/initial_questions.js
+module.exports = function(shared) {
+
+    // Deconstructed shared object includes a reference to the stager itself
+    // and to JSUS, in addition to custom variables.
+    let { stager, J, SCALE, MIN, MAX } = shared;
+
+    // ...
+}
 ```
 
 #### Game Over
@@ -157,6 +224,23 @@ stager.onGameOver(function() {
 
 ```
 
+#### Specifying a stage object directly
+
+It is possible to specify the stage and its steps in one command. For example:
+
+```javascript
+stager.stage({
+    id: 'mystage',
+    steps: [ 'step1', 'step2', 'step3' ]
+});
+```
+
+adds a new stage with id `mystage` containing steps `step1`, `step2`,
+`step3` into the sequence. The stage id must be unique. Any step that
+is not found in the stager is automatically created with a default
+callback.
+
+
 #### Stage Aliases
 
 The same stage can be played again later in the sequence if you define an
@@ -175,257 +259,147 @@ Important! All steps of the aliased stage need to be added _before_ the alias,
 see this [issue](https://github.com/nodeGame/nodegame/issues/58).
 
 
-#### Command Aliases
+#### Extending stages and steps
 
-The following commands are aliases, and can be used interchangeably:
+- **extendStage(id, update)**
 
-- `.stage`       -> `.next`
-- `.repeatStage` -> `.repeat`
-- `.loopStage`   -> `.loop`
-- `.doLoopStage` -> `.doLoop`
+    Extends the stage with given id.
 
+    - `id` {_string_} The id of the stage to extend.
 
-#### Chaining
-
-The stager commands return the stager itself, so it is possible to chain methods
-together for a more compact script. The following snippets are equivalent:
-
-```javascript
-stager.next('stage1').next('stage2').repeat('stage3', 2);
-
-// is equivalent to:
-
-stager.next('stage1');
-stager.next('stage2');
-stager.repeat('stage3', 2);
-
-// is equivalent to:
-
-stager.stage('stage1').stage('stage2').repeatStage('stage3', 2)
-
-// is equivalent to:
-
-stager.stage('stage1');
-stager.stage('stage2');
-stager.repeatStage('stage3', 2);
-```
-
-### Step Properties
-
-When a step is executed it exposes a set of properties to its callback function
-and to other nodeGame components. All step properties are optional.
+    - `update` {_object|function_} The object or function update.
 
 
-#### Step callback functions
+- **extendStep(id, update)**
 
-The step property callback (`cb`) is a function that handles user interaction in the step. It can be specified in
-three ways: _before_, _after_, or at the time of _insertion_ into the games
-sequence, as shown in the examples below.
+    Extends the step with given id.
 
-* Extending the step _after_ it was inserted:
+    - `id` {_string_} The id of the step to extend.
+
+    - `update` {_object|function_} The object or function update.
 
 
-```javascript
-stager.extendStep('stage 1', {
-   cb: function() { console.log('Hello! I am the step contained in stage 1!'); }
-});
+The update object simply add new properties to existing stage/step object. If a property with the same name already exists it will overwritten.
 
-stager.extendStep('step2_1', {
-   cb: function() { console.log('Hi! I am step2_1'); }
+The update function allows the creation of more complex inheritance patterns, retaining the existing properties of the extended object. For example:
+
+Note! The id of a stage/step cannot be updated, else an error is thrown.
+
+
+#### Examples
+
+##### Object Update
+
+```js
+// Create a stage with one default step called 'instructions'.
+stager.stage('instructions');
+
+// Extend step with an update object.
+stager.extendStep('instructions', {
+    cb: function() {
+        console.log('Instructions displayed');
+    },
+    timer: 2000
 });
 ```
 
-* Specifying the step object _at the time_ of insertion into the sequence:
-
-```javascript
-stager.stage({
-    id: 'stage 2',
-    cb: function() { console.log('Hi! I am the first step of stage 2'); }
-});
-
-stager.step({
-    id: 'step2_2',
-    cb: function() { console.log('Hi! I am step2_2'); }
-});
-```
-
-* Specifying the step object _before_ inserting it into the sequence:
-
-```javascript
-stager.createStage({
-    id: 'stage 2',
-    cb: function() { console.log('Hi! I am the first step of stage 2!'); }
-});
-
-stager.createStep({
-    id: 'step2_2',
-    cb: function() { console.log('Hi! I am step2_2'); }
-});
-
-// Must follow something like:
-// stager.stage('stage 2').step('step 2.2');
-```
-
-#### Other step properties
-
-Here is the list of standard nodeGame properties and their explanation:
-
-* `timer`: number|object <br>
-   Configures the Visual Timer object, if any. If the parameter is a
-   number, it specifies the duration of the timer in milliseconds. If
-   object, it allows full configuration of the timer. For details, see
-   [Visual Timer](VisualTimer-Widget).
-
-* `done`: function <br>
-   Performs a final checking before stepping. The function will be
-   executed when `node.done()` is called, and if it returns `TRUE`,
-   the step-rule will be invoked, otherwise the stepping process is halted.
-
-* `init`: function <br>
-   Defines an initialization function executed before each stage /
-   step. Listeners registered here are available throughout the stage
-   / step.
-
-* `exit`: function <br>
-   Defines an exit function executed before after the stage / step
-   was completed, and before the next one begins. Listeners registered
-   here are deleted immediately.
-
-* `minPlayers`: array [number, function] <br>
-   Defines the minimum number of players that need to be connected
-   simultaneously in order to continue the game. As soon as the
-   requirement is not met the callback function is invoked.
-
-* `maxPlayes`: array [number, function] <br>
-   Defines the maximum number of players that need to be connected
-   simultaneously in order to continue the game. As soon as the
-   requirement is not met the callback function is invoked.
-
-* `exactPlayers`: array [number, function] <br>
-   Defines an exact number of players that need to be connected
-   simultaneously in order to continue the game. As soon as the
-   requirement is not met the callback function is invoked.
-
-* `globals`: object <br>
-   Defines properties that will be available at run-time under
-   `node.game.globals`.
-
-* `frame`: string|object <br> An HTML resource to load in the
-   frame. Available only if nodeGame client is executed in the
-   browser. See the `loadFrame` method of the
-   [Window API](Window-API-v7).
-
-* `stepRule`: function|string <br>
-   Defines the condition for the client to enter into the next step / stage.
-   If the function returns `TRUE`, the next stage in the game-sequence will
-   be executed.
-
-#### Step properties inheritance
-
-If a step property is defined at the level of the stage, it is
-automatically inherited by all steps contained within the stage
-
-If a property is defined at the level of the game, it will be valid
-for all stages and steps (unless overwritten locally).
-
-For example:
-
-```javascript
-
-// Methods that define step properties valid throughout a whole game:
-
-// Sets the default step-rule function that never steps forward (wait rule).
-stager.setDefaultStepRule(function() { return false; } );
-
-// Sets the default globals.
-stager.setDefaultGlobals({
-   a: 1,
-   b: 2
-});
-
-// Sets a default property (see also stager.setDefaultProperties).
-stager.setDefaultProperty('timer', 30000);
-
-// Stage defining a minPlayer property valid for all nested steps.
-stager.createStage({
-    id: 'stage1',
-    cb: [ 'step_1', 'step_2', 'step_3' ],
-    minPlayers: [ 4, function() { console.log('Not enough players!') } ]
-});
-
-// Step overwriting the timer and minPlayers properties with own values.
-stager.step({
-    id: 'step_3',
-    cb: function() { console.log('I am step_3'); },
-    minPlayers: undefined,
-    timer: 3000
-});
-```
-
-defines a stage with 3 nested steps.
-
-
-### Init and Gameover
-
-It is possible to specify an init and clean-up function executed when
-the stager is entering the `init` and `gameover` state of the
-sequence.
-
-* `setOnInit(func)`: Sets the init function. The function will be
-called as soon as the game is instantiated, i.e. at stage 0.0.0. Event
-listeners defined here stay valid throughout the whole game, unlike
-event listeners defined inside a stage / step, which are valid only
-within the specific stage / step.
-
-* `setOnGameover(func)`: Sets the gameover function. This function is
-called after the last stage of the game-sequence is terminated.
-
-
-#### Updating stages and steps
-
-All already defined stages and steps can be easily updated with the
-methods: `extendStage`, `extendStep`. They accept either an update
-object or an update function. The update object simply add new
-properties to existing stage/step object. If a property with the same
-name exists it will silently overwritten. The update function allows
-to create more complex inheritance patterns, retaining the existing
-properties of the extended object. For example.
-
+##### Function Update
 
 ```javascript
 // Update stage
 
-// Create a stage with one default step called 'default stage'.
-stager.stage('default stage');
-
-// Extend step with an update object.
-stager.extendStep('default stage', {
-    cb: function() {
-        console.log('I have an interesting callback now!');
-    },
-    timer: 2000
-});
-
 // Extend step with an update function.
-stager.extendStep('default stage', function(o) {
+stager.extendStep('instructions', function(o) {
+
+    // Copy the original callback under a new property named _cb.
     o._cb = o.cb;
+
     o.cb: function() {
         // Call existing parent callback function.
         this.getCurrentStepObj()._cb();
         // Do something else.
         console.log('I am even more interesting!');
     },
-    o.timer: 10000;
+    o.timer: 10000; // More time.
+
+    // Return the updated object.
     return o;
 });
 ```
 
-If an attempt to update the id of the stage/step is made an error will
-be thrown.
+#### Extending more stages/steps at once.
+
+- **extendAllStages(update)**:
+
+    Extends all stages in the sequence.
+
+    - `update` {_object|function_} The object or function update.
+
+- **extendAllSteps(update)**:
+
+    Extends all steps in the sequence.
+
+    - `update` {_object|function_} The object or function update.
+
+
+- **extendStages(stages, update)**:
+
+    Extends selected stages.
+
+    - `stages` {_array_} Array with ids of the stages to extend.
+
+    - `update` {_object|function_} The object or function update.
+
+- **extendSteps(steps, update)**: extend all steps in the steps array.
+
+    Extends selected steps.
+
+    - `steps` {_array_} Array with ids of the steps to extend.
+
+    - `update` {_object|function_} The object or function update.
+
+### Skipping stages and steps.
+
+- **Game.getProperty(property, nf)**
+
+    Returns the requested step property from the game plot.
+
+    - `property` {_string_} The name of the property.
+
+    - `nf` {_mixed_} Optional. The return value in case the requested property is not found. Default: null.
+
+  Returns {_mixed_} The value of the requested step property.
+
+- **skip(stageId, stepId)**:
+
+    Removes a stage or a step from the sequence.
+
+    - `stageId` {_string_} The id of the stage
+
+    - `stepId` {_string_} Optional. The id of the step
+
+
+- **skip(stageId, stepId)**:
+
+    Re-inserts a previously skipped stage or a step into the sequence.
+
+    - `stageId` {_string_} The id of the stage
+
+    - `stepId` {_string_} Optional. The id of the step
+
+
+- **isSkipped(stageId, stepId)**:
+
+    Checks if a stage or a step is currently skipped.
+
+    - `stageId` {_string_} The id of the stage
+
+    - `stepId` {_string_} Optional. The id of the step
+
+    Returns {_boolean_} TRUE, if the stage/step is currently skipped.
 
 
 ## Advanced Commands
-
 
 ### Blocks and Positions
 
@@ -494,8 +468,8 @@ which the position parameter applies. For example:
 
 ```javascript
 
-// Place this block of stages at position > 0.
-stager.stageBlock('>0');
+// Place block of stages with id "first_block" at any position > 0.
+stager.stageBlock('first_block', '>0');
 
 stager.stage('stage_1')
 
@@ -515,8 +489,8 @@ stager.stage('stage_1')
         .step('step_4');
         .step('step_5');
 
-// Place this block of stages anywhere in the sequence.
-stager.stageBlock('*');
+// Place this block of stages with ID "anywhere" anywhere in the sequence.
+stager.stageBlock('anywhere', '*');
 
 // Place at position 0 or 1.
 stager.stage('stage_2', '0..1');
@@ -607,3 +581,8 @@ mode.
 
 The `next` functions must return the id of the next stage to be
 executed or `'NODEGAME_GAMEOVER'` in case the game is over.
+
+
+## See also
+
+- [Stager Advanced Commands](Stager-API-Advanced-v7).
