@@ -4,10 +4,11 @@
 It is strongly recommended that you always ask for the participants'
 informed consent to participate in a study.
 
-## Main Page
+The [Consent](Consent-Widget-v7) widget handles the accepting/rejecting procedure, but it needs a frame containing the text of the form.
 
-Below is the page template, in which you need to replace `<!-- Insert
-Consent Form Here -->` with your own consent form.
+## Consent Form Frame
+
+Below is a Consent page template.
 
 ```html
 <!doctype html>
@@ -35,28 +36,21 @@ Consent Form Here -->` with your own consent form.
       <!-- Insert Consent Form Here -->
 
 
-      <!-- Print Consent Form -->
-      <p>
-        <br/> <input class="btn" type="button" value="Print this page"
-        onclick="window.print()" /> <br/> <br/>
-      </p>
-
-      <!-- Buttons to express consent -->
-      <strong>Do you understand and consent to these terms?</strong><br/>
-
-      <div style="margin-top: 20px;">
-        <button class="btn-copy btn-info-copy" id="agree"> Yes, I Agree
-        </button>
-
-        <button class="btn-copy btn-info-copy" id="notAgree">
-          No thanks, I do not want to do this HIT
-        </button>
       </div>
     </div>
 </body>
 ```
 
-## Consent Forms
+## Usage.
+
+Save the consent form frame as 'consent.htm' inside the `public/` folder of your game.
+
+Then, replace `<!-- Insert
+Consent Form Here -->` with your own consent form, or use one of the examples below.
+
+Finally, use the [Consent](Consent-Widget-v7) widget to add the interactions.
+
+## Consent Forms Examples
 
 Below you can find three informed consent templates for university and
 corporate research. Just replace the text in curly brackets with the
@@ -462,41 +456,6 @@ Note that some variables template-specific.
 - {LINK_TO_PRIVACY_STATEMENT}: an hyperlink to an official privacy
   statement.
 
-### Accept/Reject the Informed Consent
-
-In the `player.js` you then simply add:
-
-```js
-stager.extendStep('consent', {
-    frame: 'consent.htm',
-    donebutton: false,
-    cb: function() {
-        var a, na;
-        // You must define these variables in the settings.
-        W.setInnerHTML('time', node.game.settings.time);
-        W.setInnerHTML('money', node.game.settings.WIN);
-        a = W.gid('agree');
-        na = W.gid('notAgree');
-        a.onclick = function() { node.done(); };
-        na.onclick = function() {
-            node.say('notAgreed');
-            a.disabled = true;
-            na.disabled = true;
-            a.onclick = null;
-            na.onclick = null;
-            node.socket.disconnect();
-            W.hide('consent');
-            W.show('notAgreed');
-            W.gid('show-consent').onclick = function() {
-                var div, v;
-                div = W.toggle('consent');
-                v = div.style.display === '' ? 'Hide' : 'Show';
-                v += ' Consent Form';
-                this.innerHTML = v;
-            };
-        };
-    }
-});
 ```
 
 ## Go Back to

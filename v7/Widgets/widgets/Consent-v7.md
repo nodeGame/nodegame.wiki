@@ -27,6 +27,8 @@ The widget must be loaded together with a frame containing the elements with the
 - "notAgreed": an element initially hidden that contains a text to display in case the user rejects the consent form.
 - "show-consent": an optional button inside the element with id "notAgreed" to display the consent form after it was rejected.
 
+See these [frame examples](Consent-Form-v7).
+
 ## Main Options
 
 - **showPrint**: If TRUE, the print button is shown. Default: TRUE.
