@@ -3,6 +3,42 @@
 - status: complete
 - version: 7.x
 
+
+
+## Stage Aliases
+
+The same stage can be played again later in the sequence if you define an
+"alias". In the following snippet, we are going to play stage "game" twice,
+using the 'AS' keyword to define the "game2" alias.
+
+
+```javascript
+stager.next('game');
+stager.next('something_in_betwen');
+// Now add an alias.
+stager.next('game AS game2');
+```
+
+Important! All steps of the aliased stage need to be added _before_ the alias,
+see this [issue](https://github.com/nodeGame/nodegame/issues/58).
+
+## Specifying a stage object directly
+
+It is possible to specify the stage and its steps in one command. For example:
+
+```javascript
+stager.stage({
+    id: 'mystage',
+    steps: [ 'step1', 'step2', 'step3' ]
+});
+```
+
+adds a new stage with id `mystage` containing steps `step1`, `step2`,
+`step3` into the sequence. The stage id must be unique. Any step that
+is not found in the stager is automatically created with a default
+callback.
+
+
 ## Blocks and Positions
 
 To have a finer control on the game sequence, it is possible to specify

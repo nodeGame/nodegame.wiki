@@ -4,17 +4,40 @@
 
 ## Default Step Properties
 
-Game developers can define their step properties (as many as needed), but some names are reserved by the nodeGame engine for special purposes. The most important reserved properties are:
+Game developers can define their step properties (as many as needed), but some names are reserved by nodeGame. The most important reserved properties are:
 
- * **frame**: url of the page to load, or an object containing options, or a callback returning an object or an url.
- * **cb**: the callback (cb) function to be executed after the frame
- is loaded, but before the player can interact with it.
- * **done**: callback function executed after `node.done` (example below).
- * **timer**: duration of current step (in milliseconds).
- * **timeup**: callback function executed when the timer expires.
- * **init**, **exit**: callback functions executed at the beginning and end of a step or stage (example below).
+* `done`: function <br>
+   Performs a final checking before stepping. The function will be
+   executed when `node.done()` is called, and if it returns `TRUE`,
+   the step-rule will be invoked, otherwise the stepping process is halted.
 
- #### Done callback
+* `frame`: string|object <br>
+  An HTML resource to load in the frame.
+  Available only if nodeGame client is executed in the
+  browser. See the `loadFrame` method of the [Window API](Window-API-v7).
+
+* `init`: function <br>
+   Defines an initialization function executed before each stage /
+   step. Listeners registered here are available throughout the stage
+   / step.
+
+* `exit`: function <br>
+   Defines an exit function executed before after the stage / step
+   was completed, and before the next one begins. Listeners registered
+   here are deleted immediately.
+
+* `timer`: number|object <br>
+   Configures the internal timer and Visual Timers objects, if any. If the parameter is a number, it specifies the duration of the timer in milliseconds. If object, it allows full configuration of the timer. For details, see
+  [Visual Timer](VisualTimer-Widget-v7).
+
+* `stepRule`: function|string <br>
+   Defines the condition for the client to enter into the next step / stage.
+   If the function returns `TRUE`, the next stage in the game-sequence will
+   be executed.
+
+### Further Explanations and Examples
+
+#### Done callback
 
 The done callback receives the same input parameters of `node.done` and can modify them or completely halt the procedure to terminate the current step if some conditions are not satisfied.
 
@@ -45,13 +68,13 @@ The done callback receives the same input parameters of `node.done` and can modi
  });
  ```
 
-### Frame property validity
+#### Frame property
 
 By default, a frame is reloaded only between consecutive stages, or consecutive
 rounds. This means that within the same stage, subsequent steps will continue
 using the same frame loaded at step 1 of the stage.
 
-### Init and Exit callbacks
+#### Init and Exit callbacks
 
 It is possible to execute callbacks just before and after a certain
 step is executed. Just add the `init` and `exit` properties to the
@@ -92,7 +115,29 @@ stager.extendStage('game', {
 });
 ```
 
-**Important!** The `init` and `exit` properties behave differently from other properties: they are **not** inherited by each step inside the stage. This means that, for instance, the `init` property of the stage is executed only once at the beginning of the stage, regardless of how many rounds and steps the stage has got.  
+**Important!** The `init` and `exit` properties behave differently from other properties: they are **not** inherited by each step inside the stage. This means that, for instance, the `init` property of the stage is executed only once at the beginning of the stage, regardless of how many rounds and steps the stage has got.
+
+
+### Additional Step properties
+
+* `minPlayers`: array [number, function] <br>
+   Defines the minimum number of players that need to be connected
+   simultaneously in order to continue the game. As soon as the
+   requirement is not met the callback function is invoked.
+
+* `maxPlayes`: array [number, function] <br>
+   Defines the maximum number of players that need to be connected
+   simultaneously in order to continue the game. As soon as the
+   requirement is not met the callback function is invoked.
+
+* `exactPlayers`: array [number, function] <br>
+   Defines an exact number of players that need to be connected
+   simultaneously in order to continue the game. As soon as the
+   requirement is not met the callback function is invoked.
+
+* `globals`: object <br>
+   Defines properties that will be available at run-time under
+   `node.game.globals`.
 
 
 ## Next
