@@ -3,17 +3,19 @@
 
 ## Migrating to nodeGame 7.0
 
+### Breaking backward compatibility:
+
+- Support for PhantomJS is dropped. The project [PhantomJS](https://phantomjs.org/) is no longer maintained and not compatible with the latest features of modern browser and Node.JS. `ServerChannel.connectPhantom` and launcher option `--phantoms` display an error message and return false.
+
+- Stager block methods `stageBlock` and `stepBlock` require the id of the block as first parameter (previously it was optional).
+
 ### Potentially breaking backward compatibility:
 
-- `node.done()` accepts at most one parameter (before any number of parameters accepted and converted in set messages).
-- `node.done()` treats `true` as a normal value (before it was ignored).
-- Methods removed from the [Timer API](Timer-API-v7): `node.timer.randomEmit`, `node.timer.randomDone`, `node.timer.randomExec`; use `node.timer.random().exec|done|emit`.
-- Step-property `role` equal to `true` executes the full role (before was simply keeping the role reference).
-- Stages and step names cannot contain neither dots nor numbers (before only a warning was raised).
+- When a frame is not defined, nodeGame will try to load an html file (.htm and .html) from the public/ folder, and then, if not found, a view from the views/ folder with the same name of the step. Files with the same of the step  in public/ or views/ that not used as a frame should be renamed.
 
 ### Non-breaking changes:
 
-- Widget `required` or `requiredChoice` flags can always block the node.done procedure if the widget requires user action (before only in widget-steps).
+- Survey widgets style redesigned.
 
 
 ## Next Topics
