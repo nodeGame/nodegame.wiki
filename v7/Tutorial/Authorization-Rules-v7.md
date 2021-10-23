@@ -37,7 +37,11 @@ Then, specify the authorization `mode`:
                  [DeSciL](http://www.descil.ethz.ch) protocol. **This
                  option is currently disabled.**
 
-   5. **custom**: the `customCb` property will be executed in order to
+
+   5. **external**: allows users to set their own ids upon connection.
+                 Useful if a third-party service provides participants.
+
+   6. **custom**: the `customCb` property will be executed in order to
                  get the authorization codes. The input parameters
                  are: the settings object itself, and a callback for
                  asynchronously returning the codes.
