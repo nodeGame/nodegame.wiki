@@ -1,10 +1,10 @@
 ## Export
 
-This is a preview of a feature that will be available in v7.
+You may export data from a game or server logs via command line or through the monitor interface.
 
 ### Command-line
 
-Executable is `nodegame-vX/bin/nodegame` (same file to create a new game).
+Executable is `nodegame-v7.x.x/bin/nodegame` (same script to create a new game).
 
 - **export-data**: Exports data from a game.
 ```
@@ -71,4 +71,4 @@ Options:
 The Server tab offers an "Export" tile to trigger the export routine (in a child process).
 The same options of the command-line commands can be specified in the textarea under the Export button.
 
-For data exports, a game must be selected from the interface.
+For data exports, a game must first be selected from the interface.

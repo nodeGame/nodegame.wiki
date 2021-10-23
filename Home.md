@@ -1,8 +1,6 @@
 ## nodeGame v7 User Manual
 
-**News!!** 8/27/2021 Version 7 alpha available on @dev install
-
-Update: If after installing v7 you get "TypeError: Cannot read property 'printf' of undefined", run npm install inside the nodegame folder.
+**Happy News!!** 10/23/2021 Version 7.0.4 stable released.
 
   _Migration to 7.x:_
 
@@ -77,6 +75,7 @@ Update: If after installing v7 you get "TypeError: Cannot read property 'printf'
   - [List of nodeGame Events](Events-v7)
   - [Game Messages](Game-Messages-v7)
   - [Connection Options](Connect-to-Server-v7)
+  - [Export Utils](Export-v7)
   - [Client Configuration](Client-Configuration-v7)
   - [Server Configuration](Server-Configuration-v7)
   - [Update nodeGame](nodeGame-Update-v7)
