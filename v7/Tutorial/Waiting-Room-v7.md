@@ -91,7 +91,7 @@ values are any valid argument to `Date` constructor, for example:
      to start the game. Requires 'ALLOW\_PLAY\_WITH\_BOTS' to be true. A
      dropdown menu is added to the interface. (Default: FALSE)
 
-* **REMOTE\_DISPATCH (string|object)**: Redirects participants to a third-party server upon dispatch. If string, it is the redirect address, if object, it takes the following format:
+* **REMOTE\_DISPATCH**: (string|object) Redirects participants to a third-party server upon dispatch. If string, it is the redirect address, if object, it takes the following format:
 
 ```js
  {
