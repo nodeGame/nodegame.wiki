@@ -47,7 +47,7 @@ same option in a different way. Available modes:
         //                the last created room as loaded in the data folder).
         // - groupIdx: zero-based group index within same dispatch
         //             (when POOL_SIZE > GROUP_SIZE).
-        // - (v7.2+) dispatchCounter: total number of dispatch calls (a dispatch can
+        // - dispatchCounter: total number of dispatch calls (a dispatch can
         //                    send players to an existing room, so it may
         //                    differ from roomCounter).
 
@@ -55,7 +55,7 @@ same option in a different way. Available modes:
   }
   ```
 
-* (v7.2+) **ROTATION_OFFSET**: (integer > 0) Offsets the rotation when `CHOSEN_TREATMENT` is equal to "treatment_rotate" (Default: 0).
+* **ROTATION_OFFSET**: (integer > 0) Offsets the rotation when `CHOSEN_TREATMENT` is equal to "treatment_rotate" (Default: 0).
 
 * **MAX\_WAIT\_TIME**: (integer|undefined) The maximum number of
   milliseconds a player is allowed to wait in the waiting room. If
@@ -91,6 +91,30 @@ values are any valid argument to `Date` constructor, for example:
      to start the game. Requires 'ALLOW\_PLAY\_WITH\_BOTS' to be true. A
      dropdown menu is added to the interface. (Default: FALSE)
 
+* **REMOTE\_DISPATCH (string|object)**: Redirects participants to a third-party server upon dispatch. If string, it is the redirect address, if object, it takes the following format:
+
+```js
+ {
+
+     // Redirect address.
+     url: 'https://nodegame.org',
+
+     // If TRUE, appends to the redirect address ?t=treatmentName.
+     addTreatment: true,
+
+     // Manipulates the url before remote dispatch. Parameters:
+     // - url: redirect address after addTreatment is evaluated.
+     // - treatment: selected treatment.
+     // - group: array of player ids to dispatch
+     // - waitRoom: reference to the waitRoom object itself.
+     preprocess: (url, treatment, group, waitRoom) => {
+        // Example: adds the group size and the  id of all players
+        // to the redirect address.
+        let ids = group.join(',');
+        return url + '&l=' + group.length + '&ids=' + ids;
+     }
+ }
+```
 
 ### Events
 
