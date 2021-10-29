@@ -28,7 +28,7 @@ The CustomInput widget displays, formats and validate different types of open-en
        err: 'An error string, if value does not validate.'
     }
     ```
-- (Dev) **userValidation**: an additional validation executed after the default validation 
+- **userValidation**: an additional validation executed after the default validation
     function and only if no error was raised. Takes as input the return
     value from the default validation function which can be modified accordingly.
 
@@ -43,7 +43,7 @@ The CustomInput widget displays, formats and validate different types of open-en
 - **preprocess**: a preprocess function transforming the current value of the
     form before it is validated. The function takes as input the HTML input form.
 
-- **placeholder**: a placeholder text instead of the default one. 
+- **placeholder**: a placeholder text instead of the default one.
 
 - **width**: a shortcut to set the width of the HTML input form, applied as a
     CSS style property.
@@ -52,7 +52,7 @@ The CustomInput widget displays, formats and validate different types of open-en
 
 - **checkboxCb**: a callback function executed when the checkbox is clicked. The
   function is of the form:
-  
+
   ```javascript
       function(checked, widget) {
           if (checked) console.log('The checkbox was clicked');
@@ -96,7 +96,7 @@ The CustomInput widget displays, formats and validate different types of open-en
         ',' (comma).
     - `minItems`: The minimum number of items.
     - `maxItems`: The maximum number of items.
-        
+
 - **us_state_city_zip**:
     - `listSeparator`: A character or string that delimits state, city and
         zip. Default: ',' (comma).
@@ -116,12 +116,12 @@ The CustomInput widget displays, formats and validate different types of open-en
 - **setError(err)**: Sets an error message and highlights the widget
 
 - **setValues(opts)** Sets the values of the form. Available options:
-  
+
     - **value**: The value to set.
     - **values**: Alias for value.
     - **availableValues**: An array of values from which a random value is
         chosen (or more than one if type is "list").
-        
+
     If not option is specified, a completely random value consistent with the
     type is chosen. If defined, the preprocess function is called after setting
     the value.
@@ -134,7 +134,7 @@ The return value is an object containing the following properties:
 
 - **timeBegin**: the time passed in milliseconds from the beginning of the step
     until first character was typed in the form.
-    
+
 - **timeEnd**: the time passed in milliseconds from the beginning of the step
     until last character was typed in the form.
 
@@ -194,9 +194,8 @@ var validation = function(value) {
     return res;
 };
 
-// Development feature!
-// Notice! the validation function completely replaces 
-// the original validation for the input type, so it is often 
+// Notice! the validation function completely replaces
+// the original validation for the input type, so it is often
 // more convenient to use the userValidation option, a function
 // executed only if the default validation for the type does not fail.
 
