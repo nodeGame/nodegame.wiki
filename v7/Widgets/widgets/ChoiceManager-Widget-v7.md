@@ -25,7 +25,7 @@ elements (i.e. forms).
     - a configuration object for a widget to be instantiated, e.g.:           
     ```js
     {
-        name: 'ChoiceTable',
+        // name: 'ChoiceTable', // name can be omitted for widget ChoiceTable (default)
         mainText: 'Did you commit the crime?',
         choices: [ 'Yes', 'No' ],
     }
