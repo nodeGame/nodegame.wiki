@@ -25,7 +25,7 @@ elements (i.e. forms).
     - a configuration object for a widget to be instantiated, e.g.:           
     ```js
     {
-        name: 'ChoiceTable',
+        // name: 'ChoiceTable', // name can be omitted for widget ChoiceTable (default)
         mainText: 'Did you commit the crime?',
         choices: [ 'Yes', 'No' ],
     }
@@ -97,9 +97,10 @@ var survey = node.widgets.append('ChoiceManager', root, {
         }),
 
         // Or they can be objects containing the options to create new widgets.
+        // The default widget is ChoiceTable and can be omitted.
 
          {
-            name: 'ChoiceTable',
+            // name: 'ChoiceTable',
             id: 'gender',
             mainText: 'What is your gender?',
             choices: [
@@ -108,7 +109,6 @@ var survey = node.widgets.append('ChoiceManager', root, {
             shuffleChoices: true
         },
         {
-            name: 'ChoiceTable',
             id: 'location',
             mainText: 'What is your location?',
             choices: [
