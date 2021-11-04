@@ -11,7 +11,7 @@ The Consent widget displays a configurable consent form.
 
 It adds two buttons to accept and reject the form, and optionally a button to print it out.
 
-## Usage.
+## Usage
 
 If the user clicks the accept button the game advances to the next step.
 
