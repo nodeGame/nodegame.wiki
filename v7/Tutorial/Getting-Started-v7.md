@@ -71,8 +71,9 @@ node nodegame-installer.js @v6
 
 NodeGame has an <a href="https://en.wikipedia.org/wiki/Ultimatum_game"
 target="_blank">Ultimatum Game</a> included in the default
-installation. To start the server and play the game follow these
-steps:
+installation.
+
+To play it, start the server and follow these steps:
 
 1. Open a terminal and navigate to the `nodegame` folder (for Windows, Git-Bash is the recommended command-prompt)
 2. Start the server with the command: `node launcher.js`
