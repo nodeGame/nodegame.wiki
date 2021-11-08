@@ -4,7 +4,7 @@
 
 ## Preparation
 
-- Install version 10.x (or higher) of [Node.js](http://nodejs.org) for
+- Install version 14.x (or higher) of [Node.js](http://nodejs.org) for
   your operating system (Win/Mac/Linux).
 - Install [git](https://git-scm.com/) for your operating system (Win/Mac/Linux).
 - Check that _node_ and _git_ are installed. Open a <a
