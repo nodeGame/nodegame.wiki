@@ -6,7 +6,10 @@ Widgets-steps are a particular type of
 [steps](Step-Callback-Functions-v7) where a widget is loaded in the
 frame waiting for some input from the user.
 
-When `node.done()` is called, the widget checks if any action from the user is required; if so, the game won't step forward.
+When `node.done()` is called, the widget checks if any action from the user is still required; if so, the game won't step forward. If everything is in order,
+the return value from the widget's `getValues()` is passed as input parameter to `node.done()` and sent to the server.
+
+### Usecase
 
 To create a widget-step, just extend an existing step with a `widget`
 property containing the name of the desired widget,
