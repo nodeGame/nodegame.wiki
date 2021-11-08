@@ -44,20 +44,29 @@
 
 - Download the [nodeGame installer](https://nodegame.org/nodegame-installer.js) (right-click, save as)
 - Open a terminal and navigate to the folder where you downloaded the installer
-- Install nodeGame v7 with the command: `node nodegame-installer.js`
-- Follow instructions on screen
+- Install nodeGame v7 with the command:
+
+`node nodegame-installer.js`
+
+
+### Installing nodeGame development version
+
+The most recent features are available in the de
+
+- Install the development version with the latest features:
+
+`node nodegame-installer.js @dev`
+
+ _Note_: Windows users using PowerShell V2+: @ is also the Splat operator, so you need to escape it:
+
+  ``node nodegame-installer `@dev``  
 
 
 ### Installing alternative nodeGame versions
 
-- Install the development version with the latest features: `node
-  nodegame-installer.js @dev`
-- Install nodeGame v4: `node nodegame-installer.js @v4`
-- Install nodeGame v3: `node nodegame-installer.js @v3`
+- Install nodeGame v6: `node nodegame-installer.js @v6`
+- Install nodeGame v5: `node nodegame-installer.js @v5`
 
-_Note_: If you are using Windows PowerShell V2+, @ is also the Splat operator. So, you need to modify the command slightly to escape it:
-
-``node nodegame-installer `@dev``  
 
 ## Running Your First Game
 
