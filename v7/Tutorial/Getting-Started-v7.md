@@ -40,7 +40,9 @@
   command-prompt, and it can be opened as a normal program form the start menu.
 
 
-## Install nodeGame stable
+## Install nodeGame
+
+### Stable
 
 - Download the [nodeGame installer](https://nodegame.org/nodegame-installer.js) (right-click, save as)
 - Open a terminal and navigate to the folder where you downloaded the installer
@@ -49,7 +51,7 @@
 `node nodegame-installer.js`
 
 
-### Installing nodeGame development version
+### Development version
 
 The most recent features are available in the development version:
 
@@ -60,7 +62,7 @@ The most recent features are available in the development version:
  ``node nodegame-installer `@dev``  
 
 
-### Installing alternative nodeGame versions
+### Older versions
 
 - Install nodeGame v6: `node nodegame-installer.js @v6`
 - Install nodeGame v5: `node nodegame-installer.js @v5`
