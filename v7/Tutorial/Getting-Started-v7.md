@@ -51,15 +51,13 @@
 
 ### Installing nodeGame development version
 
-The most recent features are available in the de
+The most recent features are available in the development version:
 
-- Install the development version with the latest features:
-
-`node nodegame-installer.js @dev`
+    `node nodegame-installer.js @dev`
 
  _Note_: Windows users using PowerShell V2+: @ is also the Splat operator, so you need to escape it:
 
-  ``node nodegame-installer `@dev``  
+    ``node nodegame-installer `@dev``  
 
 
 ### Installing alternative nodeGame versions
