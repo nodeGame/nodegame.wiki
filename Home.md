@@ -1,6 +1,7 @@
 ## nodeGame v7 User Manual
 
-**Happy News!!** 10/23/2021 Version 7.0.4 stable released.
+**Warning 11/9/2021** Github is not rendering the links in this home page correctly. All links have an extra "wiki/" path which leads to a page-not-found error. Unfortunately, I cannot change this behavior, but fortunately the links on the menu on the right and search bar are working. 
+
 
   _Migration to 7.x:_
 
