@@ -177,5 +177,5 @@ var cityForm = node.widgets.append('DropDown', root, {
 
 ## Links
 
-- [List of Widgets](Widget-List-v7)
+- [List of Widgets](Widgets-List-v7)
 
