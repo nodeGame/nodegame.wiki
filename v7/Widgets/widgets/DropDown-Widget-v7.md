@@ -1,10 +1,10 @@
-- status : incomplete
+- status : complete
 - version : 7.x DEV
 
 ## Illustration
 
-![Illustration of the DropDown widget](https://github.com/kecerit/trialgame/blob/main/public/dropdown-widget-close.jpeg)
-![Illustration of the DropDown widget](https://github.com/kecerit/trialgame/blob/main/public/dropdown-widget-open.jpeg)
+![Illustration of the DropDown widget](v7/assets/widgets/dropdown-widget-close.jpeg)
+![Illustration of the DropDown widget](v7/assets/widgets/dropdown-widget-open.jpeg)
 <br>
 The DropDown widget creates a dropdown menu with specified options.
 <br>
@@ -178,4 +178,3 @@ var cityForm = node.widgets.append('DropDown', root, {
 ## Links
 
 - [List of Widgets](Widgets-List-v7)
-
