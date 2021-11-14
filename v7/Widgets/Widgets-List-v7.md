@@ -42,6 +42,7 @@ monetary rewards gained by a player so far, etc. See below for a complete list.
     word counting and other features.
 - [Slider](Slider-Widget-v7): a slider widget.
 - [Email Form](EmailForm-Widget-v7): input form for email with validation.
+- [DropDown](DropDown-Widget-v7): creates a dropdown menu.
 
 ### Measurements
 

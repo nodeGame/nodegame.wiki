@@ -43,7 +43,7 @@ language object contains at least the following properties:
 ```js
 // Creates and append a new MoneyTalks widget.
 var root = document.body;
-var moneyTalks = node.widgets.append('LanguageSelector', root);
+var langSelector = node.widgets.append('LanguageSelector', root);
 ```
 
 ## Links
