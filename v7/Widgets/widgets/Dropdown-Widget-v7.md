@@ -3,16 +3,16 @@
 
 ## Illustration
 
-![Illustration of the DropDown widget](v7/assets/widgets/dropdown-widget-close.jpeg)
-![Illustration of the DropDown widget](v7/assets/widgets/dropdown-widget-open.jpeg)
+![Illustration of the Dropdown widget](v7/assets/widgets/dropdown-widget-close.jpeg)
+![Illustration of the Dropdown widget](v7/assets/widgets/dropdown-widget-open.jpeg)
 <br>
-The DropDown widget creates a dropdown menu with specified options.
+The Dropdown widget creates a dropdown menu with specified options.
 <br>
 
 
 ## Introduction
 
-DropDown creates a dropdown menu where one of the specified options
+Dropdown creates a dropdown menu where one of the specified options
 can be selected from a list.
 
 ## Main Options
@@ -109,7 +109,7 @@ The return value is an object containing the following properties:
 ```js
 var root = W.getElementById('root');
 
-var stateForm = node.widgets.append('DropDown', root, {
+var stateForm = node.widgets.append('Dropdown', root, {
     id: 'state',
     mainText: "Please complete the sentence below by choosing" +
     "a state from the list.",
@@ -138,7 +138,7 @@ stateForm.getValues();
 ```js
 var root = W.getElementById('root');
 
-var stateForm = node.widgets.append('DropDown', root, {
+var stateForm = node.widgets.append('Dropdown', root, {
     id: 'stateForm',
     mainText: "Please complete the sentence below by choosing" +
     "a state from the list.",
@@ -162,7 +162,7 @@ var stateForm = node.widgets.append('DropDown', root, {
     }
 });
 
-var cityForm = node.widgets.append('DropDown', root, {
+var cityForm = node.widgets.append('Dropdown', root, {
     id: 'stateForm',
     mainText: "Please complete the sentence below by choosing" +
     "a city from the list.",
