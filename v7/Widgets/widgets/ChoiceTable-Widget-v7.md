@@ -270,4 +270,4 @@ var militaryBranch = node.widgets.append('ChoiceTable', root, {
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/ChoiceTable.js)
 - [ChoiceTableGroup](ChoiceTableGroup-Widget-v7)
-- [List of Widgets](Widgets-v7)
+- [List of Widgets](Widgets-List-v7)
