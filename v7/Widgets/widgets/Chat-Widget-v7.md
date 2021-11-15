@@ -113,4 +113,4 @@ var chat2 = node.widgets.append('Chat', root, {
 
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/Chat.js)
-- [List of Widgets](Widgets-v7)
+- [List of Widgets](Widgets-List-v7)
