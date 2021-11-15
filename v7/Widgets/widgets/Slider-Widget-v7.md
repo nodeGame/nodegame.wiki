@@ -98,4 +98,4 @@ var slider2 = node.widgets.append('Slider', root, {
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/Slider.js)
-- [List of Widgets](Widgets-v7)
+- [List of Widgets](Widgets-List-v7)
