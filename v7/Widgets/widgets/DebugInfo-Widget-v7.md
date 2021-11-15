@@ -32,4 +32,4 @@ var chat = node.widgets.append('DebugInfo', root);
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/DebugInfo.js)
-- [List of Widgets](Widgets-v7)
+- [List of Widgets](Widgets-List-v7)
