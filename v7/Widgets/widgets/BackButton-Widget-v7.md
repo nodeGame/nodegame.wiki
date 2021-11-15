@@ -143,4 +143,4 @@ var backButton = node.widgets.append('BackButton', header);
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/BackButton.js)
-- [List of Widgets](Widgets-v7)
+- [List of Widgets](Widgets-List-v7)
