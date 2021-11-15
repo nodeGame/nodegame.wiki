@@ -138,4 +138,4 @@ var Choice = Val.items["Overall Quality"].choice; // choice on the 'Overall qual
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/ChoiceTableGroup.js)
 - [ChoiceTable](ChoiceTable-Widget-v7)
-- [List of Widgets](Widgets-v7)
+- [List of Widgets](Widgets-List-v7)
