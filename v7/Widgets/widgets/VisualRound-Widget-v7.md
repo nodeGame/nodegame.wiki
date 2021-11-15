@@ -123,4 +123,4 @@ visualRound.setDisplayMode(['COUNT_UP_STAGES_TO_TOTAL',
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/VisualRound.js)
-- [List of Widgets](Widgets-v7)
+- [List of Widgets](Widgets-List-v7)
