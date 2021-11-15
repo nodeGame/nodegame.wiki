@@ -58,4 +58,4 @@ stager.extendStep('gm', {
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/SDO.js)
-- [List of Widgets](Widgets-v7)
+- [List of Widgets](Widgets-List-v7)
