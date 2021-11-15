@@ -102,4 +102,4 @@ node.game.visualTimer.gameTimer.removeHook('extraTimer');
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/VisualTimer.js)
 - [Source Code for Timer](https://github.com/nodeGame/nodegame-client/blob/master/lib/core/Timer.js)
-- [List of Widgets](Widgets-v7)
+- [List of Widgets](Widgets-List-v7)
