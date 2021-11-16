@@ -37,6 +37,7 @@ same option in a different way. Available modes:
 
   - "treatment_random": a random treatment is chosen.
   - "treatment_rotate": treatments are sequentially assigned to new game rooms (see `ROTATION_OFFSET`).
+  - "treatment_latin_square": maximizes randomness in the rotation of treatments (`ROTATION_OFFSET` does not apply).
   - Undefined defaults to `treatment_random`.
   - A function that returns the name of the chosen treatment:
 
