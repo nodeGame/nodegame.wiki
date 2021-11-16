@@ -51,6 +51,8 @@ selectable choice.
 - **shuffleChoices**: if TRUE, choices are shuffled before being added
     to the table.
 
+- **choicesSetSize**: The number of choices per row (default: unlimited).
+
 - **left**: If set, an additional non-clickable cell is added _before_
     all clickable cells (to the left, or on top, depending on
     orientation) with the content of this option.
