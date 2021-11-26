@@ -67,4 +67,4 @@ svo.getValues();
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/SVOGauge.js)
-- [List of Widgets](Widgets-v7)
+- [List of Widgets](Widgets-List-v7)

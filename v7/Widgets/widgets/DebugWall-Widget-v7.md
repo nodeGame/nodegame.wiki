@@ -38,4 +38,4 @@ var chat = node.widgets.append('DebugWall', root);
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/DebugWall.js)
-- [List of Widgets](Widgets-v7)
+- [List of Widgets](Widgets-List-v7)

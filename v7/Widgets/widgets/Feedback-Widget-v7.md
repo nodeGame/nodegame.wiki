@@ -105,4 +105,4 @@ var feedback = node.widgets.append('Feedback', root, {
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/Feedback.js)
-- [List of Widgets](Widgets-API-v7)
+- [List of Widgets](Widgets-List-v7)

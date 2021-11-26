@@ -68,4 +68,4 @@ bs.addItem({ id: 3, text: 'Option 3' });
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/BoxSelector.js)
-- [List of Widgets](Widgets-v7)
+- [List of Widgets](Widgets-List-v7)

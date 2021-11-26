@@ -51,6 +51,8 @@ selectable choice.
 - **shuffleChoices**: if TRUE, choices are shuffled before being added
     to the table.
 
+- **choicesSetSize**: The number of choices per row (default: unlimited).
+
 - **left**: If set, an additional non-clickable cell is added _before_
     all clickable cells (to the left, or on top, depending on
     orientation) with the content of this option.
@@ -270,4 +272,4 @@ var militaryBranch = node.widgets.append('ChoiceTable', root, {
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/ChoiceTable.js)
 - [ChoiceTableGroup](ChoiceTableGroup-Widget-v7)
-- [List of Widgets](Widgets-v7)
+- [List of Widgets](Widgets-List-v7)

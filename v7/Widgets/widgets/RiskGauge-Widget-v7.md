@@ -251,4 +251,4 @@ risk.getValues();
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/RiskGauge.js)
-- [List of Widgets](Widgets-v7)
+- [List of Widgets](Widgets-List-v7)

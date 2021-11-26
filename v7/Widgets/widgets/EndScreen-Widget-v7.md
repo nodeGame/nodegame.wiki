@@ -96,4 +96,4 @@ The full options for the `gameRoom.computeBonus` are available [here](Server-API
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/EndScreen.js)
-- [List of Widgets](Widgets-v7)
+- [List of Widgets](Widgets-List-v7)

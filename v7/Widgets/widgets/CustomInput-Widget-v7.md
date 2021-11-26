@@ -220,4 +220,4 @@ var forbiddenWords = node.widgets.append('CustomInput', root, {
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/CustomInput.js)
-- [List of Widgets](Widgets-v7)
+- [List of Widgets](Widgets-List-v7)

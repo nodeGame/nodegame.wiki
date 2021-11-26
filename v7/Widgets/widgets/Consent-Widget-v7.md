@@ -98,4 +98,4 @@ stager.extendStep('consent', {
 ## Links
 
 - [Source Code](https://github.com/nodeGame/nodegame-widgets/blob/master/widgets/Consent.js)
-- [List of Widgets](Widgets-v7)
+- [List of Widgets](Widgets-List-v7)
