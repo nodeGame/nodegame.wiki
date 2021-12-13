@@ -104,7 +104,7 @@ selectable choice.
   operations and finally calling the custom onclick listener.
 
   - **oneTimeClick**: If TRUE, a selected choice is immediately deselected;
-  useful to create a buttons group. Default: FALSE. From v7.8.1+
+  useful to create a buttons group. Default: FALSE.
 
 ## Main methods
 
