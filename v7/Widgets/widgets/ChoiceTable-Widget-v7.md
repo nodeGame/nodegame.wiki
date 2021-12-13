@@ -103,7 +103,7 @@ selectable choice.
 - **listener**: the main onclick listener, handling all the update
   operations and finally calling the custom onclick listener.
 
-  - **oneTimeClick**: If TRUE, a selected choice is immediately deselected;
+- **oneTimeClick**: If TRUE, a selected choice is immediately deselected;
   useful to create a buttons group. Default: FALSE.
 
 ## Main methods
