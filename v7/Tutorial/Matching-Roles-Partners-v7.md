@@ -98,6 +98,10 @@ stager.extendStep('step1_bidder', {
         // after a few rounds within the same stage.
         rounds: 2,
 
+        // Forces calling the matching procedure every round,
+        // otherwise matches are re-used.
+        reInit: true,
+
         // Default id assigned to complete matches in case partner is missing.
         bye: -1
     }
