@@ -1,8 +1,5 @@
 ## nodeGame v7 User Manual
 
-**Warning 11/9/2021** Sometimes Github is not rendering the links in this home page correctly. All links have an extra "wiki/" path which leads to a page-not-found error. Unfortunately, I cannot change this behavior, but fortunately the links on the menu on the right and search bar are working. 
-
-
   _Migration to 7.x:_
 
   - [New Features](New-Features-v7)
