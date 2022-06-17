@@ -303,13 +303,14 @@ look forward to your research session.
 ```html
   <h3 style="text-align: center;">Informed Consent Agreement</h3>
 
-      <p>
-         <strong>Study Title:</strong> {EXP_TITLE}
-      </p>
+  <h4 style="text-align: center;">
+        Please read this consent agreement carefully before you decide
+        to participate in the study.
+  </h4>
+  <br>
 
       <p>
-         <strong>Please read this consent agreement carefully before you decide
-         to participate in the study.</strong>
+         <strong>Study Title:</strong> {EXP_TITLE}
       </p>
 
       <p>
