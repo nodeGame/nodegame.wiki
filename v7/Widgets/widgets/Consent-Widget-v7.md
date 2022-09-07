@@ -15,11 +15,22 @@ It adds two buttons to accept and reject the form, and optionally a button to pr
 
 If the user clicks the accept button the game advances to the next step.
 
-If the user clicks the reject button, a confirmation popup is shown. If the user confirms, a SET message is sent to the server with property `consent` set to false.
+If the user clicks the reject button, a confirmation popup is shown. If the user confirms the rejection, he or she is then disconnected and the element with id "notAgreed" is displayed (previously hidden).
 
-The user is then disconnected and the content of the page the element with
+### Info sent to the server.
 
-### Frame
+- If consent is accepted: `node.done({ consent: true })`
+- If consent is rejected: `node.set({ consent: false })
+
+#### Saving consent data
+
+On logic.js:
+
+```js
+    memory.view("consent").stream({ headerAdd: "consent" });
+```
+
+## Frame
 
 The widget must be loaded together with a frame containing the elements with the following ids:
 
