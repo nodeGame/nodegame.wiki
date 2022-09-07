@@ -17,31 +17,30 @@ If the user clicks the accept button the game advances to the next step.
 
 If the user clicks the reject button, a confirmation popup is shown. If the user confirms the rejection, he or she is then disconnected and the element with id "notAgreed" is displayed (previously hidden).
 
-## Handling consent on the server 
+### Handling consent on the server 
 
 On logic.js:
 
-### 
 ```js
-    // Creates a view.
-    memory.view("consent");
+// Creates a view.
+memory.view("consent");
 
-    // Save consent separately
-    // (note: consent remains also in the main memory database)
-    memory.consent.stream({ headerAdd: "consent" });
+// Save consent separately
+// (note: consent remains also in the main memory database)
+memory.consent.stream({ headerAdd: "consent" });
 
-   // Acting on consent.
-   memory.consent.on('insert', item => {
-       if (item.consent) {
-           console.log('Consent accepted');
-       }
-       else {
-           console.log('Consent rejected');
-       }
-   });
+// Acting on consent.
+memory.consent.on('insert', item => {
+    if (item.consent) {
+        console.log('Consent accepted');
+    }
+    else {
+        console.log('Consent rejected');
+    }
+});
 ```
 
-## Frame
+### Frame
 
 The widget must be loaded together with a frame containing the elements with the following ids:
 
