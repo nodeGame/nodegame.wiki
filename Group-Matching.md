@@ -49,7 +49,7 @@ File: `logic.js`
     });
 ```
 
-### Step 3: Receive and set the role
+### Step 3: Store the role
 
 The player waiting for role assignment must first set its own role in step 'assignRoles', and then carry over the role in the next step, where it is needed.
 
