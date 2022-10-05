@@ -15,8 +15,10 @@ the other one is waiting to receive it (role = 'RESPONDENT').
 
 It is possible to define roles and to automatically assign them by adding properties to
 game steps using the [stager API](Stager-API-v7), as explained in the
-code examples below (_Note: only
-matching in pairs is currently supported_).
+code examples below 
+
+
+_Note: only matching in pairs is currently supported_.
 
 
 ### Logic code
