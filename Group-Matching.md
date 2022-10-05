@@ -1,6 +1,6 @@
 Group matching consist in assigning roles to players in the same group. 
 
-Currently the [Matcher API](Matching-Roles-Partners-v7) supports only automatic matches in pairs, but it easy to assign roles in larger groups.
+Currently the [Matcher API](Matching-Roles-Partners-v7) supports automatic matching for pairs only, but it easy to assign roles in larger groups.
 
 
 ### Step 1: Create a new a stage to assign roles 
