@@ -25,18 +25,25 @@ File: `logic.js`
 ```js
  stager.extendStep('assignRoles', {
         cb: function() {
+
+            // Prepare for role assignment.
             let counter = 0;
             let roles = [ 'BIDDER', 'RESPONDER' ];
             // Random idx for role BIDDER.
             let R = J.randomInt(node.game.playerList.size());
+
             // Loop through connected players and send a message with role.
             node.game.playerList.each(player => {
+
+                // Draw role and send message.
                 let role = ++counter === R ? roles[0] : roles[1];
                 node.say("ROLE", player.id, role);
-                // Automatically sends role to reconnecting clients.
+
+                // Reconnecting clients receive role automatically.
                 node.game.matcher.lastMatchesById[player.id] = {
                     role: role
                 };
+
             });
         }
     });
