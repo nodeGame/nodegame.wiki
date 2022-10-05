@@ -69,6 +69,7 @@
   - [Launcher Options](Launcher-v7)
   - [Info Query](Info-Query-v7)
   - [Synchronization](Synchronization-v7)
+  - [Group Matching](Group-Matching-v7)
   - [Integrating jQuery and Other External Libraries](JQuery-and-Other-External-Libraries-v7)
   - [List of nodeGame Events](Events-v7)
   - [Game Messages](Game-Messages-v7)
