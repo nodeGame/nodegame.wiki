@@ -18,7 +18,7 @@ game steps using the [stager API](Stager-API-v7), as explained in the
 code examples below.
 
 
-_Note: only matching in pairs is currently supported_.
+_Note: only matching in pairs is currently supported. For Group Matching see [here](Group-Matching-v7)_.
 
 
 ### Logic code
