@@ -107,8 +107,11 @@ If no treatment is defined, all game variables are grouped together under a trea
 ### Reserved game variables
 
 Game developers can define as many game variables as needed, however
-some names are reserved for special purposes. For example,
+some names are reserved for special purposes:
 
+ * **BASE_PAY**: a number indicating the base pay for participating; this number is 
+   used by `gameRoom.computeBonus()` (see [Server API](https://github.com/nodeGame/nodegame/wiki/Server-API-v7))
+ * **CONSENT**: an object containing settings for the [Consent widget](Consent-Widget-v7).
  * **TIMER**: an object containing the values (in milliseconds) for the
    timers of steps named after the properties of the TIMER object. For instance,
    when a step named `"myStep"` begins, then a new timer is
