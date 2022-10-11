@@ -9,6 +9,8 @@ All game variables and treatments are contained in the file
 ```javascript
 {
 
+  BASE_PAY: 1,
+
   COINS: 100,
 
   EXCHANGE_RATE: 0.0001,
