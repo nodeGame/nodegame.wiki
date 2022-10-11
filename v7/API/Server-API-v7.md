@@ -28,19 +28,23 @@ Below some of the main properties and methods of these objects are described.
 
 ### Methods
 
-- **updateWin(id, update, opts)**: Updates the current winning value of a client in the registry.
+- **updateWin(id, update, opts)**: 
 
-_string_ id The id of the client
-_number_ win The update to be added to current winning
-_object_ opts Configuration options:
-  - clear: If TRUE, the update overwrites current value
-  - winProperty: The name of the winning property, default 'win'
+    Updates the current winning value of a client in the registry.
 
-Returns _number|boolean_ The updated value or FALSE if the client is not found.
+    - _string_ id The id of the client
+    - _number_ win The update to be added to current winning
+    - _object_ opts Configuration options:
+        - clear: If TRUE, it overwrites current value
+        - winProperty: The name of the winning property, default 'win'
 
-- **computeBonus(options)**: Computes, sends, and dumps to file system the total bonus of each player in the room.
+    Returns _number|boolean_ The updated value or FALSE if the client is not found.
 
-_object_ options Configuration options. Example:
+- **computeBonus(options)**: 
+
+   Computes, sends, and dumps to file system the total bonus of each player in the room.
+
+   _object_ options Configuration options. Example:
 
 ```js
 {
