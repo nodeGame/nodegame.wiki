@@ -57,6 +57,28 @@ function(widget, value) {
     time: 3000 // since beginning of step.
 }
 ```
+
+### With custom min and max options
+
+Even when custom min and max options are set, the return value is always between 0 and 100. In this example:
+
+```
+{
+    name: 'Slider',
+    id: 'confidence',
+    mainText: 'How confident are you in your answer?',
+    min: 50,
+    max: 100,
+    step: 5,
+    initialValue: 50,
+}
+```
+
+the slider has in total 10 units: (100-50)/5. As the slider goes always from 0 to 100, each unit is valued 10.
+
+When the slider is completely to the left, the display is 50, and the value is 0. If the slider moves one unit to the right, the display is 55, and the return value is 10, the next displayed value is 60, and the next returned value is 20, and so on.
+
+
 ## Usecase
 
 ```js
