@@ -62,7 +62,7 @@ function(widget, value) {
 
 Even when custom min and max options are set, the return value is always between 0 and 100. In this example:
 
-```
+```js
 {
     name: 'Slider',
     id: 'confidence',
