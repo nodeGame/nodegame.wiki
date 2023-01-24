@@ -71,5 +71,5 @@ closes the InfoPanel.</figcaption>
 
 ## Sources
 
-- [Info Panel](http://nodegame.github.io/nodegame-window/docs/lib/InfoPanel.js.html)
+- [Info Panel](https://github.com/nodeGame/nodegame-window/blob/master/lib/InfoPanel.js)
 
