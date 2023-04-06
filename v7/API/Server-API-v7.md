@@ -224,16 +224,17 @@ _string_ treatmentName The treatment to check
 
 #### Bots and Phantoms
 
+**Note: Phantoms are no longer supported.**
+
 There are two types of bot clients that can be set up to play a game, either as
 a replacement for human players or for testing purposes.
 
 The first kind, instantiated using `ServerChannel.connectBot`, resides directly
 on the server, giving it a SocketDirect connection and thus admin privileges.
 
+
 The second kind, created by `ServerChannel.connectPhantom`, uses PhantomJS to
-emulate a browser connection.
-This way, the environment of the bot is very similar to that of a human player
-which makes it useful for testing.
+emulate a browser connection. This way, the environment of the bot is very similar to that of a human player which makes it useful for testing.
 
 #### Bots
 
@@ -306,6 +307,8 @@ channel.connectBot({
 ```
 
 #### Phantoms
+
+**Note: Phantoms are no longer supported.**
 
 To connect a phantom of [client type](Client-Types-v7) equal to
 'autoplay' to the [requirements room](Requirements-Checkings-v7):
