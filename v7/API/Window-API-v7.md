@@ -145,25 +145,36 @@ tab's header, etc.
 #### API methods
 
 - **W.disableRightClick()**: disable the right click menu.
+
 - **W.enableRightClick()**: enables the right click menu.
+
 - **W.lockScreen(text)**: disables all inputs, overlays a
   gray layer above the elements of the page and optionally writes a
   text on top of it.
+
 - **W.unlockScreen()**: undoes `W.lockScreen`.
+
 - **W.promptOnleave(text)**: displays a message if the user
   attempt to close the tab of the experiment.
-- **W.restoreOnleave()**: undoes `W.promptOnleave`
+
+- **W.restoreOnleave()**: undoes `W.promptOnleave`.
+
 - **W.noEscape()**: disables Esc terminating the connection in some
   browsers.
+
 - **W.restoreEscape()**: undoes `W.noEscape`.
+
 - **W.disableBackButton(disable)**: disables the back button
   if parameter `disable` is true, re-enables it if false.
+
 - **W.onFocusIn(cb)**: executes a callback each time the
   players switches tab.
+
 - **W.onFocusOut(cb)**: executes a callback each time the
   players returns to the experiment's tab.
-- **W.blinkTitle()**: displays a rotating text on the tab of
-  the experiment.
+
+- **W.blinkTitle()**: displays a rotating text on the current tab.
+
 - **W.playSound(sound)**: Plays a sound, if supported by browser.
 
 #### Configuration options
@@ -171,19 +182,25 @@ tab's header, etc.
 Some methods can be executed via a configuration option:
 
 - **promptOnleave**: (true/false) see method.
+
 - **noEscape**: (true/false) see method.
+
 - **disableRightClick**: (true/false) see method.
+
 - **disableBackButton**: (true/false) see method.
 
 In addition, the following options are available: 
 
 - **uriPrefix**: (string) sets a prefix that will be appended to all
   loaded frames (useful for multilanguage support).
+
 - **waitScreen**: (true/false) enables/disables the grey waiting
   screen.
+
 - **adjustFrameHeight**: (true/false) enables/disables the automatic
   adjusting of the frame's height; if false, it will be set to
   '100vh'.
+
 - **defaultHeaderPosition**: ('top'/'bottom'/'left'/'right') sets the
   default header position.
 
@@ -213,6 +230,7 @@ upon loading nodeGame, and the results are saved in a global variable.
   
 - **W.preCache([res1, res2, ...], cb)**: caches the requested
   resources, and executes the callback cb when finished.
+
 - **W.cacheSupported**: flags the support for caching
   resources.
   
