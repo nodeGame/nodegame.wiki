@@ -127,10 +127,10 @@ access and manipulates them easily.
      
      If elements is object, it must be of the type:
      
-      ```javascript
-         {
-           search1: value1, search2: value 2 // etc.
-         }
+     ```javascript
+       {
+         search1: value1, search2: value 2 // etc.
+       }
      ```
 
      It accepts a variable number of input parameters. The first is always
