@@ -45,10 +45,10 @@ easily manipulated via API.
 #### API methods
 
 - **W.generateFrame()**:<br> 
-       generates the frame.
+       generates the frame where all new pages are loaded.
 
 - **W.generateHeader()**: <br>
-       generates the header.
+       generates the header, which is not reloaded with a frame change.
 
 - **W.generateInfoPanel()**:<br>
        generates the [Info Panel](InfoPanel-API-v7).
@@ -144,60 +144,80 @@ tab's header, etc.
 
 #### API methods
 
-- **W.disableRightClick()**: disable the right click menu.
+- **W.disableRightClick()**: <br>
+Disables the right click menu.
 
-- **W.enableRightClick()**: enables the right click menu.
+- **W.enableRightClick()**:<br>
+Enables the right click menu.
 
-- **W.lockScreen(text)**: disables all inputs, overlays a
+- **W.lockScreen(text)**:<br>
+   Disables all inputs, overlays a
   gray layer above the elements of the page and optionally writes a
   text on top of it.
 
-- **W.unlockScreen()**: undoes `W.lockScreen`.
+- **W.unlockScreen()**: <br>
+   Undoes `W.lockScreen`.
 
-- **W.promptOnleave(text)**: displays a message if the user
+- **W.promptOnleave(text)**: <br>
+   Displays a message if the user
   attempt to close the tab of the experiment.
 
-- **W.restoreOnleave()**: undoes `W.promptOnleave`.
+- **W.restoreOnleave()**: <br>
+   Undoes `W.promptOnleave`.
 
-- **W.noEscape()**: disables Esc terminating the connection in some
+- **W.noEscape()**: <br>
+   Disables Esc terminating the connection in some
   browsers.
 
-- **W.restoreEscape()**: undoes `W.noEscape`.
+- **W.restoreEscape()**: <br>
+    Undoes `W.noEscape`.
 
-- **W.disableBackButton(disable)**: disables the back button
+- **W.disableBackButton(disable)**:<br>
+   Disables the back button
   if parameter `disable` is true, re-enables it if false.
 
-- **W.onFocusIn(cb)**: executes a callback each time the
+- **W.onFocusIn(cb)**: <br>
+   Executes a callback each time the
   players switches tab.
 
-- **W.onFocusOut(cb)**: executes a callback each time the
+- **W.onFocusOut(cb)**: <br>
+   Executes a callback each time the
   players returns to the experiment's tab.
 
-- **W.blinkTitle()**: displays a rotating text on the current tab.
+- **W.blinkTitle()**: <br>
+   Displays a rotating text on the current tab.
 
-- **W.playSound(sound)**: Plays a sound, if supported by browser.
+- **W.playSound(sound)**: <br>
+   Plays a sound, if supported by browser.
 
 #### Configuration options
 
 Some methods can be executed via a configuration option:
 
-- **promptOnleave**: (true/false) see method.
+- **promptOnleave**: <br>
+   (true/false) see method.
 
-- **noEscape**: (true/false) see method.
+- **noEscape**:<br>
+    (true/false) see method.
 
-- **disableRightClick**: (true/false) see method.
+- **disableRightClick**:<br>
+    (true/false) see method.
 
-- **disableBackButton**: (true/false) see method.
+- **disableBackButton**: <br>
+   (true/false) see method.
 
 In addition, the following options are available: 
 
-- **uriPrefix**: (string) sets a prefix that will be appended to all
+- **uriPrefix**: <br>
+  (string) sets a prefix that will be appended to all
   loaded frames (useful for multilanguage support).
 
-- **waitScreen**: (true/false) enables/disables the grey waiting
+- **waitScreen**: <br>
+   (true/false) enables/disables the grey waiting
   screen.
 
-- **adjustFrameHeight**: (true/false) enables/disables the automatic
+- **adjustFrameHeight**: <br>
+  (true/false) enables/disables the automatic
   adjusting of the frame's height; if false, it will be set to
   '100vh'.
 
