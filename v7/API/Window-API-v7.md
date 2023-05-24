@@ -100,15 +100,44 @@ access and manipulates them easily.
     Looks up an element with the specified id
     in the frame of the page.
 
+- **W.gid(id)**:<br>
+    Alias of `W.getElementById`.
+
 - **W.setInnerHTML(search, replace, mod)**:<br> 
     Sets the HTML content of
-    element/s with id or class name (`search`) with the value of `replace`; 
-    optional parameter `mod` specifies if `search` is "id", "className", or 
+    the element/s with id or class name equal to `search` to the value of `replace`; 
+    optional parameter `mod` specifies if `search` is "id" (default), "className", or 
     "g" (global replace) for both "id" and "className".
 
+- **W.html(search, htmlContent, mod)**:<br>
+    Alias for `W.setInnerHTML`.
+
 - **W.searchReplace(elements, mod, prefix)**:<br>
-    Replaces the content of
-    the element/s with matching id or class name or both.
+     It iterates through each element in `elements` and it passes them to `GameWindow.setInnerHTML`.
+     
+     By default, it adds the prefix "ng_replace_" to each `search` parameter.
+
+     If elements is array, each item in the array must be of the type:
+     
+     ```javascript
+      { search: 'key', replace: 'value' }
+       // or
+      { search: 'key', replace: 'value', mod: 'id' }
+     ```
+     
+     If elements is object, it must be of the type:
+     
+      ```javascript
+         {
+           search1: value1, search2: value 2 // etc.
+         }
+     ```
+
+     It accepts a variable number of input parameters. The first is always
+     `elements`. If there are 2 input parameters, the second one is `prefix`,
+     while if there are 3 input parameters, the second is `mod` and the third
+     is `prefix`.
+     
 
 - **W.write/writeln(text, root)**:<br>
    Appends a text to the root element.
