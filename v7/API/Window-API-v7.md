@@ -113,7 +113,7 @@ access and manipulates them easily.
     Alias for `W.setInnerHTML`.
 
 - **W.searchReplace(elements, mod, prefix)**:<br>
-     It iterates through each element in `elements` and it passes them to `GameWindow.setInnerHTML`.
+     Iterates through the items in `elements` and passes each of them to `GameWindow.setInnerHTML`.
      
      By default, it adds the prefix "ng_replace_" to each `search` parameter.
 
