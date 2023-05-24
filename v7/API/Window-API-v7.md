@@ -44,13 +44,20 @@ easily manipulated via API.
 
 #### API methods
 
-- **W.generateFrame()**: generates the frame.
-- **W.generateHeader()**: generates the header.
-- **W.generateInfoPanel()**: generates the [Info Panel](InfoPanel-API-v7).
-- **W.setHeaderPosition(position)**: Moves the header in one
-  of the four cardinal positions: 'top', 'bottom', 'left', 'right.'
-- **W.loadFrame(uri, cb, options)**: loads a page from the given uri,
-  and then executes the callback cb. This function is automatically
+- **W.generateFrame()**:<br> 
+       generates the frame.
+
+- **W.generateHeader()**: <br>
+       generates the header.
+
+- **W.generateInfoPanel()**:<br>
+       generates the [Info Panel](InfoPanel-API-v7).
+
+- **W.setHeaderPosition(position)**:<br>
+       Moves the header in one of the four cardinal positions: 'top', 'bottom', 'left', 'right.'
+
+- **W.loadFrame(uri, cb, options)**:<br>
+       loads a page from the given uri, and then executes the callback cb. This function is automatically
   called whenever the `frame` property of a step is set. The `options`
   argument can be used to alter how frames are loaded and cached the
   displayed frames. Available options: 'loadMode' and 'storeMode'.
@@ -65,13 +72,18 @@ easily manipulated via API.
     has been loaded (`storeMode: 'onLoad'`) and to cache it when it is
     closed, that is (`storeMode: 'onClose'`). This last mode preserves
     all the changes done while the frame was open.
-- **W.setUriPrefix(prefix)**: adds a prefix to the uris loaded with
-  `W.loadFrame`.
-- **W.adjustFrameHeight(minHeight, delay)**: Resets the min-height style
+
+- **W.setUriPrefix(prefix)**: <br>
+    adds a prefix to the uris loaded with `W.loadFrame`.
+
+- **W.adjustFrameHeight(minHeight, delay)**:<br>
+    Resets the min-height style
     of the iframe to fit its content properly. Normally, this method
     does not need to be called by the user, unless the length of the
     iframe is changed significantly after it has been loaded.
-- **W.adjustHeaderOffset(force)**: Slides frame and/or infoPanel so that
+
+- **W.adjustHeaderOffset(force)**: <br>
+    Slides frame and/or infoPanel so that
     the header does not overlap. Normally, this method does not need to
     be called by the user.
   
