@@ -86,8 +86,10 @@ access and manipulates them easily.
 
 - **W.getElementById(id)**: Looks up an element with the specified id
     in the frame of the page.
-- **W.setInnerHTML(search, replace, mod)**: Sets the content of
-    element/s with matching id or class name or both.
+- **W.setInnerHTML(search, replace, mod)**: Sets the HTML content of
+    element/s with id or class name (`search`) with the value of `replace`; 
+    optional parameter `mod` specifies if `search` is "id", "className", or 
+    "g" (global replace) for both "id" and "className".
 - **W.searchReplace(elements, mod, prefix)**: Replaces the content of
     the element/s with matching id or class name or both.
 - **W.write/writeln(text, root)**: Appends a text to the root element.
