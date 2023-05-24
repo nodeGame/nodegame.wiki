@@ -96,22 +96,34 @@ access and manipulates them easily.
 
 #### API methods
 
-- **W.getElementById(id)**: Looks up an element with the specified id
+- **W.getElementById(id)**:<br>
+    Looks up an element with the specified id
     in the frame of the page.
-- **W.setInnerHTML(search, replace, mod)**: Sets the HTML content of
+
+- **W.setInnerHTML(search, replace, mod)**:<br> 
+    Sets the HTML content of
     element/s with id or class name (`search`) with the value of `replace`; 
     optional parameter `mod` specifies if `search` is "id", "className", or 
     "g" (global replace) for both "id" and "className".
-- **W.searchReplace(elements, mod, prefix)**: Replaces the content of
+
+- **W.searchReplace(elements, mod, prefix)**:<br>
+    Replaces the content of
     the element/s with matching id or class name or both.
-- **W.write/writeln(text, root)**: Appends a text to the root element.
-- **W.sprintf(string, args, root)**: Appends a formatted string to the
+
+- **W.write/writeln(text, root)**:<br>
+   Appends a text to the root element.
+- **W.sprintf(string, args, root)**:<br>
+    Appends a formatted string to the
     root element.
-- **W.hide/show(idOrObj)**: Hides/shows an HTML element; this method calls
+
+- **W.hide/show(idOrObj)**:<br>
+   Hides/shows an HTML element; this method calls
   W.adjustHeaderOffset to make sure things are displayed correctly on page,
   therefore it should be preferred to manually edit the display style property
   of an element.
-- **W.cssRule**: Adds a quick CSS rule to the current frame. Example:
+
+- **W.cssRule**:<br>
+    Adds a quick CSS rule to the current frame. Example:
   ```javascript
       var clear = true;
       W.cssRule('.choicetable-maintext { padding-bottom: 20px; }', clear);
