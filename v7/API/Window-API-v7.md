@@ -221,7 +221,8 @@ In addition, the following options are available:
   adjusting of the frame's height; if false, it will be set to
   '100vh'.
 
-- **defaultHeaderPosition**: ('top'/'bottom'/'left'/'right') sets the
+- **defaultHeaderPosition**: <br>
+  ('top'/'bottom'/'left'/'right') sets the
   default header position.
 
 All configuration options can be specified before the game starts in
@@ -248,10 +249,12 @@ upon loading nodeGame, and the results are saved in a global variable.
 
 #### API methods
   
-- **W.preCache([res1, res2, ...], cb)**: caches the requested
+- **W.preCache([res1, res2, ...], cb)**: <br>
+  Caches the requested
   resources, and executes the callback cb when finished.
 
-- **W.cacheSupported**: flags the support for caching
+- **W.cacheSupported**:<br>
+  Flags the support for caching
   resources.
   
 
