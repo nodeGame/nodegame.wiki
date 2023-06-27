@@ -135,6 +135,7 @@ node.on.data('done', function(msg) {
 
 In addition, you should disable the wait screen on players (because they are not waiting for other players):
 ```js
+// Inside the setOnInit function of player.js
 W.init({ waitScreen: false });
 ```
 
