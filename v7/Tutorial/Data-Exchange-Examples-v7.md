@@ -238,7 +238,7 @@ node.on('get.validateInput', function(msg) {
 
 Note: the server must implement a synchronous reply to the incoming GET message.
 
-### A note on the timing of messages 
+## A note on the timing of messages 
 
 Messages can be exchanged at any point in the game, but ideally inside the step-callback functions to avoid timing issues with event listeners registered in the same step. For instance:
 
