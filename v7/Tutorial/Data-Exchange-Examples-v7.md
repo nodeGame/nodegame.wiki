@@ -257,14 +257,36 @@ stager.extendStep('step1', {
 stager.extendStep('step1', {
     cb: function() {
         node.on.data('Hello!', function(msg) {
-            // This listener might be registered too late.
+            // This listener might be registered after the message arrives.
         });
     },
     // ...
 });
 ```
 
-- This is acceptable, because the `Hello!` listener is already registered before `step1`.
+- This is acceptable, because the `Hello!` msg is sent in the step callback.
+
+```js
+// Logic.js
+stager.extendStep('step1', {
+    cb: function() {
+        node.say('Hello!', 'PLAYER_ID');
+    },
+    // ...
+});
+
+// Player.js
+stager.extendStep('step1', {
+    cb: function() {
+        node.on.data('Hello!', function(msg) {
+            // This listener is registered on time.
+        });
+    },
+    // ...
+});
+```
+
+- This is also acceptable, because the `Hello!` listener is already registered before `step1`.
 
 ```js
 // Logic.js
