@@ -300,7 +300,7 @@ stager.extendStep('step1', {
 // Player.js
 stager.setOnInit(function() {
     node.on.data('Hello!', function(msg) {
-        // This listener is registered on time.
+        // This listener is registered for the entire game.
     });
 });
 ```
