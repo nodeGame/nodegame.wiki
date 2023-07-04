@@ -300,7 +300,7 @@ stager.extendStep('step1', {
 // Player.js
 stager.setOnInit(function() {
     node.on.data('Hello!', function(msg) {
-        // This listener might be registered too late.
+        // This listener is registered on time.
     });
 });
 ```
