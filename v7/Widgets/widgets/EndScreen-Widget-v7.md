@@ -14,6 +14,7 @@ The email form and feedback form have client side data validation built in.
 
 ## Main Options
 
+- **askServer**: If TRUE, after being appended, the widget sends a 'WIN' message to server (useful in single-player games to trigger the bonus computation). Default: `false`
 - **showEmailForm**: A boolean that, when set to true, enables the email form. Default: `true`
 - **showFeedbackForm**: A boolean that, when set to true, enables the feedback form. Default: `true`
 - **showTotalWin**: A boolean that, when set to true, displays the total money won during the game. Default: `true`
