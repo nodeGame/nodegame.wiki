@@ -17,8 +17,8 @@ selectable choice.
 
 ## Main Options
 
-- **orientation**: orientation of the table: vertical ('V') or
-    horizontal ('H').
+- **orientation**: orientation of the table: "vertical" (alias "V") or
+    "horizontal" (alias "H").
 
 - **choices**: the array of available choices. It may contain elements
     of type: string, number, HTML element, array, or object. If array, the
