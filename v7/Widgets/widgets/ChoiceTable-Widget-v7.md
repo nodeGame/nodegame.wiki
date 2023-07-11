@@ -262,8 +262,7 @@ var militaryBranch = node.widgets.append('ChoiceTable', root, {
     id: 'militarybranch',
     mainText: 'In which military branch were/are you?',
     choices: [ 'Army', 'Air Force', 'Navy', 'Marine Corps', 'Coast Guard' ],
-    requiredChoice: false,
-    hidden: true
+    requiredChoice: false
 });
 
 ```
