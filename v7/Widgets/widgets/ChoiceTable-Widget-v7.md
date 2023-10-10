@@ -218,7 +218,7 @@ var socialMediaForm = node.widgets.append('ChoiceTable', root, {
    ]
 });
 
-ageForm.getValues();
+socialMediaForm.getValues();
 // Object {
 //     id: "socialmedia",
 //     attempts: [],
