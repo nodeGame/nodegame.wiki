@@ -23,8 +23,6 @@ The name of a step is the value of the step property `name`, or if not found the
 
 - **previous**: if TRUE, the name of the previous step is displayed. Default: TRUE.
 
-- **rounds**: if TRUE, round numbers are displayed after the step name, but only
-  if the stage has more than 1 step.
 - **order**: the order in which current, next, and previous step names are
   displayed. Default: [ 'current', 'next', 'previous' ] for displayMode 'table',
   and [ 'previous', 'current', 'next' ] for displayMode 'inline'.
